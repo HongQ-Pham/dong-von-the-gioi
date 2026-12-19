@@ -222,7 +222,7 @@ button.fr:hover{background:rgba(255,255,255,.07)}button.fr[aria-pressed=true]{ba
   <span id="scale"><b id="sct"></b><i id="scb"></i></span>
   <span id="status"></span>
 </footer>
-<script src="https://cdn.jsdelivr.net/npm/three@0.149.0/build/three.min.js"></script>
+<script src="lib/three.min.js"></script>
 <script>
 {
 const $=id=>document.getElementById(id);
@@ -240,7 +240,8 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 
 /* ---------- renderer ---------- */
 const canvas=$('gl');
-const renderer=new THREE.WebGLRenderer({canvas,antialias:true});
+const noGL=()=>{const e=document.getElementById('load');e.style.padding='0 24px';e.style.textAlign='center';e.textContent='Trình duyệt này không hiện được đồ họa 3D (WebGL). Hãy bật tăng tốc phần cứng trong cài đặt trình duyệt, hoặc mở bằng Chrome, Edge, Safari bản mới.'};
+let renderer;try{renderer=new THREE.WebGLRenderer({canvas,antialias:true})}catch(e){noGL();throw e}
 renderer.setPixelRatio(Math.min(devicePixelRatio,2));
 const scene=new THREE.Scene();
 const camera=new THREE.PerspectiveCamera(40,1,0.001,100);
