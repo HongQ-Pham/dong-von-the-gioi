@@ -32,6 +32,8 @@ jobs:
           git clone -q --depth 1 -b lich-su "$U" lich-su 2>/dev/null || { git init -q -b lich-su lich-su; git -C lich-su remote add origin "$U"; cp scripts/LICH-SU.md lich-su/README.md; }
       - name: Lấy số mới
         run: python3 scripts/update.py live lich-su
+      - name: Lấy lịch sử yếu tố toàn cầu (mỗi ngày một lần)
+        run: python3 scripts/yeuto.py lich-su || true
       - name: Ghi nhánh live (luôn một commit, kho không phình)
         run: |
           cd live && git init -q -b live
