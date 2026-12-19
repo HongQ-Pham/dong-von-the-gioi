@@ -632,7 +632,7 @@ function modPaint(T,L){MODT=T;MODL=L;applyYear();legend()}
 function setMod(on){if(on){if(opt.live)setLive(false);if(opt.cap)setCap(false)}modOn=on;document.body.classList.toggle('modm',on);$('modb').setAttribute('aria-pressed',on);if(mustPts)mustPts.visible=opt.must&&!on&&!opt.live;$('tags').textContent='';tagL=[];if(on){$('info').classList.remove('open');modDraw()}else{modSeq++;modPaint(null,null);clearArcs()}dirty=true}
 $('modb').onclick=()=>setMod(!modOn);$('mx').onclick=()=>setMod(false);for(const b of $('mv').children)b.onclick=()=>{modV=b.dataset.v;$('mod').scrollTop=0;modDraw()};
 async function modDraw(){const t=++modSeq,v=modV;for(const b of $('mv').children)b.setAttribute('aria-pressed',b.dataset.v===v);$('tags').textContent='';tagL=[];
- try{if(v==='k'&&!MK){const u=liveURL('model.json');if(u)try{MK=await getJSON(u);MKl=true}catch(e){}if(!MK||!MK.ve){MK=await getJSON('data/live/model.json');MKl=false}}
+ try{if(v==='k'&&!MK){const u=liveURL('model.json');if(u)try{MK=await getJSON(u);MKl=true}catch(e){}if(!MK||!MK.ve){MK=(MR=MR||await getJSON('data/model_risk.json')).kn;MKl=false}}
   if(v!=='k'&&!MR)MR=await getJSON('data/model_risk.json');if(v!=='k'&&!mac)await macLoad();
   if(v==='s')for(const k of ['bank','bond','eq'])if(!capD[k]||capD[k].then)capD[k]=await (capD[k]||getJSON(`data/cap_${k}.json`))}
  catch(e){if(t===modSeq)$('mb').innerHTML='<p>Không tải được dữ liệu mô hình. Bấm lại mục này để thử lại.</p>';return}
