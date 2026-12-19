@@ -168,7 +168,7 @@ def parse_jp(raw):
 
 def flows(old, fx):
     f = {k: old.get(k, []) for k in ("VNM", "TWN", "HKG", "JPNin", "JPNout")}
-    err, seen = [], old.get("seen", {})
+    err, seen = [], old.get("nghi", {})
     today = dt.datetime.now(dt.timezone.utc) + dt.timedelta(hours=8)
     days = [(today - dt.timedelta(days=i)) for i in range(9)]
     days = [d for d in days if d.weekday() < 5]
@@ -207,7 +207,10 @@ def flows(old, fx):
                 continue
             try:
                 got = parse_hk(get(f"https://www.hkex.com.hk/eng/csm/DailyStat/data_tab_daily_{d:%Y%m%d}e.js", 1))
-            except Exception:
+            except Exception as e:
+                if "404" not in str(e):      # lỗi mạng: lượt sau hỏi lại, đừng coi là ngày nghỉ
+                    err.append(f"HKEX {k}: {str(e)[:100]}")
+                    continue
                 got = []
             if got:
                 f["HKG"] = merge(f["HKG"], got)
@@ -230,7 +233,7 @@ def flows(old, fx):
     for c, s in (("VNM", "VND=X"), ("TWN", "TWD=X"), ("HKG", "HKD=X"), ("JPN", "JPY=X")):
         if s in fx:
             r[c] = fx[s][0]
-    return {"t": int(time.time()), "err": err, "fx": r, "seen": seen, **f}
+    return {"t": int(time.time()), "err": err, "fx": r, "nghi": seen, **f}
 
 
 def main():
