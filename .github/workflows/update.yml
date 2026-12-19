@@ -34,6 +34,8 @@ jobs:
         run: python3 scripts/update.py live lich-su
       - name: Lấy lịch sử yếu tố toàn cầu (mỗi ngày một lần)
         run: python3 scripts/yeuto.py lich-su || true
+      - name: Tính lại mô hình khối ngoại, ghi và chấm sổ dự báo
+        run: cp scripts/LICH-SU.md lich-su/README.md; python3 scripts/mohinh.py live lich-su || true
       - name: Ghi nhánh live (luôn một commit, kho không phình)
         run: |
           cd live && git init -q -b live

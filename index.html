@@ -139,6 +139,13 @@ button.fr:hover{background:rgba(255,255,255,.07)}button.fr[aria-pressed=true]{ba
 .tick footer{bottom:34px}.tick #info{bottom:90px;max-height:calc(100% - 168px)}.tick #time{bottom:78px}.tick #cap{bottom:78px}.tick #lgd{bottom:82px}.tick #flow{max-height:calc(100% - 156px)}
 @media(max-width:1180px){.tools button{padding:0 10px}}
 @media(max-width:640px){.tools #spin{display:none}.tools{gap:5px}.tools button{padding:0 8px;font-size:13px}#live{top:auto;bottom:88px;max-width:calc(100% - 100px);max-height:44vh;padding:12px}.tick #info{bottom:88px;max-height:46vh}}
+#mod{position:fixed;left:12px;top:78px;max-height:calc(100% - 122px);width:372px;max-width:calc(100% - 24px);overflow:auto;background:rgba(10,16,28,.92);backdrop-filter:blur(8px);border:1px solid var(--line);border-radius:14px;padding:14px 16px;display:none;z-index:4;font-size:14px}.tick #mod{max-height:calc(100% - 156px)}
+.modm #mod{display:block}.modm #info,.modm #cap{display:none!important}.modm #tags{display:block}#mod h3{margin:0 40px 8px 0;font-size:22px;line-height:1.1}#mod .x{position:absolute;top:8px;right:8px;min-height:36px;width:36px;padding:0;border-radius:10px}
+#mod h4{margin:18px 0 4px;font-size:15px;font-weight:500}#mod p{margin:6px 0;color:var(--mute);font-size:13px;line-height:1.5}#mod p b{color:var(--ink);font-weight:500}#mod strong.k{display:block;font-size:24px;line-height:1.25;font-weight:700;margin-top:2px}#mod a{color:#8fd3ff;text-underline-offset:2px}
+#mod svg{display:block;width:100%;margin:8px 0 2px}#mod .ax{display:flex;justify-content:space-between;margin:0}#mod select{width:100%;min-height:38px}#mod label{display:block;margin:10px 0 0;font-size:13.5px}#mod label.c{display:inline-flex;align-items:center;gap:6px;margin:8px 14px 0 0}#mod input[type=range]{width:100%;accent-color:#ff7a59;margin:4px 0 0}#mod label output{float:right;font-weight:500}
+.tools .n{display:none}#mod select{background:#141d2e;color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:0 8px}#mod th{white-space:nowrap}#mod table{width:100%;border-collapse:collapse;font-size:13px;margin:6px 0}#mod td,#mod th{text-align:right;padding:5px 0 5px 8px;border-top:1px solid rgba(255,255,255,.08);font-weight:400;font-variant-numeric:tabular-nums}#mod th{color:var(--mute);border-top:0}#mod td:first-child,#mod th:first-child{text-align:left;padding-left:0}#mod tr.vn td{color:#ffd9a0}
+#mod .verd{border-left:3px solid var(--acc);padding:2px 0 2px 10px;color:var(--ink);margin:10px 0}#mod details{border-top:1px solid var(--line);margin-top:14px;padding-top:8px}#mod summary{cursor:pointer;min-height:32px}
+@media(max-width:640px){#mod,.tick #mod{top:auto;bottom:88px;max-width:calc(100% - 100px);max-height:44vh;padding:12px}.modm #lgd{display:none!important}.tools{gap:4px}.tools button{padding:0 6px;white-space:nowrap}.tools .ldot,.tools .w{display:none}.tools .n{display:inline}}
 </style>
 </head>
 <body>
@@ -153,7 +160,8 @@ button.fr:hover{background:rgba(255,255,255,.07)}button.fr[aria-pressed=true]{ba
   <div class="tools">
     <button id="liveb" aria-pressed="false"><i class="ldot"></i>Thị trường</button>
     <button id="capb" aria-pressed="false">Dòng vốn</button>
-    <button id="home" title="Về Việt Nam">Việt Nam</button>
+    <button id="modb" aria-pressed="false">Mô hình</button>
+    <button id="home" title="Về Việt Nam" aria-label="Về Việt Nam"><span class="w">Việt Nam</span><span class="n">VN</span></button>
     <button id="spin" aria-pressed="false" title="Tự xoay">Tự xoay</button>
     <button id="lyr" aria-expanded="false">Lớp bản đồ</button>
   </div>
@@ -204,6 +212,8 @@ button.fr:hover{background:rgba(255,255,255,.07)}button.fr[aria-pressed=true]{ba
 <div id="tags" aria-hidden="true"></div>
 <section id="live" aria-label="Thị trường và dòng vốn hằng ngày"><button class="x" id="lx" aria-label="Đóng thị trường">✕</button><h3>Hôm nay</h3><p id="lt"></p>
   <div class="seg tabs" id="lv"><button data-v="f">Dòng vốn ngày</button><button data-v="m">Giá thị trường</button></div><div id="lb"></div></section>
+<section id="mod" aria-label="Mô hình"><button class="x" id="mx" aria-label="Đóng mô hình">✕</button><h3>Mô hình</h3>
+  <div class="seg tabs" id="mv"><button data-v="k">Khối ngoại</button><button data-v="r">Rủi ro rút vốn</button><button data-v="s">Thử sốc</button></div><div id="mb"></div></section>
 <div id="tk" aria-label="Băng giá thị trường"><div></div></div>
 <section id="flow" aria-label="Dòng vốn">
   <button class="x" id="fx" aria-label="Đóng dòng vốn">✕</button>
@@ -407,7 +417,7 @@ function mkRun(paths,n,shape){const tot=paths.reduce((q,x)=>q+x.L,0),T=[];let ac
   :new THREE.Points(g,new THREE.ShaderMaterial({transparent:true,depthWrite:false,uniforms:u,vertexShader:`attribute vec3 ic;uniform float sz,px;varying vec3 c;void main(){c=ic;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);gl_PointSize=sz*px;}`,fragmentShader:`uniform float op;varying vec3 c;void main(){float r=length(gl_PointCoord-.5)*2.;gl_FragColor=vec4(mix(c,vec3(1.),1.-smoothstep(0.,.45,r)),op*(1.-smoothstep(.35,1.,r)));}`}));mesh.frustumCulled=false;
  const at0=shape?'ip':'position';return {mesh,u,step(ds){for(let i=0;i<n;i++){const t=T[i],p=t.p,a=p.a,l=p.l;t.s+=ds*t.v*t.d;if(t.s>p.L){t.s=0;t.k=1}else if(t.s<0){t.s=p.L;t.k=l.length-1}let k=t.k;while(k<l.length-1&&l[k]<t.s)k++;while(k>1&&l[k-1]>t.s)k--;t.k=k;const f=(t.s-l[k-1])/((l[k]-l[k-1])||1),o=k*3,q=i*3;for(let j=0;j<3;j++){const A=a[o-3+j],B=a[o+j];pos[q+j]=A+(B-A)*f;dir[q+j]=(B-A)*t.d}if(shape){const m=Math.hypot(dir[q],dir[q+1],dir[q+2])||1;dir[q]/=m;dir[q+1]/=m;dir[q+2]/=m}}g.attributes[at0].needsUpdate=true;if(shape)g.attributes.id.needsUpdate=true},get visible(){return mesh.visible}}}
 function dropCar(){if(car){car.o.g.remove(car.run.mesh);car.run.mesh.geometry.dispose();car.run.mesh.material.dispose();car=null}}
-function moveStep(now,dt){clock.value=reduce?0:now*.001%3600;if(dirty2){dirty2=false;dirty=true}const h=(view.d-1)*EARTH_KM,on=opt.move&&!opt.cap&&!opt.live,kp=2*Math.tan(20*RAD)*(view.d-1)/innerHeight;
+function moveStep(now,dt){clock.value=reduce?0:now*.001%3600;if(dirty2){dirty2=false;dirty=true}const h=(view.d-1)*EARTH_KM,on=opt.move&&!opt.cap&&!opt.live&&!modOn,kp=2*Math.tan(20*RAD)*(view.d-1)/innerHeight;
  if(planes){const v=on&&year>=1925&&h>40;if(planes.visible!==v){planes.visible=v;dirty3=true}if(v){const u=planes.material.uniforms;u.t.value=reduce?9:now*.001%36000;u.res.value.set(innerWidth,innerHeight);u.sz.value=Math.max(5,Math.min(13,5+3*Math.log10(12000/h)*1.6));u.cut.value=Math.min(1,Math.max(.03,(year-1925)/90))}}
  if(ships){const v=on&&h>25;ships.mesh.visible=v;if(v){ships.u.res.value.set(innerWidth,innerHeight);ships.u.sz.value=h>4000?3.4:5.5;ships.step(reduce?0:dt*.001*Math.max(.00016,Math.min(.004,kp*5)))}}
  const w=on&&stOn&&stOn.g&&stOn.g.visible&&h<130&&stOn.paths.length?stOn:null;if(car&&car.o!==w)dropCar();if(w&&!car){const run=mkRun(w.paths,Math.min(1400,Math.round(w.tot*EARTH_KM*2.2)),null);run.mesh.renderOrder=2.6;w.g.add(run.mesh);car={o:w,run}}
@@ -420,7 +430,7 @@ const MKT=[['Chứng khoán',[['^VNINDEX.VN','VN-Index',105.84,21.03],['^GSPC','
 ['Hàng hóa và rủi ro',[['GC=F','Vàng, USD/oz'],['SI=F','Bạc, USD/oz'],['BZ=F','Dầu Brent, USD/thùng'],['CL=F','Dầu WTI, USD/thùng'],['NG=F','Khí đốt, USD/MMBtu'],['HG=F','Đồng, USD/lb'],['KC=F','Cà phê Arabica, cent/lb'],['ZR=F','Gạo thô, USD/cwt'],['^VIX','VIX (độ lo ngại)']]],
 ['Tiền mã hóa',[['BTC-USD','Bitcoin'],['ETH-USD','Ethereum']]]];
 const YLD=new Set(['^IRX','^FVX','^TNX','^TYX']);
-let LM=null,LF=null,liveSrc='',liveV='f',mkP=null,fwP=null,tagL=[];
+let modOn=false,MODT=null,MODL=null,modV='k',modC='VNM';let LM=null,LF=null,liveSrc='',liveV='f',mkP=null,fwP=null,tagL=[];
 const px=(k,v)=>YLD.has(k)?nf(v,2)+'%':nf(v,v<10?(v<2||/=X/.test(k)?4:2):v<1000?2:v<10000&&!/=X/.test(k)?1:0);
 const chg=(k,q)=>{const y=YLD.has(k),v=y?q[2]*100:q[1],a=Math.abs(v),t=a<(y?.05:.005)?0:v>0?1:-1;return `<em class="${t>0?'up':t<0?'dn':''}">${t>0?'▲':t<0?'▼':'■'} ${nf(a,y?1:2)}${y?' đcb':'%'}</em>`};
 // trên GitHub Pages đọc nhánh "live" do lịch 30 phút ghi; nơi khác đọc bản chụp kèm trang
@@ -429,7 +439,7 @@ async function liveLoad(){const one=async f=>{const u=liveURL(f);if(u)try{const 
  try{const [[m,a],[f]]=await Promise.all([one('market.json'),one('flows.json')]);const first=!LM;LM=m;LF=f;liveSrc=a?'live':'snap';document.body.classList.add('tick');ticker();if(opt.live)liveDraw();dirty=true}catch(e){if(opt.live&&!LM)$('lb').innerHTML='<p class="nt">Không tải được số liệu thị trường.</p>'}}
 function ticker(){const o=MKT.flatMap(([,L])=>L).filter(r=>LM.q[r[0]]).map(([k,n])=>`<span>${esc(n)}<b>${px(k,LM.q[k][0])}</b>${chg(k,LM.q[k])}</span>`).join('');$('tk').firstElementChild.innerHTML=o+o}
 const hm=t=>new Date(t*1e3).toLocaleString('vi-VN',{hour:'2-digit',minute:'2-digit',day:'numeric',month:'numeric'}),dmy=d=>{const a=d.split('-');return `${+a[2]}/${+a[1]}`};
-function setLive(on){if(on&&opt.cap)setCap(false);opt.live=on;store.set('opt',opt);document.body.classList.toggle('livem',on);if(mustPts)mustPts.visible=opt.must&&!on;$('liveb').setAttribute('aria-pressed',on);if(on){$('info').classList.remove('open');liveDraw()}else{liveClear();if(!opt.cap)clearArcs()}dirty=true}
+function setLive(on){if(on&&modOn)setMod(false);if(on&&opt.cap)setCap(false);opt.live=on;store.set('opt',opt);document.body.classList.toggle('livem',on);if(mustPts)mustPts.visible=opt.must&&!on;$('liveb').setAttribute('aria-pressed',on);if(on){$('info').classList.remove('open');liveDraw()}else{liveClear();if(!opt.cap)clearArcs()}dirty=true}
 function liveClear(){for(const o of [mkP,fwP])if(o){scene.remove(o);o.geometry.dispose();o.material.dispose()}mkP=fwP=null;$('tags').textContent='';tagL=[]}
 const FW=()=>{const u=(c,v)=>v/LF.fx[c]/1e6,L=[];const add=(id,at,c,name,arr,pos,neg,unit,note,sg=1)=>{if(!arr||!arr.length)return;const [d,v]=arr[arr.length-1];L.push({id,at,name,arr,d,v,usd:u(c,v)*sg,word:v>=0?pos:neg,unit,note})};
  add('VNM',[105.84,21.03],'VNM','Nhà đầu tư ngoại ở chứng khoán Việt Nam',LF.VNM,'Mua ròng','Bán ròng',v=>nf(v/1e9,0)+' tỷ đồng','Ba sàn HOSE, HNX, UPCoM. Nguồn: VNDirect, công ty chứng khoán phân phối lại số của các sở.');
@@ -456,7 +466,7 @@ function liveDraw(){if(!LM||!LF)return;liveClear();liveHead();for(const b of $('
  const hk=F.find(f=>f.id==='HKG');if(hk&&countries.length&&IX.HKG!=null&&IX.CHN!=null){const a=IX.CHN,b=IX.HKG;makeArcs([hk.v>=0?{o:a,i:b,v:Math.abs(hk.usd)}:{o:b,i:a,v:Math.abs(hk.usd)}]);tagL.push({v:ll2v(115.3,31,1.002),p:150,c:'f',h:`<b>${hk.v>=0?'Đại lục → Hồng Kông':'Hồng Kông → Đại lục'}</b><span class="${hk.v>=0?'up':'dn'}">${usd(Math.abs(hk.usd))}</span>`})}else if(!opt.cap)clearArcs();
  tagL.sort((a,b)=>b.p-a.p);for(const q of tagL){q.el=document.createElement('div');q.el.className='tg '+q.c;q.el.innerHTML=q.h;$('tags').append(q.el);q.w=q.el.offsetWidth;q.H=q.el.offsetHeight}dirty=true}
 const tgv=new THREE.Vector3();
-function updTags(){if(!tagL.length)return;const B=[],pl=$(opt.live?'live':'flow').getBoundingClientRect(),tm=$('time').getBoundingClientRect();B.push([pl.left,pl.top,pl.right,pl.bottom],[tm.left,tm.top,tm.right,tm.bottom],[0,0,innerWidth,innerWidth<641?118:66],[0,innerHeight-62,innerWidth,innerHeight]);
+function updTags(){if(!tagL.length)return;const B=[],pl=$(modOn?'mod':opt.live?'live':'flow').getBoundingClientRect(),tm=$('time').getBoundingClientRect();B.push([pl.left,pl.top,pl.right,pl.bottom],[tm.left,tm.top,tm.right,tm.bottom],[0,0,innerWidth,innerWidth<641?118:66],[0,innerHeight-62,innerWidth,innerHeight]);
  for(const q of tagL){let ok=q.v.dot(camera.position)>1.03,x,y;if(ok){tgv.copy(q.v).project(camera);x=(tgv.x+1)/2*innerWidth;y=(1-tgv.y)/2*innerHeight;ok=false;for(const [dx,dy] of [[12,-q.H/2],[-q.w-12,-q.H/2],[-q.w/2,12],[-q.w/2,-q.H-12],[14,14],[-q.w-14,14],[14,-q.H-14],[-q.w-14,-q.H-14]]){const r=[x+dx,y+dy,x+dx+q.w,y+dy+q.H];if(r[0]<4||r[2]>innerWidth-4||B.some(b=>r[0]<b[2]+3&&r[2]>b[0]-3&&r[1]<b[3]+2&&r[3]>b[1]-2))continue;B.push(r);q.el.style.transform=`translate(${r[0].toFixed(1)}px,${r[1].toFixed(1)}px)`;ok=true;break}}q.el.style.visibility=ok?'visible':'hidden'}}
 function liveInit(){$('liveb').onclick=()=>setLive(!opt.live);$('lx').onclick=()=>setLive(false);for(const b of $('lv').children)b.onclick=()=>{liveV=b.dataset.v;$('live').scrollTop=0;liveDraw()};if(opt.cap)opt.live=false;if(opt.live)setLive(true);liveLoad();setInterval(liveLoad,300000);setInterval(()=>{if(opt.live)liveHead()},30000)}
 
@@ -522,8 +532,8 @@ function tintVal(h,i){if(!h||opt.tint==='none')return -1;
 function access(h,i){if(!h.a||i<110)return null;for(let j=Math.min(i-110,h.a.length-1);j>=0&&j>=i-113;j--)if(h.a[j]!=null)return [h.a[j],1990+j];return null}
 function applyYear(){if(!hist||!countries.length)return;const i=year-Y0,b=2024-Y0,now=year>=2024;
  const wr=now?1:worldT[i]/worldT[b];setRow(0,wr*wr,-1);
- countries.forEach((c,n)=>{const h=HC(c.a);setRow(n+1,now?1:!h?wr:h.s[i]==='x'?0:twh(h,i)/twh(h,b),tintVal(h,i))});
- lutT.needsUpdate=true;U.tint.value=opt.tint==='none'?0:1;rtDirty=true;if(firstPts)firstPts.material.uniforms.y.value=year;dirty=true}
+ countries.forEach((c,n)=>{const h=HC(c.a);setRow(n+1,now?1:!h?wr:h.s[i]==='x'?0:twh(h,i)/twh(h,b),MODT?MODT[n]:tintVal(h,i))});
+ lutT.needsUpdate=true;U.tint.value=MODT||opt.tint!=='none'?1:0;rtDirty=true;if(firstPts)firstPts.material.uniforms.y.value=year;dirty=true}
 const trk=$('trk'),TP=y=>(y-Y0)/(Y1-Y0)*100;
 for(let y=1880;y<=2020;y+=10)trk.insertAdjacentHTML('beforeend',`<i style="top:${TP(y)}%"${y%20?' class="m"':''}><span>${y}</span></i>`);
 const VNAME=a=>{const c=countries.find(c=>c.a===a);return c?(opt.lang==='vi'?SHORT[a]||c.v:c.n):a};
@@ -541,7 +551,7 @@ const trkY=e=>{const r=trk.getBoundingClientRect();setYear(Y0+(e.clientY-r.top)/
 trk.addEventListener('pointerdown',e=>{trk.setPointerCapture(e.pointerId);trk.dataset.on=1;trkY(e)});
 trk.addEventListener('pointermove',e=>{if(trk.dataset.on)trkY(e)});for(const t of ['pointerup','pointercancel'])trk.addEventListener(t,()=>delete trk.dataset.on);
 trk.addEventListener('keydown',e=>{const d={ArrowUp:-1,ArrowLeft:-1,ArrowDown:1,ArrowRight:1,PageUp:-10,PageDown:10,Home:-999,End:999}[e.key];if(d){e.preventDefault();setYear(year+d)}});
-function legend(){const L={k:['Điện mỗi người một năm (kWh)','1','140','20.000'],g:['GDP mỗi người (USD quốc tế 2011)','500','5.500','60.000'],a:['Tỷ lệ dân có điện, từ năm 1990','0%','50%','100%']}[opt.tint];
+function legend(){const L=MODL?MODL:{k:['Điện mỗi người một năm (kWh)','1','140','20.000'],g:['GDP mỗi người (USD quốc tế 2011)','500','5.500','60.000'],a:['Tỷ lệ dân có điện, từ năm 1990','0%','50%','100%']}[opt.tint];/*MODL*/
  $('lgd').style.display=L?'block':'none';if(L)$('lgd').innerHTML=`<b>${L[0]}</b><u></u><p><span>${L[1]}</span><span>${L[2]}</span><span>${L[3]}</span></p><small>Xám: không có số liệu</small>`}
 const ST={m:'số đo',i:'nội suy giữa hai năm có số đo',e:'ước tính, chưa có số đo',a:'phân bổ từ số liệu quốc gia tiền thân',c:'suy ra từ công suất nhà máy'};
 function histRows(c){const h=HC(c.a);if(!h)return [['Điện','không có chuỗi số liệu riêng']];const i=year-Y0,s=h.s[i],f=hist.first.filter(f=>f[0]===c.a),r=[];
@@ -572,7 +582,7 @@ const usd=m=>{const a=Math.abs(m);return a>=1e6?`${nf(m/1e6,2)} nghìn tỷ USD`
 const cname=i=>{const c=countries[i];return opt.lang==='vi'?(SHORT[c.a]||c.v||c.n):c.n};
 function capInit(){countries.forEach((c,i)=>IX[c.a]=i);if(opt.cap)setCap(true);liveInit()}
 async function capLoad(){const k=opt.ct;if(!capTot)capTot=getJSON('data/cap_totals.json');if(!capD[k])capD[k]=getJSON(`data/cap_${k}.json`);try{[capTot,capD[k]]=await Promise.all([capTot,capD[k]])}catch(e){capD[k]=null;capTot=null;throw e}return capD[k]}
-function setCap(on){if(on&&opt.live)setLive(false);opt.cap=on;store.set('opt',opt);document.body.classList.toggle('capital',on);$('capb').setAttribute('aria-pressed',on);if(on)capDraw();else{locMode(false);clearArcs();dirty=true}}
+function setCap(on){if(on&&modOn)setMod(false);if(on&&opt.live)setLive(false);opt.cap=on;store.set('opt',opt);document.body.classList.toggle('capital',on);$('capb').setAttribute('aria-pressed',on);if(on)capDraw();else{locMode(false);clearArcs();dirty=true}}
 $('capb').onclick=()=>setCap(!opt.cap);$('fx').onclick=()=>setCap(false);
 $('fk').value=opt.ct;$('fk').onchange=()=>{opt.ct=$('fk').value;capP=null;capDraw()};
 for(const b of $('fd').children)b.onclick=()=>{opt.cd=b.dataset.v;capP=null;capDraw()};
@@ -609,6 +619,68 @@ function pairInfo(D,y){const p=FP;if(!capP){p.innerHTML='';return}FL.querySelect
  +(c&&b?`<p>So với ${b[0]}: <b>${c[1]>=b[1]?'+':'−'}${usd(Math.abs(c[1]-b[1]))}</b> (${c[1]>=b[1]?'+':'−'}${nf(Math.abs(c[1]/b[1]-1)*100,0)}%)${opt.ct==='rem'?'':', gồm cả biến động tỷ giá và định giá lại, không chỉ tiền mới'}.</p>`:'')
  +`${CAPS[o]&&CAPS[i]?`<p>Đường nối ${esc(capName(o))} với ${esc(capName(i))}. Đây là quy ước vẽ: tiền không thật sự đi qua thủ đô.</p>`:''}<p>Chiều ngược lại: <b>${rv?usd(rv[1]):'không có trong bảng xếp hạng'}</b>.</p>`
  +(HUB.has(countries[o].a)?`<p style="color:#d9bd78">${esc(cname(o))} nằm trong 10 nơi chứa hơn 85% vốn FDI "đi vòng" theo nghiên cứu của IMF năm 2019. Chủ sở hữu thật có thể ở nước khác.</p>`:'')}
+
+
+/* ---------- mô hình ---------- */
+let MR=null,MK=null,MKl=false,shk={o:'JPN',p:20,b:50,bank:true,bond:true,eq:true},modSeq=0;
+// nơi ghi sổ tàu biển, quỹ, công ty vỏ: tiền đứng tên ở đó nhưng không thuộc nền kinh tế đó
+const OFF=new Set([...HUB,'LBR','PAN','BHS','MHL','BRB','LIE','JEY','GGY','IMN','MLT','CYP','GIB','CUW','MAC','BHR','MCO','SMR','AND','SYC','WSM','VUT','BLZ']);
+const YTN={VIX:'VIX (độ lo ngại)',DXY:'Đồng USD (DXY)',US10Y:'Lợi suất Mỹ 10 năm',SP500:'S&P 500',USDVND:'Tỷ giá USD/VND'},CNAME=a=>cname(IX[a]);
+const RN=['Vốn ngân hàng tăng trong năm qua','Vốn ngân hàng tăng 3 năm','Vốn ngân hàng so với GDP','GDP mỗi người','Tăng trưởng','Lạm phát','Nợ công / GDP','Cân đối ngân sách / GDP','Cán cân vãng lai / GDP','Quy mô nền kinh tế'],RU=[v=>pc1(v),v=>pc1(v),v=>pc1(v),v=>nf(v)+' USD',v=>pc1(v),v=>pc1(v),v=>pc1(v),v=>pc1(v),v=>pc1(v),v=>nf(v,v<10?1:0)+' tỷ USD'];
+const pc1=v=>nf(v,1)+'%',tyd=v=>`${nf(Math.abs(v)/(Math.abs(v)>=1e4?1e3:1),Math.abs(v)>=1e4?1:0)}${Math.abs(v)>=1e4?' nghìn':''} tỷ đồng`,rong=v=>`${v>=0?'mua':'bán'} ròng ${tyd(v)}`;
+function modPaint(T,L){MODT=T;MODL=L;applyYear();legend()}
+function setMod(on){if(on){if(opt.live)setLive(false);if(opt.cap)setCap(false)}modOn=on;document.body.classList.toggle('modm',on);$('modb').setAttribute('aria-pressed',on);if(mustPts)mustPts.visible=opt.must&&!on&&!opt.live;$('tags').textContent='';tagL=[];if(on){$('info').classList.remove('open');modDraw()}else{modSeq++;modPaint(null,null);clearArcs()}dirty=true}
+$('modb').onclick=()=>setMod(!modOn);$('mx').onclick=()=>setMod(false);for(const b of $('mv').children)b.onclick=()=>{modV=b.dataset.v;$('mod').scrollTop=0;modDraw()};
+async function modDraw(){const t=++modSeq,v=modV;for(const b of $('mv').children)b.setAttribute('aria-pressed',b.dataset.v===v);$('tags').textContent='';tagL=[];
+ try{if(v==='k'&&!MK){const u=liveURL('model.json');if(u)try{MK=await getJSON(u);MKl=true}catch(e){}if(!MK||!MK.ve){MK=await getJSON('data/live/model.json');MKl=false}}
+  if(v!=='k'&&!MR)MR=await getJSON('data/model_risk.json');if(v!=='k'&&!mac)await macLoad();
+  if(v==='s')for(const k of ['bank','bond','eq'])if(!capD[k]||capD[k].then)capD[k]=await (capD[k]||getJSON(`data/cap_${k}.json`))}
+ catch(e){if(t===modSeq)$('mb').innerHTML='<p>Không tải được dữ liệu mô hình. Bấm lại mục này để thử lại.</p>';return}
+ if(t!==modSeq||!modOn)return;(v==='k'?modK:v==='r'?modR:modS)()}
+/* khối ngoại */
+function modK(){const m=MK,q=m.toi,A=m.ve,n=A.length+1,hi=Math.max(...A.map(r=>Math.max(r[1],r[4]||0)),q.cao,1),lo=Math.min(...A.map(r=>Math.min(r[1],r[3]||0)),q.thap),H=120,Y=v=>(4+(hi-v)/(hi-lo)*(H-8)).toFixed(1),w=300/n;
+ const B=[...A.map(r=>[r[3],r[4]]),[q.thap,q.cao]],up=B.map((b,i)=>`${(i*w+w/2).toFixed(1)} ${Y(b[1])}`),dn=B.map((b,i)=>`${(i*w+w/2).toFixed(1)} ${Y(b[0])}`).reverse(),last=A[A.length-1],L=m.so_cai||[],ch=L.filter(r=>r[6]!=='');
+ $('mb').innerHTML=`<p>Dự báo tuần kết thúc ${dmy(q.tuan)}, khối ngoại ở chứng khoán Việt Nam</p><strong class="k ${q.giua>=0?'up':'dn'}">${rong(q.giua)}</strong><p>Khoảng 80%: từ ${rong(q.thap)} đến ${rong(q.cao)}. Xác suất bán ròng <b>${nf(q.xs_ban*100)}%</b>. Số học đến ${dmy(m.den)}${MKl?', tính lại mỗi ngày':', bản chụp'}.</p>
+ <svg viewBox="0 0 300 ${H}" role="img" aria-label="Dòng vốn ngoại từng tuần so với khoảng mô hình dự báo trước đó"><path d="M${up.join('L')}L${dn.join('L')}Z" fill="rgba(143,211,255,.16)"/><path d="M0 ${Y(0)}H300" stroke="rgba(255,255,255,.35)"/>${A.map((r,i)=>`<rect x="${(i*w+w*.18).toFixed(1)}" y="${Math.min(Y(r[1]),Y(0))}" width="${(w*.64).toFixed(1)}" height="${Math.max(1,Math.abs(Y(r[1])-Y(0))).toFixed(1)}" fill="${r[1]>=0?'#3fb6a8':'#ff7a59'}"/>`).join('')}<path d="M${((n-.5)*w).toFixed(1)} ${Y(q.cao)}V${Y(q.thap)}" stroke="#8fd3ff" stroke-width="3"/></svg><p class="ax"><span>${dmy(A[0][0])}</span><span>${dmy(q.tuan)}</span></p><p>Cột: thực tế từng tuần. Dải xanh: khoảng 80% mô hình dự báo trước tuần đó. Vạch xanh: tuần tới.</p>
+ <h4>Điều mô hình tìm thấy</h4><p class="verd">${m.r2>=.05&&m.r2_yt-m.r2<.02?'Khối ngoại chạy theo quán tính của chính họ. Biết VIX, USD, lãi suất Mỹ và S&P 500 trong cùng tuần không giúp đoán khá hơn.':m.r2_yt-m.r2>=.02?'Các yếu tố toàn cầu giúp giải thích thêm dòng vốn, ngoài quán tính.':'Mô hình hiện không đoán được dòng vốn tốt hơn mức trung bình.'}</p>
+ <table><tr><th>Chấm ngoài mẫu, ${m.cham} tuần</th><th>Mô hình</th><th>Mốc so sánh</th></tr><tr><td>Phần biến động giải thích được</td><td>${nf(m.r2*100)}%</td><td>0%</td></tr><tr><td>Thêm 5 yếu tố toàn cầu</td><td>${nf(m.r2_yt*100)}%</td><td>${nf(m.r2*100)}%</td></tr><tr><td>Đoán đúng chiều mua hay bán</td><td>${nf(m.dau*100)}%</td><td>${nf(m.dau_nen*100)}%</td></tr><tr><td>Thực tế rơi vào khoảng 80%</td><td>${nf(m.phu80*100)}%</td><td>80%</td></tr></table>
+ <p>Mốc của "đúng chiều" là luôn đoán bán ròng. Hơn nhau ${nf(Math.abs(m.dau-m.dau_nen)*100,1)} điểm nghĩa là mô hình <b>gần như không đoán được chiều</b>; nó hữu ích ở độ lớn và khoảng dao động.</p>
+ <h4>Yếu tố toàn cầu, cùng tuần</h4><table><tr><th>Khi tăng mạnh hơn thường lệ</th><th>Khối ngoại</th><th>Độ chắc (t)</th></tr>${m.yt.map(r=>`<tr><td>${YTN[r[0]]}</td><td>${Math.abs(r[2])<1.96?'không rõ':r[1]>0?'mua thêm':'bán thêm'}</td><td>${nf(r[2],1)}</td></tr>`).join('')}</table><p>Độ chắc dưới 2 (bỏ dấu) là chưa phân biệt được với ngẫu nhiên.</p>
+ <p>Tiền ngoại tuần này ${Math.abs(m.t_chiso_sau)<1.96?'<b>không</b> báo trước VN-Index tuần sau':'có liên hệ với VN-Index tuần sau'} (t = ${nf(m.t_chiso_sau,1)}).</p>
+ <h4>Sổ dự báo</h4><p>Mỗi dự báo được ghi trước khi tuần đó có kết quả và không sửa lại. ${ch.length?`Đã chấm ${ch.length}, trong khoảng ${ch.filter(r=>+r[7]).length}.`:'Chưa có tuần nào được chấm; lần chấm đầu là sau '+dmy(L[0]?L[0][0]:q.tuan)+'.'}${MKl?` <a href="${liveURL('x').replace(/live\/x.*/,'lich-su/du-bao.csv')}" target="_blank" rel="noopener">Tải sổ (CSV)</a>`:''}</p>
+ <details><summary>Cách tính</summary><p>Hồi quy theo tuần từ 8/2018: dòng vốn ròng chia cho độ lớn trung bình 52 tuần trước, giải thích bằng tuần trước và trung bình 4 tuần trước. Tuần nào cũng chỉ được chấm bằng mô hình học từ các tuần trước nó. Khoảng 80% lấy từ sai số thật trong quá khứ.</p><p>Nguồn: VNDirect (dòng vốn ba sàn, VN-Index), Yahoo Finance (VIX, DXY, lợi suất, S&P 500, tỷ giá). Đây là mô tả thống kê, không phải khuyến nghị mua bán.</p></details>`;
+ modPaint(null,null);clearArcs();locTags([[105.84,21.03,'Khối ngoại, tuần tới',rong(q.giua),1]])}
+/* rủi ro ngân hàng ngoại rút vốn */
+const RC=p=>Math.max(0,Math.min(1,p/.25));
+function modR(){const C=MR.c,me=C[modC]?modC:null,r=me&&C[me],ks=Object.keys(C).filter(a=>IX[a]!=null),big=ks.filter(a=>C[a][2]>=1e4&&!OFF.has(a)).sort((a,b)=>C[b][0]-C[a][0]),all=ks.slice().sort((a,b)=>C[b][0]-C[a][0]),f=p=>nf(p*100,p<.1?1:0)+'%';
+ let h=`<p>Xác suất dư nợ của ngân hàng nước ngoài với một nước <b>giảm từ 15% trở lên trong năm ${MR.nam}</b>. Bấm một nước trên địa cầu.</p>`;
+ if(!r)h+=`<p class="verd">${esc(CNAME(modC))}: không đủ số liệu để tính.</p>`;
+ else{const F=r[1].map((v,i)=>[v,i]).filter(q=>!r[5].includes(q[1])).sort((a,b)=>Math.abs(b[0])-Math.abs(a[0])).slice(0,5),mx=Math.max(...F.map(q=>Math.abs(q[0])),.01);
+  h+=`<p style="margin-top:12px">${esc(CNAME(me))}</p><strong class="k">${f(r[0])}</strong><p>Mức thường gặp của mọi nước: ${f(MR.nen)}. Đứng thứ ${all.indexOf(me)+1} trong ${all.length} nước, tính từ rủi ro cao nhất. Ngân hàng ngoại đang cho vay ${usd(r[2])} (cuối 2025, BIS).</p><p>${r[3].length?`Từ ${r[4]} đến 2025 đã bị rút từ 15% trở lên ${r[3].length} lần: ${r[3].slice(-8).join(', ')}.`:r[4]?`Từ ${r[4]} đến 2025 chưa năm nào bị rút từ 15% trở lên.`:''}</p>
+  <h4>Vì sao ra con số này</h4>${F.map(([v,i])=>`<div class="fr"><b>${RN[i]}</b><span>${RU[i](r[6][i])}</span><u style="width:${Math.max(2,Math.abs(v)/mx*100)}%;background:${v>0?'#ff7a59':'#3fb6a8'}"></u></div>`).join('')}<p>Cam: kéo rủi ro lên. Xanh: kéo xuống. Dài hơn là ảnh hưởng mạnh hơn.</p>`}
+ h+=`<h4>Cao nhất trong các nước vay từ 10 tỷ USD</h4><p>Không xếp nơi ghi sổ tàu biển và công ty vỏ, như Liberia, Panama hay Cayman.</p><table><tr><th>Nước</th><th>Đang vay</th><th>Xác suất</th></tr>${big.slice(0,10).map(a=>`<tr><td>${esc(CNAME(a))}</td><td>${usd(C[a][2])}</td><td>${f(C[a][0])}</td></tr>`).join('')}</table>
+ <h4>Mô hình đáng tin đến đâu</h4><p class="verd">Yếu nhưng hơn đoán mò: chọn ngẫu nhiên một nước bị rút và một nước không, mô hình xếp đúng thứ tự ${nf(MR.auc*100)}% số lần (đoán mò là 50%).</p>
+ <table><tr><th>Nhóm nước-năm, 2004–2025</th><th>Dự báo</th><th>Thực tế</th></tr>${MR.bac.map((b,i)=>`<tr><td>${['Rủi ro thấp nhất','Thấp','Giữa','Cao','Rủi ro cao nhất'][i]}</td><td>${f(b[0])}</td><td>${f(b[1])}</td></tr>`).join('')}</table>
+ <details><summary>Cách tính và giới hạn</summary><p>Hồi quy logistic trên ${nf(MR.n)} nước-năm từ 1983. Dự báo cho năm nào chỉ học từ các năm trước đó. Khoảng tin cậy 95% của tỷ lệ xếp đúng: ${nf(MR.auc80[0]*100)}–${nf(MR.auc80[1]*100)}%.</p><p>Nền kinh tế nhỏ có xác suất cao hơn một phần vì chỉ một khoản vay lớn đáo hạn đã làm số giảm 15%. Số BIS tính bằng USD nên đồng euro hay yên mất giá cũng làm dư nợ "giảm". Số vĩ mô quá khứ là bản đã sửa, người dự báo thời đó chưa có, nên kết quả chấm hơi đẹp hơn thực tế. Mô hình không biết chiến tranh, trừng phạt hay chính sách.</p><p>Nguồn: BIS Locational Banking Statistics, IMF World Economic Outlook 10/2026.</p></details>`;
+ $('mb').innerHTML=h;clearArcs();modPaint(countries.map(c=>C[c.a]?RC(C[c.a][0]):-1),['Xác suất bị rút vốn năm '+MR.nam,'0%','12%','25%+']);
+ const T=[...new Set([me,...big.slice(0,6)].filter(Boolean))];locTags(T.map((a,i)=>{const p=at(IX[a]);return [p[0],p[1],CNAME(a),f(C[a][0]),a===me?99:10-i]}))}
+/* thử sốc: o rút p% số đang nắm ở mọi nước; vòng 2: nước mất vốn cũng rút bớt tài sản ở nước khác */
+function shockRun(q){const n=countries.length,H=[],Out=new Float64Array(n);for(const k of ['bank','bond','eq'])if(q[k]){const D=capD[k],ys=Object.keys(D),l=D[ys[ys.length-1]].l;for(let i=0;i<l.length;i+=4){H.push([l[i],l[i+1],l[i+2],k==='bank']);Out[l[i]]+=l[i+2]}}
+ const o=IX[q.o],p=q.p/100,L1=new Float64Array(n),L2=new Float64Array(n);let t1=0,t2=0;for(const [a,b,v] of H)if(a===o){L1[b]+=v*p;t1+=v*p}
+ const cut=Array.from(L1,(v,j)=>j!==o&&v&&Out[j]?Math.min(p,q.b/100*v/Out[j]):0);for(const [a,b,v] of H)if(cut[a]){L2[b]+=v*cut[a];t2+=v*cut[a]}
+ return {L1,L2,t1,t2,Out,nb:!!q.bank&&!H.some(h=>h[0]===o&&h[3])}}
+const gdpOf=i=>{const a=mac.c[i]&&mac.c[i].y;return a?a[2025-mac.y0]:null};
+function modS(){const q=shk,r=shockRun(q),n=countries.length,o=IX[q.o];if(!modS.L){const z=shockRun({o:q.o,p:0,b:0,bank:1,bond:1,eq:1}).Out;modS.L=countries.map((c,i)=>[c.a,z[i]]).filter(x=>x[1]>5e4).sort((a,b)=>b[1]-a[1])}
+ $('mb').innerHTML=`<p>Nếu nhà đầu tư và ngân hàng của một nước rút bớt tiền ở nước ngoài, nước nào mất nhiều nhất so với quy mô kinh tế?</p><label>Nước rút vốn<select id="so">${modS.L.map(x=>`<option value="${x[0]}"${x[0]===q.o?' selected':''}>${esc(CNAME(x[0]))} (đang nắm ${usd(x[1])})</option>`).join('')}</select></label>
+ <label>Rút bao nhiêu <output id="spo"></output><input type="range" id="sp" min="5" max="50" step="5" value="${q.p}"></label><label>Mức lan truyền vòng hai <output id="sbo"></output><input type="range" id="sb" min="0" max="100" step="10" value="${q.b}"></label>
+ ${[['bank','Ngân hàng'],['bond','Trái phiếu'],['eq','Cổ phiếu']].map(([k,t])=>`<label class="c"><input type="checkbox" data-k="${k}"${q[k]?' checked':''}> ${t}</label>`).join('')}<div id="sr"></div>
+ <details><summary>Cách tính và giới hạn</summary><p>Vòng một: nước rút vốn giảm đều cùng tỷ lệ ở mọi nơi đang nắm giữ. Vòng hai: nước vừa mất vốn cũng giảm tài sản của mình ở nước khác; mức 50% nghĩa là một nửa số mất được bù bằng cách đó. Mức này do bạn chọn, không phải số đo được.</p><p><b>Đã thử với lịch sử:</b> ${nf(MR.net.n)} nước-năm từ 1990, riêng vốn ngân hàng. Trong cùng một năm, khi các chủ nợ của một nước rút 10% ở những nơi khác, nước đó mất thêm trung bình khoảng ${nf(MR.net.b*10,0)}%. Liên hệ có thật (t = ${nf(MR.net.t,1)}) nhưng chỉ giải thích chưa đến 1% khác biệt giữa các nước. Vì vậy hãy đọc bảng này là <b>ai đang phơi nhiễm</b>, đừng đọc là dự báo.</p><p>Không tính FDI, vay chính phủ, phản ứng của tỷ giá, ngân hàng trung ương hay giá tài sản. Nơi trung chuyển hay ghi sổ tàu biển, công ty vỏ như Luxembourg, Cayman, Panama, Liberia vẫn được tính nhưng không xếp hạng. Nguồn: BIS và IMF, cuối 2025.</p></details>`;
+ const go=()=>{const R=shockRun(q),i0=IX[q.o];$('spo').textContent=q.p+'%';$('sbo').textContent=q.b+'%';const G=countries.map((c,i)=>{const g=gdpOf(i);return g&&g>2&&i!==i0&&(R.L1[i]||R.L2[i])?{i,a:c.a,l:R.L1[i]+R.L2[i],v1:R.L1[i],g:(R.L1[i]+R.L2[i])/g/10,hub:OFF.has(c.a)}:null}).filter(Boolean).sort((a,b)=>b.g-a.g),K=G.filter(x=>!x.hub),v=K.findIndex(x=>x.a==='VNM'),top=K.slice(0,12);if(v>=12)top.push(K[v]);const f=x=>x<.05?'<0,1%':nf(x,x<10?1:0)+'%';
+  $('sr').innerHTML=R.t1?`<p style="margin-top:14px">${esc(CNAME(q.o))} rút ${q.p}%</p><strong class="k dn">${usd(R.t1)}</strong>${R.nb?'<p style="color:#f0b45c">Ngân hàng nước này không công bố dư nợ theo từng nước, nên kết quả chỉ gồm cổ phiếu và trái phiếu và bị thiếu.</p>':''}<p>Vòng hai kéo thêm ${usd(R.t2)}.${v>=0?` Việt Nam mất ${usd(K[v].l)}, bằng ${f(K[v].g)} GDP, đứng thứ ${v+1} trong ${K.length} nước.`:q.o==='VNM'?'':' Không có số về vốn của nước này ở Việt Nam.'}</p><table><tr><th>So với GDP</th><th>Số tiền</th><th>Vòng 1</th><th>Tổng</th></tr>${top.map(x=>`<tr${x.a==='VNM'?' class="vn"':''}><td>${esc(CNAME(x.a))}</td><td>${usd(x.l)}</td><td>${f(x.v1/x.l*x.g)}</td><td>${f(x.g)}</td></tr>`).join('')}</table>`:'<p>Không có số liệu cho lựa chọn này.</p>';
+  const mx=Math.max(top[0]?.g||1,.1),T=countries.map(()=>-1);for(const x of G)T[x.i]=Math.min(1,Math.sqrt(x.g/mx));modPaint(T,['Mất vốn so với GDP','0%',f(mx/4),f(mx)]);
+  makeArcs(G.filter(x=>x.v1>0).sort((a,b)=>b.v1-a.v1).slice(0,14).map(x=>({o:x.i,i:i0,v:x.v1})));locTags([...top.slice(0,6),...(v>=6?[K[v]]:[])].map((x,j)=>{const p=at(x.i);return [p[0],p[1],CNAME(x.a),f(x.g)+' GDP',20-j]}))};
+ $('so').onchange=()=>{q.o=$('so').value;const p=at(IX[q.o]);flyTo(p[0],p[1],2.6);go()};let tm;for(const [id,k] of [['sp','p'],['sb','b']])$(id).oninput=()=>{q[k]=+$(id).value;$(id+'o').textContent=q[k]+'%';clearTimeout(tm);tm=setTimeout(go,60)};
+ for(const b of $('mb').querySelectorAll('[data-k]'))b.onchange=()=>{q[b.dataset.k]=b.checked;go()};go()}
 
 /* ---------- ai đầu tư, ngành nào, vĩ mô ---------- */
 SRC.gov=`<p><b>World Bank, International Debt Statistics, 2000–2025.</b> Dư nợ công và nợ được chính phủ bảo lãnh mà một nước vay của chính phủ nước khác, do chính nước đi vay báo cáo. Khoảng 120 nước thu nhập thấp và trung bình. Không gồm World Bank, IMF, ADB, trái phiếu hay ngân hàng thương mại.</p><p><b>Kiểm định:</b> Bangladesh nợ Nhật 12,72 tỷ và Nga 9,02 tỷ USD năm 2025, trùng với số báo Bangladesh dẫn từ cùng báo cáo.</p>`;
@@ -799,7 +871,7 @@ canvas.addEventListener('pointermove',e=>{const p=ptrs.get(e.pointerId);
  else{const k=Math.min(.45,DEG*2*Math.tan(20*RAD)*(view.d-1)/innerHeight);view.lon-=dx*k/Math.max(.25,Math.cos(view.lat*RAD));view.lat+=dy*k;applyView();drag.ll=pick(e.clientX,e.clientY)}
  vel={lon:wrap(view.lon-l0)/dt,lat:(view.lat-a0)/dt};drag.x=e.clientX;drag.y=e.clientY;drag.t=now;$('cur').textContent=cur?fmtLL(cur.lon,cur.lat):'—'});
 function up(e){ptrs.delete(e.pointerId);canvas.classList.remove('drag');
- if(drag&&drag.pinch==null&&!drag.moved&&e.type==='pointerup'){const ll=pick(e.clientX,e.clientY);if(ll){if(opt.live)setLive(false);if(opt.cap){const c=countryAt(ll.lon,ll.lat);capC=c?c.a:null;capP=null;capDraw()}else showInfo(ll.lon,ll.lat)}}
+ if(drag&&drag.pinch==null&&!drag.moved&&e.type==='pointerup'){const ll=pick(e.clientX,e.clientY);if(ll){if(modOn){const c=countryAt(ll.lon,ll.lat);if(c&&modV!=='k'){modC=c.a;modDraw()}return}if(opt.live)setLive(false);if(opt.cap){const c=countryAt(ll.lon,ll.lat);capC=c?c.a:null;capP=null;capDraw()}else showInfo(ll.lon,ll.lat)}}
  if(drag&&drag.pinch==null&&performance.now()-drag.t>80)vel={lon:0,lat:0};
  drag=ptrs.size?null:null;save()}
 canvas.addEventListener('pointerup',up);canvas.addEventListener('pointercancel',up);
@@ -950,7 +1022,7 @@ function doSearch(){const raw=$('q').value.trim();const ul=$('res');hits=[];
  const q=norm(raw);if(q.length>=2){const sc=[];for(const it of idx){const i=it.k.indexOf(q);if(i<0)continue;const word=i===0||it.k[i-1]===' ';sc.push([(i===0?3:word?2:1)*1e12+it.w,it])}
   sc.sort((a,b)=>b[0]-a[0]);for(const s of sc.slice(0,12))hits.push(s[1])}
  sel=0;ul.innerHTML=hits.map((h,i)=>`<li role="option" data-i="${i}" class="${i?'':'on'}">${esc(h.vi&&opt.lang==='vi'?h.vi:h.n)}<span>${esc(h.sub)}</span></li>`).join('');ul.style.display=hits.length?'block':'none'}
-function choose(h){if(!h)return;$('res').style.display='none';$('q').blur();flyTo(h.lon,h.lat,h.d);if(opt.cap&&h.c){capC=h.c.a;capP=null;capDraw()}setTimeout(()=>showInfo(h.lon,h.lat,h.c?null:txt(h.n,h.vi),!!h.c),200);}
+function choose(h){if(!h)return;if(modOn&&h.c&&modV!=='k'){$('res').style.display='none';$('q').blur();flyTo(h.lon,h.lat,h.d);modC=h.c.a;modDraw();return}if(modOn)setMod(false);$('res').style.display='none';$('q').blur();flyTo(h.lon,h.lat,h.d);if(opt.cap&&h.c){capC=h.c.a;capP=null;capDraw()}setTimeout(()=>showInfo(h.lon,h.lat,h.c?null:txt(h.n,h.vi),!!h.c),200);}
 $('q').addEventListener('input',doSearch);
 $('q').addEventListener('keydown',e=>{const li=[...$('res').children];if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();sel=(sel+(e.key==='ArrowDown'?1:-1)+li.length)%Math.max(1,li.length);li.forEach((l,i)=>l.classList.toggle('on',i===sel))}
  else if(e.key==='Enter'){e.preventDefault();choose(hits[sel])}else if(e.key==='Escape'){$('res').style.display='none'}});
