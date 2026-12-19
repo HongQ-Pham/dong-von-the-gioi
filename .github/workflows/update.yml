@@ -26,8 +26,12 @@ jobs:
           if git fetch -q --depth 1 origin live; then
             for f in market flows; do git show "FETCH_HEAD:$f.json" > /tmp/$f.json && cp /tmp/$f.json live/$f.json || true; done
           fi
+      - name: Lấy lịch sử
+        run: |
+          U="https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
+          git clone -q --depth 1 -b lich-su "$U" lich-su 2>/dev/null || { git init -q -b lich-su lich-su; git -C lich-su remote add origin "$U"; cp scripts/LICH-SU.md lich-su/README.md; }
       - name: Lấy số mới
-        run: python3 scripts/update.py live
+        run: python3 scripts/update.py live lich-su
       - name: Ghi nhánh live (luôn một commit, kho không phình)
         run: |
           cd live && git init -q -b live
@@ -35,6 +39,13 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add . && git commit -qm "Số liệu $(date -u +%FT%RZ)"
           git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" live
+      - name: Ghi lịch sử vĩnh viễn (nhánh lich-su, mỗi lượt một commit)
+        run: |
+          cd lich-su
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet || { git commit -qm "Số liệu $(date -u +%FT%RZ)"; git push -q origin lich-su; }
       - name: Giữ lịch không bị tắt sau 60 ngày
         env: { GH_TOKEN: "${{ github.token }}" }
         run: gh api -X PUT "repos/${{ github.repository }}/actions/workflows/update.yml/enable" || true

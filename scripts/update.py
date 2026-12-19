@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Lấy giá thị trường và dòng vốn công bố hằng ngày, ghi market.json và flows.json.
 
-Chạy:  python3 scripts/update.py <thư mục live>
+Chạy:  python3 scripts/update.py <thư mục live> [thư mục lịch sử]
+Thư mục lịch sử giữ mọi kỳ từng lấy được (dong-von.csv) và mọi lần giá đổi (gia/<ngày>.csv).
 Chỉ dùng thư viện chuẩn. Nguồn nào lỗi thì giữ số cũ của nguồn đó, không bao giờ điền số đoán.
 """
 import csv, datetime as dt, io, json, os, re, sys, time, unicodedata, urllib.parse, urllib.request
@@ -12,7 +13,9 @@ SYMS = ("^GSPC ^IXIC ^GSPTSE ^BVSP ^MXX ^MERV ^FTSE ^GDAXI ^FCHI FTSEMIB.MI ^IBE
         "DX-Y.NYB VND=X EURUSD=X GBPUSD=X JPY=X CNY=X KRW=X TWD=X INR=X THB=X IDR=X MYR=X SGD=X HKD=X "
         "^IRX ^FVX ^TNX ^TYX ^VIX GC=F SI=F HG=F BZ=F CL=F NG=F KC=F ZR=F BTC-USD ETH-USD").split()
 KEEP = 96      # số điểm lịch sử mỗi mã (96 lần x 30 phút = 2 ngày)
-DAYS = 40      # số phiên giữ lại cho dòng vốn
+DAYS = 260     # số phiên gửi cho trang; lịch sử đầy đủ nằm ở nhánh lich-su
+LUI = 12       # mỗi lượt lấp thêm chừng này ngày cũ
+TU = "2025-01-01"
 
 
 T0 = time.time()
@@ -94,7 +97,7 @@ def market(old):
 def merge(old, new):
     d = {a: b for a, b in old}
     d.update(dict(new))
-    return sorted([k, v] for k, v in d.items())[-DAYS:]
+    return sorted([k, v] for k, v in d.items())
 
 
 def parse_vn(raw):
@@ -163,12 +166,12 @@ def parse_jp(raw):
         k = f"{yy}-{mo:02d}-{da:02d}"
         out.append([k, nums[10] * 1e8])
         inn.append([k, nums[21] * 1e8])
-    return inn[-DAYS:], out[-DAYS:]
+    return inn, out
 
 
 def flows(old, fx):
     f = {k: old.get(k, []) for k in ("VNM", "TWN", "HKG", "JPNin", "JPNout")}
-    err, seen = [], old.get("nghi", {})
+    err, seen, lui = [], old.get("nghi", {}), old.get("lui", {})
     today = dt.datetime.now(dt.timezone.utc) + dt.timedelta(hours=8)
     days = [(today - dt.timedelta(days=i)) for i in range(9)]
     days = [d for d in days if d.weekday() < 5]
@@ -180,8 +183,25 @@ def flows(old, fx):
             err.append(f"{name}: {str(e)[:140]}")
 
     def vn():
-        a = (today - dt.timedelta(days=60)).strftime("%Y-%m-%d")
-        f["VNM"] = merge(f["VNM"], parse_vn(get("https://api-finfo.vndirect.com.vn/v4/foreigns?sort=tradingDate&size=200&q=code:STOCK_HOSE,STOCK_HNX,STOCK_UPCOM~tradingDate:gte:" + a)))
+        a = (today - dt.timedelta(days=60)).strftime("%Y-%m-%d") if len(f["VNM"]) > 200 else "2022-01-01"
+        f["VNM"] = merge(f["VNM"], parse_vn(get("https://api-finfo.vndirect.com.vn/v4/foreigns?sort=tradingDate&size=5000&q=code:STOCK_HOSE,STOCK_HNX,STOCK_UPCOM~tradingDate:gte:" + a)))
+
+    def back(key, url, parse):
+        """Lấp dần các phiên cũ, mỗi lượt vài ngày, cho tới mốc TU."""
+        d = dt.date.fromisoformat(lui.get(key) or (f[key][0][0] if f[key] else today.strftime("%Y-%m-%d")))
+        for _ in range(LUI):
+            d -= dt.timedelta(days=1)
+            while d.weekday() > 4:
+                d -= dt.timedelta(days=1)
+            if d.isoformat() < TU:
+                break
+            try:
+                f[key] = merge(f[key], parse(get(url.format(d.strftime("%Y%m%d")), 1)))
+            except Exception as e:
+                if "hết giờ" in str(e):
+                    break
+            lui[key] = d.isoformat()
+            time.sleep(2)
 
     def perday(key, url, parse, hour):
         have = {d for d, _ in f[key]}
@@ -229,19 +249,67 @@ def flows(old, fx):
     run("TWSE", lambda: perday("TWN", "https://www.twse.com.tw/rwd/en/fund/BFI82U?response=json&type=day&dayDate={}", parse_tw, 16))
     run("HKEX", hkday)
     run("MOF", jp)
+    back("TWN", "https://www.twse.com.tw/rwd/en/fund/BFI82U?response=json&type=day&dayDate={}", parse_tw)
+    back("HKG", "https://www.hkex.com.hk/eng/csm/DailyStat/data_tab_daily_{}e.js", parse_hk)
     r = dict(old.get("fx", {}))
     for c, s in (("VNM", "VND=X"), ("TWN", "TWD=X"), ("HKG", "HKD=X"), ("JPN", "JPY=X")):
         if s in fx:
             r[c] = fx[s][0]
-    return {"t": int(time.time()), "err": err, "fx": r, "nghi": seen, **f}
+    return {"t": int(time.time()), "err": err, "fx": r, "nghi": seen, "lui": lui, **f}
+
+
+# ---------- lịch sử vĩnh viễn ----------
+CHUOI = {"VNM": ("VN_khoi_ngoai_rong", "VND", "VNDirect"), "TWN": ("TW_khoi_ngoai_rong", "TWD", "TWSE"),
+         "HKG": ("HK_von_dai_luc_rong", "HKD", "HKEX"), "JPNin": ("JP_nuoc_ngoai_mua_rong_tuan", "JPY", "MOF Nhat Ban"),
+         "JPNout": ("JP_mua_rong_nuoc_ngoai_tuan", "JPY", "MOF Nhat Ban")}
+
+
+def history(h, f, m, old):
+    os.makedirs(f"{h}/gia", exist_ok=True)
+    now = dt.datetime.now(dt.timezone.utc)
+    stamp, p, rows = now.strftime("%Y-%m-%dT%H:%MZ"), f"{h}/dong-von.csv", {}
+    if os.path.exists(p):
+        with open(p, encoding="utf-8", newline="") as fh:
+            for r in csv.DictReader(fh):
+                rows[r["chuoi"], r["ky"]] = r
+    n = 0
+    for k, (ten, dv, src) in CHUOI.items():
+        for ky, v in f[k]:
+            v, cu = str(round(v)), rows.get((ten, ky))
+            if not cu or cu["gia_tri_rong"] != v:      # số mới, hoặc nguồn đã sửa số cũ
+                rows[ten, ky] = {"chuoi": ten, "ky": ky, "gia_tri_rong": v, "don_vi": dv, "nguon": src, "lay_luc": stamp, "da_sua": str(int(cu["da_sua"]) + 1) if cu else "0"}
+                n += 1
+    with open(p, "w", encoding="utf-8", newline="") as fh:
+        w = csv.DictWriter(fh, ["chuoi", "ky", "gia_tri_rong", "don_vi", "nguon", "lay_luc", "da_sua"], lineterminator="\n")
+        w.writeheader()
+        w.writerows(rows[k] for k in sorted(rows))
+    q, g = f"{h}/gia/{now:%Y-%m-%d}.csv", []
+    for s, v in m["q"].items():
+        o = old.get("q", {}).get(s)
+        if not o or o[0] != v[0] or o[3] != v[3]:
+            g.append([stamp, s, v[0], v[1], dt.datetime.fromtimestamp(v[3], dt.timezone.utc).strftime("%Y-%m-%dT%H:%MZ")])
+    if g:
+        moi = not os.path.exists(q)
+        with open(q, "a", encoding="utf-8", newline="") as fh:
+            w = csv.writer(fh, lineterminator="\n")
+            if moi:
+                w.writerow(["lay_luc", "ma", "gia", "thay_doi_pct", "gio_cua_gia"])
+            w.writerows(g)
+    print(f"lịch sử: {len(rows)} dòng dòng vốn (+{n}), {len(g)} giá đổi")
 
 
 def main():
     out = sys.argv[1] if len(sys.argv) > 1 else "live"
     os.makedirs(out, exist_ok=True)
-    m = market(load(f"{out}/market.json"))
+    cu = load(f"{out}/market.json")
+    cu_q = {"q": dict(cu.get("q", {}))}
+    m = market(cu)
     save(f"{out}/market.json", m)
     f = flows(load(f"{out}/flows.json"), m["q"])
+    if len(sys.argv) > 2:
+        history(sys.argv[2], f, m, cu_q)
+    for k in CHUOI:
+        f[k] = f[k][-DAYS:]
     save(f"{out}/flows.json", f)
     print(f"giá: {m['n']}/{len(SYMS)} mã;", "; ".join(f"{k} {f[k][-1][0] if f[k] else '-'}" for k in ("VNM", "TWN", "HKG", "JPNin")))
     for e in m["err"] + f["err"]:
