@@ -1,15 +1,11 @@
-import urllib.request,urllib.parse,json,time
-H={'User-Agent':'Mozilla/5.0 Chrome/131','Origin':'https://hongq-pham.github.io'}
-def g(n,u):
-    try:
-        r=urllib.request.urlopen(urllib.request.Request(u,headers=H),timeout=25);b=r.read().decode();j=json.loads(b);B=j['barData']['priceBars'] if 'barData' in j else j.get('t') if isinstance(j,dict) else j;print('@@',n,'CORS',r.headers.get('access-control-allow-origin'),len(b),len(B),str(B[:1])[:170],str(B[-1:])[:170],flush=True)
-    except Exception as e:print('@@',n,'LỖI',str(e)[:90],flush=True)
-for s in('.SPX','@LCO.1','EUR=','US10Y','.N225','XAU='):
-    for t in('1D','5D','1M','3M','1Y','5Y') if s in('.SPX','@LCO.1') else('1D','1M','1Y'):g(s+t,f'https://ts-api.cnbc.com/harmony/app/charts/{t}.json?symbol='+urllib.parse.quote(s))
-n=int(time.time())
-for s in('VN30','HNX','UPCOM','FPT'):
-    for r,d in((1,4),(5,8),('D',400)):g(f'vnd {s}{r}',f'https://dchart-api.vndirect.com.vn/dchart/history?resolution={r}&symbol={s}&from={n-d*86400}&to={n}')
-for s in['BTC','ETH','BNB','SOL','XRP','DOGE','ADA','TRX','AVAX','LINK','DOT','LTC','BCH','TON','SUI','PAXG','HYPE','NEAR','UNI','XLM']:
-    try:
-        x=json.loads(urllib.request.urlopen(f'https://data-api.binance.vision/api/v3/ticker/24hr?symbol={s}USDT').read());print('@@',s,x['lastPrice'],x['quoteVolume'],time.time()*1000-x['closeTime'])
-    except Exception as e:print('@@',s,e)
+import subprocess
+B='https://quote.cnbc.com/quote-html-webservice/restQuote/symbolType/symbol?requestMethod=itv&noform=1&partnerId=2&fund=1&exthrs=1&output=json&symbols=.SPX%7CXAU%3D'
+UA='Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36'
+def t(n,u,*h):
+    o=subprocess.run(['curl','-s','-D','-','-o','/tmp/o','-m','20','-A',UA,u]+sum([['-H',x] for x in h],[]),capture_output=True,text=True).stdout;b=open('/tmp/o').read()[:90];print('@@',n,[l for l in o.split('\n') if l[:4]=='HTTP' or 'access-control' in l.lower() or 'content-type' in l.lower() or 'vary' in l.lower()],b.replace('\n',' '))
+G='Origin: https://hongq-pham.github.io'
+t('thường',B);t('origin',B,G,'Referer: https://hongq-pham.github.io/','Sec-Fetch-Mode: cors','Sec-Fetch-Site: cross-site','Sec-Fetch-Dest: empty','Cache-Control: no-cache','Pragma: no-cache')
+t('không cache',B,G);t('quote2',B.replace('symbolType/symbol','symbolType/issue'),G)
+t('jsonp',B.replace('output=json','output=jsonp&callback=cb'),G)
+t('gdsapi','https://gdsapi.cnbc.com/market-mover/groupMover/SP500/CHANGE_PCT/BOTH/12.json',G)
+t('ts','https://ts-api.cnbc.com/harmony/app/charts/1D.json?symbol=.SPX',G,'Sec-Fetch-Mode: cors','Sec-Fetch-Site: cross-site')
