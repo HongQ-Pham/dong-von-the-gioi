@@ -9,7 +9,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from update import get, load, save
 
 BLS = {"CPI": "CUUR0000SA0", "CPI_LOI": "CUUR0000SA0L1E", "THAT_NGHIEP": "LNS14000000", "VIEC_LAM": "CES0000000001"}
-BIS = ["US", "XM", "JP", "CN", "GB", "KR", "IN", "ID", "TH", "MY", "PH", "AU", "CH", "BR", "HK"]
+BIS = ["US", "XM", "JP", "CN", "GB", "KR", "IN", "ID", "TH", "MY", "PH", "AU", "CH", "BR", "HK", "CA", "NZ", "SE", "NO", "DK", "PL", "CZ", "HU", "RO", "TR", "ZA", "MX", "CL", "CO", "PE", "IL", "SA", "RU", "AR"]
 
 
 def bls(k):
@@ -47,7 +47,7 @@ def main():
     p = f"{sys.argv[1]}/vimo.json"
     d = load(p)
     du = all(x in d.get(k, {}) for k, L in (("m", BLS), ("k", ["DN", "TT"]), ("b", BIS)) for x in L)
-    if d.get("t", 0) > time.time() - (10000 if du else 300) and "--ep" not in sys.argv:
+    if d.get("t", 0) > time.time() - (3300 if du else 300) and "--ep" not in sys.argv:
         return print("vĩ mô: vừa lấy")
     d.setdefault("m", {})
     d.setdefault("k", {})
@@ -69,7 +69,7 @@ def main():
                 hong += 1
                 loi.append(f"{s}: {str(e)[:120]}")
                 print("LỖI", loi[-1])
-            time.sleep(.5)
+            time.sleep(.3)
     d["t"], d["err"] = int(time.time()), loi
     save(p, d)
 

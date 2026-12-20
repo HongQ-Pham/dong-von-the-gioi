@@ -9,9 +9,10 @@ on:
 permissions:
   contents: write
   actions: write
-concurrency: { group: live, cancel-in-progress: false }
 jobs:
   update:
+    concurrency: { group: live, cancel-in-progress: false }
+    outputs: { xong: "${{ steps.gio.outputs.xong }}" }
     runs-on: ubuntu-latest
     timeout-minutes: 12
     steps:
@@ -24,7 +25,7 @@ jobs:
         run: |
           mkdir -p live && cp data/live/*.json live/
           if git fetch -q --depth 1 origin live; then
-            for f in market flows vimo tongquan; do git show "FETCH_HEAD:$f.json" > /tmp/$f.json && cp /tmp/$f.json live/$f.json || true; done
+            for f in market flows vimo tongquan thegioi; do git show "FETCH_HEAD:$f.json" > /tmp/$f.json && cp /tmp/$f.json live/$f.json || true; done
           fi
       - name: Lấy lịch sử
         run: |
@@ -36,6 +37,8 @@ jobs:
         run: python3 scripts/yeuto.py lich-su || true
       - name: Lấy vĩ mô và lãi suất các nước
         run: python3 scripts/vimo.py live || true
+      - name: Kinh tế thế giới, đối chiếu giá, tin chính thức
+        run: python3 scripts/thegioi.py live || true
       - name: Tính lại mô hình khối ngoại, ghi và chấm sổ dự báo
         run: cp scripts/LICH-SU.md lich-su/README.md; python3 scripts/mohinh.py live lich-su || true
       - name: Gộp số cho mục Tổng quan
@@ -57,3 +60,23 @@ jobs:
       - name: Giữ lịch không bị tắt sau 60 ngày
         env: { GH_TOKEN: "${{ github.token }}" }
         run: gh api -X PUT "repos/${{ github.repository }}/actions/workflows/update.yml/enable" || true
+      - id: gio
+        if: always()
+        run: echo "xong=$(date +%s)" >> "$GITHUB_OUTPUT"
+  # Giữ nhịp 30 phút: lịch của GitHub hay bỏ lượt nên mỗi lượt tự hẹn lượt sau.
+  # Môi trường "cho-30-phut" có đồng hồ chờ 26 phút, trong lúc chờ không chiếm máy nào.
+  # Chưa đặt đồng hồ thì bước dưới thấy chưa đủ thời gian và dừng, không tạo vòng lặp.
+  hen:
+    needs: update
+    if: always() && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    environment: cho-30-phut
+    concurrency: { group: hen, cancel-in-progress: true }
+    permissions: { actions: write }
+    steps:
+      - env: { GH_TOKEN: "${{ github.token }}", XONG: "${{ needs.update.outputs.xong }}" }
+        run: |
+          qua=$(( $(date +%s) - ${XONG:-$(date +%s)} ))
+          echo "đã qua $qua giây"
+          if [ "$qua" -lt 900 ]; then echo "Môi trường cho-30-phut chưa đặt đồng hồ chờ: để lịch GitHub lo lượt sau"; exit 0; fi
+          gh workflow run update.yml --repo "${{ github.repository }}" --ref main
