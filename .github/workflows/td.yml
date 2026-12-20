@@ -1,0 +1,4 @@
+name: tham-do
+on: { push: { branches: [tham-do] } }
+jobs:
+  t: { runs-on: ubuntu-latest, timeout-minutes: 12, steps: [ { uses: actions/checkout@v4 }, { run: python3 scripts/td.py } ] }
