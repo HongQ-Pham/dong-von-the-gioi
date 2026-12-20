@@ -43,7 +43,7 @@ def main():
                 if v is None or y < Y0 or k == "g" and abs(v) > 60 or k in ("gdp", "pc", "fx") and v <= 0:
                     continue
                 C[a][k][int(y)] = v
-    # số của cơ quan quốc tế đứng trước số của nhà nghiên cứu: IMF (từ 1980), rồi Ngân hàng Thế giới (từ 1960), còn lại là GMD
+    # số của cơ quan quốc tế đứng trước số của nhà nghiên cứu: Ngân hàng Thế giới (từ 1960), rồi IMF (từ 1980), còn lại là GMD
     NG = collections.defaultdict(lambda: collections.defaultdict(dict))
     LECH = collections.defaultdict(lambda: collections.defaultdict(set))
     for a in C:
@@ -80,14 +80,14 @@ def main():
     def weo(k):
         return {a: {int(y): v for y, v in x.items()} for a, x in json.loads(get(f"https://www.imf.org/external/datamapper/api/v1/{k}"))["values"][k].items()}
     nhan = lambda d, c: {a: {y: v * c for y, v in x.items()} for a, x in d.items()}
-    for k, w, c, ng, tu in (("gdp", "NY.GDP.MKTP.CD", 1e-9, .1, 1), ("g", "NY.GDP.MKTP.KD.ZG", 1, 1, 0), ("inf", "FP.CPI.TOTL.ZG", 1, 1.5, 0), ("ca", "BN.CAB.XOKA.GD.ZS", 1, 2, 0), ("xk", "NE.EXP.GNFS.CD", 1e-9, .12, 1), ("nk", "NE.IMP.GNFS.CD", 1e-9, .12, 1), ("fx", "PA.NUS.FCRF", 1, .1, 1)):
-        de(k, nhan(wb(w), c), "W", ng, tu)
     C2 = wb("NY.GDP.PCAP.CD")
     for a in C:
         C[a]["pc"], NG[a]["pc"] = {}, {}
-    de("pc", C2, "W", .1, 1)
     for k, w, ng, tu in (("gdp", "NGDPD", .1, 1), ("pc", "NGDPDPC", .1, 1), ("g", "NGDP_RPCH", 1, 0), ("inf", "PCPIPCH", 1.5, 0), ("un", "LUR", 2, 0), ("debt", "GGXWDG_NGDP", 5, 0), ("ca", "BCA_NGDPD", 2, 0)):
         de(k, weo(w), "I", ng, tu)
+    for k, w, c, ng, tu in (("gdp", "NY.GDP.MKTP.CD", 1e-9, .1, 1), ("g", "NY.GDP.MKTP.KD.ZG", 1, 1, 0), ("inf", "FP.CPI.TOTL.ZG", 1, 1.5, 0), ("ca", "BN.CAB.XOKA.GD.ZS", 1, 2, 0), ("xk", "NE.EXP.GNFS.CD", 1e-9, .12, 1), ("nk", "NE.IMP.GNFS.CD", 1e-9, .12, 1), ("fx", "PA.NUS.FCRF", 1, .1, 1)):
+        de(k, nhan(wb(w), c), "W", ng, tu)
+    de("pc", C2, "W", .1, 1)
     for a in "AUT BEL HRV CYP EST FIN FRA DEU GRC IRL ITA LVA LTU LUX MLT NLD PRT SVK SVN ESP".split():
         for y in [y for y in C[a]["fx"] if y < 1999]:
             del C[a]["fx"][y]
