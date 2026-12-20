@@ -1,23 +1,58 @@
-import urllib.request,time,json,re,concurrent.futures as c
-n=int(time.time());Y="https://query1.finance.yahoo.com/v8/finance/chart/"
-U={'y_'+s:Y+urllib.request.quote(s)+'?range=5d&interval=1d' for s in('BZ=F','CL=F','GC=F','DX-Y.NYB','VND=X','EURUSD=X','^DJI','^NDX','^RUT','HG=F','BTC-USD','^VNINDEX.VN','THB=X')}
-U.update(stooq="https://stooq.com/q/l/?s=^spx+^dji+^ndq+^nkx+^hsi+^dax+^ukx+xauusd+eurusd+usdjpy+usdvnd+cb.f+cl.f+gc.f+dx.f+10yusy.b&f=sd2t2ohlcvp&h&e=csv",
-cnbc="https://quote.cnbc.com/quote-html-webservice/restQuote/symbolType/symbol?symbols=.SPX%7C.DJI%7C.IXIC%7C.N225%7C.HSI%7C.FTSE%7C.GDAXI%7C.FCHI%7C.SSEC%7C.KS11%7C.STI%7C.VIX%7C.DXY%7CUS10Y%7CEUR%3D%7CJPY%3D%7CVND%3D%7CXAU%3D%7C%40LCO.1%7C%40CL.1%7C%40GC.1%7CBTC.CB%3D%7CCNY%3D%7CKRW%3D&requestMethod=itv&noform=1&partnerId=2&fund=1&exthrs=1&output=json",
-vnd1=f"https://dchart-api.vndirect.com.vn/dchart/history?resolution=1&symbol=VNINDEX&from={n-4*86400}&to={n}",vnd2=f"https://dchart-api.vndirect.com.vn/dchart/history?resolution=D&symbol=VN30&from={n-9*86400}&to={n}",
-vndm="https://api-finfo.vndirect.com.vn/v4/vnmarket_prices?sort=date&size=8&q=code:VNINDEX,VN30,HNX,UPCOM~date:gte:2026-12-16",
-sjc="https://sjc.com.vn/GoldPrice/Services/PriceService.ashx",sjcx="https://sjc.com.vn/xml/tygiavang.xml",pnj="https://edge-api.pnj.io/ecom-frontend/v1/get-gold-price?zone=00",
-inv="https://www.investing.com/indices/vn",nasdaqapi="https://api.nasdaq.com/api/quote/SPX/info?assetclass=index",ecbsdw="https://data-api.ecb.europa.eu/service/data/EXR/D.USD+JPY+GBP+CNY.EUR.SP00.A?lastNObservations=2&format=csvdata",lbma="https://prices.lbma.org.uk/json/gold_pm.json",eia="https://www.eia.gov/dnav/pet/hist_xls/RBRTEd.xls",
-coingecko="https://api.coingecko.com/api/v3/simple/price?ids=bitcoin,ethereum&vs_currencies=usd&include_24hr_change=true&include_last_updated_at=true",coinbase="https://api.exchange.coinbase.com/products/BTC-USD/stats")
-def f(k):
-    try:
-        with urllib.request.urlopen(urllib.request.Request(U[k],headers={"User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/126 Safari/537.36","Accept":"*/*"}),timeout=30) as r:return k,r.status,r.read().decode('utf8','replace')
-    except Exception as e:return k,'ERR',str(e)[:200]
-with c.ThreadPoolExecutor(4) as p:
-    for k,s,b in p.map(f,U):
-        if k.startswith('y_') and s==200:
-            r=json.loads(b)['chart']['result'][0];m=r['meta'];b=str({x:m.get(x) for x in('shortName','regularMarketPrice','regularMarketTime','chartPreviousClose','previousClose','regularMarketDayHigh')})+str([round(x,3) if x else x for x in r['indicators']['quote'][0]['close']])+str([time.strftime('%d',time.gmtime(t)) for t in r['timestamp']])
-        if k=='cnbc' and s==200:
-            j=json.loads(b);b=' ; '.join(f"{x.get('symbol')} {x.get('shortName') or x.get('name')} {x.get('last')} {x.get('change_pct')} {x.get('last_time')}" for x in j['FormattedQuoteResult']['FormattedQuote'])
-        if k=='lbma' and s==200:b=b[-200:]
-        if k=='vnd1' and s==200:j=json.loads(b);b=str([(x,j[x][-2:]) for x in j if isinstance(j[x],list) and j[x]])
-        print('@@',k,s,'|',re.sub(r'\s+',' ',b)[:2600],flush=True)
+import json,sys,time,statistics as st,concurrent.futures as c
+sys.path.insert(0,'scripts')
+from imf import get
+L=lambda f:json.load(open('d/'+f+'.json'))
+A=[x['a'] for x in L('countries')['f']];mac=L('macro');T=L('cap_totals');H=L('history');N=json.load(open('out/nam.json'))
+def P(*a):print('@@',*a,flush=True)
+def dm(k):return json.loads(get(f'https://www.imf.org/external/datamapper/api/v1/{k}'))['values'][k]
+def wb(k):
+    o={}
+    for pg in range(1,9):
+        r=json.loads(get(f'https://api.worldbank.org/v2/country/all/indicator/{k}?format=json&per_page=20000&page={pg}&date=1960:2026'))
+        for x in r[1] or []:
+            if x['value'] is not None:o.setdefault(x['countryiso3code'],{})[int(x['date'])]=x['value']
+        if pg>=r[0]['pages']:break
+    return o
+def ss(ten,ta,ng,nguong,tuong=True,ys=range(1980,2027),val=lambda v:v):
+    """ta(a,y) so với ng[a][y]; tuong: lệch tương đối hay điểm"""
+    n=0;bad=[];d=[]
+    for a in ng:
+        for y in ys:
+            v=ng[a].get(y) if y in ng[a] else ng[a].get(str(y));t=ta(a,y)
+            if v is None or t is None:continue
+            v=val(v);n+=1;e=abs(t/v-1) if tuong and v else abs(t-v);d.append(e)
+            if e>nguong:bad.append((round(e,3),a,y,t,round(v,3)))
+    bad.sort(reverse=True);P(ten,'so',n,'điểm; lệch quá ngưỡng',len(bad),f'({len(bad)/max(n,1):.1%})','trung vị',round(st.median(d),4) if d else None,'| nặng:',bad[:6],'| VN/lớn:',[b for b in bad if b[1] in('VNM','USA','CHN','JPN','DEU','GBR','IND','KOR','THA','IDN')][:8])
+ix={a:str(i) for i,a in enumerate(A)}
+def M(k):
+    def f(a,y):
+        s=mac['c'].get(ix.get(a,''),{}).get(k);i=y-mac['y0'];return s[i] if s and 0<=i<len(s) else None
+    return f
+def Na(k):
+    def f(a,y):
+        s=N['c'].get(a,{}).get(k);i=y-s[0]+1 if s else 0;return s[i] if s and 1<=i<len(s) else None
+    return f
+try:
+    for k,w,ng,tu in(('y','NGDPD',.02,1),('g','NGDP_RPCH',.3,0),('i','PCPIPCH',.3,0),('u','LUR',.3,0),('d','GGXWDG_NGDP',1.5,0),('c','BCA_NGDPD',.5,0),('p','NGDPDPC',.02,1)):ss('A macro '+k+' vs IMF',M(k),dm(w),ng,bool(tu))
+except Exception as e:P('A lỗi',e)
+for k,w,ng,tu,v in(('gdp','NY.GDP.MKTP.CD',.05,1,lambda v:v/1e9),('g','NY.GDP.MKTP.KD.ZG',1,0,float),('inf','FP.CPI.TOTL.ZG',1,0,float),('un','SL.UEM.TOTL.ZS',1.5,0,float),('ca','BN.CAB.XOKA.GD.ZS',1.5,0,float),('xk','NE.EXP.GNFS.CD',.1,1,lambda v:v/1e9),('fx','PA.NUS.FCRF',.05,1,float),('pc','NY.GDP.PCAP.KD',.07,1,float)):
+    try:ss('B năm '+k+' vs World Bank',Na(k),wb(w),ng,bool(tu),range(1960,2026),v)
+    except Exception as e:P('B',k,'lỗi',e)
+def tot(k,j):
+    def f(a,y):
+        s=T.get(ix.get(a,''),{}).get(k)
+        if not s:return None
+        r=s.get(str(y)) if isinstance(s,dict) else None
+        if isinstance(s,list):
+            for x in s:
+                if isinstance(x,list) and x and x[0]==y:r=x;break
+        return (r[j] if isinstance(r,list) and len(r)>j else r) if r is not None else None
+    return f
+P('cap_totals VNM',str(T[ix['VNM']])[:900])
+P('history VNM p cuối',H['c']['VNM']['p'][-6:],'k',H['c']['VNM']['k'][-6:])
+try:
+    ss('E dân số vs World Bank',lambda a,y:(H['c'].get(a,{}).get('p') or [None]*147)[y-1880],wb('SP.POP.TOTL'),.04,True,range(1960,2026),lambda v:v/1e6)
+    ss('E điện/người vs World Bank',lambda a,y:(H['c'].get(a,{}).get('k') or [None]*147)[y-1880] if (H['c'].get(a,{}).get('s') or 'x'*147)[y-1880] in 'mac' else None,wb('EG.USE.ELEC.KH.PC'),.2,True,range(1971,2024))
+except Exception as e:P('E lỗi',e)
+for k in('BX.KLT.DINV.CD.WD','BX.TRF.PWKR.CD.DT'):
+    w=wb(k);P(k,'VNM',{y:round(v/1e9,2) for y,v in w['VNM'].items() if y>2018},'IND',{y:round(v/1e9,1) for y,v in w['IND'].items() if y>2021})
