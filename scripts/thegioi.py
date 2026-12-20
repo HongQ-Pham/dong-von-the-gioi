@@ -49,7 +49,7 @@ NHOM = [  # nhóm đầu tiên khớp thắng
     ("nl", r"crude oil|petroleum|natural gas|energy outlook|electricity"),
     ("ts", r"financial stability|capital requirement|stress test|basel|liquidity|bank lending|credit|loans?|monetary aggregates|monetary and liquidity|stablecoin|swap line|foreign exchange|financial accounts|tín dụng|ngoại hối"),
 ]
-BO = re.compile(r"research paper|\(reference\)|dates for|trade policy review|commits |imes dps|giai đoạn|means of production|industrial loans|compliant with|cryptoasset|in addition to decisions|exchange of letters|enforcement|appoint|auction|former employee|termination of|finalists|governor.s challenge|banknote|exhibition|museum|vacanc|recruit|meeting calendar|schedule of|ký kết|đảng ủy|đảng bộ|hội nghị|hội thảo|chào mừng|thi đua|by state|by county|application by|approval of|tham dự|đồng chí|đoàn công tác|công đoàn", re.I)
+BO = re.compile(r"research paper|\(reference\)|dates for|trade policy review|commits |imes dps|giai đoạn|means of production|industrial loans|compliant with|cryptoasset|in addition to decisions|exchange of letters|current account balances|enforcement|appoint|auction|former employee|termination of|finalists|governor.s challenge|banknote|exhibition|museum|vacanc|recruit|meeting calendar|schedule of|ký kết|đảng ủy|đảng bộ|hội nghị|hội thảo|chào mừng|thi đua|by state|by county|application by|approval of|tham dự|đồng chí|đoàn công tác|công đoàn", re.I)
 
 
 def get(u, gioi=None, cho=40):
