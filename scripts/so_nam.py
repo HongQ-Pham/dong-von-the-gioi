@@ -36,14 +36,61 @@ def main():
         x = x.set_index("year").sort_index()
         gr = (x.rGDP / x.rGDP.shift(1) - 1) * 100
         gr[x.index.to_series().diff() != 1] = None
-        cot = {"gdp": x.nGDP_USD / 1e3, "pc": x.rGDP_pc_USD, "g": gr, "inf": x.infl, "un": x.unemp, "cb": x.cbrate, "lt": x.ltrate, "debt": x.govdebt_GDP, "def": x.govdef_GDP, "ca": x.CA_GDP, "xk": x.exports_USD / 1e3, "nk": x.imports_USD / 1e3, "fx": x.USDfx, "inv": x.inv_GDP}
+        cot = {"gdp": x.nGDP_USD / 1e3, "g": gr, "inf": x.infl, "un": x.unemp, "cb": x.cbrate, "lt": x.ltrate, "debt": x.govdebt_GDP, "def": x.govdef_GDP, "ca": x.CA_GDP, "xk": x.exports_USD / 1e3, "nk": x.imports_USD / 1e3, "fx": x.USDfx, "inv": x.inv_GDP}
         for k, s in cot.items():
             for y, v in s.items():
                 v = gon(v)
                 if v is None or y < Y0 or k == "g" and abs(v) > 60 or k in ("gdp", "pc", "fx") and v <= 0:
                     continue
                 C[a][k][int(y)] = v
-    du = g[[c for c in g.columns if c.startswith("forecast_")] + ["a", "year"]]
+    # số của cơ quan quốc tế đứng trước số của nhà nghiên cứu: IMF (từ 1980), rồi Ngân hàng Thế giới (từ 1960), còn lại là GMD
+    NG = collections.defaultdict(lambda: collections.defaultdict(dict))
+    LECH = collections.defaultdict(lambda: collections.defaultdict(set))
+    for a in C:
+        for k in C[a]:
+            NG[a][k] = {y: "G" for y in C[a][k]}
+
+    def de(k, so, ma, nguong, tuong):
+        n = 0
+        for a, x in so.items():
+            if a not in C:
+                continue
+            for y, v in x.items():
+                v = gon(v)
+                if v is None or not Y0 <= y <= NAY or k == "g" and abs(v) > 150:
+                    continue
+                cu = C[a][k].get(y)
+                if cu is not None and v and (abs(cu / v - 1) if tuong else abs(cu - v)) > nguong:
+                    LECH[a][k].add(y)
+                C[a][k][y] = v
+                NG[a][k][y] = ma
+                n += 1
+        print("  ", ma, k, n)
+
+    def wb(k):
+        o = {}
+        for pg in range(1, 12):
+            r = json.loads(get(f"https://api.worldbank.org/v2/country/all/indicator/{k}?format=json&per_page=20000&page={pg}&date=1960:{NAY}"))
+            for x in r[1] or []:
+                if x["value"] is not None:
+                    o.setdefault(x["countryiso3code"], {})[int(x["date"])] = x["value"]
+            if pg >= r[0]["pages"]:
+                return o
+
+    def weo(k):
+        return {a: {int(y): v for y, v in x.items()} for a, x in json.loads(get(f"https://www.imf.org/external/datamapper/api/v1/{k}"))["values"][k].items()}
+    nhan = lambda d, c: {a: {y: v * c for y, v in x.items()} for a, x in d.items()}
+    for k, w, c, ng, tu in (("gdp", "NY.GDP.MKTP.CD", 1e-9, .1, 1), ("g", "NY.GDP.MKTP.KD.ZG", 1, 1, 0), ("inf", "FP.CPI.TOTL.ZG", 1, 1.5, 0), ("ca", "BN.CAB.XOKA.GD.ZS", 1, 2, 0), ("xk", "NE.EXP.GNFS.CD", 1e-9, .12, 1), ("nk", "NE.IMP.GNFS.CD", 1e-9, .12, 1), ("fx", "PA.NUS.FCRF", 1, .1, 1)):
+        de(k, nhan(wb(w), c), "W", ng, tu)
+    C2 = wb("NY.GDP.PCAP.CD")
+    for a in C:
+        C[a]["pc"], NG[a]["pc"] = {}, {}
+    de("pc", C2, "W", .1, 1)
+    for k, w, ng, tu in (("gdp", "NGDPD", .1, 1), ("pc", "NGDPDPC", .1, 1), ("g", "NGDP_RPCH", 1, 0), ("inf", "PCPIPCH", 1.5, 0), ("un", "LUR", 2, 0), ("debt", "GGXWDG_NGDP", 5, 0), ("ca", "BCA_NGDPD", 2, 0)):
+        de(k, weo(w), "I", ng, tu)
+    for a in "AUT BEL HRV CYP EST FIN FRA DEU GRC IRL ITA LVA LTU LUX MLT NLD PRT SVK SVN ESP".split():
+        for y in [y for y in C[a]["fx"] if y < 1999]:
+            del C[a]["fx"][y]
     # lãi suất chính sách cuối năm: BIS thay GMD khi có
     cb = collections.defaultdict(dict)
     for x in csv.DictReader(io.StringIO(get("https://stats.bis.org/api/v1/data/WS_CBPOL/M.?startPeriod=1880&format=csv").decode("utf-8-sig"))):
@@ -56,12 +103,17 @@ def main():
             n[int(t[:4])] = s[t]
         for y, v in n.items():
             C[a]["cb"][y] = gon(v)
+            NG[a]["cb"][y] = "B"
+    C["VNM"]["cb"].update({2022: 6.0, 2023: 4.5, 2024: 4.5, 2025: 4.5, 2026: 4.5})      # tái cấp vốn, Ngân hàng Nhà nước
+    for y in range(2022, 2027):
+        NG["VNM"]["cb"][y] = "N"
     # tỷ giá bình quân năm đang chạy và năm trước: IMF
     try:
         for q, o in imf("ER", ".XDC_USD.PA_RT.M", f"startPeriod={NAY}-01"):
             o = [v for t, v in o if t[:4] == str(NAY) and t <= dt.date.today().strftime("%Y-M%m")]
             if o:
                 C[q["COUNTRY"]]["fx"][NAY] = gon(sum(o) / len(o))
+                NG[q["COUNTRY"]]["fx"][NAY] = "I"
     except Exception as e:
         print("LỖI tỷ giá", e)
     # chứng khoán: thay đổi từ cuối năm trước đến cuối năm (năm nay: đến nay)
@@ -145,13 +197,16 @@ def main():
         y, ns, chu, u, _ = r.rstrip("\n").split("|")
         for a in ns.split(","):
             E[a].append([int(y), "S", chu, u])
-    out = {"y0": Y0, "nay": NAY, "gmd": phien, "ngay": dt.date.today().isoformat(), "c": {}, "h": {k: v for k, v in H.items()}, "e": {a: sorted(v, key=lambda x: (x[0], "SKIG".index(x[1]))) for a, v in E.items()}}
+    out = {"y0": Y0, "nay": NAY, "gmd": phien, "ngay": dt.date.today().isoformat(), "c": {}, "h": {k: v for k, v in H.items()}, "s": {}, "l": {}, "e": {a: sorted(v, key=lambda x: (x[0], "SKIG".index(x[1]))) for a, v in E.items()}}
     for a, x in C.items():
         o = {}
         for k, s in x.items():
             if s:
                 b, e = min(s), max(s)
                 o[k] = [b] + [s.get(y) for y in range(b, e + 1)]
+                out["s"].setdefault(a, {})[k] = "".join((NG[a][k].get(y) or "Y") if s.get(y) is not None else "-" for y in range(b, e + 1))
+                if LECH[a][k]:
+                    out["l"].setdefault(a, {})[k] = sorted(LECH[a][k])
         out["c"][a] = o
     with open(sys.argv[1], "w", encoding="utf-8") as f:
         json.dump(out, f, ensure_ascii=False, separators=(",", ":"))
