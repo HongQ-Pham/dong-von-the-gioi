@@ -144,6 +144,11 @@ def main():
         X["SJC"] = ["P", mua, None]
     except Exception as e:
         loi.append(f"PNJ: {str(e)[:100]}")
+    # cuối tuần không có phiên: giờ ghi rơi vào thứ Bảy, Chủ nhật thì đưa về giờ chốt thứ Sáu
+    for s in q:
+        d = dt.datetime.fromtimestamp(q[s][3], dt.timezone.utc)
+        if X.get(s, ["Y"])[0] == "C" and d.weekday() >= 5:
+            q[s][3] = int((d - dt.timedelta(days=d.weekday() - 4)).replace(hour=16, minute=0).timestamp())
     m["x"], m["err2"] = X, loi
     save(p, m)
     d = {}
