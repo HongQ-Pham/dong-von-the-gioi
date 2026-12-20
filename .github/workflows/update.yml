@@ -9,6 +9,7 @@ on:
 permissions:
   contents: write
   actions: write
+  issues: write
 jobs:
   update:
     concurrency: { group: live, cancel-in-progress: false }
@@ -25,7 +26,7 @@ jobs:
         run: |
           mkdir -p live && cp data/live/*.json live/
           if git fetch -q --depth 1 origin live; then
-            for f in market flows vimo tongquan thegioi quy; do git show "FETCH_HEAD:$f.json" > /tmp/$f.json && cp /tmp/$f.json live/$f.json || true; done
+            for f in market flows vimo tongquan thegioi quy suc-khoe; do git show "FETCH_HEAD:$f.json" > /tmp/$f.json && cp /tmp/$f.json live/$f.json || true; done
           fi
       - name: Lấy lịch sử
         run: |
@@ -49,6 +50,9 @@ jobs:
         run: cp scripts/LICH-SU.md lich-su/README.md; python3 scripts/mohinh.py live lich-su || true
       - name: Gộp số cho mục Tổng quan
         run: python3 scripts/tongquan.py live lich-su || true
+      - name: Kiểm sức khỏe từng nguồn giá, hỏng 3 lượt liền thì mở Issue
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: python3 scripts/suckhoe.py live || true
       - name: Ghi nhánh live (luôn một commit, kho không phình)
         run: |
           cd live && git init -q -b live

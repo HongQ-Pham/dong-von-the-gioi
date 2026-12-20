@@ -3,7 +3,8 @@
 Địa cầu 3D: giá thị trường và dòng vốn ngoại, tự cập nhật 30 phút một lần bằng GitHub Actions. Trang tĩnh, không cần máy chủ.
 
 - `index.html`, `data/`, `tex/`, `hd/`, `st/`: trang web.
-- `bang-gia.html`, `song.js`: bảng giá chạy trực tiếp. Trình duyệt người xem nối thẳng tới VPS (Việt Nam, 3 giây), CNBC (thế giới, 5 giây), Binance hoặc Coinbase (tiền mã hóa, tức thời); biểu đồ lấy từ VNDirect, CNBC, Binance và vẽ bằng Lightweight Charts™ của TradingView (Apache 2.0). Đây là điểm cuối không chính thức, có thể đổi bất cứ lúc nào.
+- `bang-gia.html`, `song.js`: bảng giá chạy trực tiếp. Trình duyệt người xem nối thẳng tới VPS (Việt Nam, 3 giây), CNBC (thế giới, 5 giây), Binance hoặc Coinbase (tiền mã hóa, tức thời); biểu đồ lấy từ VNDirect, CNBC, Binance và vẽ bằng Lightweight Charts™ của TradingView (Apache 2.0). Dự phòng: CafeF, gold-api.com, Coinbase, Kraken, bảng nhúng TradingView; mỗi phút đối chiếu chéo một lần. Đây là điểm cuối không chính thức, có thể đổi bất cứ lúc nào.
+- `scripts/suckhoe.py`: thử từng nguồn mỗi 30 phút; hỏng 3 lượt liền thì mở Issue, sống lại thì đóng.
 - `scripts/update.py`: lấy số mới (chỉ dùng thư viện chuẩn của Python).
 - `.github/workflows/update.yml`: chạy phút 7 và 37 mỗi giờ, ghi vào nhánh `live`. Trang đọc nhánh đó.
 - `scripts/gia.py`: đối chiếu từng giá Yahoo với CNBC, lấy giá Việt Nam từ VNDirect, Vietcombank, PNJ. Hai bên lệch thì dùng CNBC và ghi rõ ở `x`.
