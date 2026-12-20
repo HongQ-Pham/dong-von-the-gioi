@@ -7,7 +7,7 @@ import csv, datetime as dt, json, os, sys, time, urllib.parse
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from update import get, parse_vn
 
-YH = {"VIX": "^VIX", "DXY": "DX-Y.NYB", "US10Y": "^TNX", "US3M": "^IRX", "SP500": "^GSPC", "USDVND": "VND=X", "USDJPY": "JPY=X", "N225": "^N225", "EEM": "EEM"}
+YH = {"VIX": "^VIX", "DXY": "DX-Y.NYB", "US10Y": "^TNX", "US3M": "^IRX", "SP500": "^GSPC", "USDVND": "VND=X", "USDJPY": "JPY=X", "N225": "^N225", "EEM": "EEM", "BRENT": "BZ=F", "VANG": "GC=F", "HYG": "HYG", "MOVE": "^MOVE", "DONG_KL": "HG=F", "USDCNY": "CNY=X", "HSI": "^HSI"}
 
 
 def doc(p):
@@ -42,7 +42,8 @@ def main():
     os.makedirs(h, exist_ok=True)
     nay = dt.datetime.now(dt.timezone.utc)
     moc = f"{h}/lan-cuoi.txt"
-    if os.path.exists(moc) and open(moc).read().strip() == nay.strftime("%Y-%m-%d") and "--ep" not in sys.argv:
+    thieu = [t for t in YH if not os.path.exists(f"{h}/{t}.csv")]
+    if not thieu and os.path.exists(moc) and open(moc).read().strip() == nay.strftime("%Y-%m-%d") and "--ep" not in sys.argv:
         return print("yếu tố: hôm nay đã lấy")
     loi = 0
     for ten in [*YH, "VNINDEX", "VN_NGOAI"]:
