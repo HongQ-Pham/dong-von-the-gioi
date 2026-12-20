@@ -2,7 +2,7 @@
 """Gộp mọi thứ đã lấy thành một tệp gọn cho mục Tổng quan: <live>/tongquan.json.
 
 Chạy: python3 scripts/tongquan.py <thư mục live> <thư mục lịch sử>
-Độ khác thường z = thay đổi 5 phiên gần nhất / độ lệch chuẩn của thay đổi 5 phiên trong 3 năm trước đó.
+Độ khác thường z = thay đổi 5 phiên gần nhất / độ lệch chuẩn của thay đổi 5 phiên trong 3 năm trước đó; z63 tính tương tự cho 63 phiên (khoảng 3 tháng).
 """
 import csv, datetime as dt, json, math, os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -27,11 +27,15 @@ def chuoi(s, k):
     nen = d5[-756:-5]
     m = sum(nen) / len(nen)
     sd = math.sqrt(sum((x - m) ** 2 for x in nen) / (len(nen) - 1))
+    d63 = [doi(v[i - 63], v[i], k) for i in range(63, len(v))]
+    n63 = d63[-819:-63]
+    m63 = sum(n63) / len(n63)
+    s63 = math.sqrt(sum((x - m63) ** 2 for x in n63) / (len(n63) - 1))
     nam = v[-252:]
     cuoi = s[-1][0]
     dau = [x for n, x in s if n < cuoi[:4] + "-01-01"]
     buoc = v[-120::2]
-    return {"n": cuoi, "v": v[-1], "d5": round(d5[-1], 3), "d63": round(doi(v[-64], v[-1], k), 3), "dn": round(doi(dau[-1], v[-1], k), 3), "z": round(d5[-1] / sd, 2),
+    return {"n": cuoi, "v": v[-1], "d5": round(d5[-1], 3), "d63": round(doi(v[-64], v[-1], k), 3), "dn": round(doi(dau[-1], v[-1], k), 3), "z": round(d5[-1] / sd, 2), "z63": round(d63[-1] / s63, 2),
             "pv": round(sum(x <= v[-1] for x in nam) / len(nam) * 100), "s": [float(f"{x:.5g}") for x in buoc]}
 
 
