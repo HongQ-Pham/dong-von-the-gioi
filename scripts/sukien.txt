@@ -28,9 +28,9 @@
 1951|USA|Fed giành quyền độc lập với Bộ Tài chính Mỹ|https://www.federalreservehistory.org/essays/treasury-fed-accord|1951
 1957|FRA,DEU,ITA,BEL,NLD,LUX|Hiệp ước Rome lập Cộng đồng Kinh tế châu Âu|https://en.wikipedia.org/wiki/Treaty_of_Rome|1957
 1958|CHN|Trung Quốc phát động Đại nhảy vọt, dẫn tới nạn đói lớn|https://en.wikipedia.org/wiki/Great_Leap_Forward|1958
-1960|SAU,IRN,IRQ,KWT,VEN|Năm nước lập OPEC|https://www.opec.org/brief-history.html|1960
+1960|SAU,IRN,IRQ,KWT,VEN|Năm nước lập OPEC|https://en.wikipedia.org/wiki/OPEC|1960
 1967|GBR|Anh phá giá bảng 14,3%, còn 2,40 USD|https://en.wikipedia.org/wiki/Bretton_Woods_system|1967
-1967|IDN,MYS,PHL,SGP,THA|Năm nước lập ASEAN|https://asean.org/about-asean/the-founding-of-asean/|1967
+1967|IDN,MYS,PHL,SGP,THA|Năm nước lập ASEAN|https://en.wikipedia.org/wiki/ASEAN|1967
 1971|USA,W|Mỹ ngừng đổi USD lấy vàng ngày 15/8, hệ thống Bretton Woods tan rã|https://www.federalreservehistory.org/essays/gold-convertibility-ends|1971
 1973|W,SAU,USA,JPN|Cú sốc dầu lần một: các nước Ả Rập cấm vận, giá dầu tăng gần bốn lần|https://www.federalreservehistory.org/essays/oil-shock-of-1973-74|embargo
 1973|W|Các đồng tiền lớn chuyển sang thả nổi|https://en.wikipedia.org/wiki/Bretton_Woods_system|1973
@@ -54,7 +54,7 @@
 1992|RUS|Nga thả nổi giá cả, lạm phát phi mã|https://en.wikipedia.org/wiki/Economic_history_of_the_Russian_Federation|1992
 1994|USA,VNM|Mỹ bỏ cấm vận thương mại với Việt Nam ngày 3/2|https://en.wikipedia.org/wiki/United_States%E2%80%93Vietnam_relations|1994
 1994|USA,CAN,MEX|Hiệp định NAFTA có hiệu lực ngày 1/1|https://en.wikipedia.org/wiki/North_American_Free_Trade_Agreement|1994
-1994|MEX|Mexico phá giá peso tháng 12, khủng hoảng Tequila|https://www.federalreservehistory.org/essays/mexicos-financial-crisis|peso
+1994|MEX|Mexico phá giá peso tháng 12, khủng hoảng Tequila|https://en.wikipedia.org/wiki/Mexican_peso_crisis|December 1994
 1994|CHN|Trung Quốc thống nhất tỷ giá, nhân dân tệ về 8,7 đổi 1 USD|https://en.wikipedia.org/wiki/Renminbi|1994
 1995|W|Tổ chức Thương mại Thế giới (WTO) ra đời|https://www.wto.org/english/thewto_e/whatis_e/whatis_e.htm|1995
 1995|VNM|Việt Nam gia nhập ASEAN và bình thường hóa quan hệ với Mỹ|https://en.wikipedia.org/wiki/United_States%E2%80%93Vietnam_relations|1995
@@ -102,7 +102,7 @@
 2016|JPN|Nhật Bản áp lãi suất âm từ tháng 2|https://en.wikipedia.org/wiki/Bank_of_Japan|negative
 2016|IND|Ấn Độ bất ngờ hủy tiền mệnh giá lớn ngày 8/11|https://en.wikipedia.org/wiki/2016_Indian_banknote_demonetisation|8 November 2016
 2018|USA,CHN,W|Mỹ và Trung Quốc bắt đầu chiến tranh thương mại|https://en.wikipedia.org/wiki/China%E2%80%93United_States_trade_war|2018
-2018|ARG|Argentina vay IMF khoản kỷ lục, khoảng 57 tỷ USD|https://en.wikipedia.org/wiki/2018_Argentine_monetary_crisis|57
+2018|ARG|Argentina vay IMF khoản kỷ lục, khoảng 57 tỷ USD|https://en.wikipedia.org/wiki/Economy_of_Argentina|57
 2018|TUR|Lira Thổ Nhĩ Kỳ mất giá mạnh tháng 8|https://en.wikipedia.org/wiki/Turkish_economic_crisis_(2018%E2%80%93current)|2018
 2019|VNM,JPN,CAN,AUS,SGP,MEX|Hiệp định CPTPP có hiệu lực với Việt Nam ngày 14/1|https://en.wikipedia.org/wiki/Comprehensive_and_Progressive_Agreement_for_Trans-Pacific_Partnership|14 January 2019
 2020|W,USA,CHN,ITA,GBR,IND|Đại dịch COVID-19, kinh tế thế giới thu hẹp mạnh nhất từ sau Thế chiến II|https://en.wikipedia.org/wiki/COVID-19_recession|2020
@@ -119,9 +119,9 @@
 2023|USA,CHE|Silicon Valley Bank sụp đổ tháng 3; UBS mua lại Credit Suisse|https://en.wikipedia.org/wiki/2023_banking_crisis|Credit Suisse
 2023|VNM,USA|Việt Nam và Mỹ nâng quan hệ lên đối tác chiến lược toàn diện ngày 10/9|https://en.wikipedia.org/wiki/United_States%E2%80%93Vietnam_relations|2023
 2024|JPN|Nhật Bản chấm dứt lãi suất âm ngày 19/3|https://en.wikipedia.org/wiki/Bank_of_Japan|2024
-2024|JPN,W|Các vị thế vay yên bị tháo chạy, Nikkei mất 12,4% ngày 5/8|https://en.wikipedia.org/wiki/August_2024_stock_market_decline|12.4
+2024|JPN,W|Các vị thế vay yên bị tháo chạy, Nikkei mất 12,4% ngày 5/8|https://en.wikipedia.org/wiki/Nikkei_225|12.4
 2024|USA|Fed bắt đầu hạ lãi suất, giảm 0,5 điểm ngày 18/9|https://www.federalreserve.gov/newsevents/pressreleases/monetary20240918a.htm|4-3/4 to 5
 2025|USA,W,CHN,VNM|Mỹ công bố thuế đối ứng ngày 2/4, chứng khoán toàn cầu lao dốc|https://en.wikipedia.org/wiki/Liberation_Day_tariffs|April 2
 2025|BGR|Bulgaria được duyệt vào khu vực euro từ 1/1/2026|https://en.wikipedia.org/wiki/Bulgaria_and_the_euro|2026
-2025|VNM|FTSE Russell công bố nâng hạng Việt Nam lên thị trường mới nổi thứ cấp|https://en.wikipedia.org/wiki/Ho_Chi_Minh_City_Stock_Exchange|FTSE
+2025|VNM|FTSE Russell công bố nâng hạng Việt Nam lên thị trường mới nổi thứ cấp|https://en.wikipedia.org/wiki/Economy_of_Vietnam|FTSE
 2026|USA,W|Fed tăng lãi suất lên 4–4,25% ngày 9/12|https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm|4 to 4-1/4
