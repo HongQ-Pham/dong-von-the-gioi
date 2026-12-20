@@ -1,40 +1,14 @@
-import urllib.request,time,concurrent.futures as c,json
-t=int(time.time())
-U={
-'vnd_dchart':f'https://dchart-api.vndirect.com.vn/dchart/history?resolution=1&symbol=VNINDEX&from={t-4*86400}&to={t}',
-'vnd_finfo':'https://api-finfo.vndirect.com.vn/v4/vnmarket_prices?sort=date&size=4&q=code:VNINDEX',
-'vps_index':'https://bgapidatafeed.vps.com.vn/getlistindexdetail/10,11,12,02,03',
-'vps_stock':'https://bgapidatafeed.vps.com.vn/getliststockdata/FPT,VCB,HPG',
-'vps_hist':f'https://histdatafeed.vps.com.vn/tradingview/history?symbol=VNINDEX&resolution=1&from={t-4*86400}&to={t}',
-'ssi_index':'https://iboard-query.ssi.com.vn/exchange-index/multiple?indexIds=VNINDEX,VN30,HNXIndex,HNXUpcomIndex',
-'ssi_group':'https://iboard-query.ssi.com.vn/stock/group/VN30',
-'ssi_hist':f'https://iboard-api.ssi.com.vn/statistics/charts/history?resolution=1&symbol=VNINDEX&from={t-4*86400}&to={t}',
-'dnse':f'https://services.entrade.com.vn/chart-api/v2/ohlcs/index?from={t-4*86400}&to={t}&symbol=VNINDEX&resolution=1',
-'dnse_stk':f'https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?from={t-4*86400}&to={t}&symbol=FPT&resolution=1',
-'tcbs':'https://apipubaws.tcbs.com.vn/stock-insight/v1/stock/second-tc-price?tickers=FPT,VCB',
-'cafef':'https://banggia.cafef.vn/stockhandler.ashx?index=true',
-'cnbc':'https://quote.cnbc.com/quote-html-webservice/restQuote/symbolType/symbol?symbols=.SPX|XAU=|@LCO.1&requestMethod=itv&noform=1&partnerId=2&fund=1&exthrs=1&output=json',
-'yahoo':'https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?interval=1m&range=1d',
-'binance':'https://api.binance.com/api/v3/ticker/24hr?symbols=%5B%22BTCUSDT%22,%22PAXGUSDT%22%5D',
-'binance_vision':'https://data-api.binance.vision/api/v3/ticker/24hr?symbols=%5B%22BTCUSDT%22%5D',
-'coinbase':'https://api.exchange.coinbase.com/products/BTC-USD/stats',
-'kraken':'https://api.kraken.com/0/public/Ticker?pair=XBTUSD',
-'goldapi':'https://api.gold-api.com/price/XAU',
-'swissq':'https://forex-data-feed.swissquote.com/public-quotes/bboquotes/instrument/XAU/USD',
-'swissq_oil':'https://forex-data-feed.swissquote.com/public-quotes/bboquotes/instrument/XBR/USD',
-'swissq_eur':'https://forex-data-feed.swissquote.com/public-quotes/bboquotes/instrument/EUR/USD',
-'stooq':'https://stooq.com/q/l/?s=^spx&f=sd2t2ohlc&e=json',
-'hyper':'POST https://api.hyperliquid.xyz/info',
-'tv_scan':'POST https://scanner.tradingview.com/global/scan',
-}
-def f(kv):
-    k,u=kv;H={'User-Agent':'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131 Safari/537.36','Origin':'https://hongq-pham.github.io','Referer':'https://hongq-pham.github.io/'};d=None
-    if u[:4]=='POST':
-        u=u[5:];H['Content-Type']='application/json';d=json.dumps({'type':'metaAndAssetCtxs','dex':'xyz'} if 'hyper' in u else {'symbols':{'tickers':['HOSE:VNINDEX','SP:SPX','TVC:UKOIL','TVC:GOLD'],'query':{'types':[]}},'columns':['close','change','update_mode']}).encode()
+import urllib.request,urllib.parse,time,json
+H={'User-Agent':'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131 Safari/537.36','Origin':'https://hongq-pham.github.io','Referer':'https://hongq-pham.github.io/'}
+def g(n,u,k=600):
     try:
-        r=urllib.request.urlopen(urllib.request.Request(u,data=d,headers=H),timeout=25);b=r.read().decode('utf8','replace')
-        return k,r.status,'CORS='+str(r.headers.get('access-control-allow-origin')),'cache='+str(r.headers.get('cache-control')),len(b),(b[:260]+' … '+b[-160:]) if len(b)>420 else b
-    except Exception as e:
-        h=getattr(e,'headers',None);return k,'LỖI',str(e)[:90],'CORS='+str(h.get('access-control-allow-origin') if h else None)
-with c.ThreadPoolExecutor(8) as p:
-    for r in p.map(f,U.items()):print('@@',*r)
+        r=urllib.request.urlopen(urllib.request.Request(u,headers=H),timeout=25);b=r.read().decode('utf8','replace');print('@@',n,'CORS='+str(r.headers.get('access-control-allow-origin')),len(b),b[:k].replace('\n',' '),flush=True);return b
+    except Exception as e:print('@@',n,'LỖI',str(e)[:80],flush=True)
+C='https://quote.cnbc.com/quote-html-webservice/restQuote/symbolType/symbol?requestMethod=itv&noform=1&partnerId=2&fund=1&exthrs=1&output=json&symbols='
+b=g('cnbc',C+urllib.parse.quote('.SPX|EUR=|@GC.1|US10Y|.N225|.GDAXI'),0);D=json.loads(b)['FormattedQuoteResult']['FormattedQuote'];print('@@',json.dumps(D[0]));print('@@',json.dumps(D[1]));print('@@',json.dumps(D[2]))
+for x in D:print('@@',x['symbol'],{k:x.get(k) for k in('realTime','curmktstatus','last','last_time','last_timedate','change','change_pct','previous_day_closing','high','low','open','volume','exchange','timeZone')})
+E=['.SPX','.DJI','.IXIC','.NDX','.RUT','.VIX','.GSPTSE','.BVSP','.MXX','.FTSE','.GDAXI','.FCHI','.STOXX','.STOXX50E','.IBEX','.FTMIB','.SSMI','.AEX','.N225','.HSI','.SSEC','.SZI','.CSI300','.KS11','.TWII','.STI','.KLSE','.SETI','.JKSE','.PSI','.AXJO','.NZ50','.BSESN','.NSEI','.TASI','.XU100','@SP.1','@ND.1','@DJ.1','@GC.1','@SI.1','@PL.1','@PA.1','@HG.1','@LCO.1','@CL.1','@NG.1','@RB.1','@KC.1','@SB.1','@CC.1','@CT.1','@W.1','@C.1','@S.1','@RR.1','@OJ.1','@LRC.1','XAU=','XAG=','EUR=','GBP=','JPY=','CNY=','CNH=','KRW=','TWD=','THB=','IDR=','MYR=','SGD=','INR=','HKD=','PHP=','AUD=','CAD=','CHF=','VND=','.DXY','US3M','US2Y','US5Y','US10Y','US30Y','DE10Y-DE','JP10Y-JP','GB10Y-GB','CN10Y-CN','VN10Y-VN','KR10Y-KR','AAPL','NVDA','VFS']
+for i in range(0,len(E),30):
+    b=json.loads(g('lo',C+urllib.parse.quote('|'.join(E[i:i+30])),0));q=b['FormattedQuoteResult']['FormattedQuote'];print('@@',[(x['symbol'],x.get('last'),x.get('realTime'),x.get('curmktstatus'),(x.get('last_time') or '')[:16]) for x in q])
+for n,u in {'cnbc_chart':'https://ts-api.cnbc.com/harmony/app/charts/1D.json?symbol=.SPX','cnbc_bars':'https://ts-api.cnbc.com/harmony/app/bars/.SPX/5M/20261218000000/20261219000000/adjusted/EST5EDT.json','cnbc_gql':'https://webql-redesign.cnbcfm.com/graphql?operationName=getQuoteChartData&variables='+urllib.parse.quote('{"symbol":".SPX","timeRange":"1D"}')+'&extensions='+urllib.parse.quote('{"persistedQuery":{"version":1,"sha256Hash":"9e1670c29a10707c417a1efd327d4b2b1d456b77f1426e7e84fb7d399416bb6b"}}'),'vps_vn30':'https://bgapidatafeed.vps.com.vn/getlistckindex/VN30','vps_all':'https://bgapidatafeed.vps.com.vn/getlistallstock','vps_hose':'https://bgapidatafeed.vps.com.vn/getlistckindex/hose','vnd_daily':f'https://dchart-api.vndirect.com.vn/dchart/history?resolution=D&symbol=FPT&from={int(time.time())-40*86400}&to={int(time.time())}','klines':'https://data-api.binance.vision/api/v3/klines?symbol=BTCUSDT&interval=5m&limit=3','bnall':'https://data-api.binance.vision/api/v3/ticker/24hr?symbols='+urllib.parse.quote('["BTCUSDT","ETHUSDT","BNBUSDT","SOLUSDT","XRPUSDT","DOGEUSDT","ADAUSDT","TRXUSDT","AVAXUSDT","LINKUSDT","DOTUSDT","LTCUSDT","BCHUSDT","TONUSDT","SUIUSDT","PAXGUSDT"]',safe='') }.items():g(n,u,900)
+b=g('vps',"https://bgapidatafeed.vps.com.vn/getliststockdata/FPT",0);print('@@',b);b=g('vpsi','https://bgapidatafeed.vps.com.vn/getlistindexdetail/10,11,12,02,03,04',0);print('@@',b)
