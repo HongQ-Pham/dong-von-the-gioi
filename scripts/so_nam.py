@@ -96,7 +96,8 @@ def main():
     for x in csv.DictReader(io.StringIO(get("https://stats.bis.org/api/v1/data/WS_CBPOL/M.?startPeriod=1880&format=csv").decode("utf-8-sig"))):
         a = ISO.get(x["REF_AREA"])
         if a and x["OBS_VALUE"] not in ("", "NaN"):
-            cb[a][x["TIME_PERIOD"]] = float(x["OBS_VALUE"])
+            if x["OBS_VALUE"] not in (None, "", "NaN"):
+                cb[a][x["TIME_PERIOD"]] = float(x["OBS_VALUE"])
     for a, s in cb.items():
         n = {}
         for t in sorted(s):
