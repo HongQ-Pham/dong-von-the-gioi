@@ -125,7 +125,12 @@ def main():
     m = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", "|", re.sub(r"<script.*?</script>", "", get("https://www.imf.org/external/np/sec/memdir/memdate.htm").decode("utf8", "replace"), flags=re.S)))
     TEN3 = json.load(open(D + "/ten_imf.json"))
     thieu = []
-    for ten, ng in re.findall(r"\|\s*([^|]{3,80}?)\s*(?:\|\s*\d{0,2}\s*)*\|\s*\(?((?:January|February|March|April|May|June|July|August|September|October|November|December) \d{1,2}, \d{4})\)?", m):
+    tok = [t.strip().strip("()").strip() for t in m.split("|")]
+    tok = [t for t in tok if t and not re.fullmatch(r"[\d\s/*]{1,4}", t)]
+    for truoc, ng in zip(tok, tok[1:]):
+        if not re.fullmatch(r"(?:January|February|March|April|May|June|July|August|September|October|November|December) \d{1,2}, \d{4}", ng):
+            continue
+        ten = truoc
         a = TEN3.get(re.sub(r"\s*\(.*", "", html.unescape(ten)).strip().lower())
         if a:
             E[a].append([int(ng[-4:]), "G", dt.datetime.strptime(ng, "%B %d, %Y").strftime("%d/%m")])
