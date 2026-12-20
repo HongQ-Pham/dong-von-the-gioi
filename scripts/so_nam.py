@@ -133,9 +133,13 @@ def main():
         time.sleep(.3)
     try:
         n = {}
-        for x in json.loads(get("https://api-finfo.vndirect.com.vn/v4/vnmarket_prices?sort=date:asc&size=9999&q=code:VNINDEX~date:gte:2000-07-01"))["data"]:
-            if x.get("close"):
-                n[int(x["date"][:4])] = max(n.get(int(x["date"][:4]), ("", 0)), (x["date"], x["close"]))
+        for y in range(2000, NAY + 1):          # phiên cuối của từng năm
+            tu, den = (f"{y}-01-01", f"{y}-12-31") if y == NAY else (f"{y}-12-10", f"{y}-12-31")
+            r = json.loads(get(f"https://api-finfo.vndirect.com.vn/v4/vnmarket_prices?sort=date:desc&size=1&q=code:VNINDEX~date:gte:{tu}~date:lte:{den}"))["data"]
+            if r and r[0].get("close"):
+                n[y] = (r[0]["date"], r[0]["close"])
+            time.sleep(.4)
+        print("VN-Index cuối năm", {y: v[1] for y, v in n.items()})
         for y in n:
             if y - 1 in n and n[y - 1][0][5:] > "12-20":
                 C["VNM"]["ck"][y] = gon((n[y][1] / n[y - 1][1] - 1) * 100)
@@ -198,6 +202,11 @@ def main():
         y, ns, chu, u, _ = r.rstrip("\n").split("|")
         for a in ns.split(","):
             E[a].append([int(y), "S", chu, u])
+    # dự báo của GMD cho năm đang chạy không dùng: dễ lệch xa số đã công bố
+    for a in C:
+        for k in C[a]:
+            for y in [y for y in C[a][k] if y >= NAY and NG[a][k].get(y) == "G"]:
+                del C[a][k][y]
     out = {"y0": Y0, "nay": NAY, "gmd": phien, "ngay": dt.date.today().isoformat(), "c": {}, "h": {k: v for k, v in H.items()}, "s": {}, "l": {}, "e": {a: sorted(v, key=lambda x: (x[0], "SKIG".index(x[1]))) for a, v in E.items()}}
     for a, x in C.items():
         o = {}

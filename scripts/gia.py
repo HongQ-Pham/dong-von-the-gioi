@@ -80,7 +80,7 @@ def main():
             lech = (y[0] - g) if s in LAI else (y[0] / g - 1) * 100
             if abs(lech) <= (.03 if s in LAI else .5):
                 # giá khớp: giữ giá Yahoo, nhưng phần trăm tính từ giá đóng cửa hôm trước của CNBC
-                if truoc and abs(y[0] / truoc - 1) < .3:
+                if truoc and truoc != g and abs(y[0] / truoc - 1) < .3:
                     y[1], y[2] = round((y[0] / truoc - 1) * 100, 3), round(y[0] - truoc, 5)
                 X[s] = ["2", g, round(lech, 3)]
                 continue
@@ -89,7 +89,10 @@ def main():
                 continue
         else:
             lech = None
-        q[s] = [g, round(pct or 0, 3), round(g - truoc, 5) if truoc else 0, t or nay]
+        if not truoc or truoc == g:        # cuối tuần CNBC đặt lại giá hôm trước bằng giá chốt: không còn biết mức đổi
+            q[s] = [g, y[1] if y else None, y[2] if y else None, t or nay]
+        else:
+            q[s] = [g, round(pct if pct is not None else (g / truoc - 1) * 100, 3), round(g - truoc, 5), t or nay]
         X[s] = ["C", y[0] if y else None, None if lech is None else round(lech, 3)]
     # chứng khoán Việt Nam: VNDirect phân phối lại số của HOSE, HNX
     try:
@@ -114,8 +117,8 @@ def main():
         for k in sorted(h)[:-12]:
             del h[k]
         khac = [h[k][1] for k in sorted(h) if k < vn and h[k][1] != ban]
-        tr = khac[-1] if khac else ban
-        q["VCB"] = [ban, round((ban / tr - 1) * 100, 3), ban - tr, nay]
+        tr = khac[-1] if khac else None
+        q["VCB"] = [ban, round((ban / tr - 1) * 100, 3) if tr else None, ban - tr if tr else None, nay]
         X["VCB"] = ["B", mua, None]
     except Exception as e:
         loi.append(f"Vietcombank: {str(e)[:100]}")
@@ -137,7 +140,7 @@ def main():
             tr = [vn, None, tr[1] or tr[2]]
         tr[1] = ban
         m["sjc"] = tr
-        q["SJC"] = [ban, round((ban / tr[2] - 1) * 100, 3), round(ban - tr[2], 2), nay]
+        q["SJC"] = [ban, round((ban / tr[2] - 1) * 100, 3) if tr[2] != ban else None, round(ban - tr[2], 2) if tr[2] != ban else None, nay]
         X["SJC"] = ["P", mua, None]
     except Exception as e:
         loi.append(f"PNJ: {str(e)[:100]}")
