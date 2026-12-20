@@ -1,11 +1,19 @@
-import subprocess
-B='https://quote.cnbc.com/quote-html-webservice/restQuote/symbolType/symbol?requestMethod=itv&noform=1&partnerId=2&fund=1&exthrs=1&output=json&symbols=.SPX%7CXAU%3D'
-UA='Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36'
-def t(n,u,*h):
-    o=subprocess.run(['curl','-s','-D','-','-o','/tmp/o','-m','20','-A',UA,u]+sum([['-H',x] for x in h],[]),capture_output=True,text=True).stdout;b=open('/tmp/o').read()[:90];print('@@',n,[l for l in o.split('\n') if l[:4]=='HTTP' or 'access-control' in l.lower() or 'content-type' in l.lower() or 'vary' in l.lower()],b.replace('\n',' '))
-G='Origin: https://hongq-pham.github.io'
-t('thường',B);t('origin',B,G,'Referer: https://hongq-pham.github.io/','Sec-Fetch-Mode: cors','Sec-Fetch-Site: cross-site','Sec-Fetch-Dest: empty','Cache-Control: no-cache','Pragma: no-cache')
-t('không cache',B,G);t('quote2',B.replace('symbolType/symbol','symbolType/issue'),G)
-t('jsonp',B.replace('output=json','output=jsonp&callback=cb'),G)
-t('gdsapi','https://gdsapi.cnbc.com/market-mover/groupMover/SP500/CHANGE_PCT/BOTH/12.json',G)
-t('ts','https://ts-api.cnbc.com/harmony/app/charts/1D.json?symbol=.SPX',G,'Sec-Fetch-Mode: cors','Sec-Fetch-Site: cross-site')
+import urllib.request,json,time
+H={'User-Agent':'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131 Safari/537.36','Origin':'https://hongq-pham.github.io'}
+def g(n,u,k=420):
+    t=time.time()
+    try:
+        r=urllib.request.urlopen(urllib.request.Request(u,headers=H),timeout=25);b=r.read().decode('utf8','replace');i=b.find('FPT');print('@@',n,'CORS',r.headers.get('access-control-allow-origin'),len(b),round(time.time()-t,2),b[:k].replace('\n',' '),'|| FPT:',b[max(0,i-60):i+330] if i>=0 else '',flush=True)
+    except Exception as e:print('@@',n,'LỖI',str(e)[:80],flush=True)
+for c in(1,2,9):g(f'cafef{c}',f'https://banggia.cafef.vn/stockhandler.ashx?center={c}',250)
+g('cafef_vn30','https://banggia.cafef.vn/stockhandler.ashx?center=8',250)
+g('vnd_stock','https://api-finfo.vndirect.com.vn/v4/stock_prices?sort=date&q=code:FPT,VCB,HPG~date:gte:2026-12-18&size=3')
+g('vnd_snap','https://api-finfo.vndirect.com.vn/v4/stock_intraday_latest?q=code:FPT&size=1')
+g('vnd_idx','https://api-finfo.vndirect.com.vn/v4/vnmarket_prices?sort=date&size=4&q=code:VNINDEX,VN30,HNX,UPCOM~date:gte:2026-12-18')
+g('bn_time','https://data-api.binance.vision/api/v3/time')
+g('kraken','https://api.kraken.com/0/public/Ticker?pair=XBTUSD,ETHUSD,SOLUSD,XRPUSD,XDGUSD,ADAUSD,LINKUSD',300)
+for a in('XAU','XAG','HG','XPT','XPD'):g('gold-'+a,'https://api.gold-api.com/price/'+a,180)
+g('fx_er','https://open.er-api.com/v6/latest/USD',200)
+g('kbs','https://kbbuddywts.kbsec.com.vn/iis-server/investment/stocks/FPT/data_day',200)
+g('tv','https://scanner.tradingview.com/symbol?symbol=SP:SPX&fields=close,change,change_abs,high,low,update_mode',300)
+g('tv2','https://scanner.tradingview.com/symbol?symbol=HOSE:FPT&fields=close,change,change_abs,high,low,update_mode',300)
