@@ -46,7 +46,8 @@ def bis(c):
 def main():
     p = f"{sys.argv[1]}/vimo.json"
     d = load(p)
-    if d.get("t", 0) > time.time() - 10000 and "--ep" not in sys.argv:
+    du = all(x in d.get(k, {}) for k, L in (("m", BLS), ("k", ["DN", "TT"]), ("b", BIS)) for x in L)
+    if d.get("t", 0) > time.time() - (10000 if du else 3000) and "--ep" not in sys.argv:
         return print("vĩ mô: vừa lấy")
     d.setdefault("m", {})
     d.setdefault("k", {})
