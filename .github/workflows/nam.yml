@@ -1,0 +1,32 @@
+name: Số theo năm, 2 lần mỗi tháng
+on:
+  schedule:
+    - cron: "41 20 3,18 * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  nam:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            scripts
+            data
+      - run: pip install -q pandas openpyxl
+      - run: python3 scripts/so_nam.py /tmp/nam.json scripts/imf_vay.json
+      - name: Chỉ thay khi bản mới đủ nước và không nhỏ đi bất thường
+        run: |
+          python3 - <<'P'
+          import json, shutil
+          m, c = json.load(open("/tmp/nam.json")), json.load(open("data/nam.json"))
+          n = lambda d: sum(len(s) for a in d["c"].values() for s in a.values())
+          assert len(m["c"]) >= len(c["c"]) - 2 and n(m) >= n(c) * .97, (len(m["c"]), n(m), n(c))
+          shutil.copy("/tmp/nam.json", "data/nam.json")
+          P
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/nam.json
+          git diff --cached --quiet || { git commit -qm "Số theo năm $(date -u +%F)"; git pull -q --rebase; git push -q; }

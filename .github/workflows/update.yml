@@ -25,7 +25,7 @@ jobs:
         run: |
           mkdir -p live && cp data/live/*.json live/
           if git fetch -q --depth 1 origin live; then
-            for f in market flows vimo tongquan thegioi; do git show "FETCH_HEAD:$f.json" > /tmp/$f.json && cp /tmp/$f.json live/$f.json || true; done
+            for f in market flows vimo tongquan thegioi quy; do git show "FETCH_HEAD:$f.json" > /tmp/$f.json && cp /tmp/$f.json live/$f.json || true; done
           fi
       - name: Lấy lịch sử
         run: |
@@ -33,6 +33,12 @@ jobs:
           git clone -q --depth 1 -b lich-su "$U" lich-su 2>/dev/null || { git init -q -b lich-su lich-su; git -C lich-su remote add origin "$U"; cp scripts/LICH-SU.md lich-su/README.md; }
       - name: Lấy số mới
         run: python3 scripts/update.py live lich-su
+      - name: Kiểm từng giá bằng nguồn thứ hai, sửa chỗ lệch
+        run: python3 scripts/gia.py live || true
+      - name: Số theo tháng và quý của IMF, BIS (tối đa 3 giờ một lần)
+        run: |
+          cu=$(python3 -c "import json,time;print(int(time.time()-json.load(open('live/quy.json'))['t']))" 2>/dev/null || echo 99999)
+          if [ "$cu" -gt 10000 ]; then timeout 240 python3 scripts/quy.py live || true; fi
       - name: Lấy lịch sử yếu tố toàn cầu (mỗi ngày một lần)
         run: python3 scripts/yeuto.py lich-su || true
       - name: Lấy vĩ mô và lãi suất các nước
