@@ -53,18 +53,19 @@ const mid=a=>{const s=[...a].sort((x,y)=>topW(y)-topW(x)),o=[];s.forEach((e,i)=>
 const ownsAny=e=>D.quan_he.some(r=>r.tu===e.id&&(r.loai==='so_huu'||r.loai==='gop_von'));
 const tO=tops.filter(ownsAny),tL=tops.filter(e=>!ownsAny(e));
 if(tops.length>ROW&&tL.length){ORD[-1]=mid(tL);ORD[0]=mid(tO)}else ORD[0]=mid(tops);ORD[1]=mid(mids);
-for(const k of [-1,0])if(ORD[k]&&ORD[k].length>ROW+2){const a=ORD[k];ORD[k-2]=a.filter((x,i)=>i%2);ORD[k]=a.filter((x,i)=>!(i%2))}
+for(const k of [-1,0])if(ORD[k]&&ORD[k].length>ROW){const a=ORD[k];ORD[k-2]=a.filter((x,i)=>i%2);ORD[k]=a.filter((x,i)=>!(i%2))}
 for(let i=0;i<rest.length;i+=ROW)ORD[3+i/ROW]=rest.slice(i,i+ROW).map(e=>e.id);
 for(const k of Object.keys(ORD))if(!ORD[k].length)delete ORD[k];
 const rows=Object.keys(ORD).map(Number).sort((a,b)=>a-b);
 const LAY=new Map();for(const k of rows)for(const id of ORD[k])LAY.set(id,k);
-const VW=1100,ROWY=new Map(rows.map((k,i)=>[k,70+i*150]));
+const maxK=Math.max(1,...rows.map(k=>ORD[k].length));
+const VW=Math.max(1100,(maxK-1)*185+240),ROWY=new Map(rows.map((k,i)=>[k,70+i*155]));
 
 /* ---- đồ thị ---- */
 const color=e=>e.loai==='ca_nhan'?'var(--person)':e.loai==='nha_nuoc'?'var(--risk)':e.loai==='ngan_hang'?'var(--bank)':(e.loai==='holding'||e.trungtam)?'var(--gold)':e.san?'var(--listed)':'var(--unlisted)';
 const nodes=D.thuc_the.map(e=>({...e,L:LAY.get(e.id)??3,r:e.trungtam?24:e.loai==='ca_nhan'?8:(e.loai==='holding'||e.loai==='nha_nuoc')?15:e.san?13:10}));
 const NI=new Map(nodes.map(n=>[n.id,n]));
-const tx=n=>{const a=ORD[n.L]||[],i=a.indexOf(n.id),k=a.length;if(k<=1)return n.L===1||n.L<0?VW*.6:VW/2;if(n.L===1&&k===2)return VW*(i?.72:.28);return 90+(VW-180)*(i/(k-1))};
+const tx=n=>{const a=ORD[n.L]||[],i=a.indexOf(n.id),k=a.length;if(k<=1)return n.L===1||n.L<0?VW*.6:VW/2;if(n.L===1&&k===2)return VW*(i?.72:.28);return 110+(VW-220)*(i/(k-1))};
 nodes.forEach(n=>{n.x=tx(n);n.y=ROWY.get(n.L)});
 const links=D.quan_he.map((r,i)=>({...r,i,source:r.tu,target:r.den,t:r.loai==='bao_dam'?'kinh_doanh':r.loai==='gop_von'?'so_huu':r.loai}));
 const G=$('#graph'),W=()=>G.clientWidth,H=()=>G.clientHeight;
@@ -72,7 +73,7 @@ const svg=d3.select(G).append('svg').attr('role','img').attr('aria-label','Bản
 const defs=svg.append('defs');
 [['a','#7d9cc9'],['ag','#e6b35a'],['ar','#f2876e'],['at','#5fd0b5']].forEach(([id,c])=>defs.append('marker').attr('id',id).attr('viewBox','0 -4 8 8').attr('refX',8).attr('markerUnits','userSpaceOnUse').attr('markerWidth',9).attr('markerHeight',9).attr('orient','auto').append('path').attr('d','M0,-4L8,0L0,4').attr('fill',c));
 const gz=svg.append('g');
-const zoom=d3.zoom().scaleExtent([.3,3]).on('zoom',ev=>gz.attr('transform',ev.transform));svg.call(zoom).on('dblclick.zoom',null);
+const zoom=d3.zoom().scaleExtent([.2,3]).on('zoom',ev=>gz.attr('transform',ev.transform));svg.call(zoom).on('dblclick.zoom',null);
 const isC=l=>cyc.has(D.quan_he[l.i]);
 const ew=l=>l.loai==='so_huu'&&l.ty_le!=null?1+Math.sqrt(l.ty_le)*.55:1.2;
 const ec=l=>isC(l)?'#f2876e':l.t==='so_huu'?'#7d9cc9':l.t==='lanh_dao'?'#e6b35a':l.t==='gia_dinh'?'#d9c9a6':'#5fd0b5';
@@ -91,14 +92,15 @@ node.append('circle').attr('r',n=>n.r).attr('fill',n=>n.loai==='ca_nhan'?color(n
 node.filter(n=>n.trungtam).append('text').attr('text-anchor','middle').attr('dy','.35em').style('font-weight',700).style('fill','var(--gold)').style('stroke-width','0').style('font-size',n=>(n.ma||'').length>3?'10px':'12px').text(n=>n.ma||'');
 node.append('text').attr('text-anchor','middle').attr('dy',n=>n.r+14).text(n=>label(n));
 node.filter(n=>n.ma&&!n.trungtam).append('text').attr('class','sub').attr('text-anchor','middle').attr('dy',n=>n.r+27).text(n=>n.san+': '+n.ma);
-node.filter(n=>n.loai==='ca_nhan'&&n.vai&&!n.an_vai).append('text').attr('class','sub').attr('text-anchor','middle').attr('dy',n=>n.r+27).text(n=>n.vai.split(';')[0].split(' kiêm')[0].replace(' '+(C.ngan||''),'').replace('HĐQT ','').slice(0,30));
+const subVai=s=>{const a=s.split(';')[0].split(',')[0].split(' kiêm')[0].replace(' '+(C.ngan||''),'').replace('HĐQT ','').trim();return a.length<=28?a:a.slice(0,28).replace(/\s+\S*$/,'')+'…'};
+node.filter(n=>n.loai==='ca_nhan'&&n.vai&&!n.an_vai).append('text').attr('class','sub').attr('text-anchor','middle').attr('dy',n=>n.r+27).text(n=>subVai(n.vai));
 
 const sim=d3.forceSimulation(nodes)
  .force('link',d3.forceLink(links).id(n=>n.id).strength(.02))
  .force('charge',d3.forceManyBody().strength(-120).distanceMax(160))
  .force('y',d3.forceY(n=>ROWY.get(n.L)).strength(1))
  .force('x',d3.forceX(tx).strength(1))
- .force('col',d3.forceCollide(n=>n.r+22));
+ .force('col',d3.forceCollide(n=>Math.max(n.r+26,Math.min(72,label(n).length*3.2+16))));
 node.call(d3.drag().on('start',(ev,n)=>{if(!ev.active)sim.alphaTarget(.2).restart();n.fx=n.x;n.fy=n.y})
  .on('drag',(ev,n)=>{n.fx=ev.x;n.fy=ev.y}).on('end',(ev,n)=>{if(!ev.active)sim.alphaTarget(0);n.fx=null;n.fy=null}));
 function edge(l){const s=l.source,t=l.target,dx=t.x-s.x,dy=t.y-s.y,d=Math.hypot(dx,dy)||1,ux=dx/d,uy=dy/d;
@@ -107,8 +109,8 @@ function edge(l){const s=l.source,t=l.target,dx=t.x-s.x,dy=t.y-s.y,d=Math.hypot(
  l._m=[mx*.5+(x1+x2)/4,my*.5+(y1+y2)/4];return `M${x1},${y1}Q${mx},${my} ${x2},${y2}`}
 sim.on('tick',()=>{link.attr('d',edge);lbl.attr('x',l=>l._m?l._m[0]:0).attr('y',l=>l._m?l._m[1]-3:0);node.attr('transform',n=>`translate(${n.x},${n.y})`)});
 const rm=matchMedia('(prefers-reduced-motion:reduce)').matches;
-function fit(dur=600){const xs=nodes.map(n=>n.x),ys=nodes.map(n=>n.y);const x0=d3.min(xs)-70,x1=d3.max(xs)+70,y0=d3.min(ys)-50,y1=d3.max(ys)+60;
- const k=Math.max(W()<700?.5:0,Math.min(1.6,.95/Math.max((x1-x0)/W(),(y1-y0)/H())));svg.transition().duration(rm?0:dur).call(zoom.transform,d3.zoomIdentity.translate(W()/2-k*(x0+x1)/2,H()/2-k*(y0+y1)/2).scale(k))}
+function fit(dur=600){const xs=nodes.map(n=>n.x),ys=nodes.map(n=>n.y);const x0=d3.min(xs)-95,x1=d3.max(xs)+95,y0=d3.min(ys)-52,y1=d3.max(ys)+68;
+ const k=Math.max(.22,Math.min(1.5,.94/Math.max((x1-x0)/W(),(y1-y0)/H())));svg.transition().duration(rm?0:dur).call(zoom.transform,d3.zoomIdentity.translate(W()/2-k*(x0+x1)/2,H()/2-k*(y0+y1)/2).scale(k))}
 sim.on('end.fit',()=>fit());setTimeout(()=>fit(0),900);
 $('#zin').onclick=()=>svg.transition().call(zoom.scaleBy,1.3);$('#zout').onclick=()=>svg.transition().call(zoom.scaleBy,1/1.3);$('#zfit').onclick=()=>fit();
 const on=new Set(['so_huu','lanh_dao','gia_dinh','kinh_doanh']);
@@ -164,6 +166,7 @@ fq.addEventListener('keydown',ev=>{if(ev.key==='ArrowDown'||ev.key==='ArrowUp'){
  else if(ev.key==='Enter'){pick(act)}else if(ev.key==='Escape'){fl.classList.remove('on')}});
 fl.addEventListener('mousedown',ev=>{const li=ev.target.closest('[data-i]');if(li){ev.preventDefault();pick(+li.dataset.i)}});
 fq.addEventListener('blur',()=>setTimeout(()=>fl.classList.remove('on'),120));
+addEventListener('keydown',ev=>{if(ev.key==='/'&&!ev.ctrlKey&&!ev.metaKey&&!ev.altKey&&!/INPUT|TEXTAREA|SELECT/.test(document.activeElement?.tagName||'')){ev.preventDefault();fq.focus();fq.select()}});
 
 /* ---- cổ đông và tính xuyên ---- */
 const shs=D.quan_he.filter(r=>r.den===CID&&r.loai==='so_huu');
