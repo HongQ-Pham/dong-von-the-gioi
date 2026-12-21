@@ -26,21 +26,49 @@ a{color:#93cbff;text-underline-offset:3px}button,input{font:inherit;color:inheri
 h1,h2,h3{font-family:Literata,Georgia,serif;font-weight:600;letter-spacing:-.005em;margin:0}
 .wrap{max-width:1360px;margin:0 auto;padding:0 24px}
 
-/* thanh trên */
-.top{position:sticky;top:0;z-index:20;background:rgba(6,16,31,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-.top .wrap{display:flex;align-items:center;gap:10px 24px;flex-wrap:wrap;padding-top:10px;padding-bottom:10px}
-.brand{font-weight:600;font-size:15px;color:var(--ink);text-decoration:none;white-space:nowrap}
-.brand span{color:var(--gold)}
-.nav{display:flex;gap:18px;font-size:14px}.nav a{color:var(--mute);text-decoration:none}.nav a:hover{color:var(--ink)}
-.nav a[aria-current]{color:var(--ink);box-shadow:inset 0 -2px var(--gold)}
-.find{margin-left:auto;position:relative;flex:0 1 340px}
-.find input{width:100%;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:8px 12px 8px 34px}
+/* thanh trên & điều hướng 6 mục thống nhất */
+#gnav{position:sticky;top:0;z-index:30;height:54px;display:flex;align-items:center;gap:4px;padding:0 16px;background:rgba(6,16,31,.92);backdrop-filter:blur(18px) saturate(140%);-webkit-backdrop-filter:blur(18px) saturate(140%);border-bottom:1px solid var(--line);box-shadow:0 6px 24px rgba(2,6,14,.38)}
+#gnav .brand{display:inline-flex;align-items:center;gap:8px;padding:0 14px 0 0;margin:0 8px 0 0;border-right:1px solid var(--line);font-weight:700;font-size:14.5px;color:var(--ink);text-decoration:none;white-space:nowrap;flex:0 0 auto;letter-spacing:-.015em}
+#gnav .brand svg{width:24px;height:24px;flex:0 0 auto;filter:drop-shadow(0 2px 6px rgba(230,179,90,.25))}
+#gnav .brand b{color:var(--gold);font-weight:700}
+#gnav .nav-items{display:flex;align-items:center;gap:3px;flex:1 1 auto;min-width:0}
+#gnav .nav-items a{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:6px;height:38px;padding:0 12px;border-radius:8px;color:var(--mute);font-size:13.5px;font-weight:500;line-height:1;white-space:nowrap;text-decoration:none;transition:background .15s ease,color .15s ease}
+#gnav .nav-items a:hover{color:var(--ink);background:rgba(148,176,216,.1)}
+#gnav .nav-items a[aria-current=page]{color:#fff;background:rgba(230,179,90,.15);box-shadow:inset 0 1px 0 rgba(255,255,255,.08)}
+#gnav .nav-items a[aria-current=page]::before{content:"";position:absolute;left:10px;right:10px;bottom:-8px;height:2.5px;border-radius:2px;background:var(--gold)}
+#gnav .nav-items svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round;flex:0 0 auto}
+#gnav .nav-items a[aria-current=page] svg{stroke:var(--gold)}
+.top{position:sticky;top:54px;z-index:20;background:rgba(6,16,31,.92);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:10px 20px;flex-wrap:wrap;padding-top:10px;padding-bottom:8px}
+.gsearch{position:relative;width:min(540px,100%);margin:0 auto;flex:1 1 360px;max-width:540px}
+.gsearch .gs-ico{position:absolute;left:15px;top:50%;transform:translateY(-50%);width:17px;height:17px;color:var(--mute);pointer-events:none;transition:color .15s}
+.gsearch:focus-within .gs-ico{color:var(--gold)}
+.gsearch input{width:100%;height:42px;background:rgba(11,24,41,.94);border:1px solid #2b456d;border-radius:999px;padding:0 66px 0 42px;font-size:14px;color:var(--ink);box-shadow:inset 0 1px 0 rgba(255,255,255,.05),0 6px 20px rgba(2,6,14,.32);transition:border-color .15s ease,box-shadow .15s ease}
+.gsearch input::-webkit-search-cancel-button{display:none}
+.gsearch input:hover{border-color:rgba(230,179,90,.48)}
+.gsearch input:focus{outline:none;border-color:rgba(230,179,90,.75);box-shadow:0 0 0 3px rgba(230,179,90,.16)}
+.gsearch .gs-clr{position:absolute;right:36px;top:50%;transform:translateY(-50%);width:24px;height:24px;border:0;border-radius:50%;background:rgba(255,255,255,.08);color:var(--mute);font-size:12px;display:none;align-items:center;justify-content:center}
+.gsearch .gs-clr.show{display:inline-flex}
+.gsearch .gs-clr:hover{background:rgba(255,255,255,.16);color:#fff}
+.gsearch .kbd{position:absolute;right:12px;top:50%;transform:translateY(-50%);padding:1px 6px;border-radius:5px;border:1px solid #2b456d;background:rgba(255,255,255,.04);color:var(--mute);font-family:var(--mono);font-size:11px;line-height:1.5;pointer-events:none;transition:opacity .15s}
+.gsearch input:focus~.kbd{opacity:0}
+#gres{position:absolute;left:0;right:0;top:48px;z-index:26;list-style:none;margin:0;padding:6px;background:rgba(10,18,34,.98);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border:1px solid #2b456d;border-radius:16px;max-height:min(62vh,420px);overflow:auto;display:none;box-shadow:0 18px 46px rgba(2,6,14,.74)}
+#gres.on{display:block}
+#gres li{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:8px 11px;border-radius:9px;cursor:pointer;font-size:14px}
+#gres li.grp{cursor:default;padding:7px 11px 3px;font-size:11px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--mute);background:none!important}
+#gres li.grp:not(:first-child){margin-top:4px;border-top:1px solid var(--line);padding-top:8px}
+#gres li.empty{cursor:default;color:var(--mute);font-size:13.5px;background:none!important}
+#gres li.on,#gres li:hover{background:rgba(230,179,90,.16)}
+#gres li .gt{font-weight:500;color:var(--ink);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#gres li .gp{color:var(--mute);font-size:12.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:48%}
+.find{position:relative;flex:0 1 280px}
+.find input{width:100%;background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:7px 14px 7px 34px;font-size:13.5px}
 .find svg{position:absolute;left:11px;top:50%;transform:translateY(-50%);opacity:.6}
-.find ul{position:absolute;left:0;right:0;top:calc(100% + 4px);list-style:none;margin:0;padding:4px;background:var(--raise);border:1px solid var(--line);border-radius:8px;max-height:320px;overflow:auto;display:none}
+.find ul{position:absolute;left:0;right:0;top:calc(100% + 4px);list-style:none;margin:0;padding:4px;background:var(--raise);border:1px solid var(--line);border-radius:10px;max-height:320px;overflow:auto;display:none;z-index:15}
 .find ul.on{display:block}.find li{padding:7px 10px;border-radius:6px;cursor:pointer;display:flex;justify-content:space-between;gap:10px}
 .find li[aria-selected=true],.find li:hover{background:#1a3052}.find li small{color:var(--mute)}
 .find li.none{cursor:default;color:var(--mute);font-size:13.5px;line-height:1.45}
-.secnav{display:flex;gap:4px;overflow-x:auto;padding-bottom:8px;scrollbar-width:none}
+.secnav{display:flex;gap:4px;overflow-x:auto;padding-bottom:6px;scrollbar-width:none;width:100%}
 .secnav a{flex:none;font-size:13px;color:var(--mute);text-decoration:none;padding:4px 10px;border-radius:999px;border:1px solid transparent}
 .secnav a.on{color:var(--ink);border-color:var(--line);background:var(--panel)}
 
@@ -130,31 +158,49 @@ footer{padding:26px 0 48px;color:var(--faint);font-size:13px}
 
 @media (max-width:1080px){.mapgrid{grid-template-columns:1fr}#insp{border-left:0;border-top:1px solid var(--line);height:auto;max-height:none}
  .c4,.c5,.c6,.c7,.c8{grid-column:span 12}.ref{grid-template-columns:1fr 1fr}.ref div:nth-child(3){padding-left:0;border-left:0}}
-@media (max-width:720px){html{scroll-padding-top:164px}.wrap{padding:0 14px}.kpis{grid-template-columns:1fr 1fr}.kpi:nth-child(3){padding-left:0;border-left:0}
+@media (max-width:960px){#gnav .brand span{display:none}#gnav .brand{padding-right:10px;margin-right:4px}}
+@media (max-width:760px){html{scroll-padding-top:118px}.wrap{padding:0 14px}.kpis{grid-template-columns:1fr 1fr}.kpi:nth-child(3){padding-left:0;border-left:0}
  .kpi{border-bottom:1px solid var(--line)}.kpi .v{font-size:19px}.kpi .v small{display:block;margin:0;font-size:12.5px}
+ #gnav{position:fixed;top:auto;bottom:0;left:0;right:0;height:auto;padding:4px 2px calc(4px + env(safe-area-inset-bottom));border-bottom:0;border-top:1px solid var(--line);background:rgba(6,16,31,.96);box-shadow:0 -10px 24px rgba(2,6,14,.65)}
+ #gnav .brand{display:none}
+ #gnav .nav-items{display:grid;grid-template-columns:1fr .98fr 1.32fr .92fr .86fr .92fr;gap:0;width:100%}
+ #gnav .nav-items a{flex-direction:column;gap:3px;height:52px;padding:4px 1px;font-size:10px;letter-spacing:-.02em;overflow:hidden}
+ #gnav .nav-items a span{display:block;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+ #gnav .nav-items svg{width:18px;height:18px}
+ #gnav .nav-items a[aria-current=page]::before{top:0;bottom:auto;left:12px;right:12px}
+ .top{top:0}
+ .gsearch input{padding:0 38px 0 38px;font-size:15px}.gsearch .gs-ico{left:13px}.gsearch .gs-clr{right:10px}.gsearch .kbd{display:none}
  .top .secnav{display:flex;padding:2px 24px 8px 0;-webkit-mask-image:linear-gradient(90deg,#000 0,#000 calc(100% - 26px),transparent 100%);mask-image:linear-gradient(90deg,#000 0,#000 calc(100% - 26px),transparent 100%)}
- .top .secnav a{font-size:12.5px;padding:4px 9px}#graph{height:460px}.find{flex:1 1 100%;order:3}.find .kbd{display:none}
+ .top .secnav a{font-size:12.5px;padding:4px 9px}#graph{height:460px}.find{flex:1 1 100%}
  .risk{grid-template-columns:1fr}.risk div{padding-left:0!important;border-left:0!important}.gap,.srcl{columns:1}
  .ref{grid-template-columns:1fr}.ref div{padding-left:0!important;border-left:0!important;border-bottom:1px solid var(--line)}
- table.wide{display:block;overflow-x:auto;white-space:nowrap}.legend{display:none}.sh h2{font-size:21px}}
+ table.wide{display:block;overflow-x:auto;white-space:nowrap}.legend{display:none}.sh h2{font-size:21px}
+ footer{padding-bottom:calc(84px + env(safe-area-inset-bottom))}}
 #graph svg{user-select:none;-webkit-user-select:none}
 .kpi .v,.tick,td.r,.rows li .p,.lbl,svg.ch .vt{font-family:var(--mono);font-variant-numeric:tabular-nums}
 .kpi .v small{font-family:"Be Vietnam Pro",system-ui,sans-serif}
-.find input{padding-right:34px}
-.find .kbd{position:absolute;right:9px;top:50%;transform:translateY(-50%);padding:1px 6px;border-radius:5px;border:1px solid #2b456d;background:rgba(255,255,255,.04);color:var(--mute);font-family:var(--mono);font-size:11px;line-height:1.5;pointer-events:none;transition:opacity .15s}
-.find input:focus+.kbd{opacity:0}
 </style>
 </head>
 <body>
+<nav id="gnav" aria-label="Điều hướng chính">
+  <a class="brand" href="./" title="Dòng vốn thế giới"><svg viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="11.5" fill="#0d182b" stroke="#e6b35a" stroke-width="1.6"/><ellipse cx="14" cy="14" rx="5.5" ry="11.5" fill="none" stroke="#e6b35a" stroke-width="1.2" opacity=".85"/><path d="M2.8 14h22.4M4.8 8.5h18.4M4.8 19.5h18.4" fill="none" stroke="#e6b35a" stroke-width="1.1" opacity=".75"/></svg><span><b>Dòng vốn</b> thế giới</span></a>
+  <div class="nav-items">
+    <a href="./#lenh=dong-von"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8h15l-4-4M21 16H6l4 4"/></svg><span>Dòng vốn</span></a>
+    <a href="bang-gia.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17l5-6 4 3 8-9M15 5h5v5"/></svg><span>Bảng giá</span></a>
+    <a href="doanh-nghiep.html" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="6" r="2.5"/><circle cx="6" cy="18" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="M10.8 8.2 7.2 15.8M13.2 8.2l3.6 7.6"/></svg><span>Doanh nghiệp</span></a>
+    <a href="./#lenh=lich-su"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7v5.2l3.5 2"/></svg><span>Lịch sử</span></a>
+    <a href="./#lenh=tin-tuc"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h14v16H5zM8.5 8.5h7M8.5 12h7M8.5 15.5h4"/></svg><span>Tin tức</span></a>
+    <a href="./#lenh=cai-dat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4l9 4.5-9 4.5-9-4.5zM3 13l9 4.5 9-4.5"/></svg><span>Cài đặt</span></a>
+  </div>
+</nav>
 <header class="top">
  <div class="wrap">
-  <a class="brand" href="./">Dòng vốn <span>thế giới</span></a>
-  <nav class="nav" aria-label="Trang"><a href="./">Địa cầu</a><a href="bang-gia.html">Bảng giá</a><a href="doanh-nghiep.html" aria-current="page">Bản đồ doanh nghiệp</a></nav>
-  <div class="find" role="combobox" aria-expanded="false" aria-haspopup="listbox" aria-owns="fl">
-   <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-   <input id="fq" type="search" placeholder="Tìm công ty, người, mã chứng khoán" aria-label="Tìm trong bản đồ doanh nghiệp" aria-autocomplete="list" aria-controls="fl" autocomplete="off">
+  <div class="gsearch">
+   <svg class="gs-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg>
+   <input id="gq" type="search" placeholder="Tìm doanh nghiệp, mã giá, quốc gia, thành phố…" aria-label="Tìm kiếm trên Dòng vốn thế giới" aria-autocomplete="list" aria-controls="gres" autocomplete="off">
+   <button id="gq-clr" class="gs-clr" type="button" aria-label="Xóa từ khóa">✕</button>
    <kbd class="kbd" aria-hidden="true">/</kbd>
-   <ul id="fl" role="listbox"></ul>
+   <ul id="gres" role="listbox" aria-label="Kết quả tìm kiếm"></ul>
   </div>
  </div>
  <div class="wrap"><nav class="secnav" aria-label="Mục trong hồ sơ" id="secnav">
@@ -171,7 +217,13 @@ footer{padding:26px 0 48px;color:var(--faint);font-size:13px}
  </div>
 
  <section id="ban-do">
-  <div class="sh"><div><h2>Bản đồ quan hệ</h2><p>Mũi tên đi từ chủ sở hữu tới công ty được sở hữu; độ dày theo tỷ lệ. Chọn một nút để xem ai đứng sau, nắm gì và nguồn của từng đường nối. Kéo để xếp lại, cuộn hoặc chụm hai ngón để phóng to.</p></div></div>
+  <div class="sh"><div><h2>Bản đồ quan hệ</h2><p>Mũi tên đi từ chủ sở hữu tới công ty được sở hữu; độ dày theo tỷ lệ. Chọn một nút để xem ai đứng sau, nắm gì và nguồn của từng đường nối. Kéo để xếp lại, cuộn hoặc chụm hai ngón để phóng to.</p></div>
+   <div class="find" role="combobox" aria-expanded="false" aria-haspopup="listbox" aria-owns="fl">
+    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input id="fq" type="search" placeholder="Tìm nút trong sơ đồ này…" aria-label="Tìm nút trong sơ đồ quan hệ" aria-autocomplete="list" aria-controls="fl" autocomplete="off">
+    <ul id="fl" role="listbox"></ul>
+   </div>
+  </div>
   <div class="mapgrid">
    <div id="graph">
     <div class="filters" role="group" aria-label="Loại quan hệ hiển thị">
@@ -248,6 +300,46 @@ footer{padding:26px 0 48px;color:var(--faint);font-size:13px}
 <footer class="wrap" id="foot"></footer>
 
 <script src="lib/d3.min.js"></script>
+<script src="tim-kiem.js"></script>
+<script>
+(function(){
+ const gq=document.getElementById('gq'),clr=document.getElementById('gq-clr'),ul=document.getElementById('gres');
+ const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+ let ready=false,list=[],act=0;
+ const load=()=>window.TimKiem?TimKiem.tai().then(()=>{ready=true;if(document.activeElement===gq)render()}).catch(()=>{}):Promise.resolve();
+ load();
+ function render(){
+  const raw=gq.value.trim();clr.classList.toggle('show',raw.length>0);
+  if(!ready||!window.TimKiem){return}
+  const items=raw?TimKiem.tim(raw,{gioi_han:8}):TimKiem.goi_y();
+  if(!items.length){list=[];act=0;ul.innerHTML='<li class="empty">Không tìm thấy kết quả phù hợp.</li>';ul.classList.add('on');return}
+  const groups=[],map=new Map();
+  for(const it of items){const g=it.nhom||'Kết quả';if(!map.has(g)){map.set(g,[]);groups.push(g)}map.get(g).push(it)}
+  list=[];act=0;let html='';
+  for(const g of groups){
+   html+=`<li class="grp" role="presentation">${esc(!raw&&groups.length===1?'Gợi ý nổi bật':g)}</li>`;
+   for(const it of map.get(g)){
+    const i=list.length;list.push(it);
+    html+=`<li role="option" data-i="${i}" class="${i===0?'on':''}"><span class="gt">${esc(it.ten)}</span>${it.phu?`<span class="gp">${esc(it.phu)}</span>`:''}</li>`;
+   }
+  }
+  ul.innerHTML=html;ul.classList.add('on');
+ }
+ function pick(it){if(!it)return;ul.classList.remove('on');gq.blur();if(window.TimKiem)TimKiem.mo(it)}
+ gq.addEventListener('focus',()=>{if(ready)render();else load()});
+ gq.addEventListener('input',render);
+ clr.addEventListener('click',()=>{gq.value='';gq.focus();render()});
+ gq.addEventListener('keydown',e=>{
+  const li=[...ul.querySelectorAll('li[data-i]')];
+  if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();if(!li.length)return;act=(act+(e.key==='ArrowDown'?1:-1)+li.length)%li.length;li.forEach((l,i)=>l.classList.toggle('on',i===act));li[act]?.scrollIntoView({block:'nearest'})}
+  else if(e.key==='Enter'){e.preventDefault();pick(list[act])}
+  else if(e.key==='Escape'){ul.classList.remove('on');gq.blur()}
+ });
+ ul.addEventListener('pointerdown',e=>{const li=e.target.closest('li[data-i]');if(li){e.preventDefault();pick(list[+li.dataset.i])}});
+ gq.addEventListener('blur',()=>setTimeout(()=>ul.classList.remove('on'),160));
+ addEventListener('keydown',e=>{if(e.key==='/'&&!e.ctrlKey&&!e.metaKey&&!e.altKey&&!/INPUT|TEXTAREA|SELECT/.test(document.activeElement?.tagName||'')){e.preventDefault();e.stopImmediatePropagation();gq.focus();gq.select()}},true);
+})();
+</script>
 <script src="dn.js"></script>
 </body>
 </html>
