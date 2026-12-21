@@ -1,0 +1,242 @@
+/* Bộ ngôn ngữ dùng chung VI / EN cho Dòng vốn thế giới (Issue #45) */
+(function(){
+ const KEY='dv_lang';
+ const DICT={
+  vi:{
+   'brand.html':'<b>Dòng vốn</b> thế giới',
+   'brand.sub':'Bản đồ tài chính quốc tế',
+   'nav.flows':'Dòng vốn',
+   'nav.companies':'Doanh nghiệp',
+   'nav.markets':'Bảng giá',
+   'nav.history':'Lịch sử kinh tế',
+   'nav.news':'Tin tức',
+   'nav.methods':'Phương pháp',
+   'nav.settings':'Cài đặt',
+   'theme.toIvory':'☀ Giấy ngà',
+   'theme.toObsidian':'☾ Đá núi lửa',
+   'search.index':'Tìm doanh nghiệp, mã giá, quốc gia, thành phố…',
+   'search.markets':'Tìm mã giá, doanh nghiệp, quốc gia, thành phố…',
+   'search.company':'Tìm doanh nghiệp, mã giá, quốc gia…',
+   'fs.enter':'Toàn màn hình',
+   'fs.exit':'Thoát trình chiếu',
+   'fbar.show':'Hiện bảng số liệu',
+   'fbar.hide':'Thu gọn bảng',
+   'fbar.analytics':'Phân tích ▾',
+   'fbar.macro':'Tổng quan vĩ mô',
+   'fbar.daily':'Thị trường hằng ngày',
+   'fbar.world':'Kinh tế thế giới',
+   'fbar.models':'Mô hình rủi ro',
+   'set.title':'Cài đặt',
+   'set.home':'Về Việt Nam',
+   'set.spin':'Tự xoay',
+   'set.fullTitle':'Chế độ trình bày đầy đủ',
+   'set.fullDesc':'Hiện thêm biểu tượng công trình, thành phố, tên biển/núi, tọa độ con trỏ và gợi ý phóng to.',
+   'set.clock':'Đồng hồ',
+   'set.clock1':'Hiện giờ của',
+   'set.clock2':'Thêm đồng hồ thứ hai',
+   'set.light':'Ánh sáng địa cầu',
+   'set.lightReal':'Theo mặt trời thật, đúng giờ này',
+   'set.lightNight':'Luôn ban đêm',
+   'set.lightDay':'Luôn ban ngày',
+   'set.lightTry':'Xem thử ánh sáng lúc khác trong ngày',
+   'set.lightNow':'Về giờ hiện tại',
+   'set.base':'Ảnh nền',
+   'set.baseNe':'Địa hình tự nhiên (rất chi tiết)',
+   'set.baseSat':'Ảnh vệ tinh (4K)',
+   'set.layers':'Lớp vẽ',
+   'set.borders':'Biên giới quốc gia',
+   'set.admin1':'Tỉnh, bang (phóng gần)',
+   'set.coast':'Đường bờ biển',
+   'set.rivers':'Sông lớn',
+   'set.lakes':'Hồ lớn',
+   'set.grid':'Kinh tuyến, vĩ tuyến',
+   'set.labels':'Tên địa danh',
+   'set.must':'Các thành phố lớn',
+   'set.ico':'Biểu tượng công trình nổi tiếng',
+   'set.hd':'Bản đồ chi tiết khi phóng gần',
+   'set.st':'Đường phố, tên tòa nhà khi phóng sát',
+   'set.move':'Đường bay, tàu biển khi phóng gần',
+   'set.lights':'Đèn thành phố ban đêm',
+   'set.clouds':'Mây (từ ảnh vệ tinh)',
+   'set.atmo':'Quầng khí quyển',
+   'set.anim':'Chuyển động trên địa cầu',
+   'set.speed':'Tốc độ hạt dòng vốn',
+   'set.lang':'Ngôn ngữ / Language',
+   'set.tint':'Màu quốc gia khi xem lịch sử',
+   'set.note':'Bấm hai lần để phóng tới. Kéo để xoay. Cuộn để phóng to. Hai ngón tay trên điện thoại. Nhấn F để trình chiếu toàn màn hình.',
+   'dn.sec.map':'Bản đồ quan hệ',
+   'dn.sec.ctrl':'Ai kiểm soát',
+   'dn.sec.fin':'Tài chính',
+   'dn.sec.debt':'Nợ và trái phiếu',
+   'dn.sec.ev':'Dòng sự kiện',
+   'dn.sec.risk':'Rủi ro',
+   'dn.sec.gap':'Chưa công bố',
+   'dn.sec.src':'Nguồn',
+   'dn.h.map':'Bản đồ sở hữu và quan hệ',
+   'dn.h.ctrl':'Ai thực sự kiểm soát',
+   'dn.h.fin':'Tài chính hợp nhất',
+   'dn.h.debt':'Nợ vay và trái phiếu',
+   'dn.h.ev':'Dòng sự kiện',
+   'dn.h.risk':'Những điểm rủi ro cần theo dõi',
+   'dn.h.gap':'Những gì chưa công bố hoặc chưa đối chiếu',
+   'dn.h.src':'Nguồn công bố',
+   'pp.eyebrow':'Tài liệu chuyên môn · Minh bạch kiểm định',
+   'pp.title':'Phương pháp và độ chính xác của ba mô hình',
+   'pp.lede':'Trang này dành cho người dùng chuyên môn: mỗi mô hình làm gì, học từ số nào, chấm ngoài mẫu ra sao, và nên tin đến mức nào. Số liệu lấy từ data/model_risk.json (cập nhật 18/12/2026). Đây không phải khuyến nghị đầu tư.',
+   'pp.quick':'Kết luận nhanh',
+   'pp.m1':'Mô hình 1: Vòng quay rủi ro toàn cầu',
+   'pp.m2':'Mô hình 2: Áp lực lên Việt Nam khi có cú sốc ngoài',
+   'pp.m3':'Mô hình 3: Dự báo tuần tới của VN-Index',
+   'pp.gap':'Còn thiếu',
+   'pp.openModel':'Mở Mô hình rủi ro trên địa cầu →',
+   'pp.backFlows':'Quay về Dòng vốn',
+   'pp.viewMd':'Xem bản Markdown gốc'
+  },
+  en:{
+   'brand.html':'<b>Capital</b> Atlas',
+   'brand.sub':'Global Financial Atlas',
+   'nav.flows':'Capital Flows',
+   'nav.companies':'Companies',
+   'nav.markets':'Markets',
+   'nav.history':'History',
+   'nav.news':'News',
+   'nav.methods':'Methodology',
+   'nav.settings':'Settings',
+   'theme.toIvory':'☀ Ivory',
+   'theme.toObsidian':'☾ Obsidian',
+   'search.index':'Search companies, tickers, countries, cities…',
+   'search.markets':'Search tickers, companies, countries, cities…',
+   'search.company':'Search companies, tickers, countries…',
+   'fs.enter':'Fullscreen',
+   'fs.exit':'Exit Presentation',
+   'fbar.show':'Show Data Table',
+   'fbar.hide':'Hide Table',
+   'fbar.analytics':'Analytics ▾',
+   'fbar.macro':'Macro Overview',
+   'fbar.daily':'Daily Markets',
+   'fbar.world':'World Economy',
+   'fbar.models':'Risk Models',
+   'set.title':'Settings',
+   'set.home':'Focus Vietnam',
+   'set.spin':'Auto-Rotate',
+   'set.fullTitle':'Full Presentation Mode',
+   'set.fullDesc':'Show landmark icons, cities, seas/peaks, cursor coordinates, and zoom hints.',
+   'set.clock':'World Clocks',
+   'set.clock1':'Primary timezone',
+   'set.clock2':'Secondary clock',
+   'set.light':'Globe Lighting',
+   'set.lightReal':'Real-time sunlight',
+   'set.lightNight':'Always night',
+   'set.lightDay':'Always daylight',
+   'set.lightTry':'Preview lighting at another hour',
+   'set.lightNow':'Reset to current time',
+   'set.base':'Base Map',
+   'set.baseNe':'Natural Earth relief (detailed)',
+   'set.baseSat':'Satellite imagery (4K)',
+   'set.layers':'Map Layers',
+   'set.borders':'Country borders',
+   'set.admin1':'Provinces / states (zoomed in)',
+   'set.coast':'Coastlines',
+   'set.rivers':'Major rivers',
+   'set.lakes':'Major lakes',
+   'set.grid':'Latitude & longitude grid',
+   'set.labels':'Place labels',
+   'set.must':'Major cities',
+   'set.ico':'Landmark icons',
+   'set.hd':'High-res tiles when zoomed in',
+   'set.st':'Streets & buildings at close zoom',
+   'set.move':'Flight & shipping routes',
+   'set.lights':'Nighttime city lights',
+   'set.clouds':'Cloud cover (satellite)',
+   'set.atmo':'Atmosphere glow',
+   'set.anim':'Globe animations',
+   'set.speed':'Capital flow particle speed',
+   'set.lang':'Language / Ngôn ngữ',
+   'set.tint':'Country shading in History mode',
+   'set.note':'Double-click to zoom in. Drag to rotate. Scroll to zoom. Pinch on mobile. Press F for presentation mode.',
+   'dn.sec.map':'Ownership Map',
+   'dn.sec.ctrl':'Control',
+   'dn.sec.fin':'Financials',
+   'dn.sec.debt':'Debt & Bonds',
+   'dn.sec.ev':'Timeline',
+   'dn.sec.risk':'Risks',
+   'dn.sec.gap':'Undisclosed',
+   'dn.sec.src':'Sources',
+   'dn.h.map':'Ownership & Relationship Map',
+   'dn.h.ctrl':'Who Holds Effective Control',
+   'dn.h.fin':'Consolidated Financials',
+   'dn.h.debt':'Debt & Corporate Bonds',
+   'dn.h.ev':'Key Events Timeline',
+   'dn.h.risk':'Key Risk Factors to Watch',
+   'dn.h.gap':'Undisclosed or Unverified Items',
+   'dn.h.src':'Primary Disclosures & Sources',
+   'pp.eyebrow':'Technical Documentation · Out-of-Sample Audit',
+   'pp.title':'Methodology & Accuracy of the Three Quantitative Models',
+   'pp.lede':'For institutional & technical readers: what each model estimates, input series, out-of-sample accuracy, and how much weight to give it. Figures from data/model_risk.json (updated 18 Dec 2026). Informational only — not investment advice.',
+   'pp.quick':'Executive Summary',
+   'pp.m1':'Model 1: Global Risk Cycle',
+   'pp.m2':'Model 2: External Shock Pressure on Vietnam',
+   'pp.m3':'Model 3: Next-Week VN-Index Direction',
+   'pp.gap':'Remaining Gaps',
+   'pp.openModel':'Open Risk Models on 3D Globe →',
+   'pp.backFlows':'Back to Capital Flows',
+   'pp.viewMd':'View Raw Markdown'
+  }
+ };
+
+ function readLang(){
+  try{
+   const q=new URLSearchParams(location.search).get('lang');
+   if(q==='en'||q==='vi'){localStorage.setItem(KEY,q);return q}
+   const s=localStorage.getItem(KEY);
+   if(s==='en'||s==='vi')return s;
+   const opt=JSON.parse(localStorage.getItem('globe.opt')||'null');
+   if(opt&&(opt.lang==='en'||opt.lang==='vi'))return opt.lang;
+  }catch(e){}
+  return 'vi';
+ }
+ let cur=readLang();
+ document.documentElement.lang=cur;
+
+ function t(k,fb){
+  return (DICT[cur]&&DICT[cur][k])||(DICT.vi&&DICT.vi[k])||fb||k;
+ }
+ function applyDom(root=document){
+  document.documentElement.lang=cur;
+  for(const el of root.querySelectorAll('[data-i18n]')){
+   const v=t(el.dataset.i18n);if(v!=null)el.textContent=v;
+  }
+  for(const el of root.querySelectorAll('[data-i18n-html]')){
+   const v=t(el.dataset.i18nHtml);if(v!=null)el.innerHTML=v;
+  }
+  for(const el of root.querySelectorAll('[data-i18n-ph]')){
+   const v=t(el.dataset.i18nPh);if(v!=null)el.setAttribute('placeholder',v);
+  }
+  for(const el of root.querySelectorAll('[data-i18n-aria]')){
+   const v=t(el.dataset.i18nAria);if(v!=null)el.setAttribute('aria-label',v);
+  }
+  for(const b of root.querySelectorAll('#lang-btn,[data-lang-tog]')){
+   b.setAttribute('aria-pressed',String(cur==='en'));
+   b.innerHTML=cur==='en'?'<span>VI</span> · <b>EN</b>':'<b>VI</b> · <span>EN</span>';
+   b.title=cur==='en'?'Switch to Vietnamese (Tiếng Việt)':'Switch to English';
+  }
+ }
+ function set(lang){
+  const next=lang==='en'?'en':'vi';
+  cur=next;
+  try{
+   localStorage.setItem(KEY,next);
+   const raw=localStorage.getItem('globe.opt');
+   if(raw){const o=JSON.parse(raw);o.lang=next;localStorage.setItem('globe.opt',JSON.stringify(o))}
+  }catch(e){}
+  applyDom();
+  window.dispatchEvent(new CustomEvent('dv:lang',{detail:{lang:next}}));
+ }
+ function toggle(){set(cur==='en'?'vi':'en')}
+
+ window.DVLang={get:()=>cur,isEn:()=>cur==='en',t,set,toggle,applyDom};
+ document.addEventListener('DOMContentLoaded',()=>{
+  applyDom();
+  for(const b of document.querySelectorAll('#lang-btn,[data-lang-tog]'))b.addEventListener('click',toggle);
+ });
+})();

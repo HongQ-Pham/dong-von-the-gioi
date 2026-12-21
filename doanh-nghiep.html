@@ -6,6 +6,7 @@
 <title>Bản đồ doanh nghiệp — Dòng vốn thế giới</title>
 <meta name="theme-color" content="#090b0f">
 <script>try{if(localStorage.getItem('dv_theme')==='ivory'){document.documentElement.dataset.theme='ivory';document.querySelector('meta[name=theme-color]').content='#f6f1e7'}}catch(e){}</script>
+<script src="i18n.js"></script>
 <meta name="description" content="Hồ sơ doanh nghiệp từ thông tin công bố: sở hữu, lãnh đạo, tài chính, nợ vay, trái phiếu, sự kiện — mỗi con số kèm nguồn.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="vi_VN">
@@ -227,41 +228,52 @@ html[data-theme=ivory] #insp .desc,html[data-theme=ivory] .risk p,html[data-them
 html[data-theme=ivory] td,html[data-theme=ivory] .srcl li{border-bottom-color:rgba(23,27,36,.09)}
 html[data-theme=ivory] .bar{background:rgba(23,27,36,.12)}
 @media (max-width:760px){html[data-theme=ivory] #gnav{background:rgba(255,253,248,.97);box-shadow:0 -8px 20px rgba(23,27,36,.08)}}
+/* ===== Issue #45: Hiện hết 7 tab & nút VI/EN ===== */
+#gnav .nav-items{gap:2px;overflow-x:auto;scrollbar-width:none}
+#gnav .nav-items>a{padding:0 9px;font-size:13px;gap:5px;flex:0 0 auto}
+#gnav .nav-items>a.primary{padding:0 11px}
+#lang-btn{display:inline-flex;align-items:center;gap:4px;height:30px;padding:0 9px;border-radius:999px;border:1px solid var(--line-hi);background:rgba(255,255,255,.04);color:var(--mute);font-family:var(--mono);font-size:11px;font-weight:500;white-space:nowrap;flex:0 0 auto;margin-left:6px}
+#lang-btn:hover{border-color:var(--gold);color:var(--ink)}
+#lang-btn b{color:var(--gold);font-weight:700}
+html[data-theme=ivory] #lang-btn{background:#fffdf8;color:var(--mute)}
+#theme-btn{margin-left:6px}
+@media(max-width:1280px) and (min-width:761px){#gnav .nav-items>a{padding:0 7px;font-size:12.5px}}
+@media(max-width:760px){
+ #gnav{display:flex;align-items:center;gap:4px;padding:4px 6px calc(4px + env(safe-area-inset-bottom))}
+ #gnav .nav-items{display:flex!important;flex:1 1 auto;overflow-x:auto;scrollbar-width:none;scroll-snap-type:x proximity;gap:2px;width:auto}
+ #gnav .nav-items>a{flex:0 0 auto;min-width:66px;width:auto!important;padding:4px 7px;scroll-snap-align:start}
+ #lang-btn{height:38px;padding:0 7px;margin-left:2px;font-size:10.5px}
+ #theme-btn{display:inline-flex!important;height:38px;padding:0 8px;margin-left:0;font-size:11px}
+}
 </style>
 </head>
 <body>
 <nav id="gnav" aria-label="Điều hướng chính">
-  <a class="brand" href="./" title="Dòng vốn thế giới"><svg viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="11.5" fill="#11151d" stroke="#d9b061" stroke-width="1.6"/><ellipse cx="14" cy="14" rx="5.5" ry="11.5" fill="none" stroke="#d9b061" stroke-width="1.2" opacity=".85"/><path d="M2.8 14h22.4M4.8 8.5h18.4M4.8 19.5h18.4" fill="none" stroke="#d9b061" stroke-width="1.1" opacity=".75"/></svg><span><b>Dòng vốn</b> thế giới</span></a>
+  <a class="brand" href="./" title="Dòng vốn thế giới"><svg viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="11.5" fill="#11151d" stroke="#d9b061" stroke-width="1.6"/><ellipse cx="14" cy="14" rx="5.5" ry="11.5" fill="none" stroke="#d9b061" stroke-width="1.2" opacity=".85"/><path d="M2.8 14h22.4M4.8 8.5h18.4M4.8 19.5h18.4" fill="none" stroke="#d9b061" stroke-width="1.1" opacity=".75"/></svg><span data-i18n-html="brand.html"><b>Dòng vốn</b> thế giới</span></a>
   <div class="nav-items">
-    <a href="./#lenh=dong-von"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8h15l-4-4M21 16H6l4 4"/></svg><span>Dòng vốn</span></a>
-    <a class="primary" href="doanh-nghiep.html" aria-current="page" title="Bản đồ sở hữu và tài chính doanh nghiệp"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="6" r="2.5"/><circle cx="6" cy="18" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="M10.8 8.2 7.2 15.8M13.2 8.2l3.6 7.6"/></svg><span>Doanh nghiệp</span></a>
-    <a href="bang-gia.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17l5-6 4 3 8-9M15 5h5v5"/></svg><span>Bảng giá</span></a>
-    <div class="nav-dd" id="them-wrap">
-      <button id="them-btn" type="button" aria-expanded="false" aria-controls="them-menu"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="12" r="1.7"/><circle cx="12" cy="12" r="1.7"/><circle cx="18" cy="12" r="1.7"/></svg><span>Thêm</span></button>
-      <div id="them-menu" role="menu" aria-label="Mục mở rộng">
-        <a href="./#lenh=lich-su">Lịch sử kinh tế</a>
-        <a href="./#lenh=tin-tuc">Tin tức chính thức</a>
-        <div class="nav-sep" role="separator"></div>
-        <a href="phuong-phap.html">Phương pháp mô hình ↗</a>
-        <button id="theme-m" type="button">☀ Chế độ Giấy ngà</button>
-      </div>
-    </div>
-    <a href="./#lenh=cai-dat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4l9 4.5-9 4.5-9-4.5zM3 13l9 4.5 9-4.5"/></svg><span>Cài đặt</span></a>
+    <a href="./#lenh=dong-von"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8h15l-4-4M21 16H6l4 4"/></svg><span data-i18n="nav.flows">Dòng vốn</span></a>
+    <a class="primary" href="doanh-nghiep.html" aria-current="page" title="Bản đồ sở hữu và tài chính doanh nghiệp"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="6" r="2.5"/><circle cx="6" cy="18" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="M10.8 8.2 7.2 15.8M13.2 8.2l3.6 7.6"/></svg><span data-i18n="nav.companies">Doanh nghiệp</span></a>
+    <a href="bang-gia.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17l5-6 4 3 8-9M15 5h5v5"/></svg><span data-i18n="nav.markets">Bảng giá</span></a>
+    <a href="./#lenh=lich-su"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7v5.2l3.5 2"/></svg><span data-i18n="nav.history">Lịch sử kinh tế</span></a>
+    <a href="./#lenh=tin-tuc"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h14v16H5zM8.5 8.5h7M8.5 12h7M8.5 15.5h4"/></svg><span data-i18n="nav.news">Tin tức</span></a>
+    <a href="phuong-phap.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h9l3 3v13H6zM9 11h6M9 15h6"/></svg><span data-i18n="nav.methods">Phương pháp</span></a>
+    <a href="./#lenh=cai-dat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4l9 4.5-9 4.5-9-4.5zM3 13l9 4.5 9-4.5"/></svg><span data-i18n="nav.settings">Cài đặt</span></a>
   </div>
+  <button id="lang-btn" type="button" aria-pressed="false" title="Switch to English"><b>VI</b> · <span>EN</span></button>
   <button id="theme-btn" type="button" aria-pressed="false" title="Chuyển giữa Đen đá núi lửa và Giấy ngà biên tập">☀ Giấy ngà</button>
 </nav>
 <header class="top">
  <div class="wrap">
   <div class="gsearch">
    <svg class="gs-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg>
-   <input id="gq" type="search" placeholder="Tìm doanh nghiệp, mã giá, quốc gia…" aria-label="Tìm kiếm trên Dòng vốn thế giới" aria-autocomplete="list" aria-controls="gres" autocomplete="off">
+   <input id="gq" type="search" placeholder="Tìm doanh nghiệp, mã giá, quốc gia…" data-i18n-ph="search.company" aria-label="Tìm kiếm trên Dòng vốn thế giới" aria-autocomplete="list" aria-controls="gres" autocomplete="off">
    <button id="gq-clr" class="gs-clr" type="button" aria-label="Xóa từ khóa">✕</button>
    <kbd class="kbd" aria-hidden="true">/</kbd>
    <ul id="gres" role="listbox" aria-label="Kết quả tìm kiếm"></ul>
   </div>
   <nav class="secnav" aria-label="Mục trong hồ sơ" id="secnav">
-   <a href="#ban-do">Bản đồ quan hệ</a><a href="#kiem-soat">Ai kiểm soát</a><a href="#tai-chinh">Tài chính</a><a href="#no-vay">Nợ và trái phiếu</a>
-   <a href="#rui-ro">Rủi ro</a><a href="#dien-bien">Diễn biến</a><a href="#doi-chieu">Đối chiếu số</a><a href="#nguon">Nguồn</a><a href="#mo-hinh">Mô hình tham khảo</a></nav>
+   <a href="#ban-do" data-i18n="dn.sec.map">Bản đồ quan hệ</a><a href="#kiem-soat" data-i18n="dn.sec.ctrl">Ai kiểm soát</a><a href="#tai-chinh" data-i18n="dn.sec.fin">Tài chính</a><a href="#no-vay" data-i18n="dn.sec.debt">Nợ và trái phiếu</a>
+   <a href="#rui-ro" data-i18n="dn.sec.risk">Rủi ro</a><a href="#dien-bien" data-i18n="dn.sec.ev">Diễn biến</a><a href="#doi-chieu" data-i18n="dn.sec.gap">Đối chiếu số</a><a href="#nguon" data-i18n="dn.sec.src">Nguồn</a><a href="#mo-hinh">Mô hình tham khảo</a></nav>
  </div>
 </header>
 
@@ -274,7 +286,7 @@ html[data-theme=ivory] .bar{background:rgba(23,27,36,.12)}
  </div>
 
  <section id="ban-do">
-  <div class="sh"><div><h2>Bản đồ quan hệ</h2><p>Mũi tên đi từ chủ sở hữu tới công ty được sở hữu; độ dày theo tỷ lệ. Chọn một nút để xem ai đứng sau, nắm gì và nguồn của từng đường nối. Kéo để xếp lại, cuộn hoặc chụm hai ngón để phóng to.</p></div>
+  <div class="sh"><div><h2 data-i18n="dn.h.map">Bản đồ quan hệ</h2><p>Mũi tên đi từ chủ sở hữu tới công ty được sở hữu; độ dày theo tỷ lệ. Chọn một nút để xem ai đứng sau, nắm gì và nguồn của từng đường nối. Kéo để xếp lại, cuộn hoặc chụm hai ngón để phóng to.</p></div>
    <div class="find" role="combobox" aria-expanded="false" aria-haspopup="listbox" aria-owns="fl">
     <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
     <input id="fq" type="search" placeholder="Tìm nút trong sơ đồ này…" aria-label="Tìm nút trong sơ đồ quan hệ" aria-autocomplete="list" aria-controls="fl" autocomplete="off">
@@ -297,7 +309,7 @@ html[data-theme=ivory] .bar{background:rgba(23,27,36,.12)}
  </section>
 
  <section id="kiem-soat">
-  <div class="sh"><div><h2 id="ksh">Ai kiểm soát</h2><p>Sở hữu trực tiếp là con số trên danh sách cổ đông. Lợi ích tính xuyên nhân tỷ lệ qua từng lớp công ty trung gian, cách Tianyancha và Orbis gọi là chủ sở hữu hưởng lợi cuối cùng.</p></div></div>
+  <div class="sh"><div><h2 id="ksh" data-i18n="dn.h.ctrl">Ai kiểm soát</h2><p>Sở hữu trực tiếp là con số trên danh sách cổ đông. Lợi ích tính xuyên nhân tỷ lệ qua từng lớp công ty trung gian, cách Tianyancha và Orbis gọi là chủ sở hữu hưởng lợi cuối cùng.</p></div></div>
   <div class="cols">
    <div class="card c7"><h3 id="shh">Cổ đông lớn</h3><p class="cap" id="shcap"></p><div id="shchart"></div></div>
    <div class="card c5"><h3>Lợi ích tính xuyên theo người</h3><p class="cap">Tự tính: nhân tỷ lệ qua từng lớp công ty trung gian.</p><div id="ubo"></div></div>
@@ -305,7 +317,7 @@ html[data-theme=ivory] .bar{background:rgba(23,27,36,.12)}
  </section>
 
  <section id="tai-chinh">
-  <div class="sh"><div><h2>Tài chính</h2><p>Báo cáo tài chính hợp nhất. Đơn vị: tỷ đồng, trừ khi ghi khác.</p></div></div>
+  <div class="sh"><div><h2 data-i18n="dn.h.fin">Tài chính</h2><p>Báo cáo tài chính hợp nhất. Đơn vị: tỷ đồng, trừ khi ghi khác.</p></div></div>
   <div class="cols">
    <div class="card c7"><h3>Doanh thu thuần theo quý</h3><p class="cap" id="revcap"></p><div id="revq"></div></div>
    <div class="card c5"><h3>Kết quả kinh doanh</h3><p class="cap">Q3/2026, 9 tháng 2026 và năm 2025.</p><div id="kq"></div></div>
@@ -316,7 +328,7 @@ html[data-theme=ivory] .bar{background:rgba(23,27,36,.12)}
  </section>
 
  <section id="no-vay">
-  <div class="sh"><div><h2>Nợ vay và trái phiếu</h2><p id="nvcap">Cơ cấu nợ vay và các lô trái phiếu có công bố. Những ô ghi — là chưa tìm thấy trong nguồn công khai đã đọc.</p></div></div>
+  <div class="sh"><div><h2 data-i18n="dn.h.debt">Nợ vay và trái phiếu</h2><p id="nvcap">Cơ cấu nợ vay và các lô trái phiếu có công bố. Những ô ghi — là chưa tìm thấy trong nguồn công khai đã đọc.</p></div></div>
   <div class="cols">
    <div class="card c5" id="debtcard"><h3>Cơ cấu nợ vay</h3><p class="cap" id="debtcap"></p><div id="debt"></div></div>
    <div class="card c7" id="bondcard"><h3>Các lô trái phiếu</h3><p class="cap" id="bondcap"></p><div id="bonds"></div></div>
@@ -324,23 +336,23 @@ html[data-theme=ivory] .bar{background:rgba(23,27,36,.12)}
  </section>
 
  <section id="rui-ro">
-  <div class="sh"><div><h2>Rủi ro được nêu trong nguồn</h2><p>Tóm lược từ báo cáo phân tích; không phải nhận định của trang này.</p></div></div>
+  <div class="sh"><div><h2 data-i18n="dn.h.risk">Rủi ro được nêu trong nguồn</h2><p>Tóm lược từ báo cáo phân tích; không phải nhận định của trang này.</p></div></div>
   <div class="risk" id="risk"></div>
  </section>
 
  <section id="dien-bien">
-  <div class="sh"><div><h2>Diễn biến</h2><p>Mốc vốn, nợ, quản trị và kết quả kinh doanh.</p></div></div>
+  <div class="sh"><div><h2 data-i18n="dn.h.ev">Diễn biến</h2><p>Mốc vốn, nợ, quản trị và kết quả kinh doanh.</p></div></div>
   <div class="tfilter" id="tfil" role="group" aria-label="Lọc loại sự kiện"></div>
   <ol class="tline" id="tl" reversed></ol>
  </section>
 
  <section id="doi-chieu">
-  <div class="sh"><div><h2>Đối chiếu số</h2><p>Khi các nguồn ghi khác nhau, trang này cho thấy cả hai thay vì chọn một số cho đẹp.</p></div></div>
+  <div class="sh"><div><h2 data-i18n="dn.h.gap">Đối chiếu số</h2><p>Khi các nguồn ghi khác nhau, trang này cho thấy cả hai thay vì chọn một số cho đẹp.</p></div></div>
   <div class="cols"><div class="c7" id="dc"></div><div class="card c5"><h3>Còn thiếu</h3><p class="cap">Bước tiếp theo của việc thu thập dữ liệu.</p><ul class="gap" id="gap" style="columns:1"></ul></div></div>
  </section>
 
  <section id="nguon">
-  <div class="sh"><div><h2>Nguồn</h2><p id="srccap"></p></div></div>
+  <div class="sh"><div><h2 data-i18n="dn.h.src">Nguồn</h2><p id="srccap"></p></div></div>
   <ul class="srcl" id="srcl"></ul>
  </section>
 
@@ -394,17 +406,13 @@ html[data-theme=ivory] .bar{background:rgba(23,27,36,.12)}
  });
  ul.addEventListener('pointerdown',e=>{const li=e.target.closest('li[data-i]');if(li){e.preventDefault();pick(list[+li.dataset.i])}});
  gq.addEventListener('blur',()=>setTimeout(()=>ul.classList.remove('on'),160));
- const tb=document.getElementById('them-btn'),tm=document.getElementById('them-menu');
- const closeThem=()=>{if(tm){tm.classList.remove('open');tb?.setAttribute('aria-expanded','false')}};
- if(tb&&tm)tb.onclick=e=>{e.stopPropagation();const o=tm.classList.toggle('open');tb.setAttribute('aria-expanded',o)};
- document.addEventListener('click',e=>{if(!e.target.closest('#them-wrap'))closeThem()});
  const isIvory=()=>document.documentElement.dataset.theme==='ivory';
- const setTheme=iv=>{if(iv)document.documentElement.dataset.theme='ivory';else delete document.documentElement.dataset.theme;try{localStorage.setItem('dv_theme',iv?'ivory':'obsidian')}catch(e){}const mc=document.querySelector('meta[name=theme-color]');if(mc)mc.content=iv?'#f6f1e7':'#090b0f';const b=document.getElementById('theme-btn'),m=document.getElementById('theme-m');if(b){b.setAttribute('aria-pressed',iv);b.textContent=iv?'☾ Đá núi lửa':'☀ Giấy ngà'}if(m)m.textContent=iv?'☾ Chế độ Đá núi lửa':'☀ Chế độ Giấy ngà'};
- const thb=document.getElementById('theme-btn'),thm=document.getElementById('theme-m');
+ const setTheme=iv=>{if(iv)document.documentElement.dataset.theme='ivory';else delete document.documentElement.dataset.theme;try{localStorage.setItem('dv_theme',iv?'ivory':'obsidian')}catch(e){}const mc=document.querySelector('meta[name=theme-color]');if(mc)mc.content=iv?'#f6f1e7':'#090b0f';const b=document.getElementById('theme-btn');if(b){b.setAttribute('aria-pressed',iv);b.textContent=window.DVLang?DVLang.t(iv?'theme.toObsidian':'theme.toIvory'):(iv?'☾ Đá núi lửa':'☀ Giấy ngà')}};
+ const thb=document.getElementById('theme-btn');
  if(thb)thb.onclick=()=>setTheme(!isIvory());
- if(thm)thm.onclick=()=>{setTheme(!isIvory());closeThem()};
  setTheme(isIvory());
- addEventListener('keydown',e=>{if(e.key==='Escape')closeThem();if(e.key==='/'&&!e.ctrlKey&&!e.metaKey&&!e.altKey&&!/INPUT|TEXTAREA|SELECT/.test(document.activeElement?.tagName||'')){e.preventDefault();e.stopImmediatePropagation();gq.focus();gq.select()}},true);
+ addEventListener('dv:lang',()=>{setTheme(isIvory());if(window.DVLang)document.title=DVLang.isEn()?'Corporate Atlas — Capital Atlas':'Bản đồ doanh nghiệp — Dòng vốn thế giới'});
+ addEventListener('keydown',e=>{if(e.key==='/'&&!e.ctrlKey&&!e.metaKey&&!e.altKey&&!/INPUT|TEXTAREA|SELECT/.test(document.activeElement?.tagName||'')){e.preventDefault();e.stopImmediatePropagation();gq.focus();gq.select()}},true);
 })();
 </script>
 <script src="dn.js"></script>
