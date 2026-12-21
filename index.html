@@ -334,6 +334,12 @@ body:not(.night) footer{background:rgba(8,14,26,.76)!important;backdrop-filter:b
 #load.err a{color:var(--acc);text-underline-offset:4px;font-weight:500}
 @keyframes spinl{to{transform:rotate(360deg)}}
 @media(prefers-reduced-motion:reduce){#load::before{animation:none}}
+#nav a.nlink{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;min-height:60px;padding:6px 2px;border-radius:8px;color:var(--mute);font-size:11.5px;font-weight:500;line-height:1.2;text-decoration:none;text-align:center;transition:background .16s ease,color .16s ease}
+#nav a.nlink:hover{color:var(--ink);background:rgba(148,176,216,.08)}
+#dnq{flex:0 0 auto;display:inline-flex;align-items:center;gap:5px;height:46px;padding:0 13px;border-radius:10px;background:var(--panel);backdrop-filter:blur(18px) saturate(135%);-webkit-backdrop-filter:blur(18px) saturate(135%);border:1px solid var(--line-hi);color:var(--ink);text-decoration:none;font-size:13px;font-weight:600;letter-spacing:-.005em;white-space:nowrap;box-shadow:inset 0 1px 0 rgba(255,255,255,.06),0 8px 24px rgba(2,6,14,.38);transition:background .16s ease,border-color .16s ease,color .16s ease}
+#dnq:hover{background:rgba(148,176,216,.14);border-color:rgba(233,188,98,.48);color:#fff}
+@media(max-height:700px) and (min-width:761px){#nav a.nlink{min-height:50px}}
+@media(max-width:760px){#dnq{display:none}#nav a.nlink{flex:0 0 76px;min-height:52px;font-size:11.5px;padding:4px 0}}
 </style>
 </head>
 <body>
@@ -351,6 +357,7 @@ body:not(.night) footer{background:rgba(8,14,26,.76)!important;backdrop-filter:b
   <button id="modb" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4v16M12 4v16M19 4v16"/><circle cx="5" cy="9" r="2.2"/><circle cx="12" cy="15" r="2.2"/><circle cx="19" cy="8" r="2.2"/></svg><span>Mô hình</span></button>
   <button id="nb" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h14v16H5zM8.5 8.5h7M8.5 12h7M8.5 15.5h4"/></svg><span>Tin tức</span></button>
   <button id="hb" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7v5.2l3.5 2"/></svg><span>Lịch sử</span></button>
+  <a class="nlink" href="doanh-nghiep.html" title="Bản đồ sở hữu và tài chính doanh nghiệp"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="6" r="2.5"/><circle cx="6" cy="18" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="M10.8 8.2 7.2 15.8M13.2 8.2l3.6 7.6"/></svg><span>Doanh nghiệp</span></a>
   <button id="lyr" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4l9 4.5-9 4.5-9-4.5zM3 13l9 4.5 9-4.5"/></svg><span>Cài đặt</span></button>
   <p id="fresh" role="status"></p>
 </nav>
@@ -358,6 +365,7 @@ body:not(.night) footer{background:rgba(8,14,26,.76)!important;backdrop-filter:b
 <header>
   <div class="search"><input id="q" type="search" placeholder="Tìm quốc gia, thành phố…" autocomplete="off" aria-label="Tìm địa điểm"><kbd class="kbd" aria-hidden="true">/</kbd><ul id="res" role="listbox"></ul></div>
   <div id="ks" aria-label="Các chỉ số chính"></div>
+  <a id="dnq" href="doanh-nghiep.html" title="Mở Bản đồ sở hữu và tài chính doanh nghiệp">Doanh nghiệp <span aria-hidden="true">↗</span></a>
   <a id="bgq" href="bang-gia.html" title="Mở bảng giá trực tiếp toàn màn hình">Bảng giá <span aria-hidden="true">↗</span></a>
 </header>
 <div id="layers" role="dialog" aria-label="Tùy chỉnh bản đồ"><button class="x" id="lyx" aria-label="Đóng tùy chỉnh">✕</button><h3>Cài đặt</h3>
@@ -1409,7 +1417,7 @@ dhOK=true;applyOpt();setInterval(updSun,15000);
 
 const still=()=>{document.body.classList.toggle('still',reduce)};still();$('fsp').value=String(opt.spd||1);$('fsp').onchange=()=>{opt.spd=+$('fsp').value;store.set('opt',opt)};$('l-anim').checked=!reduce;$('l-anim').onchange=()=>{reduce=!$('l-anim').checked;store.set('still',reduce);still();dirty=true};
 function updHints(){const n=$('nav'),k=$('ks'),b=$('nav-more'),m=innerWidth<=760;if(n&&b)b.classList.toggle('show',m&&n.scrollLeft+n.clientWidth<n.scrollWidth-4);if(k){k.classList.toggle('more-l',m&&k.scrollLeft>4);k.classList.toggle('more-r',m&&k.scrollLeft+k.clientWidth<k.scrollWidth-4)}}
-$('nav').addEventListener('scroll',updHints,{passive:true});$('ks').addEventListener('scroll',updHints,{passive:true});$('ks').onclick=()=>setLive(true);$('nav-more').onclick=()=>$('nav').scrollBy({left:240,behavior:'smooth'});addEventListener('resize',updHints);addEventListener('keydown',e=>{if(e.key==='/'&&!e.ctrlKey&&!e.metaKey&&!e.altKey&&!/INPUT|TEXTAREA|SELECT/.test(document.activeElement?.tagName||'')){e.preventDefault();$('q').focus();$('q').select();return}if(e.key==='Escape'){if($('res').style.display==='block'){$('res').style.display='none';$('q').blur();return}if($('layers').classList.contains('open')){lyClose();return}if($('info').classList.contains('open')){$('info').classList.remove('open');return}if(modOn)setMod(false);else if(opt.live)setLive(false);else if(opt.cap)setCap(false)}});updHints();
+$('nav').addEventListener('scroll',updHints,{passive:true});$('ks').addEventListener('scroll',updHints,{passive:true});$('ks').onclick=()=>setLive(true);$('nav-more').onclick=()=>$('nav').scrollBy({left:280,behavior:'smooth'});addEventListener('resize',updHints);addEventListener('keydown',e=>{if(e.key==='/'&&!e.ctrlKey&&!e.metaKey&&!e.altKey&&!/INPUT|TEXTAREA|SELECT/.test(document.activeElement?.tagName||'')){e.preventDefault();$('q').focus();$('q').select();return}if(e.key==='Escape'){if($('res').style.display==='block'){$('res').style.display='none';$('q').blur();return}if($('layers').classList.contains('open')){lyClose();return}if($('info').classList.contains('open')){$('info').classList.remove('open');return}if(modOn)setMod(false);else if(opt.live)setLive(false);else if(opt.cap)setCap(false)}});updHints();
 /* ---------- vòng vẽ ---------- */
 const fv=new THREE.Vector3();
 function flare(){const f=$("flare"),dm=opt.mode==="night"?1:opt.cap||arcSrc?.42:opt.live?.66:1;if(Math.abs(U.dim.value-dm)>.004){U.dim.value=reduce?dm:U.dim.value+(dm-U.dim.value)*.14;dirty=true}if(opt.mode==='real'){const C=camera.position,b=C.dot(sun);fv.copy(C).addScaledVector(sun,60).project(camera);const x=(fv.x+1)/2*innerWidth,y=(1-fv.y)/2*innerHeight;if(b<0&&C.lengthSq()-b*b<.998||fv.z>1||Math.abs(fv.x)>1.3||Math.abs(fv.y)>1.3){f.style.display='none';return}f.style.display='block';f.style.transform=`translate(${x.toFixed(1)}px,${y.toFixed(1)}px) scale(.8)`;return}if(opt.mode!=='night'){f.style.display='none';return}
