@@ -13,10 +13,12 @@ Trang chạy tại https://hongq-pham.github.io/dong-von-the-gioi/ (GitHub Pages
 |---|---|
 | `index.html` | Toàn bộ địa cầu: HTML, CSS, JavaScript (three.js) trong một tệp |
 | `bang-gia.html`, `song.js` | Bảng giá trực tiếp; `song.js` lấy giá từ VPS, CafeF, CNBC, Binance, Coinbase, Kraken, có dự phòng |
+| `doanh-nghiep.html`, `data/dn/*.json` | Bản đồ sở hữu và tài chính doanh nghiệp |
 | `data/*.json` | Số liệu tĩnh: dòng vốn, vĩ mô, lịch sử 1880–2026 (`nam.json`), Việt Nam (`vn.json`) |
-| `scripts/*.py` | Máy chủ GitHub Actions chạy để lấy số mới |
+| `scripts/*.py` | Máy chủ GitHub Actions chạy để lấy số mới; `scripts/phoi_hop.py` điều phối bảng việc giữa Claude và Antigravity |
 | `.github/workflows/update.yml` | Chạy 30 phút một lần, ghi kết quả vào nhánh `live` |
 | `.github/workflows/nam.yml` | Cập nhật số theo năm ngày 3 và 18 hằng tháng |
+| `.github/workflows/kiem-tra-trung.yml` | Tự kiểm tra và cảnh báo nếu hai PR đang mở cùng sửa chung tệp code |
 | nhánh `live` | Số do máy chủ tự ghi. **Không sửa tay.** |
 | nhánh `lich-su` | Lịch sử giá và dòng vốn. **Không sửa tay.** |
 | `tex/`, `hd/`, `st/`, `lib/` | Ảnh nền, ảnh vệ tinh, đường phố, thư viện. Không sửa |
@@ -31,14 +33,26 @@ Trang chạy tại https://hongq-pham.github.io/dong-von-the-gioi/ (GitHub Pages
 4. Không đưa khuyến nghị mua, bán, nắm giữ chứng khoán: đó là nghiệp vụ cần giấy phép.
 5. Ảnh Sentinel-2 (EOX) theo giấy phép CC BY-NC-SA: không dùng cho mục đích thương mại.
 
-## Cách chia việc
+## Cách chia việc & phối hợp chống trùng
 
-1. Mỗi việc là một **Issue** trên GitHub. Gắn nhãn `claude` hoặc `antigravity` để biết ai làm. Một Issue chỉ một người làm.
-2. Ai nhận việc thì làm trên **nhánh riêng**: `claude/<tên-việc>` hoặc `antigravity/<tên-việc>`.
-3. Không hai người cùng sửa một tệp lớn cùng lúc. Trước khi bắt đầu, xem các Pull Request đang mở; nếu có ai đang sửa `index.html` thì chờ hoặc báo Minh.
-4. Làm xong: mở **Pull Request**, ghi trong đó đã làm gì, đã kiểm tra gì, còn gì chưa chắc. Minh duyệt rồi gộp vào `main`.
-5. Trước khi bắt đầu bất kỳ việc gì: `git pull`, rồi đọc 10 mục cuối của `NHAT-KY.md`.
-6. Làm xong mỗi việc: thêm một mục vào đầu `NHAT-KY.md` theo mẫu bên dưới.
+1. **Xem bảng việc trước khi làm:** chạy `git pull`, đọc 10 mục mới nhất trong `NHAT-KY.md`, rồi chạy `python3 scripts/phoi_hop.py` để xem ai đang giữ Issue nào (`dang-lam`), các PR đang mở đang khóa tệp nào và các Issue đang chờ nhận.
+2. **Nhãn trạng thái sống trên Issue:**
+   - Chủ việc: `claude` hoặc `antigravity` (mỗi Issue chỉ một người làm tại một thời điểm).
+   - Trạng thái: `dang-lam` (đang thực hiện và khóa tệp), `cho-duyet` (đã mở PR chờ Minh gộp), `ban-giao` (xong phần trước, chuyển sang trợ lý còn lại).
+3. **Khóa việc và khóa tệp trước khi sửa code:** chạy
+   ```bash
+   python3 scripts/phoi_hop.py nhan <số-issue> <claude|antigravity> <tệp1,tệp2> --nhanh <tên-nhánh>
+   ```
+   Lệnh này tự kiểm tra xem tệp định sửa có đang bị bên kia khóa ở Issue `dang-lam` hoặc PR mở nào không; nếu trùng sẽ chặn và báo ngay, nếu trống sẽ gắn nhãn `dang-lam` và ghi bình luận `[NHẬN VIỆC]` công khai trên Issue.
+4. **Không hai người cùng sửa một tệp code lớn cùng lúc** (`index.html`, `bang-gia.html`, `doanh-nghiep.html`, `song.js`). Nếu tệp đang bị bên kia khóa, chọn một Issue khác không trùng tệp hoặc báo Minh. Khi mở PR, workflow `.github/workflows/kiem-tra-trung.yml` sẽ tự động kiểm tra và bình luận cảnh báo nếu phát hiện trùng tệp.
+5. **Phân vùng sở trường mặc định** (khi làm song song để không giẫm chân nhau):
+   - **Claude:** thu thập số liệu gốc/BCTC, `scripts/*.py`, `data/*.json`, và dựng khung tính năng/trang mới.
+   - **Antigravity:** kiểm thử trên trình duyệt thật (máy tính & `390 px`), đánh bóng giao diện/UX, và xác minh bảng giá.
+6. **Nhánh riêng & bàn giao:** làm trên nhánh `claude/<tên-việc>` hoặc `antigravity/<tên-việc>`. Làm xong thêm mục mới vào đầu `NHAT-KY.md` (`.gitattributes` đã bật `merge=union` để tránh xung đột nhật ký), mở **Pull Request** ghi rõ đã làm gì, đã kiểm tra gì, còn gì chưa chắc, rồi chạy:
+   ```bash
+   python3 scripts/phoi_hop.py xong <số-issue> <số-pr>
+   ```
+   Nếu cần chuyển tiếp phần việc sang bên kia, chạy `python3 scripts/phoi_hop.py ban-giao <số-issue> <claude|antigravity> "<ghi-chú>"`. Minh duyệt rồi gộp vào `main`.
 
 ## Mẫu nhật ký (`NHAT-KY.md`)
 
