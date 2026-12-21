@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Thử bộ tìm kiếm</title>
+<meta name="robots" content="noindex">
+<style>
+/* Trang thử kỹ thuật cho Antigravity, không phải giao diện cuối. */
+body{margin:0;background:#06101f;color:#e8eef7;font:15px/1.5 system-ui,sans-serif;padding:24px;max-width:760px}
+input{width:100%;font:inherit;padding:10px 14px;border-radius:24px;border:1px solid #2a4066;background:#0b1829;color:inherit}
+h2{font-size:13px;color:#93a5bf;margin:18px 0 4px;font-weight:500}
+li{padding:4px 0}small{color:#93a5bf}code{color:#e6b35a;font-size:12px}
+</style></head><body>
+<p>Trang thử <code>tim-kiem.js</code>. Gõ thử: <em>vin</em>, <em>vuong</em>, <em>ngan hang</em>, <em>vang</em>, <em>ha noi</em>, <em>my</em>, <em>bitcoin</em>, <em>dong von</em>.</p>
+<input id="q" type="search" placeholder="Tìm công ty, người, mã, quốc gia, thành phố…" autofocus>
+<div id="kq"></div>
+<script src="tim-kiem.js"></script>
+<script>
+const q=document.getElementById('q'),out=document.getElementById('kq'),esc=s=>String(s).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+function ve(){const r=TimKiem.tim(q.value,{gioi_han:12});const g={};r.forEach(x=>(g[x.nhom]=g[x.nhom]||[]).push(x));
+ out.innerHTML=Object.entries(g).map(([n,a])=>`<h2>${esc(n)}</h2><ul>${a.map(x=>`<li>${esc(x.ten)} <small>${esc(x.phu)}</small> <code>${esc(x.dich)}</code></li>`).join('')}</ul>`).join('')||'<p>Không có kết quả.</p>'}
+TimKiem.tai().then(ve);q.addEventListener('input',ve);
+</script></body></html>
