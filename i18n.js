@@ -3,8 +3,8 @@
  const KEY='dv_lang';
  const DICT={
   vi:{
-   'brand.html':'<b>Dòng vốn</b> thế giới',
-   'brand.sub':'Bản đồ tài chính quốc tế',
+   'brand.html':'CAPVEYN',
+   'brand.sub':'Dòng vốn thế giới',
    'nav.flows':'Dòng vốn',
    'nav.companies':'Doanh nghiệp',
    'nav.markets':'Bảng giá',
@@ -93,8 +93,8 @@
    'pp.viewMd':'Xem bản Markdown gốc'
   },
   en:{
-   'brand.html':'<b>Capital</b> Atlas',
-   'brand.sub':'Global Financial Atlas',
+   'brand.html':'CAPVEYN',
+   'brand.sub':'Global Capital Flows',
    'nav.flows':'Capital Flows',
    'nav.companies':'Companies',
    'nav.markets':'Markets',
