@@ -235,6 +235,12 @@ def cmd_xem(repo: str) -> int:
         tag = " [BÀN GIAO]" if "ban-giao" in lnames else ""
         print(f"   • #{iss['number']} [{who}]{tag} {iss['title']}")
 
+    if waiting_review:
+        print(f"\n5. CHỜ MINH DUYỆT ({len(waiting_review)} Issue có nhãn `cho-duyet`):")
+        for iss in waiting_review:
+            who = owner_from_labels(iss.get("labels", []))
+            print(f"   • #{iss['number']} [{who}] {iss['title']}")
+
     audits = [i for i in issues if any(l["name"] == "doi-soat" for l in i.get("labels", []))]
     if audits:
         print(f"\n6. VÒNG ĐỐI SOÁT ĐANG MỞ ({len(audits)}):")
@@ -243,12 +249,6 @@ def cmd_xem(repo: str) -> int:
             state = "THỐNG NHẤT ỔN, chờ Minh đóng" if st["done"] else "chờ đánh giá từ: " + ", ".join(st["waiting"])
             print(f"   • #{iss['number']} {iss['title']} — {state}")
             print(f"     Ai đang được chờ thì đọc Issue, sửa phần thuộc mình, rồi chạy: python3 scripts/phoi_hop.py danh-gia {iss['number']} <claude|antigravity> <on|loi> \"<ghi chú>\"")
-
-    if waiting_review:
-        print(f"\n5. CHỜ MINH DUYỆT ({len(waiting_review)} Issue có nhãn `cho-duyet`):")
-        for iss in waiting_review:
-            who = owner_from_labels(iss.get("labels", []))
-            print(f"   • #{iss['number']} [{who}] {iss['title']}")
 
     return 0
 
@@ -340,7 +340,8 @@ def cmd_ban_giao(repo: str, issue_num: int, to_who: str, note: str) -> int:
     return 0
 
 
-VERDICT_RE = re.compile(r"\[ĐÁNH GIÁ\]\s*(?P<who>Claude|Antigravity)\s*\|\s*(?P<v>ỔN|CÒN LỖI)", re.IGNORECASE)
+# Chỉ nhận khi là dòng đầu của comment: nhắc lại cụm này giữa bài không phải là đánh giá.
+VERDICT_RE = re.compile(r"\s*\[ĐÁNH GIÁ\]\s*(?P<who>Claude|Antigravity)\s*\|\s*(?P<v>ỔN|CÒN LỖI)", re.IGNORECASE)
 
 
 def fetch_comments(repo: str, issue_num: int) -> list[dict]:
@@ -349,14 +350,23 @@ def fetch_comments(repo: str, issue_num: int) -> list[dict]:
 
 
 def consensus(comments: list[dict]) -> dict:
-    """Lấy đánh giá mới nhất của mỗi bên. Thống nhất khi cả hai mới nhất đều ỔN."""
+    """Lấy đánh giá mới nhất của mỗi bên.
+
+    Thống nhất khi cả hai mới nhất đều ỔN và đều ghi sau lần CÒN LỖI cuối cùng của
+    bất kỳ bên nào: ai đánh ỔN trước lần CÒN LỖI đó phải kiểm lại sau bản sửa.
+    """
     last: dict[str, dict] = {}
-    for c in comments:
-        m = VERDICT_RE.search(c["body"] or "")
-        if m:
-            last[m.group("who").lower()] = {"ok": m.group("v").upper() == "ỔN", "at": c["at"], "body": c["body"]}
-    done = all(a in last and last[a]["ok"] for a in AGENTS)
-    waiting = [a for a in AGENTS if a not in last or not last[a]["ok"]]
+    last_bad = -1
+    for i, c in enumerate(comments):
+        m = VERDICT_RE.match(c["body"] or "")
+        if not m:
+            continue
+        ok = m.group("v").upper() == "ỔN"
+        last[m.group("who").lower()] = {"ok": ok, "at": c["at"], "body": c["body"], "i": i}
+        if not ok:
+            last_bad = i
+    waiting = [a for a in AGENTS if a not in last or last[a]["i"] <= last_bad]
+    done = not waiting
     return {"last": last, "done": done, "waiting": waiting}
 
 
