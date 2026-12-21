@@ -1,0 +1,4 @@
+## 2026-12-21 · Claude · Issue #9
+Đã làm: hồ sơ Vingroup thêm 4 thành viên HĐQT còn thiếu (Nguyễn Diệu Linh và 3 thành viên độc lập) theo Báo cáo thường niên 2025 (07/05/2026, tr. 78–79); thêm sự kiện VinFast Auto Ltd bán 10,369% VFTP (30/06/2026); thêm dòng đối chiếu về chức danh của bà Lê Thị Thu Thủy; cập nhật mục "Còn thiếu". Dựng lại `data/tim-kiem.json`.
+Đã kiểm tra: `tools/dn/dn_build.py` chạy qua bước kiểm toàn vẹn (mọi quan hệ và nguồn đều tồn tại); diff JSON chỉ có các mục định thêm.
+Chưa chắc / để lại cho người sau: chưa đọc được nghị quyết ĐHĐCĐ gốc nên danh sách HĐQT lấy theo BCTN; tỷ lệ VIG tại VinFast cần mục 7 của 20-F; thuyết minh BCTC Q3/2026 (công ty con, bên liên quan) và từng lô trái phiếu trên HNX chưa làm vì mạng của Claude chặn vingroup.net, hnx.vn. Chưa xem trang trên trình duyệt thật.

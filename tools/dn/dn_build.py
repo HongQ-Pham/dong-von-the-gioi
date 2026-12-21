@@ -42,6 +42,8 @@ S = {  # nguồn
  'bpl_h24': ('Báo Pháp luật — Vingroup tất toán VICH2426001/002/004', '05/2026', 'https://doanhnhan.baophapluat.vn/vingroup-vic-tat-toan-hang-ngan-ty-dong-trai-phieu-lan-san-mang-thiet-bi-y-te-cong-nghe-cao.html', 'Báo chí'),
  'ndt_h24': ('Người Đưa tin — Vingroup tiếp tục chi nghìn tỷ trả nợ trái phiếu', '14/05/2026', 'https://www.nguoiduatin.vn/vingroup-tiep-tuc-chi-nghin-ty-tra-no-trai-phieu-204260514150920372.htm', 'Báo chí'),
  'wiki': ('Wikipedia — Vingroup (mốc lịch sử)', 'truy cập 12/2026', 'https://en.wikipedia.org/wiki/Vingroup', 'Bách khoa mở — chỉ dùng cho mốc lịch sử'),
+ 'vg_ar25': ('Vingroup — Báo cáo thường niên 2025, chương 1–6 (HĐQT tr. 78–79)', '07/05/2026', 'https://ircdn.vingroup.net/storage/Uploads/0_Bao cao thuong nien/2025/ENG Vingroup AR25_Chap 1-6_260507.pdf', 'Doanh nghiệp tự công bố'),
+ 'tn_vftp': ('TechNode Global — VinFast Auto Ltd bán toàn bộ 10,369% VinFast Trading and Production', '07/09/2026', 'https://technode.global/2026/09/07/vinfasts-vietnam-factory-arm-becomes-fully-domestically-owned-after-singapore-parent-exits/', 'Báo chí'),
  'vnb_vsf': ('VnBusiness — VinSpeed thành cổ đông lớn thứ 2 tại Vingroup', '2025', 'https://vnbusiness.vn/vinspeed-vuot-chu-tich-pham-nhat-vuong-tro-thanh-co-dong-lon-thu-2-tai-vingroup.html', 'Báo chí'),
 }
 
@@ -55,7 +57,11 @@ ent('pnv', 'Phạm Nhật Vượng', 'ca_nhan', vai='Chủ tịch HĐQT Vingroup
 ent('pth', 'Phạm Thu Hương', 'ca_nhan', vai='Phó Chủ tịch HĐQT Vingroup')
 ent('ptha', 'Phạm Thúy Hằng', 'ca_nhan', vai='Phó Chủ tịch HĐQT Vingroup')
 ent('nvq', 'Nguyễn Việt Quang', 'ca_nhan', vai='Phó Chủ tịch HĐQT kiêm Tổng Giám đốc Vingroup')
-ent('lttt', 'Lê Thị Thu Thủy', 'ca_nhan', vai='Phó Chủ tịch Vingroup')
+ent('ndl', 'Nguyễn Diệu Linh', 'ca_nhan', vai='Phó Chủ tịch HĐQT kiêm người phát ngôn Vingroup')
+ent('adil', 'Adil Ahmad', 'ca_nhan', vai='Thành viên HĐQT độc lập Vingroup', an_vai=True)
+ent('rdi', 'Ronaldo Dy-Liacco Ibasco', 'ca_nhan', vai='Thành viên HĐQT độc lập Vingroup', an_vai=True)
+ent('cmj', 'Chin Michael Jaewuk', 'ca_nhan', vai='Thành viên HĐQT độc lập Vingroup', an_vai=True)
+ent('lttt', 'Lê Thị Thu Thủy', 'ca_nhan', vai='Phó Chủ tịch Vingroup (theo báo chí 05/2026); không có trong danh sách HĐQT của BCTN 2025')
 ent('pnqa', 'Phạm Nhật Quân Anh', 'ca_nhan', vai='Chủ tịch HĐQT VinFast từ 23/05/2026', an_vai=True)
 ent('pnmh', 'Phạm Nhật Minh Hoàng', 'ca_nhan', vai='Cổ đông sáng lập VinSpeed', an_vai=True)
 ent('pnma', 'Phạm Nhật Minh Anh', 'ca_nhan', vai='Thành viên HĐQT Vin New Horizon', an_vai=True)
@@ -111,9 +117,13 @@ rel('pnv', 'gsm', 'gop_von', None, '06/2026', ('vcci_lpb',), 'trung_binh', 'Ngu�
 # lãnh đạo
 rel('pnv', 'vic', 'lanh_dao', ngay='hiện tại', src=('vbao_hd',), chuc='Chủ tịch HĐQT')
 rel('nvq', 'vic', 'lanh_dao', ngay='nhiệm kỳ 2026–2031, từ 10/07/2026', src=('dnse_ceo', 'nqs_ceo'), chuc='Phó Chủ tịch kiêm Tổng Giám đốc')
-rel('pth', 'vic', 'lanh_dao', ngay='2026', src=('vbao_hd',), chuc='Phó Chủ tịch HĐQT')
-rel('ptha', 'vic', 'lanh_dao', ngay='2026', src=('vbao_hd',), chuc='Phó Chủ tịch HĐQT')
-rel('lttt', 'vic', 'lanh_dao', ngay='05/2026', src=('mka_vf',), chuc='Phó Chủ tịch')
+rel('pth', 'vic', 'lanh_dao', ngay='2026', src=('vbao_hd', 'vg_ar25'), chuc='Phó Chủ tịch HĐQT')
+rel('ptha', 'vic', 'lanh_dao', ngay='2026', src=('vbao_hd', 'vg_ar25'), chuc='Phó Chủ tịch HĐQT')
+rel('ndl', 'vic', 'lanh_dao', ngay='BCTN 2025, công bố 07/05/2026', src=('vg_ar25',), chuc='Phó Chủ tịch HĐQT, người phát ngôn')
+for _i in ('adil', 'rdi', 'cmj'):
+    rel(_i, 'vic', 'lanh_dao', ngay='BCTN 2025, công bố 07/05/2026', src=('vg_ar25',), chuc='Thành viên HĐQT độc lập')
+rel('lttt', 'vic', 'lanh_dao', ngay='05/2026', src=('mka_vf',), tin='trung_binh', chuc='Phó Chủ tịch',
+    ghi='BCTN 2025 (07/05/2026) liệt kê 8 thành viên HĐQT, không có tên bà Thủy. Chức danh có thể thuộc ban điều hành hoặc VinFast; cần đối chiếu văn bản gốc.')
 rel('pnqa', 'vfs', 'lanh_dao', ngay='từ 23/05/2026', src=('mka_vf',), chuc='Chủ tịch HĐQT')
 rel('pnv', 'vinspeed', 'lanh_dao', ngay='2025', src=('vnb_vsf',), tin='trung_binh', chuc='Tổng giám đốc, đại diện pháp luật (theo nguồn)')
 rel('pnma', 'vnh', 'lanh_dao', ngay='BCQT 6T/2026', src=('vtt_ma',), chuc='Thành viên HĐQT')
@@ -221,6 +231,7 @@ su_kien = [
  ('2026-05-23', 'Phạm Nhật Quân Anh làm Chủ tịch HĐQT VinFast', 'quan_tri', ('mka_vf',)),
  ('2026-06', 'Chia tách VinFast, lập công ty con VinFast Việt Nam', 'tai_cau_truc', ('cafef_vf',)),
  ('2026-06-23', 'Ông Phạm Nhật Vượng nắm 4,894% LPBank', 'von', ('vcci_lpb',)),
+ ('2026-06-30', 'VinFast Auto Ltd hoàn tất bán toàn bộ 10,369% VinFast Trading and Production cho nhóm nhà đầu tư trong nước, giá 530 triệu USD', 'tai_cau_truc', ('tn_vftp',)),
  ('2026-07-10', 'Tái bổ nhiệm Tổng Giám đốc Nguyễn Việt Quang, nhiệm kỳ 2026–2031', 'quan_tri', ('dnse_ceo',)),
  ('2026-07-27', 'Bà Phạm Thu Hương nắm 4,97% LPBank; nhóm liên quan ≈9,86%', 'von', ('tl_lpb',)),
  ('2026-09-14', 'Trả gốc trái phiếu ra công chúng VICH2326001', 'no', ('vsd_h1',)),
@@ -234,14 +245,15 @@ doi_chieu = [
  dict(chi_tieu='Doanh thu Q4/2025', cac_so=[('163.159 tỷ', 'VCCI', 'vcci0226'), ('163.173 tỷ', 'Mekong ASEAN', 'mka0126')], ket_luan='Chênh 14 tỷ; cần đối chiếu bảng KQKD gốc.'),
  dict(chi_tieu='LNST cổ đông mẹ 9T/2026', cac_so=[('38.342 tỷ', 'Số 9T (TCBS)', 'tcbs1126'), ('39.633 tỷ', 'Cộng 3 quý: 7.276 + 10.003 + 22.354', 'tcbs1126')], ket_luan='Chính TCBS ghi nhận độ lệch; có thể do điều chỉnh hồi tố.'),
  dict(chi_tieu='LNST 6T/2026', cac_so=[('20.375 tỷ', 'VnExpress', 'vnx0726'), ('43.665 − 22.760 = 20.905 tỷ', 'Tính ngược từ 9T và Q3 (TCBS)', 'tcbs1126')], ket_luan='Lệch 530 tỷ — dấu hiệu số quý trước đã được điều chỉnh.'),
+ dict(chi_tieu='Phó Chủ tịch Vingroup', cac_so=[('có bà Lê Thị Thu Thủy', 'Mekong ASEAN 25/05/2026', 'mka_vf'), ('4 Phó Chủ tịch HĐQT: Phạm Thúy Hằng, Phạm Thu Hương, Nguyễn Diệu Linh, Nguyễn Việt Quang', 'BCTN 2025, tr. 78', 'vg_ar25')], ket_luan='Ưu tiên BCTN cho danh sách HĐQT; chức danh của bà Thủy cần văn bản gốc.'),
  dict(chi_tieu='Cổ đông nhỏ của VinSpeed', cac_so=[('mỗi con trai 0,5%', 'VnBusiness', 'vnb_vsf'), ('mỗi con trai 1%', 'VnExpress International', 'vnx_vs'), ('bà Phạm Thúy Hằng 3%', 'The Investor (sau tăng vốn)', 'inv_vs')], ket_luan='Cơ cấu có thể đã đổi sau các lần tăng vốn; cần đăng ký doanh nghiệp mới nhất.'),
 ]
 
 chua_co = [
  'Danh sách đầy đủ công ty con, liên kết kèm tỷ lệ trong thuyết minh BCTC Q3/2026 (hiện dùng bảng TCBS, ngày 31/03/2026).',
  'Giao dịch với bên liên quan (mua bán, cho vay, bảo lãnh giữa VIC – VIG – VinFast – VinSpeed) từ thuyết minh BCTC.',
- 'Tỷ lệ của VIG tại VinFast và cấu trúc quyền biểu quyết của VinFast.',
- 'Danh sách 8 thành viên HĐQT nhiệm kỳ 2026–2031 theo nghị quyết ĐHĐCĐ 23/04/2026.',
+ 'Tỷ lệ của VIG tại VinFast và cấu trúc quyền biểu quyết của VinFast: cần mục 7 (Major Shareholders) trong 20-F năm 2025 nộp SEC ngày 30/04/2026.',
+ 'Nghị quyết ĐHĐCĐ 23/04/2026 gốc để xác nhận 8 thành viên HĐQT nhiệm kỳ 2026–2031 (hiện lấy theo BCTN 2025 công bố 07/05/2026).',
  'Quy mô, lãi suất, ngày đáo hạn đầy đủ của từng lô trái phiếu trong nước đang lưu hành (dữ liệu HNX).',
  'Ngân hàng cho vay và tài sản bảo đảm theo từng khoản vay.',
  'Nhà cung cấp và khách hàng lớn: doanh nghiệp Việt Nam hầu như không công bố.',

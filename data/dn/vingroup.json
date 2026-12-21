@@ -261,6 +261,18 @@
    "url": "https://en.wikipedia.org/wiki/Vingroup",
    "loai": "Bách khoa mở — chỉ dùng cho mốc lịch sử"
   },
+  "vg_ar25": {
+   "ten": "Vingroup — Báo cáo thường niên 2025, chương 1–6 (HĐQT tr. 78–79)",
+   "ngay": "07/05/2026",
+   "url": "https://ircdn.vingroup.net/storage/Uploads/0_Bao cao thuong nien/2025/ENG Vingroup AR25_Chap 1-6_260507.pdf",
+   "loai": "Doanh nghiệp tự công bố"
+  },
+  "tn_vftp": {
+   "ten": "TechNode Global — VinFast Auto Ltd bán toàn bộ 10,369% VinFast Trading and Production",
+   "ngay": "07/09/2026",
+   "url": "https://technode.global/2026/09/07/vinfasts-vietnam-factory-arm-becomes-fully-domestically-owned-after-singapore-parent-exits/",
+   "loai": "Báo chí"
+  },
   "vnb_vsf": {
    "ten": "VnBusiness — VinSpeed thành cổ đông lớn thứ 2 tại Vingroup",
    "ngay": "2025",
@@ -313,10 +325,37 @@
    "vai": "Phó Chủ tịch HĐQT kiêm Tổng Giám đốc Vingroup"
   },
   {
+   "id": "ndl",
+   "ten": "Nguyễn Diệu Linh",
+   "loai": "ca_nhan",
+   "vai": "Phó Chủ tịch HĐQT kiêm người phát ngôn Vingroup"
+  },
+  {
+   "id": "adil",
+   "ten": "Adil Ahmad",
+   "loai": "ca_nhan",
+   "vai": "Thành viên HĐQT độc lập Vingroup",
+   "an_vai": true
+  },
+  {
+   "id": "rdi",
+   "ten": "Ronaldo Dy-Liacco Ibasco",
+   "loai": "ca_nhan",
+   "vai": "Thành viên HĐQT độc lập Vingroup",
+   "an_vai": true
+  },
+  {
+   "id": "cmj",
+   "ten": "Chin Michael Jaewuk",
+   "loai": "ca_nhan",
+   "vai": "Thành viên HĐQT độc lập Vingroup",
+   "an_vai": true
+  },
+  {
    "id": "lttt",
    "ten": "Lê Thị Thu Thủy",
    "loai": "ca_nhan",
-   "vai": "Phó Chủ tịch Vingroup"
+   "vai": "Phó Chủ tịch Vingroup (theo báo chí 05/2026); không có trong danh sách HĐQT của BCTN 2025"
   },
   {
    "id": "pnqa",
@@ -855,7 +894,8 @@
    "ty_le": null,
    "ngay": "2026",
    "nguon": [
-    "vbao_hd"
+    "vbao_hd",
+    "vg_ar25"
    ],
    "tin_cay": "cao",
    "ghi_chu": "",
@@ -868,11 +908,64 @@
    "ty_le": null,
    "ngay": "2026",
    "nguon": [
-    "vbao_hd"
+    "vbao_hd",
+    "vg_ar25"
    ],
    "tin_cay": "cao",
    "ghi_chu": "",
    "chuc": "Phó Chủ tịch HĐQT"
+  },
+  {
+   "tu": "ndl",
+   "den": "vic",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "BCTN 2025, công bố 07/05/2026",
+   "nguon": [
+    "vg_ar25"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Phó Chủ tịch HĐQT, người phát ngôn"
+  },
+  {
+   "tu": "adil",
+   "den": "vic",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "BCTN 2025, công bố 07/05/2026",
+   "nguon": [
+    "vg_ar25"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Thành viên HĐQT độc lập"
+  },
+  {
+   "tu": "rdi",
+   "den": "vic",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "BCTN 2025, công bố 07/05/2026",
+   "nguon": [
+    "vg_ar25"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Thành viên HĐQT độc lập"
+  },
+  {
+   "tu": "cmj",
+   "den": "vic",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "BCTN 2025, công bố 07/05/2026",
+   "nguon": [
+    "vg_ar25"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Thành viên HĐQT độc lập"
   },
   {
    "tu": "lttt",
@@ -883,8 +976,8 @@
    "nguon": [
     "mka_vf"
    ],
-   "tin_cay": "cao",
-   "ghi_chu": "",
+   "tin_cay": "trung_binh",
+   "ghi_chu": "BCTN 2025 (07/05/2026) liệt kê 8 thành viên HĐQT, không có tên bà Thủy. Chức danh có thể thuộc ban điều hành hoặc VinFast; cần đối chiếu văn bản gốc.",
    "chuc": "Phó Chủ tịch"
   },
   {
@@ -1843,6 +1936,14 @@
    ]
   },
   {
+   "ngay": "2026-06-30",
+   "noi_dung": "VinFast Auto Ltd hoàn tất bán toàn bộ 10,369% VinFast Trading and Production cho nhóm nhà đầu tư trong nước, giá 530 triệu USD",
+   "loai": "tai_cau_truc",
+   "nguon": [
+    "tn_vftp"
+   ]
+  },
+  {
    "ngay": "2026-07-10",
    "noi_dung": "Tái bổ nhiệm Tổng Giám đốc Nguyễn Việt Quang, nhiệm kỳ 2026–2031",
    "loai": "quan_tri",
@@ -1954,6 +2055,22 @@
    "ket_luan": "Lệch 530 tỷ — dấu hiệu số quý trước đã được điều chỉnh."
   },
   {
+   "chi_tieu": "Phó Chủ tịch Vingroup",
+   "cac_so": [
+    [
+     "có bà Lê Thị Thu Thủy",
+     "Mekong ASEAN 25/05/2026",
+     "mka_vf"
+    ],
+    [
+     "4 Phó Chủ tịch HĐQT: Phạm Thúy Hằng, Phạm Thu Hương, Nguyễn Diệu Linh, Nguyễn Việt Quang",
+     "BCTN 2025, tr. 78",
+     "vg_ar25"
+    ]
+   ],
+   "ket_luan": "Ưu tiên BCTN cho danh sách HĐQT; chức danh của bà Thủy cần văn bản gốc."
+  },
+  {
    "chi_tieu": "Cổ đông nhỏ của VinSpeed",
    "cac_so": [
     [
@@ -1978,8 +2095,8 @@
  "chua_co": [
   "Danh sách đầy đủ công ty con, liên kết kèm tỷ lệ trong thuyết minh BCTC Q3/2026 (hiện dùng bảng TCBS, ngày 31/03/2026).",
   "Giao dịch với bên liên quan (mua bán, cho vay, bảo lãnh giữa VIC – VIG – VinFast – VinSpeed) từ thuyết minh BCTC.",
-  "Tỷ lệ của VIG tại VinFast và cấu trúc quyền biểu quyết của VinFast.",
-  "Danh sách 8 thành viên HĐQT nhiệm kỳ 2026–2031 theo nghị quyết ĐHĐCĐ 23/04/2026.",
+  "Tỷ lệ của VIG tại VinFast và cấu trúc quyền biểu quyết của VinFast: cần mục 7 (Major Shareholders) trong 20-F năm 2025 nộp SEC ngày 30/04/2026.",
+  "Nghị quyết ĐHĐCĐ 23/04/2026 gốc để xác nhận 8 thành viên HĐQT nhiệm kỳ 2026–2031 (hiện lấy theo BCTN 2025 công bố 07/05/2026).",
   "Quy mô, lãi suất, ngày đáo hạn đầy đủ của từng lô trái phiếu trong nước đang lưu hành (dữ liệu HNX).",
   "Ngân hàng cho vay và tài sản bảo đảm theo từng khoản vay.",
   "Nhà cung cấp và khách hàng lớn: doanh nghiệp Việt Nam hầu như không công bố."
