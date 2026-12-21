@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Phương pháp và độ chính xác của ba mô hình — Dòng vốn thế giới</title>
+<link rel="icon" href="favicon.ico">
+<meta name="theme-color" content="#050912">
+<meta name="description" content="Phương pháp, kiểm định ngoài mẫu và mức độ tin cậy của ba mô hình định lượng trên Dòng vốn thế giới.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Literata:opsz,wght@7..72,500;7..72,600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#050912;--panel:#0b1322;--raise:#132036;--line:rgba(148,176,216,.15);--line-hi:rgba(148,176,216,.3);--ink:#eef3fb;--mute:#8fa3c0;--faint:#667a98;--acc:#e9bc62;--up:#47d1a5;--dn:#f48472;--mono:"JetBrains Mono",ui-monospace,SFMono-Regular,monospace}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.62 "Be Vietnam Pro",system-ui,sans-serif;font-variant-numeric:tabular-nums}
+a{color:#8fd3ff;text-underline-offset:3px}button{font:inherit;color:inherit;cursor:pointer;background:none;border:0}:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+#gnav{position:sticky;top:0;z-index:30;height:54px;display:flex;align-items:center;gap:4px;padding:0 16px;background:rgba(7,13,25,.92);backdrop-filter:blur(18px) saturate(140%);-webkit-backdrop-filter:blur(18px) saturate(140%);border-bottom:1px solid var(--line);box-shadow:0 6px 24px rgba(2,6,14,.38)}
+#gnav .brand{display:inline-flex;align-items:center;gap:8px;padding:0 14px 0 0;margin:0 8px 0 0;border-right:1px solid var(--line);font-weight:700;font-size:14.5px;color:var(--ink);text-decoration:none;white-space:nowrap;flex:0 0 auto;letter-spacing:-.015em}
+#gnav .brand svg{width:24px;height:24px;flex:0 0 auto}
+#gnav .brand b{color:var(--acc);font-weight:700}
+#gnav .nav-items{display:flex;align-items:center;gap:4px;flex:1 1 auto;min-width:0}
+#gnav .nav-items>a,#gnav .nav-dd>button{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:6px;height:38px;padding:0 12px;border-radius:8px;color:var(--mute);font-size:13.5px;font-weight:500;line-height:1;white-space:nowrap;text-decoration:none;transition:background .15s ease,color .15s ease}
+#gnav .nav-items>a:hover,#gnav .nav-dd>button:hover{color:var(--ink);background:rgba(148,176,216,.1)}
+#gnav .nav-items>a.primary{background:rgba(233,188,98,.12);border:1px solid rgba(233,188,98,.38);color:#f7dca0;font-weight:600;padding:0 13px}
+#gnav .nav-items>a.primary svg{stroke:var(--acc)}
+#gnav .nav-items>a.primary:hover{background:rgba(233,188,98,.22);border-color:rgba(233,188,98,.68);color:#fff6dc}
+#gnav .nav-dd>button[aria-pressed=true],#gnav .nav-dd>button[aria-expanded=true]{color:#fff;background:rgba(233,188,98,.14)}
+#gnav .nav-dd>button[aria-pressed=true]::before{content:"";position:absolute;left:10px;right:10px;bottom:-8px;height:2.5px;border-radius:2px;background:var(--acc)}
+#gnav .nav-items svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round;flex:0 0 auto}
+.nav-dd{position:relative;display:inline-flex}
+#them-menu{position:absolute;top:calc(100% + 8px);left:0;min-width:196px;padding:6px;border-radius:12px;background:rgba(10,17,31,.98);backdrop-filter:blur(18px);border:1px solid var(--line-hi);box-shadow:0 16px 40px rgba(2,6,14,.74);display:none;flex-direction:column;gap:2px;z-index:35}
+#them-menu.open{display:flex}
+#them-menu a{display:flex;align-items:center;gap:8px;height:38px;padding:0 10px;border-radius:8px;color:var(--mute);font-size:13.5px;font-weight:500;text-decoration:none}
+#them-menu a:hover,#them-menu a[aria-current=page]{background:rgba(233,188,98,.15);color:#fff}
+#them-menu .nav-sep{height:1px;background:var(--line);margin:4px 6px}
+.wrap{max-width:960px;margin:0 auto;padding:34px 24px 64px}
+.eyebrow{margin:0 0 8px;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--acc)}
+h1,h2{font-family:Literata,Georgia,serif;font-weight:600;letter-spacing:-.01em;margin:0}
+h1{font-size:clamp(28px,4vw,40px);line-height:1.14;margin-bottom:12px}
+.lede{color:var(--mute);font-size:16px;max-width:70ch;margin:0 0 24px}
+.meta{display:flex;gap:10px 18px;flex-wrap:wrap;font-size:13px;color:var(--faint);padding-bottom:22px;border-bottom:1px solid var(--line);margin-bottom:28px}
+.meta code{font-family:var(--mono);font-size:12.5px;color:#c9d8ee;background:rgba(255,255,255,.05);padding:1px 6px;border-radius:5px}
+section{margin:0 0 32px;padding:22px 24px;border-radius:14px;background:var(--panel);border:1px solid var(--line)}
+section h2{font-size:21px;margin-bottom:12px;display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.rel-tag{display:inline-flex;align-items:center;padding:3px 9px;border-radius:999px;font-family:"Be Vietnam Pro",sans-serif;font-size:12px;font-weight:600;line-height:1.3;white-space:nowrap;border:1px solid var(--line-hi)}
+.rel-tag.thu_nghiem{background:rgba(148,176,216,.12);border-color:rgba(148,176,216,.3);color:#b8c7dc}
+.rel-tag.trung_binh{background:rgba(233,188,98,.13);border-color:rgba(233,188,98,.38);color:#f3d287}
+.rel-tag.tham_khao{background:rgba(71,209,165,.12);border-color:rgba(71,209,165,.34);color:#8be2c7}
+.tbl-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin-top:8px}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th{text-align:left;font-size:12px;letter-spacing:.04em;text-transform:uppercase;color:var(--mute);padding:9px 10px;border-bottom:1px solid var(--line-hi)}
+td{padding:11px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+tr:last-child td{border-bottom:0}
+ul{margin:0;padding-left:18px}
+li{margin:0 0 8px;color:#d6e1f2}
+li strong{color:var(--ink)}
+code{font-family:var(--mono);font-size:13px;color:#c9d8ee}
+.act{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.act a{display:inline-flex;align-items:center;gap:6px;padding:8px 14px;border-radius:9px;background:rgba(233,188,98,.13);border:1px solid rgba(233,188,98,.38);color:#f7dca0;font-size:13.5px;font-weight:600;text-decoration:none}
+.act a:hover{background:rgba(233,188,98,.22);color:#fff}
+.act a.sec{background:rgba(148,176,216,.08);border-color:var(--line-hi);color:var(--ink)}
+@media(max-width:760px){
+ #gnav{position:fixed;top:auto;bottom:0;left:0;right:0;height:auto;padding:4px 2px calc(4px + env(safe-area-inset-bottom));border-bottom:0;border-top:1px solid var(--line);background:rgba(7,13,25,.96);box-shadow:0 -10px 24px rgba(2,6,14,.65)}
+ #gnav .brand{display:none}
+ #gnav .nav-items{display:grid;grid-template-columns:1fr 1.24fr .96fr .9fr .9fr;gap:2px;width:100%}
+ #gnav .nav-items>a,#gnav .nav-dd,#gnav .nav-dd>button{width:100%}
+ #gnav .nav-items>a,#gnav .nav-dd>button{flex-direction:column;gap:3px;height:52px;padding:4px 2px;font-size:10.5px;overflow:hidden}
+ #gnav .nav-items>a.primary{padding:4px 2px}
+ #gnav .nav-items svg{width:18px;height:18px}
+ #them-menu{top:auto;bottom:calc(100% + 8px);left:auto;right:0}
+ .wrap{padding:20px 14px calc(86px + env(safe-area-inset-bottom))}
+ section{padding:16px}
+ .tbl-wrap table{min-width:600px}
+}
+</style>
+</head>
+<body>
+<nav id="gnav" aria-label="Điều hướng chính">
+  <a class="brand" href="./" title="Dòng vốn thế giới"><svg viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="11.5" fill="#0d182b" stroke="#e9bc62" stroke-width="1.6"/><ellipse cx="14" cy="14" rx="5.5" ry="11.5" fill="none" stroke="#e9bc62" stroke-width="1.2" opacity=".85"/><path d="M2.8 14h22.4M4.8 8.5h18.4M4.8 19.5h18.4" fill="none" stroke="#e9bc62" stroke-width="1.1" opacity=".75"/></svg><span><b>Dòng vốn</b> thế giới</span></a>
+  <div class="nav-items">
+    <a href="./#lenh=dong-von"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8h15l-4-4M21 16H6l4 4"/></svg><span>Dòng vốn</span></a>
+    <a class="primary" href="doanh-nghiep.html"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="6" r="2.5"/><circle cx="6" cy="18" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="M10.8 8.2 7.2 15.8M13.2 8.2l3.6 7.6"/></svg><span>Doanh nghiệp</span></a>
+    <a href="bang-gia.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17l5-6 4 3 8-9M15 5h5v5"/></svg><span>Bảng giá</span></a>
+    <div class="nav-dd" id="them-wrap">
+      <button id="them-btn" type="button" aria-pressed="true" aria-expanded="false" aria-controls="them-menu"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="12" r="1.7"/><circle cx="12" cy="12" r="1.7"/><circle cx="18" cy="12" r="1.7"/></svg><span>Thêm</span></button>
+      <div id="them-menu" role="menu" aria-label="Mục mở rộng">
+        <a href="./#lenh=lich-su">Lịch sử kinh tế</a>
+        <a href="./#lenh=tin-tuc">Tin tức chính thức</a>
+        <div class="nav-sep" role="separator"></div>
+        <a href="phuong-phap.html" aria-current="page">Phương pháp mô hình</a>
+      </div>
+    </div>
+    <a href="./#lenh=cai-dat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4l9 4.5-9 4.5-9-4.5zM3 13l9 4.5 9-4.5"/></svg><span>Cài đặt</span></a>
+  </div>
+</nav>
+
+<main class="wrap">
+  <p class="eyebrow">Tài liệu chuyên môn · Minh bạch kiểm định</p>
+  <h1>Phương pháp và độ chính xác của ba mô hình</h1>
+  <p class="lede">Trang này dành cho người dùng chuyên môn: mỗi mô hình làm gì, học từ số nào, chấm ngoài mẫu ra sao, và <strong>nên tin đến mức nào</strong>. Số liệu lấy từ <code>data/model_risk.json</code> (cập nhật 18/12/2026). Đây không phải khuyến nghị đầu tư.</p>
+  <div class="meta">
+    <span>Nguồn tệp: <a href="docs/phuong-phap-mo-hinh.md">docs/phuong-phap-mo-hinh.md</a></span>
+    <span>Chỉ số tóm tắt: <a href="data/phuong-phap.json">data/phuong-phap.json</a></span>
+    <span>Cập nhật: 18/12/2026</span>
+  </div>
+
+  <section>
+    <h2>Kết luận nhanh</h2>
+    <div class="tbl-wrap"><table>
+      <thead><tr><th>Mô hình</th><th>Câu hỏi</th><th>Độ chính xác ngoài mẫu</th><th>Nên dùng để</th></tr></thead>
+      <tbody>
+        <tr>
+          <td><strong>1. Sốc rút vốn qua mạng lưới ngân hàng</strong><br><span class="rel-tag tham_khao">Tham khảo: đo mức phơi nhiễm</span></td>
+          <td>Khi ngân hàng nước A rút vốn ở nơi khác, nước vay nhiều của A có bị rút theo không?</td>
+          <td>Có tác động thật (hệ số 0,31, t = 3,6 theo cụm nước), nhưng chỉ giải thích rất ít biến động (r = 0,065)</td>
+          <td>Xem <strong>mức phơi nhiễm</strong>, không dùng để dự báo con số</td>
+        </tr>
+        <tr>
+          <td><strong>2. Xác suất ngân hàng nước ngoài rút vốn</strong><br><span class="rel-tag trung_binh">Độ chính xác trung bình (AUC 0,64)</span></td>
+          <td>Năm tới dư nợ ngân hàng nước ngoài vào một nước có giảm hơn 15% không?</td>
+          <td>AUC 0,64 (khoảng 80%: 0,61–0,68); nhóm 20% rủi ro cao nhất thực tế bị rút 17,8%, nhóm thấp nhất 5,2%</td>
+          <td><strong>Xếp hạng tương đối</strong> giữa các nước; không đọc xác suất từng nước như con số chính xác</td>
+        </tr>
+        <tr>
+          <td><strong>3. Dòng tiền khối ngoại trên HOSE theo tuần</strong><br><span class="rel-tag thu_nghiem">Thử nghiệm</span></td>
+          <td>Tuần tới khối ngoại mua hay bán ròng, bao nhiêu?</td>
+          <td>Đoán đúng chiều 71,3% so với 70,9% nếu luôn đoán "bán ròng"; R² 0,21</td>
+          <td><strong>Thử nghiệm</strong>. Gần như không hơn cách đoán đơn giản nhất</td>
+        </tr>
+      </tbody>
+    </table></div>
+  </section>
+
+  <section id="mang-luoi">
+    <h2>1. Sốc rút vốn qua mạng lưới ngân hàng <span class="rel-tag tham_khao">Tham khảo: đo mức phơi nhiễm</span></h2>
+    <ul>
+      <li><strong>Dữ liệu:</strong> dư nợ ngân hàng theo từng cặp nước cho vay – nước vay, BIS Locational Banking Statistics (<code>data/cap_bank.json</code>), 1990–2025.</li>
+      <li><strong>Cách làm:</strong> với mỗi nước vay <em>i</em> và năm <em>t</em>, đo xem các ngân hàng cho vay <em>i</em> đã rút hay tăng vốn ở <strong>mọi nước khác trừ i</strong> (để tránh đo vòng), có trọng số theo phần của từng bên cho vay trong dư nợ của <em>i</em>. So với thay đổi dư nợ thực tế vào <em>i</em>, sau khi trừ trung bình từng năm (loại cú sốc chung toàn cầu).</li>
+      <li><strong>Kết quả:</strong> 4.104 quan sát, 161 nước. Hệ số 0,31, t = 3,6 với sai số chuẩn theo cụm nước: có lan truyền thật. Nhưng r = 0,065: phần lớn biến động dư nợ của một nước do yếu tố khác.</li>
+      <li><strong>Giới hạn:</strong> BIS giữ kín tên một phần nước cho vay; nước không báo cáo thì không vào mô hình. Script: <code>scripts/mo-hinh-rui-ro/m1t.py</code>.</li>
+    </ul>
+  </section>
+
+  <section id="xac-suat">
+    <h2>2. Xác suất ngân hàng nước ngoài rút vốn năm tới <span class="rel-tag trung_binh">Độ chính xác trung bình (AUC 0,64)</span></h2>
+    <ul>
+      <li><strong>Sự kiện:</strong> dư nợ ngân hàng nước ngoài vào một nước năm sau thấp hơn 85% năm nay. Tỷ lệ nền 11,1% (5.654 quan sát nước–năm, từ 1983).</li>
+      <li><strong>Biến:</strong> tăng dư nợ 1 năm và 3 năm, dư nợ trên GDP, GDP đầu người, tăng trưởng, lạm phát, nợ công, cán cân ngân sách, cán cân vãng lai, quy mô GDP. Số vĩ mô trong <code>data/macro.json</code>.</li>
+      <li><strong>Mô hình:</strong> hồi quy logistic có điều chuẩn (C = 0,3), chặn giá trị cực đoan ở phân vị 2% và 98%.</li>
+      <li><strong>Chấm ngoài mẫu:</strong> với mỗi năm 2003–2024 chỉ học từ các năm trước đó rồi dự báo năm đó. AUC 0,642; khoảng 80% bằng bootstrap theo nước: 0,605–0,677. Brier 0,0964 so với 0,0985 nếu luôn đoán tỷ lệ nền.</li>
+      <li><strong>Hiệu chỉnh</strong> (dự báo trung bình → thực tế, theo năm nhóm): 3,7% → 5,2%; 6,6% → 7,3%; 9,5% → 9,8%; 13,0% → 15,4%; 20,4% → 17,8%.</li>
+      <li><strong>Đọc thế nào:</strong> mô hình xếp hạng được (nhóm cao nhất bị rút nhiều gấp khoảng 3,4 lần nhóm thấp nhất), nhưng sức phân biệt chỉ ở mức trung bình. Việt Nam năm 2026: 5,2%, thấp hơn tỷ lệ nền.</li>
+      <li><strong>Script:</strong> <code>scripts/mo-hinh-rui-ro/m2.py</code>, <code>m2b.py</code>.</li>
+    </ul>
+  </section>
+
+  <section id="khoi-ngoai">
+    <h2>3. Dòng tiền khối ngoại trên HOSE theo tuần <span class="rel-tag thu_nghiem">Thử nghiệm</span></h2>
+    <ul>
+      <li><strong>Dữ liệu:</strong> giá trị mua bán ròng của khối ngoại theo tuần (nhánh <code>lich-su</code>), cùng VIX, chỉ số USD, lợi suất Mỹ 10 năm, S&amp;P 500, USD/VND.</li>
+      <li><strong>Mô hình:</strong> hồi quy tuyến tính trên quán tính (tuần trước, trung bình 4 tuần), thử thêm các yếu tố toàn cầu.</li>
+      <li><strong>Chấm ngoài mẫu:</strong> học tối thiểu 104 tuần, mỗi tuần chỉ dùng số đến tuần trước; dự báo được ghi trước khi có kết quả và không sửa lại (<code>du-bao.csv</code>). 296 tuần đã chấm, đến 18/12/2026.</li>
+      <li><strong>Kết quả:</strong> R² 0,208; thêm yếu tố toàn cầu không cải thiện (0,203), không yếu tố nào có ý nghĩa thống kê (|t| ≤ 1,53). Đoán đúng chiều 71,3%, trong khi luôn đoán "bán ròng" đã đúng 70,9%. Khoảng dự báo 80% chứa đúng 83,2% kết quả thực tế, tức hiệu chỉnh được. Brier 0,179 so với 0,202 nền.</li>
+      <li><strong>Đọc thế nào:</strong> khoảng dự báo dùng được để biết biên độ hợp lý; còn dự báo chiều gần như không có giá trị. Nên ghi "Thử nghiệm" trên giao diện.</li>
+      <li><strong>Script:</strong> <code>scripts/mohinh.py</code>, <code>scripts/yeuto.py</code>.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Còn thiếu</h2>
+    <ul>
+      <li>Ghi rõ nguồn gốc từng chuỗi trong <code>data/macro.json</code>. Hiện chưa có script dựng tệp này trong kho, cần bổ sung.</li>
+      <li>Kiểm định mô hình 2 riêng cho nhóm nước mới nổi châu Á.</li>
+    </ul>
+    <div class="act">
+      <a href="./#lenh=mo-hinh">Mở Mô hình rủi ro trên địa cầu →</a>
+      <a class="sec" href="./#lenh=dong-von">Quay về Dòng vốn</a>
+      <a class="sec" href="docs/phuong-phap-mo-hinh.md">Xem bản Markdown gốc</a>
+    </div>
+  </section>
+</main>
+<script>
+(function(){
+ const btn=document.getElementById('them-btn'),menu=document.getElementById('them-menu');
+ const close=()=>{menu.classList.remove('open');btn.setAttribute('aria-expanded','false')};
+ btn.onclick=e=>{e.stopPropagation();const o=menu.classList.toggle('open');btn.setAttribute('aria-expanded',o)};
+ document.addEventListener('click',e=>{if(!e.target.closest('#them-wrap'))close()});
+ addEventListener('keydown',e=>{if(e.key==='Escape')close()});
+})();
+</script>
+</body>
+</html>
