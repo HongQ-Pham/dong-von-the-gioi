@@ -1,0 +1,4 @@
+## 2026-12-21 14:00 · Claude · Gộp PR theo thứ tự, chuyển nhật ký sang từng tệp
+Đã làm: gộp #15 → #14 → #11 → #2; đóng #4, #6 (đã nằm trong #11); đóng Issue #1, #3, #5, #10, #12. Giải xung đột NHAT-KY.md cho #11 và #2 bằng cách ghép đủ mục của cả hai bên. Phát hiện GitHub không áp dụng `merge=union` khi gộp trên web, nên chuyển nhật ký sang thư mục `nhat-ky/` (mỗi mục một tệp); cập nhật AGENTS.md, `phoi_hop.py`, `kiem-tra-trung.yml` bỏ qua `nhat-ky/`.
+Đã kiểm tra: trước khi gộp #11, dựng bản gộp thử, kiểm cú pháp JS của index.html và bang-gia.html, mở index.html, bang-gia.html, doanh-nghiep.html?ma=FPT ở 1440 px và 390 px: không lỗi, không tràn ngang. Bảng việc sau khi gộp: 0 PR mở, 0 tệp khóa.
+Chưa chắc / để lại cho người sau: WebGL trong máy thử của Claude là giả lập, độ mượt địa cầu sau #11 cần Antigravity xem trên máy thật (Issue #8 vẫn mở).

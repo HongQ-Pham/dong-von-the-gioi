@@ -35,7 +35,7 @@ Trang chạy tại https://hongq-pham.github.io/dong-von-the-gioi/ (GitHub Pages
 
 ## Cách chia việc & phối hợp chống trùng
 
-1. **Xem bảng việc trước khi làm:** chạy `git pull`, đọc 10 mục mới nhất trong `NHAT-KY.md`, rồi chạy `python3 scripts/phoi_hop.py` để xem ai đang giữ Issue nào (`dang-lam`), các PR đang mở đang khóa tệp nào và các Issue đang chờ nhận.
+1. **Xem bảng việc trước khi làm:** chạy `git pull`, đọc 10 tệp mới nhất trong thư mục `nhat-ky/` (`ls nhat-ky | sort -r | head`), rồi chạy `python3 scripts/phoi_hop.py` để xem ai đang giữ Issue nào (`dang-lam`), các PR đang mở đang khóa tệp nào và các Issue đang chờ nhận.
 2. **Nhãn trạng thái sống trên Issue:**
    - Chủ việc: `claude` hoặc `antigravity` (mỗi Issue chỉ một người làm tại một thời điểm).
    - Trạng thái: `dang-lam` (đang thực hiện và khóa tệp), `cho-duyet` (đã mở PR chờ Minh gộp), `ban-giao` (xong phần trước, chuyển sang trợ lý còn lại).
@@ -64,15 +64,15 @@ Trang chạy tại https://hongq-pham.github.io/dong-von-the-gioi/ (GitHub Pages
    | `dn.js`, `song.js` (vừa logic số vừa hiển thị) | Chung | Bắt buộc `nhan` khóa; phần lấy và tính số là Claude, phần vẽ là Antigravity |
    | `.github/workflows/**`, `AGENTS.md`, `scripts/phoi_hop.py` | Chung | Chỉ sửa khi Minh yêu cầu |
 
-7. **Việc tự động hằng ngày của Claude:** tác vụ "Hồ sơ doanh nghiệp VN30 mỗi ngày" chạy 13:43 giờ Việt Nam, chỉ sửa `data/dn/*`, `tools/dn/*`, `NHAT-KY.md`, mở PR nhánh `claude/dn-*`. Antigravity không cần chờ việc này trừ khi đang sửa đúng các tệp đó.
+7. **Việc tự động hằng ngày của Claude:** tác vụ "Hồ sơ doanh nghiệp VN30 mỗi ngày" chạy 13:43 giờ Việt Nam, chỉ sửa `data/dn/*`, `tools/dn/*`, thêm một tệp trong `nhat-ky/`, mở PR nhánh `claude/dn-*`. Antigravity không cần chờ việc này trừ khi đang sửa đúng các tệp đó.
 8. **Không chồng nhánh âm thầm:** mỗi PR tách từ `main` mới nhất. Nếu buộc phải làm tiếp trên nhánh chưa gộp, ghi rõ trong PR "bao gồm PR #x, gộp PR này thì đóng PR #x".
-9. **Nhánh riêng & bàn giao:** làm trên nhánh `claude/<tên-việc>` hoặc `antigravity/<tên-việc>`. Làm xong thêm mục mới vào đầu `NHAT-KY.md` (`.gitattributes` đã bật `merge=union` để tránh xung đột nhật ký), mở **Pull Request** ghi rõ đã làm gì, đã kiểm tra gì, còn gì chưa chắc, rồi chạy:
+9. **Nhánh riêng & bàn giao:** làm trên nhánh `claude/<tên-việc>` hoặc `antigravity/<tên-việc>`. Làm xong thêm **một tệp mới** trong `nhat-ky/` tên `YYYY-MM-DD-HHMM-<claude|antigravity>-<việc>.md` (không sửa tệp nhật ký của người khác; vì mỗi mục là một tệp riêng nên hai PR không bao giờ xung đột nhật ký. GitHub không dùng `merge=union` khi gộp trên web, nên cách cũ vẫn xung đột), mở **Pull Request** ghi rõ đã làm gì, đã kiểm tra gì, còn gì chưa chắc, rồi chạy:
    ```bash
    python3 scripts/phoi_hop.py xong <số-issue> <số-pr>
    ```
    Nếu cần chuyển tiếp phần việc sang bên kia, chạy `python3 scripts/phoi_hop.py ban-giao <số-issue> <claude|antigravity> "<ghi-chú>"`. Minh duyệt rồi gộp vào `main`.
 
-## Mẫu nhật ký (`NHAT-KY.md`)
+## Mẫu nhật ký (mỗi mục một tệp trong `nhat-ky/`; `NHAT-KY.md` là lưu trữ cũ đến 21/12/2026)
 
 ```
 ## 2026-12-21 · Claude · Issue #12

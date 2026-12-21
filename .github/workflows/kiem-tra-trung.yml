@@ -27,6 +27,7 @@ jobs:
             };
             const ignored = (p) =>
               p === 'NHAT-KY.md' ||
+              p.startsWith('nhat-ky/') ||
               p === '.gitattributes' ||
               p.startsWith('docs/kiem-tra/');
 

@@ -1,5 +1,7 @@
 # Nhật ký làm việc
 
+**Từ 21/12/2026 nhật ký chuyển sang thư mục `nhat-ky/`, mỗi mục một tệp, để các PR không xung đột. Tệp này chỉ còn là lưu trữ, không ghi thêm.**
+
 Mục mới nhất ở trên cùng. Mẫu và quy tắc xem trong AGENTS.md.
 
 ## 2026-12-21 · Claude · Issue #12 (rà soát hệ thống phối hợp)
