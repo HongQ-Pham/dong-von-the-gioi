@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Dòng vốn thế giới</title>
+<link rel="icon" href="favicon.ico">
 <meta name="description" content="Địa cầu 3D với giá thị trường cập nhật 30 phút một lần và dòng vốn giữa các nước.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
@@ -209,6 +210,23 @@ header,body:is(.modm,.livem,.capital) header,body:has(#layers.open) header{left:
 @media(max-width:760px){#dh{right:8px;bottom:69px;padding:5px 10px 6px}#dh b{font-size:18px}#dh p,#dh span{font-size:12px}body:is(.modm,.livem,.capital) #dh,body:has(#layers.open) #dh,body:has(#info.open) #dh{bottom:calc(56% + 67px)}body.full #dh{display:none}.histm #lgd{bottom:150px}#time,.tick #time{bottom:134px}#info,.tick #info,.histm #info{max-height:56%}}
 #layers label.lo2{display:block;margin:8px 0;font-size:14px;color:var(--mute)}#layers label.lo2 select,#layers label.lo2 input{display:block;width:100%;margin-top:5px;min-height:40px;accent-color:var(--acc)}#layers #thx:disabled{opacity:.45;cursor:default}
 body:not(.night) footer{background:rgba(9,18,34,.78)!important;border-radius:8px 0 0 0}#dh #d2{color:var(--ink)}
+#gl,#labels,#tags,#dh,footer,#nav,#ks,#time,button{user-select:none;-webkit-user-select:none}
+body:has(#gl.drag){user-select:none;-webkit-user-select:none}
+#nav-more{display:none}
+@media(max-width:760px){
+#nav{box-shadow:0 -10px 18px -4px rgba(5,11,22,.88);padding-right:8px}
+#nav button{flex:0 0 70px}
+#nav-more{position:fixed;right:0;bottom:env(safe-area-inset-bottom);height:60px;min-height:0;width:30px;padding:0 6px 0 0;border:0;border-radius:0;background:linear-gradient(90deg,transparent,#091222 48%);color:var(--acc);font-size:20px;line-height:1;z-index:9;align-items:center;justify-content:flex-end}
+#nav-more.show{display:flex}
+#ks{scroll-snap-type:x proximity;-webkit-overflow-scrolling:touch}
+#ks div{flex:0 0 auto;padding:0 9px;scroll-snap-align:start}
+#ks.more-r{-webkit-mask-image:linear-gradient(90deg,#000 0,#000 calc(100% - 34px),transparent 100%);mask-image:linear-gradient(90deg,#000 0,#000 calc(100% - 34px),transparent 100%)}
+#ks.more-l{-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 26px,#000 100%);mask-image:linear-gradient(90deg,transparent 0,#000 26px,#000 100%)}
+#ks.more-l.more-r{-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 26px,#000 calc(100% - 34px),transparent 100%);mask-image:linear-gradient(90deg,transparent 0,#000 26px,#000 calc(100% - 34px),transparent 100%)}
+#live,#flow,#mod,#layers,.tick #flow,.tick #mod,.capital #flow{padding:14px 16px 36px}
+#mod strong.k{font-size:21px}
+#mod details.r summary{padding:8px 0;font-size:14px}
+}
 </style>
 </head>
 <body>
@@ -229,6 +247,7 @@ body:not(.night) footer{background:rgba(9,18,34,.78)!important;border-radius:8px
   <button id="lyr" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4l9 4.5-9 4.5-9-4.5zM3 13l9 4.5 9-4.5"/></svg><span>Cài đặt</span></button>
   <p id="fresh" role="status"></p>
 </nav>
+<button id="nav-more" type="button" aria-label="Cuộn sang phải xem thêm mục">›</button>
 <header>
   <div class="search"><input id="q" type="search" placeholder="Tìm quốc gia, thành phố…" autocomplete="off" aria-label="Tìm địa điểm"><ul id="res" role="listbox"></ul></div>
   <div id="ks" aria-label="Các chỉ số chính"></div>
@@ -518,7 +537,7 @@ const chg=(k,q)=>{if(q[1]==null)return '<em></em>';const y=YLD.has(k),v=y?q[2]*1
 function liveURL(f){const h=location.hostname,m=/^([\w-]+)\.github\.io$/i.exec(h),r=location.pathname.split('/')[1];return m&&r?`https://raw.githubusercontent.com/${m[1]}/${r}/live/${f}?t=${Math.floor(Date.now()/240000)}`:null}
 async function liveLoad(){const one=async f=>{const u=liveURL(f);if(u)try{const d=await getJSON(u);if(d&&d.t)return [d,1]}catch(e){}return [await getJSON('data/live/'+f),0]};
  try{const [[m,a],[f]]=await Promise.all([one('market.json'),one('flows.json')]);const first=!LM;LM=m;LF=f;songGop();Promise.all([tgLoad(),qLoad()]).then(()=>{if(opt.live)liveHead();if(opt.live&&liveV==='m')liveDraw()}).catch(()=>{});liveSrc=a?'live':'snap';document.body.classList.add('tick');ticker();if(opt.live)liveDraw();dirty=true}catch(e){if(opt.live&&!LM)$('lb').innerHTML='<p class="nt">Không tải được số liệu thị trường.</p>'}}
-function ticker(){const T=[['^VNINDEX.VN','VN-Index'],[LM.q.VCB?'VCB':'VND=X',LM.q.VCB?'USD, Vietcombank':'USD/VND'],['DX-Y.NYB','Đồng USD (DXY)'],['^TNX','Lợi suất Mỹ 10 năm'],['^GSPC','S&P 500'],['BZ=F','Dầu Brent'],[LM.q.XAU?'XAU':'GC=F','Vàng']];songMo();$('ks').innerHTML=T.filter(r=>LM.q[r[0]]).map(([k,n])=>`<div data-q="${esc(k)}"><span>${n}</span><b>${px(k,LM.q[k][0])}</b>${chg(k,LM.q[k])}</div>`).join('');fresh()}
+function ticker(){const T=[['^VNINDEX.VN','VN-Index'],[LM.q.VCB?'VCB':'VND=X',LM.q.VCB?'USD, Vietcombank':'USD/VND'],['DX-Y.NYB','Đồng USD (DXY)'],['^TNX','Lợi suất Mỹ 10 năm'],['^GSPC','S&P 500'],['BZ=F','Dầu Brent'],[LM.q.XAU?'XAU':'GC=F','Vàng']];songMo();$('ks').innerHTML=T.filter(r=>LM.q[r[0]]).map(([k,n])=>`<div data-q="${esc(k)}"><span>${n}</span><b>${px(k,LM.q[k][0])}</b>${chg(k,LM.q[k])}</div>`).join('');fresh();updHints()}
 function fresh(){const e=$('fresh');if(!LM)return;if(liveSrc!=='live'){e.innerHTML='<i class="old"></i>Bản chụp '+hm(LM.t);return}if(songOn){e.innerHTML='<i></i>Giá chạy trực tiếp';return}const a=Math.round((Date.now()/1e3-LM.t)/60);e.innerHTML=`<i class="${a<75?'':'old'}"></i>${a<1?'Vừa cập nhật':a<90?`Cập nhật ${a} phút trước`:`Cập nhật ${nf(a/60,0)} giờ trước`}`}
 const hm=t=>new Date(t*1e3).toLocaleString('vi-VN',{hour:'2-digit',minute:'2-digit',day:'numeric',month:'numeric'}),dmy=d=>{const a=d.split('-');return `${+a[2]}/${+a[1]}`};
 function setLive(on){if(on){hist0(false);lyClose()}if(on&&modOn)setMod(false);if(on&&opt.cap)setCap(false);opt.live=on;store.set('opt',opt);document.body.classList.toggle('livem',on);if(mustPts)mustPts.visible=opt.must&&!on;$('liveb').setAttribute('aria-pressed',on);if(on){$('info').classList.remove('open');liveDraw()}else{songMuon();liveClear();if(!opt.cap)clearArcs()}dirty=true}
@@ -1093,7 +1112,7 @@ function zoomRanges(){const z=zoomLevel();if(layers.rivers)rangeFor(layers.river
 
 /* ---------- tương tác ---------- */
 let drag=null,vel={lon:0,lat:0},fly=null,spin=false,lastT=performance.now();const ptrs=new Map();
-canvas.addEventListener('pointerdown',e=>{canvas.setPointerCapture(e.pointerId);ptrs.set(e.pointerId,{x:e.clientX,y:e.clientY});fly=null;vel={lon:0,lat:0};
+canvas.addEventListener('pointerdown',e=>{if(e.pointerType!=='touch'){e.preventDefault();canvas.focus({preventScroll:true})}canvas.setPointerCapture(e.pointerId);ptrs.set(e.pointerId,{x:e.clientX,y:e.clientY});fly=null;vel={lon:0,lat:0};
  if(ptrs.size===1){drag={x:e.clientX,y:e.clientY,sx:e.clientX,sy:e.clientY,ll:pick(e.clientX,e.clientY),t:performance.now(),moved:false};canvas.classList.add('drag')}
  else if(ptrs.size===2){const [a,b]=[...ptrs.values()];drag={pinch:Math.hypot(a.x-b.x,a.y-b.y),d:view.d}}});
 canvas.addEventListener('pointermove',e=>{const p=ptrs.get(e.pointerId);
@@ -1281,6 +1300,8 @@ $('spin').onclick=()=>{spin=!spin;$('spin').setAttribute('aria-pressed',spin)};
 dhOK=true;applyOpt();setInterval(updSun,15000);
 
 const still=()=>{document.body.classList.toggle('still',reduce)};still();$('fsp').value=String(opt.spd||1);$('fsp').onchange=()=>{opt.spd=+$('fsp').value;store.set('opt',opt)};$('l-anim').checked=!reduce;$('l-anim').onchange=()=>{reduce=!$('l-anim').checked;store.set('still',reduce);still();dirty=true};
+function updHints(){const n=$('nav'),k=$('ks'),b=$('nav-more'),m=innerWidth<=760;if(n&&b)b.classList.toggle('show',m&&n.scrollLeft+n.clientWidth<n.scrollWidth-4);if(k){k.classList.toggle('more-l',m&&k.scrollLeft>4);k.classList.toggle('more-r',m&&k.scrollLeft+k.clientWidth<k.scrollWidth-4)}}
+$('nav').addEventListener('scroll',updHints,{passive:true});$('ks').addEventListener('scroll',updHints,{passive:true});$('nav-more').onclick=()=>$('nav').scrollBy({left:160,behavior:'smooth'});addEventListener('resize',updHints);updHints();
 /* ---------- vòng vẽ ---------- */
 const fv=new THREE.Vector3();
 function flare(){const f=$("flare"),dm=opt.mode==="night"?1:opt.cap||arcSrc?.42:opt.live?.66:1;if(Math.abs(U.dim.value-dm)>.004){U.dim.value=reduce?dm:U.dim.value+(dm-U.dim.value)*.14;dirty=true}if(opt.mode==='real'){const C=camera.position,b=C.dot(sun);fv.copy(C).addScaledVector(sun,60).project(camera);const x=(fv.x+1)/2*innerWidth,y=(1-fv.y)/2*innerHeight;if(b<0&&C.lengthSq()-b*b<.998||fv.z>1||Math.abs(fv.x)>1.3||Math.abs(fv.y)>1.3){f.style.display='none';return}f.style.display='block';f.style.transform=`translate(${x.toFixed(1)}px,${y.toFixed(1)}px) scale(.8)`;return}if(opt.mode!=='night'){f.style.display='none';return}
