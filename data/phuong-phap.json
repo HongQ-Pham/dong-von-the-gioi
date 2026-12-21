@@ -1,0 +1,24 @@
+{
+ "cap_nhat": "2026-12-18",
+ "tai_lieu": "docs/phuong-phap-mo-hinh.md",
+ "mo_hinh": {
+  "mang_luoi": {
+   "ten": "Sốc rút vốn qua mạng lưới ngân hàng",
+   "muc": "tham_khao",
+   "nhan": "Tham khảo: đo mức phơi nhiễm",
+   "tom_tat": "Có lan truyền thật (t = 3,6) nhưng giải thích rất ít biến động (r = 0,065)."
+  },
+  "xac_suat": {
+   "ten": "Xác suất ngân hàng nước ngoài rút vốn",
+   "muc": "trung_binh",
+   "nhan": "Độ chính xác trung bình (AUC 0,64)",
+   "tom_tat": "Xếp hạng tương đối giữa các nước dùng được; không đọc xác suất từng nước như số chính xác."
+  },
+  "khoi_ngoai": {
+   "ten": "Dòng tiền khối ngoại theo tuần",
+   "muc": "thu_nghiem",
+   "nhan": "Thử nghiệm",
+   "tom_tat": "Đoán đúng chiều 71,3%, gần bằng cách luôn đoán \"bán ròng\" (70,9%). Khoảng dự báo 80% hiệu chỉnh tốt (83%)."
+  }
+ }
+}
