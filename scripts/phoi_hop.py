@@ -31,7 +31,7 @@ import unicodedata
 DEFAULT_REPO = "HongQ-Pham/dong-von-the-gioi"
 AGENTS = ("claude", "antigravity")
 IGNORE_LOCK_FILES = {"NHAT-KY.md", ".gitattributes"}
-IGNORE_LOCK_PREFIXES = ("docs/kiem-tra/",)
+IGNORE_LOCK_PREFIXES = ("docs/kiem-tra/", "nhat-ky/")
 CLAIM_RE = re.compile(
     r"\[NHẬN VIỆC\]\s*(?P<who>Claude|Antigravity)\s*\|\s*Nhánh:\s*(?P<branch>[^|\n]+?)\s*\|\s*Khóa tệp:\s*(?P<files>[^\n]+)",
     re.IGNORECASE,
