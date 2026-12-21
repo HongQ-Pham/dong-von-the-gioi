@@ -55,7 +55,18 @@ Trang chạy tại https://hongq-pham.github.io/dong-von-the-gioi/ (GitHub Pages
         - **Nhịp 1 (`claude`):** dựng dữ liệu chuẩn nguồn + khung chạy được → mở PR → tạo hoặc bàn giao Issue nối tiếp gắn nhãn `antigravity` + `ban-giao`.
         - **Nhịp 2 (`antigravity`):** sau khi Nhịp 1 xong, kiểm thử trên trình duyệt thật (desktop + `390 px`), đánh bóng giao diện/UX, gắn điều hướng vào trang chính và mở PR hoàn thiện.
      4. *Khi Minh nhắn yêu cầu hỗn hợp trực tiếp cho một bên:* bên nhận lệnh chỉ làm phần đúng thế mạnh của mình, đồng thời **chủ động mở Issue gắn nhãn bên kia + `ban-giao`** cho phần còn lại để hai bên phối hợp nhịp nhàng, không làm trùng tệp.
-6. **Nhánh riêng & bàn giao:** làm trên nhánh `claude/<tên-việc>` hoặc `antigravity/<tên-việc>`. Làm xong thêm mục mới vào đầu `NHAT-KY.md` (`.gitattributes` đã bật `merge=union` để tránh xung đột nhật ký), mở **Pull Request** ghi rõ đã làm gì, đã kiểm tra gì, còn gì chưa chắc, rồi chạy:
+6. **Chủ mặc định theo tệp** (để biết ai được sửa mà không cần hỏi; tệp chung thì phải `nhan` khóa trước):
+
+   | Tệp | Chủ mặc định | Ghi chú |
+   |---|---|---|
+   | `data/**`, `tools/**`, `scripts/*.py` (trừ `phoi_hop.py`), `docs/cau-truc-du-lieu.md` | Claude | Antigravity không sửa số; thấy số nghi sai thì ghi vào Issue/PR |
+   | CSS, bố cục, hiệu ứng trong `index.html`, `bang-gia.html`, `doanh-nghiep.html`; `favicon.ico`; `docs/kiem-tra/` | Antigravity | Claude chỉ sửa khi Issue giao, sau khi `nhan` khóa |
+   | `dn.js`, `song.js` (vừa logic số vừa hiển thị) | Chung | Bắt buộc `nhan` khóa; phần lấy và tính số là Claude, phần vẽ là Antigravity |
+   | `.github/workflows/**`, `AGENTS.md`, `scripts/phoi_hop.py` | Chung | Chỉ sửa khi Minh yêu cầu |
+
+7. **Việc tự động hằng ngày của Claude:** tác vụ "Hồ sơ doanh nghiệp VN30 mỗi ngày" chạy 13:43 giờ Việt Nam, chỉ sửa `data/dn/*`, `tools/dn/*`, `NHAT-KY.md`, mở PR nhánh `claude/dn-*`. Antigravity không cần chờ việc này trừ khi đang sửa đúng các tệp đó.
+8. **Không chồng nhánh âm thầm:** mỗi PR tách từ `main` mới nhất. Nếu buộc phải làm tiếp trên nhánh chưa gộp, ghi rõ trong PR "bao gồm PR #x, gộp PR này thì đóng PR #x".
+9. **Nhánh riêng & bàn giao:** làm trên nhánh `claude/<tên-việc>` hoặc `antigravity/<tên-việc>`. Làm xong thêm mục mới vào đầu `NHAT-KY.md` (`.gitattributes` đã bật `merge=union` để tránh xung đột nhật ký), mở **Pull Request** ghi rõ đã làm gì, đã kiểm tra gì, còn gì chưa chắc, rồi chạy:
    ```bash
    python3 scripts/phoi_hop.py xong <số-issue> <số-pr>
    ```

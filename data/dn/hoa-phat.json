@@ -1,0 +1,709 @@
+{
+ "phien_ban": "2026-12-21",
+ "ten": "Công ty Cổ phần Tập đoàn Hòa Phát",
+ "ma": "HPG",
+ "san": "HOSE",
+ "luu_y": "Chỉ dùng thông tin đã công bố công khai. Không phải khuyến nghị đầu tư.",
+ "nguon": {
+  "tcct1026": {
+   "ten": "Tạp chí Công thương — Hòa Phát đạt 23.746 tỷ LNST sau 9 tháng",
+   "ngay": "10/2026",
+   "url": "https://tapchicongthuong.vn/sau-9-thang--hoa-phat-dat-23-746-ty-dong-loi-nhuan-sau-thue--vuot-8--ke-hoach-nam-561927.htm",
+   "loai": "Báo chí"
+  },
+  "bpl1026": {
+   "ten": "Báo Pháp luật — HPG lãi 23.746 tỷ sau 9 tháng",
+   "ngay": "29/10/2026",
+   "url": "https://doanhnhan.baophapluat.vn/tap-doan-hoa-phat-hpg-lai-23-746-ty-dong-sau-9-thang-vuot-8-ke-hoach-ca-nam.html",
+   "loai": "Báo chí"
+  },
+  "vb1026": {
+   "ten": "Vietbao — Hòa Phát nộp ngân sách tại 20 tỉnh, thành",
+   "ngay": "10/2026",
+   "url": "https://vietbao.vn/hoa-phat-dat-23746-ty-dong-loi-nhuan-sau-thue-nop-ngan-sach-tai-20-tinh-thanh-613631.html",
+   "loai": "Báo chí"
+  },
+  "vb1126": {
+   "ten": "Vietbao — Hòa Phát tăng vay ngắn hạn, dư nợ vượt 100.000 tỷ",
+   "ngay": "11/2026",
+   "url": "https://vietbao.vn/hoa-phat-tang-vay-ngan-han-du-no-vuot-moc-100000-ty-dong-614246.html",
+   "loai": "Báo chí"
+  },
+  "vnx0726": {
+   "ten": "VnExpress — Hòa Phát vay nợ kỷ lục (6 tháng 2026)",
+   "ngay": "07/2026",
+   "url": "https://vnexpress.net/hoa-phat-vay-no-ky-luc-5103785.html",
+   "loai": "Báo chí"
+  },
+  "bpl_sl": {
+   "ten": "Báo Pháp luật — Hòa Phát bán hơn 10,3 triệu tấn thép trong 9 tháng",
+   "ngay": "10/2026",
+   "url": "https://doanhnhan.baophapluat.vn/hoa-phat-ban-hon-10-3-trieu-tan-thep-trong-9-thang-tang-39-so-voi-cung-ky-nam-truoc-0248b535.html",
+   "loai": "Báo chí"
+  },
+  "h24_sl": {
+   "ten": "24hmoney — HRC trên 2 triệu tấn trong quý 3",
+   "ngay": "10/2026",
+   "url": "https://24hmoney.vn/news/sau-9-thang-hoa-phat-dat-23-746-ty-dong-loi-nhuan-sau-thue-vuot-8-ke-hoach-nam-c1a2851516.html",
+   "loai": "Báo chí"
+  },
+  "ssv0826": {
+   "ten": "Shinhan Securities — Báo cáo cập nhật HPG Q2/2026",
+   "ngay": "2026",
+   "url": "https://shinhansec.com.vn/uploads/report/SSV___Báo_cáo_update_Q22026.pdf",
+   "loai": "Công ty chứng khoán"
+  },
+  "cafef1126": {
+   "ten": "CafeF — Con trai tỷ phú Trần Đình Long nhận trọng trách; lập Nguyên vật liệu Hòa Phát",
+   "ngay": "27/11/2026",
+   "url": "https://cafef.vn/con-trai-ty-phu-tran-dinh-long-nhan-trong-trach-dac-biet-188261127143320101.chn",
+   "loai": "Báo chí"
+  },
+  "dbnd": {
+   "ten": "Đại biểu Nhân dân — Toàn cảnh hệ sinh thái tỷ phú Trần Đình Long",
+   "ngay": "2026",
+   "url": "https://daibieunhandan.vn/de-che-thep-va-dong-mau-hpg-toan-canh-he-sinh-thai-ty-phu-tran-dinh-long-10417418.html",
+   "loai": "Báo chí"
+  },
+  "zn0426": {
+   "ten": "Znews — Con trai ông Trần Đình Long nâng sở hữu lên 2,73%",
+   "ngay": "04/2026",
+   "url": "https://znews.vn/gan-1000-co-dong-hoa-phat-di-hop-sang-nay-post1645167.html",
+   "loai": "Báo chí"
+  },
+  "vs_hs": {
+   "ten": "Vietstock — Hồ sơ doanh nghiệp HPG (mốc lịch sử, công ty con)",
+   "ngay": "2026",
+   "url": "https://finance.vietstock.vn/HPG/ho-so-doanh-nghiep.htm",
+   "loai": "Tổng hợp thị trường"
+  },
+  "bm_dh": {
+   "ten": "Báo Mới — ĐHĐCĐ Hòa Phát 2026, bầu HĐQT nhiệm kỳ 2026–2031",
+   "ngay": "04/2026",
+   "url": "https://baomoi.com/gan-1000-co-dong-hoa-phat-di-hop-sang-nay-c54984939.epi",
+   "loai": "Báo chí"
+  },
+  "tcct_dq2": {
+   "ten": "Tạp chí Công thương — Hòa Phát 9 tháng 2025, Dung Quất 2 hoàn thành",
+   "ngay": "10/2025",
+   "url": "https://tapchicongthuong.vn/hoa-phat-hoan-thanh-78--ke-hoach-loi-nhuan-nam-sau-9-thang-nam-2025-289885.htm",
+   "loai": "Báo chí"
+  },
+  "nqs_ma": {
+   "ten": "Người Quan sát — Sở hữu cổ phiếu HPG của các con ông Trần Đình Long",
+   "ngay": "07/08/2026",
+   "url": "https://nguoiquansat.vn/tiet-lo-bat-ngo-ve-luong-so-huu-co-phieu-hpg-cua-con-gai-ty-phu-tran-dinh-long-309030.html",
+   "loai": "Báo chí"
+  }
+ },
+ "thuc_the": [
+  {
+   "id": "hpg",
+   "ten": "Công ty Cổ phần Tập đoàn Hòa Phát",
+   "loai": "cong_ty",
+   "ma": "HPG",
+   "san": "HOSE",
+   "nganh": "Thép",
+   "ngan": "Hòa Phát",
+   "trungtam": true,
+   "mo_ta": "Thành lập 1992; tổ chức theo mô hình tập đoàn từ 01/2007."
+  },
+  {
+   "id": "tdl",
+   "ten": "Trần Đình Long",
+   "loai": "ca_nhan",
+   "vai": "Chủ tịch HĐQT; người sáng lập"
+  },
+  {
+   "id": "vth",
+   "ten": "Vũ Thị Hiền",
+   "loai": "ca_nhan",
+   "vai": "Vợ ông Trần Đình Long; cổ đông lớn"
+  },
+  {
+   "id": "tvm",
+   "ten": "Trần Vũ Minh",
+   "loai": "ca_nhan",
+   "vai": "Con trai ông Trần Đình Long; cổ đông",
+   "an_vai": true
+  },
+  {
+   "id": "daiphong",
+   "ten": "Công ty TNHH Thương mại và Đầu tư Đại Phong",
+   "loai": "holding",
+   "ngan": "Đại Phong"
+  },
+  {
+   "id": "gthp",
+   "ten": "CTCP Gang thép Hòa Phát",
+   "loai": "cong_ty",
+   "ngan": "Gang thép HP"
+  },
+  {
+   "id": "dq",
+   "ten": "CTCP Thép Hòa Phát Dung Quất",
+   "loai": "cong_ty",
+   "ngan": "Thép Dung Quất"
+  },
+  {
+   "id": "spthp",
+   "ten": "CTCP Sản phẩm thép Hòa Phát",
+   "loai": "cong_ty",
+   "ngan": "Sản phẩm thép HP"
+  },
+  {
+   "id": "nnhp",
+   "ten": "Nông nghiệp Hòa Phát",
+   "loai": "cong_ty",
+   "ngan": "Nông nghiệp HP"
+  },
+  {
+   "id": "nvl",
+   "ten": "Nguyên vật liệu Hòa Phát",
+   "loai": "cong_ty",
+   "ngan": "Nguyên vật liệu HP"
+  }
+ ],
+ "quan_he": [
+  {
+   "tu": "tdl",
+   "den": "hpg",
+   "loai": "so_huu",
+   "ty_le": 25.8,
+   "ngay": "Q2/2026; 25,797% tại 11/2026",
+   "nguon": [
+    "ssv0826",
+    "cafef1126"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "vth",
+   "den": "hpg",
+   "loai": "so_huu",
+   "ty_le": 6.88,
+   "ngay": "Q2/2026; 6,879% tại 11/2026",
+   "nguon": [
+    "ssv0826",
+    "cafef1126"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "tvm",
+   "den": "hpg",
+   "loai": "so_huu",
+   "ty_le": 2.73,
+   "ngay": "sau đợt mua 04/2026",
+   "nguon": [
+    "zn0426"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "daiphong",
+   "den": "hpg",
+   "loai": "so_huu",
+   "ty_le": null,
+   "ngay": "2026",
+   "nguon": [
+    "dbnd"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Bên liên quan của gia đình ông Long; tỷ lệ riêng chưa có. Báo nêu tổng nhóm ≈35,45%."
+  },
+  {
+   "tu": "hpg",
+   "den": "gthp",
+   "loai": "so_huu",
+   "ty_le": null,
+   "ngay": "2026",
+   "nguon": [
+    "vs_hs"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Công ty con; tỷ lệ chưa có từ nguồn công khai đã đọc."
+  },
+  {
+   "tu": "hpg",
+   "den": "dq",
+   "loai": "so_huu",
+   "ty_le": null,
+   "ngay": "2026",
+   "nguon": [
+    "vb1026"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Công ty con; tỷ lệ chưa có từ nguồn công khai đã đọc."
+  },
+  {
+   "tu": "hpg",
+   "den": "spthp",
+   "loai": "so_huu",
+   "ty_le": null,
+   "ngay": "2026",
+   "nguon": [
+    "vs_hs"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Công ty con; tỷ lệ chưa có từ nguồn công khai đã đọc."
+  },
+  {
+   "tu": "hpg",
+   "den": "nnhp",
+   "loai": "so_huu",
+   "ty_le": null,
+   "ngay": "2026",
+   "nguon": [
+    "vb1026"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Công ty con; tỷ lệ chưa có từ nguồn công khai đã đọc."
+  },
+  {
+   "tu": "hpg",
+   "den": "nvl",
+   "loai": "so_huu",
+   "ty_le": 99.9,
+   "ngay": "dự kiến, 11/2026",
+   "nguon": [
+    "cafef1126"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Tỷ lệ dự kiến khi thành lập."
+  },
+  {
+   "tu": "tdl",
+   "den": "hpg",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "2026",
+   "nguon": [
+    "bpl1026",
+    "cafef1126"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Chủ tịch HĐQT"
+  },
+  {
+   "tu": "vth",
+   "den": "tdl",
+   "loai": "gia_dinh",
+   "ty_le": null,
+   "ngay": "",
+   "nguon": [
+    "cafef1126"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Vợ"
+  },
+  {
+   "tu": "tvm",
+   "den": "tdl",
+   "loai": "gia_dinh",
+   "ty_le": null,
+   "ngay": "",
+   "nguon": [
+    "nqs_ma"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Con trai"
+  }
+ ],
+ "tai_chinh": {
+  "chinh": [
+   {
+    "chi_tieu": "Doanh thu",
+    "gia_tri": 171539,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+54%; đạt 82% kế hoạch năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 23746,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1026",
+     "tcct1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+104%; vượt 8% kế hoạch năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Nợ vay",
+    "gia_tri": 105700,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vb1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Cao nhất từ trước đến nay; phần lớn ngắn hạn",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Thép thô sản xuất",
+    "gia_tri": 3.7,
+    "don_vi": "triệu tấn",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl_sl"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+3% so với Q2",
+    "cach_tinh": ""
+   }
+  ],
+  "quy": [
+   {
+    "ky": "6T/2026",
+    "gia_tri": 108870,
+    "so_quy": 2,
+    "nguon": [
+     "vnx0726"
+    ]
+   },
+   {
+    "ky": "Q3/2026",
+    "gia_tri": 62669,
+    "nguon": [
+     "tcct1026"
+    ],
+    "ghi": "+70% so với Q3/2025"
+   }
+  ],
+  "kqkd": [
+   {
+    "chi_tieu": "Doanh thu",
+    "gia_tri": 62669,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "tcct1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+70%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 8265,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "tcct1026",
+     "vb1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+106%; biên ròng ≈13,2%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu",
+    "gia_tri": 171539,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+54%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 23746,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+104%; biên ròng ≈13,8%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Nộp ngân sách",
+    "gia_tri": 12038,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "vb1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu kế hoạch",
+    "gia_tri": 210000,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế kế hoạch",
+    "gia_tri": 22000,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   }
+  ],
+  "can_doi": [],
+  "tinh_ra": [
+   {
+    "chi_tieu": "Doanh thu Q3 kiểm lại",
+    "cong_thuc": "171.539 − 108.870",
+    "ket_qua": 62669,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026"
+   },
+   {
+    "chi_tieu": "Nợ vay / doanh thu 9 tháng",
+    "cong_thuc": "105.700 / 171.539",
+    "ket_qua": 61.6,
+    "don_vi": "%",
+    "ky": "9T/2026"
+   }
+  ],
+  "chu_thich_quy": "Báo chí nêu doanh thu 6 tháng gộp, nên cột đầu là hai quý."
+ },
+ "hoat_dong": [
+  {
+   "chi_tieu": "Thép bán ra",
+   "gia_tri": 10.3,
+   "don_vi": "triệu tấn",
+   "ky": "9T/2026",
+   "nguon": [
+    "bpl_sl"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "+39%",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Thép cuộn cán nóng (HRC) bán ra",
+   "gia_tri": 2,
+   "don_vi": "triệu tấn",
+   "ky": "Q3/2026",
+   "nguon": [
+    "h24_sl"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Trên 2 triệu tấn; +64% so với cùng kỳ",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Thép xây dựng và thép cuộn chất lượng cao",
+   "gia_tri": 1.3,
+   "don_vi": "triệu tấn",
+   "ky": "Q3/2026",
+   "nguon": [
+    "bpl_sl"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "+26%",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Heo cung cấp ra thị trường",
+   "gia_tri": 365000,
+   "don_vi": "con",
+   "ky": "9T/2026",
+   "nguon": [
+    "vb1026"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Thức ăn chăn nuôi",
+   "gia_tri": 274000,
+   "don_vi": "tấn",
+   "ky": "9T/2026",
+   "nguon": [
+    "vb1026"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "cach_tinh": ""
+  }
+ ],
+ "su_kien": [
+  {
+   "ngay": "1992",
+   "noi_dung": "Thành lập Công ty TNHH Thiết bị Phụ tùng Hòa Phát",
+   "loai": "lich_su",
+   "nguon": [
+    "vs_hs"
+   ]
+  },
+  {
+   "ngay": "2007-01",
+   "noi_dung": "Tái cấu trúc theo mô hình tập đoàn",
+   "loai": "tai_cau_truc",
+   "nguon": [
+    "vs_hs"
+   ]
+  },
+  {
+   "ngay": "2025-09",
+   "noi_dung": "Khu liên hợp gang thép Dung Quất 2 hoàn thành đồng bộ",
+   "loai": "mo_rong",
+   "nguon": [
+    "tcct_dq2"
+   ]
+  },
+  {
+   "ngay": "2026-04",
+   "noi_dung": "ĐHĐCĐ: bầu HĐQT và Ban kiểm soát nhiệm kỳ 2026–2031",
+   "loai": "quan_tri",
+   "nguon": [
+    "bm_dh"
+   ]
+  },
+  {
+   "ngay": "2026-04",
+   "noi_dung": "Con trai Trần Vũ Minh mua thêm gần 33 triệu cổ phiếu, nâng lên 2,73%",
+   "loai": "von",
+   "nguon": [
+    "zn0426"
+   ]
+  },
+  {
+   "ngay": "2026-10-29",
+   "noi_dung": "KQKD 9 tháng: LNST 23.746 tỷ, vượt kế hoạch năm",
+   "loai": "ket_qua",
+   "nguon": [
+    "bpl1026"
+   ]
+  },
+  {
+   "ngay": "2026-11-27",
+   "noi_dung": "Lập công ty Nguyên vật liệu Hòa Phát, dự kiến sở hữu 99,9%",
+   "loai": "mo_rong",
+   "nguon": [
+    "cafef1126"
+   ]
+  }
+ ],
+ "doi_chieu": [
+  {
+   "chi_tieu": "Tỷ trọng thép trong doanh thu 9T/2026",
+   "cac_so": [
+    [
+     "97%",
+     "Vietbao (dẫn thông cáo)",
+     "vb1026"
+    ],
+    [
+     "khoảng 96%",
+     "Vietbao bài nợ vay",
+     "vb1126"
+    ]
+   ],
+   "ket_luan": "Chênh do làm tròn hoặc cách gộp \"thép và sản phẩm liên quan\"; cần BCTC theo bộ phận."
+  }
+ ],
+ "chua_co": [
+  "Tỷ lệ sở hữu tại từng công ty con (thuyết minh BCTC Q3/2026).",
+  "Tổng tài sản, vốn chủ sở hữu 30/09/2026.",
+  "Cơ cấu nợ vay theo ngân hàng và kỳ hạn.",
+  "Danh sách HĐQT nhiệm kỳ 2026–2031.",
+  "Doanh thu Q1 và Q2/2026 tách riêng."
+ ],
+ "rui_ro": [
+  {
+   "muc": "Nợ vay ngắn hạn tăng",
+   "noi_dung": "Dư nợ vay vượt 105.700 tỷ, cao nhất lịch sử, phần lớn ngắn hạn.",
+   "nguon": [
+    "vb1126"
+   ]
+  },
+  {
+   "muc": "Giá thép",
+   "noi_dung": "Giá thép thành phẩm vào pha điều chỉnh; tăng trưởng dựa nhiều vào sản lượng Dung Quất 2.",
+   "nguon": [
+    "bpl1026"
+   ]
+  },
+  {
+   "muc": "Tập trung một ngành",
+   "noi_dung": "Thép chiếm 96–97% doanh thu và 77% lợi nhuận.",
+   "nguon": [
+    "vb1026",
+    "vb1126"
+   ]
+  }
+ ],
+ "gioi_thieu": "Nhà sản xuất thép lớn nhất Việt Nam; thép chiếm khoảng 96–97% doanh thu. Gia đình người sáng lập Trần Đình Long nắm khoảng 35% vốn. Khu liên hợp Dung Quất 2 kéo sản lượng thép cuộn cán nóng tăng mạnh từ 2025.",
+ "kiem_soat": {
+  "nhom": [
+   "tdl",
+   "vth",
+   "tvm"
+  ],
+  "ten_nhom": "Gia đình ông Trần Đình Long (chưa tính Đại Phong)",
+  "chu_thich_co_dong": "Theo báo cáo cổ đông lớn 2026.",
+  "nguon_co_dong": [
+   "ssv0826",
+   "cafef1126"
+  ],
+  "ghi_chu": "Báo chí cộng cả phần qua Công ty Đại Phong thì nhóm gia đình và bên liên quan nắm khoảng 35,45%. Hòa Phát có gần 300.000 cổ đông, nhiều nhất sàn.",
+  "nguon": [
+   "dbnd"
+  ]
+ },
+ "no_vay": {
+  "chu_thich": "Dư nợ vay lần đầu vượt 100.000 tỷ, chủ yếu vay ngắn hạn làm vốn lưu động sau khi Dung Quất 2 vận hành.",
+  "co_cau": {
+   "ky": "30/09/2026",
+   "chu_thich": "Nguồn báo chí; cơ cấu chi tiết chờ BCTC.",
+   "nguon": [
+    "vb1126"
+   ],
+   "dong": [
+    [
+     "Tổng nợ vay, 30/09/2026",
+     "> 105.700 tỷ",
+     [
+      "vb1126"
+     ]
+    ],
+    [
+     "Tính chất",
+     "Phần lớn ngắn hạn, phục vụ vốn lưu động",
+     [
+      "vb1126"
+     ]
+    ]
+   ]
+  },
+  "trai_phieu": []
+ }
+}

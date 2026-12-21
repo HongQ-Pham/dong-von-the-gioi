@@ -105,16 +105,57 @@ def owner_from_branch(branch: str) -> str:
     return "khác"
 
 
+def _rest(path: str) -> list:
+    """Gọi REST, gom mọi trang; mỗi phần tử in ra một dòng JSON nhờ --jq."""
+    res = run_gh(["api", "--paginate", path, "--jq", ".[] | tojson"])
+    return [json.loads(line) for line in (res.stdout or "").splitlines() if line.strip()]
+
+
 def fetch_state(repo: str) -> tuple[list[dict], list[dict]]:
-    issues = gh_json([
-        "issue", "list", "-R", repo, "--state", "open", "--limit", "50",
-        "--json", "number,title,labels,comments,updatedAt",
-    ])
-    prs = gh_json([
-        "pr", "list", "-R", repo, "--state", "open", "--limit", "30",
-        "--json", "number,title,headRefName,files,updatedAt",
-    ])
-    return issues or [], prs or []
+    """Đọc Issue và PR đang mở. Thử gh (GraphQL) trước; nếu môi trường chặn GraphQL
+    (như máy của Claude) thì chuyển sang REST để hai bên luôn thấy cùng một bảng việc."""
+    try:
+        issues = gh_json([
+            "issue", "list", "-R", repo, "--state", "open", "--limit", "100",
+            "--json", "number,title,labels,comments,updatedAt",
+        ])
+        prs = gh_json([
+            "pr", "list", "-R", repo, "--state", "open", "--limit", "50",
+            "--json", "number,title,headRefName,files,updatedAt",
+        ])
+        return issues or [], prs or []
+    except subprocess.CalledProcessError:
+        pass
+    issues = []
+    for it in _rest(f"repos/{repo}/issues?state=open&per_page=100"):
+        if it.get("pull_request"):
+            continue
+        labels = [{"name": l["name"]} for l in it.get("labels", [])]
+        comments = []
+        if any(l["name"] == "dang-lam" for l in labels):
+            comments = [{"body": c.get("body", ""), "createdAt": c.get("created_at", "")}
+                        for c in _rest(f"repos/{repo}/issues/{it['number']}/comments?per_page=100")]
+        issues.append({"number": it["number"], "title": it["title"], "labels": labels,
+                       "comments": comments, "updatedAt": it.get("updated_at", "")})
+    prs = []
+    for pr in _rest(f"repos/{repo}/pulls?state=open&per_page=50"):
+        files = [{"path": f["filename"]} for f in _rest(f"repos/{repo}/pulls/{pr['number']}/files?per_page=100")]
+        prs.append({"number": pr["number"], "title": pr["title"], "headRefName": pr["head"]["ref"],
+                    "files": files, "updatedAt": pr.get("updated_at", "")})
+    return issues, prs
+
+
+LOCK_TTL_H = 48  # khóa Issue quá 48 giờ không gia hạn thì coi là hết hạn
+
+
+def claim_expired(claim: dict | None) -> bool:
+    if not claim or not claim.get("at"):
+        return False
+    try:
+        at = dt.datetime.fromisoformat(claim["at"].replace("Z", "+00:00"))
+    except ValueError:
+        return False
+    return (dt.datetime.now(dt.timezone.utc) - at).total_seconds() > LOCK_TTL_H * 3600
 
 
 def build_locks(issues: list[dict], prs: list[dict]) -> dict[str, list[dict]]:
@@ -130,6 +171,8 @@ def build_locks(issues: list[dict], prs: list[dict]) -> dict[str, list[dict]]:
         if "dang-lam" not in lnames:
             continue
         claim = parse_latest_claim(iss.get("comments", []))
+        if claim_expired(claim):
+            continue
         who = claim["who"] if claim else owner_from_labels(iss.get("labels", []))
         for f in (claim["files"] if claim else []):
             add(f, {"kind": "Issue", "num": iss["number"], "who": who, "title": iss["title"]})
@@ -161,7 +204,8 @@ def cmd_xem(repo: str) -> int:
         who = claim["who"] if claim else owner_from_labels(iss.get("labels", []))
         locked = ", ".join(claim["files"]) if (claim and claim["files"]) else "chưa khai báo tệp"
         branch = claim["branch"] if claim else "—"
-        print(f"   • #{iss['number']} [{who}] {iss['title']}")
+        exp = " ⏳ KHÓA HẾT HẠN (quá %d giờ) — không còn chặn, nên nhắc chủ việc gia hạn hoặc trả việc" % LOCK_TTL_H if claim_expired(claim) else ""
+        print(f"   • #{iss['number']} [{who}] {iss['title']}{exp}")
         print(f"     Nhánh: {branch} | Khóa tệp: {locked}")
 
     print(f"\n2. PULL REQUEST ĐANG MỞ ({len(prs)} PR):")
@@ -310,7 +354,21 @@ CLAUDE_SIGNALS = (
     ("gdp", "GDP"),
     ("lam phat", "lạm phát"),
     ("vn30", "VN30"),
-    ("doanh nghiep", "hồ sơ doanh nghiệp"),
+    ("ho so", "hồ sơ doanh nghiệp"),
+    ("co dong", "cổ đông"),
+    ("doanh thu", "doanh thu"),
+    ("loi nhuan", "lợi nhuận"),
+    ("kiem tra so", "kiểm tra số"),
+    ("kiem chung", "kiểm chứng"),
+    ("dung khong", "số có đúng không"),
+    ("sai so", "số sai"),
+    ("nguon", "nguồn số liệu"),
+    ("vn-index", "VN-Index"),
+    ("vnindex", "VN-Index"),
+    ("chi so", "chỉ số"),
+    ("ty gia", "tỷ giá"),
+    ("lich", "lịch tự động"),
+    ("hang ngay", "lịch tự động"),
     ("trai phieu", "trái phiếu"),
     ("no vay", "nợ vay"),
     ("so huu", "sở hữu"),
@@ -324,6 +382,18 @@ CLAUDE_SIGNALS = (
     (".py", "script .py"),
     ("cron", "cron/workflow"),
     ("workflow", "workflow"),
+)
+
+# Dấu hiệu "tính năng/trang mới": cần cả dữ liệu lẫn giao diện -> dây chuyền 2 nhịp
+FEATURE_SIGNALS = (
+    ("trang moi", "trang mới"),
+    ("lam trang", "làm trang"),
+    ("tinh nang", "tính năng mới"),
+    ("so sanh", "trang so sánh"),
+    ("bieu do", "biểu đồ"),
+    ("song dong", "trình bày sống động"),
+    ("dashboard", "dashboard"),
+    ("ban do moi", "bản đồ mới"),
 )
 
 ANTIGRAVITY_SIGNALS = (
@@ -348,7 +418,12 @@ ANTIGRAVITY_SIGNALS = (
     ("browser", "browser"),
     ("chup anh", "chụp ảnh màn hình"),
     ("screenshot", "screenshot"),
-    ("kiem tra", "kiểm thử trực quan"),
+    ("tren may", "kiểm thử trên máy thật"),
+    ("hien thi", "hiển thị"),
+    ("iphone", "iPhone"),
+    ("android", "Android"),
+    ("hieu ung", "hiệu ứng"),
+    ("chuyen dong", "chuyển động"),
     ("kiem thu", "kiểm thử"),
     ("console", "Console"),
     ("fps", "FPS/độ mượt"),
@@ -361,7 +436,8 @@ ANTIGRAVITY_SIGNALS = (
     ("favicon", "favicon"),
     ("seo", "SEO/chia sẻ"),
     ("chong chu", "lỗi chồng chữ"),
-    ("tran", "lỗi tràn khung"),
+    ("tran ngang", "lỗi tràn khung"),
+    ("tran khung", "lỗi tràn khung"),
     ("bang gia", "giao diện bảng giá"),
 )
 
@@ -387,7 +463,17 @@ def cmd_phan_loai(text: str) -> int:
     print(f"- Dấu hiệu thiên về Claude ({len(c_hits)}): {', '.join(c_hits) if c_hits else 'không rõ'}")
     print(f"- Dấu hiệu thiên về Antigravity ({len(a_hits)}): {', '.join(a_hits) if a_hits else 'không rõ'}\n")
 
-    if c_hits and a_hits:
+    f_hits = match_signals(folded, FEATURE_SIGNALS)
+    if f_hits:
+        print(f"- Dấu hiệu tính năng mới ({len(f_hits)}): {', '.join(f_hits)}\n")
+    two_step = bool(f_hits) or (c_hits and a_hits and max(len(c_hits), len(a_hits)) < 2 * min(len(c_hits), len(a_hits)))
+    if not two_step and c_hits and a_hits:
+        # Một bên áp đảo (gấp đôi trở lên): giao cho bên đó, bên kia chỉ hỗ trợ nếu cần
+        if len(c_hits) >= 2 * len(a_hits):
+            a_hits = []
+        else:
+            c_hits = []
+    if two_step:
         print("👉 Gợi ý phân công: DÂY CHUYỀN 2 NHỊP (Claude → Antigravity)")
         print("   • Nhịp 1 [claude]: thu thập số liệu chính thức, tạo/cập nhật JSON & script, dựng khung chạy được → mở PR và bàn giao.")
         print("   • Nhịp 2 [antigravity]: sau khi Nhịp 1 xong, kiểm thử trên trình duyệt thật (1440px & 390px), đánh bóng UI/UX, kiểm tra Console → mở PR hoàn thiện.")
@@ -401,6 +487,7 @@ def cmd_phan_loai(text: str) -> int:
     else:
         print("👉 Chưa đủ tín hiệu để phân loại tự động.")
         print("   • Chạy `python3 scripts/phoi_hop.py` để xem ai đang rảnh và không đụng tệp khóa, hoặc hỏi Minh xác nhận.")
+    print("\n(Đây là gợi ý theo từ khóa; Minh là người quyết cuối cùng.)")
     return 0
 
 

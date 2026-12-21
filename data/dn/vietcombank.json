@@ -1,0 +1,777 @@
+{
+ "phien_ban": "2026-12-21",
+ "ten": "Ngân hàng TMCP Ngoại thương Việt Nam",
+ "ma": "VCB",
+ "san": "HOSE",
+ "luu_y": "Chỉ dùng thông tin đã công bố công khai. Không phải khuyến nghị đầu tư.",
+ "nguon": {
+  "vnf1126": {
+   "ten": "VietnamFinance — So \"găng\" lợi nhuận ba ngân hàng quốc doanh 9 tháng 2026",
+   "ngay": "02/11/2026",
+   "url": "https://vietnamfinance.vn/so-gang-loi-nhuan-ba-ngan-hang-quoc-doanh-sau-9-thang-nam-2026-d153036.html",
+   "loai": "Báo chí"
+  },
+  "dsc1226": {
+   "ten": "DSC — VCB (Q3/2026): Thận trọng trong mở rộng tín dụng",
+   "ngay": "04/12/2026",
+   "url": "https://dsc.com.vn/bao-cao-phan-tich/vcb-capnhat26q3",
+   "loai": "Công ty chứng khoán"
+  },
+  "sb_vcb": {
+   "ten": "Stockbiz (tổng hợp báo cáo DSC, Shinhan về Q2/2026)",
+   "ngay": "2026",
+   "url": "https://stockbiz.vn/zh/markets/research?ma=VCB",
+   "loai": "Tổng hợp thị trường"
+  },
+  "vnp1026": {
+   "ten": "VietnamPlus — Ngân hàng tăng lợi nhuận nhờ hoạt động cốt lõi",
+   "ngay": "10/2026",
+   "url": "https://www.vietnamplus.vn/ngan-hang-tang-loi-nhuan-nho-hoat-dong-kinh-doanh-cot-loi-post1145519.vnp",
+   "loai": "Báo chí"
+  },
+  "vnb1026": {
+   "ten": "VnBusiness — Cuộc phân hóa nghìn tỷ tại nhóm ngân hàng quý III/2026",
+   "ngay": "11/2026",
+   "url": "https://vnbusiness.vn/cuoc-phan-hoa-nghin-ty-tai-nhom-ngan-hang-quy-iii2026.html",
+   "loai": "Báo chí"
+  },
+  "h24_vcb": {
+   "ten": "24hmoney — VCB: Có gì kỳ vọng cho cuối 2026",
+   "ngay": "11/2026",
+   "url": "https://24hmoney.vn/news/vcb-co-gi-ky-vong-cho-cuoi-2026-c30a2863625.html",
+   "loai": "Báo chí"
+  },
+  "vs_cd": {
+   "ten": "Vietstock — Cổ đông lớn VCB (31/12/2025)",
+   "ngay": "31/12/2025",
+   "url": "https://finance.vietstock.vn/VCB/co-dong-lon.htm",
+   "loai": "Tổng hợp thị trường"
+  },
+  "vs_hs": {
+   "ten": "Vietstock — Hồ sơ doanh nghiệp VCB (danh sách công ty con)",
+   "ngay": "2026",
+   "url": "https://finance.vietstock.vn/VCB/ho-so-doanh-nghiep.htm",
+   "loai": "Tổng hợp thị trường"
+  },
+  "acbs0826": {
+   "ten": "ACBS — Cập nhật VCB",
+   "ngay": "07/08/2026",
+   "url": "https://acbs.com.vn/acbsmedia/2026/08/VCB_cap-nhat_ACBS_07.08.2026-VN.pdf",
+   "loai": "Công ty chứng khoán"
+  },
+  "bbw_pp": {
+   "ten": "BBW — Mizuho dự kiến nâng sở hữu tại Vietcombank lên 16,5%",
+   "ngay": "2026",
+   "url": "https://bbw.vn/mizuho-du-kien-nang-so-huu-tai-vietcombank-len-165-62020.html",
+   "loai": "Báo chí"
+  },
+  "vnb_pp": {
+   "ten": "VnBusiness — Hai nhà đầu tư lớn rót gần 80% vốn vào đợt phát hành 17.800 tỷ của Vietcombank",
+   "ngay": "2026",
+   "url": "https://vnbusiness.vn/hai-nha-dau-tu-lon-rot-gan-80-von-vao-dot-phat-hanh-17800-ty-dong-cua-vietcombank.html",
+   "loai": "Báo chí"
+  },
+  "h24_mz": {
+   "ten": "24hmoney — Mizuho tiếp tục rót thêm tiền vào Vietcombank",
+   "ngay": "11/2026",
+   "url": "https://24hmoney.vn/news/mot-ong-lon-nhat-ban-tiep-tuc-rot-them-tien-vao-vietcombank-c4a2856748.html",
+   "loai": "Báo chí"
+  },
+  "vnba_dh": {
+   "ten": "Hiệp hội Ngân hàng — ĐHĐCĐ Vietcombank 2026",
+   "ngay": "2026",
+   "url": "https://vnba.org.vn/vi/dhdcd-vietcombank-2026--thong-qua-ke-hoach-phat-hanh-hon-1-ty-co-phieu--de-ngo-co-hoi-hien-dien-tai-trung-tam-tai-chinh-quoc-te-viet-nam-21611.htm",
+   "loai": "Báo chí"
+  },
+  "sb_dh": {
+   "ten": "Stockbiz (Nhịp sống thị trường) — Chủ tịch Vietcombank về đợt chào bán riêng lẻ",
+   "ngay": "04/2026",
+   "url": "https://stockbiz.vn/tin-tuc/chu-tich-vietcombank-mizuho-se-tham-gia-dot-chao-ban-co-phieu-rieng-le-muc-tieu-hoan-tat-trong-nam-2026/39748785",
+   "loai": "Tổng hợp thị trường"
+  },
+  "bm_kh": {
+   "ten": "Báo Mới — Kế hoạch 2026 của Vietcombank",
+   "ngay": "2026",
+   "url": "https://baomoi.com/vietcombank-ghi-nhan-quy-lai-thuan-cao-nhat-lich-su-c55079192.epi",
+   "loai": "Báo chí"
+  },
+  "vnn_b3": {
+   "ten": "VietNamNet — Vietcombank 6 tháng đầu năm (Basel III, Moody's)",
+   "ngay": "2026",
+   "url": "https://vietnamnet.vn/vietcombank-6-thang-dau-nam-mo-rong-dong-luc-tang-truong-2535646.html",
+   "loai": "Báo chí"
+  }
+ },
+ "thuc_the": [
+  {
+   "id": "vcb",
+   "ten": "Ngân hàng TMCP Ngoại thương Việt Nam",
+   "loai": "ngan_hang",
+   "ma": "VCB",
+   "san": "HOSE",
+   "ngan": "Vietcombank",
+   "trungtam": true,
+   "mo_ta": "Ngân hàng thương mại nhà nước nắm cổ phần chi phối."
+  },
+  {
+   "id": "sbv",
+   "ten": "Ngân hàng Nhà nước Việt Nam",
+   "loai": "nha_nuoc",
+   "ngan": "NHNN"
+  },
+  {
+   "id": "mizuho",
+   "ten": "Mizuho Bank, Ltd.",
+   "loai": "ngan_hang",
+   "ngan": "Mizuho",
+   "nuoc_ngoai": true,
+   "nganh": "Ngân hàng Nhật Bản"
+  },
+  {
+   "id": "scic",
+   "ten": "Tổng Công ty Đầu tư và Kinh doanh vốn Nhà nước (SCIC)",
+   "loai": "nha_nuoc",
+   "ngan": "SCIC"
+  },
+  {
+   "id": "ntt",
+   "ten": "Nguyễn Thanh Tùng",
+   "loai": "ca_nhan",
+   "vai": "Chủ tịch HĐQT"
+  },
+  {
+   "id": "lqv",
+   "ten": "Lê Quang Vinh",
+   "loai": "ca_nhan",
+   "vai": "Thành viên HĐQT, Tổng Giám đốc"
+  },
+  {
+   "id": "vcbs",
+   "ten": "Công ty TNHH Chứng khoán Vietcombank",
+   "loai": "cong_ty",
+   "ngan": "VCBS"
+  },
+  {
+   "id": "vcbl",
+   "ten": "Công ty TNHH MTV Cho thuê Tài chính Vietcombank",
+   "loai": "cong_ty",
+   "ngan": "VCB Leasing"
+  },
+  {
+   "id": "vcblao",
+   "ten": "Ngân hàng TNHH Ngoại thương Việt Nam tại Lào",
+   "loai": "cong_ty",
+   "ngan": "VCB Lào"
+  },
+  {
+   "id": "vinafico",
+   "ten": "Công ty Tài chính Việt Nam tại Hồng Kông (Vinafico)",
+   "loai": "cong_ty",
+   "ngan": "Vinafico"
+  },
+  {
+   "id": "vcbr",
+   "ten": "Công ty TNHH MTV Kiều hối Vietcombank",
+   "loai": "cong_ty",
+   "ngan": "VCB Kiều hối"
+  },
+  {
+   "id": "vcbf",
+   "ten": "Công ty liên doanh Quản lý Quỹ đầu tư chứng khoán Vietcombank",
+   "loai": "cong_ty",
+   "ngan": "VCBF"
+  },
+  {
+   "id": "vcb198",
+   "ten": "Công ty TNHH Cao ốc Vietcombank 198",
+   "loai": "cong_ty",
+   "ngan": "Cao ốc VCB 198"
+  },
+  {
+   "id": "bonday",
+   "ten": "Công ty Liên doanh TNHH Vietcombank Bonday Bến Thành",
+   "loai": "cong_ty",
+   "ngan": "VCB Bonday Bến Thành"
+  }
+ ],
+ "quan_he": [
+  {
+   "tu": "sbv",
+   "den": "vcb",
+   "loai": "so_huu",
+   "ty_le": 74.8,
+   "ngay": "31/12/2025",
+   "nguon": [
+    "vs_cd",
+    "acbs0826"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Cơ quan đại diện chủ sở hữu phần vốn nhà nước."
+  },
+  {
+   "tu": "mizuho",
+   "den": "vcb",
+   "loai": "so_huu",
+   "ty_le": 15.0,
+   "ngay": "31/12/2025",
+   "nguon": [
+    "vs_cd",
+    "acbs0826"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Cổ đông chiến lược từ 2011; dự kiến lên 16,5% nếu đợt chào bán riêng lẻ hoàn tất."
+  },
+  {
+   "tu": "scic",
+   "den": "vcb",
+   "loai": "gop_von",
+   "ty_le": null,
+   "ngay": "dự kiến 2026",
+   "nguon": [
+    "bbw_pp"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Dự kiến mua 100,4 triệu cổ phiếu trong đợt chào bán riêng lẻ; chưa có xác nhận hoàn tất."
+  },
+  {
+   "tu": "vcb",
+   "den": "vcbs",
+   "loai": "so_huu",
+   "ty_le": null,
+   "ngay": "2026",
+   "nguon": [
+    "vs_hs"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Có trong danh sách công ty con, liên doanh; tỷ lệ chưa có từ nguồn công khai đã đọc."
+  },
+  {
+   "tu": "vcb",
+   "den": "vcbl",
+   "loai": "so_huu",
+   "ty_le": null,
+   "ngay": "2026",
+   "nguon": [
+    "vs_hs"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Có trong danh sách công ty con, liên doanh; tỷ lệ chưa có từ nguồn công khai đã đọc."
+  },
+  {
+   "tu": "vcb",
+   "den": "vcblao",
+   "loai": "so_huu",
+   "ty_le": null,
+   "ngay": "2026",
+   "nguon": [
+    "vs_hs"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Có trong danh sách công ty con, liên doanh; tỷ lệ chưa có từ nguồn công khai đã đọc."
+  },
+  {
+   "tu": "vcb",
+   "den": "vinafico",
+   "loai": "so_huu",
+   "ty_le": null,
+   "ngay": "2026",
+   "nguon": [
+    "vs_hs"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Có trong danh sách công ty con, liên doanh; tỷ lệ chưa có từ nguồn công khai đã đọc."
+  },
+  {
+   "tu": "vcb",
+   "den": "vcbr",
+   "loai": "so_huu",
+   "ty_le": null,
+   "ngay": "2026",
+   "nguon": [
+    "vs_hs"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Có trong danh sách công ty con, liên doanh; tỷ lệ chưa có từ nguồn công khai đã đọc."
+  },
+  {
+   "tu": "vcb",
+   "den": "vcbf",
+   "loai": "so_huu",
+   "ty_le": null,
+   "ngay": "2026",
+   "nguon": [
+    "vs_hs"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Có trong danh sách công ty con, liên doanh; tỷ lệ chưa có từ nguồn công khai đã đọc."
+  },
+  {
+   "tu": "vcb",
+   "den": "vcb198",
+   "loai": "so_huu",
+   "ty_le": null,
+   "ngay": "2026",
+   "nguon": [
+    "vs_hs"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Có trong danh sách công ty con, liên doanh; tỷ lệ chưa có từ nguồn công khai đã đọc."
+  },
+  {
+   "tu": "vcb",
+   "den": "bonday",
+   "loai": "so_huu",
+   "ty_le": null,
+   "ngay": "2026",
+   "nguon": [
+    "vs_hs"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Có trong danh sách công ty con, liên doanh; tỷ lệ chưa có từ nguồn công khai đã đọc."
+  },
+  {
+   "tu": "ntt",
+   "den": "vcb",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "04/2026",
+   "nguon": [
+    "sb_dh"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Chủ tịch HĐQT"
+  },
+  {
+   "tu": "lqv",
+   "den": "vcb",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "04/2026",
+   "nguon": [
+    "vnba_dh"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Thành viên HĐQT, Tổng Giám đốc"
+  }
+ ],
+ "tai_chinh": {
+  "chinh": [
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 40440,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "vnf1126",
+     "dsc1226"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+22,1%; đạt ~87% kế hoạch năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 2682409,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnf1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+9,8% từ đầu năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Cho vay khách hàng",
+    "gia_tri": 1816093,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnf1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+8,5%; ngành +11,6%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tỷ lệ nợ xấu",
+    "gia_tri": 0.71,
+    "don_vi": "%",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnf1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Bao phủ nợ xấu ≈243%",
+    "cach_tinh": ""
+   }
+  ],
+  "quy": [
+   {
+    "ky": "Q1/2026",
+    "gia_tri": 11802,
+    "nguon": [
+     "sb_vcb"
+    ],
+    "cach_tinh": "= 6T (29.222) − Q2 (17.420)",
+    "tin_cay": "trung_binh"
+   },
+   {
+    "ky": "Q2/2026",
+    "gia_tri": 17420,
+    "nguon": [
+     "sb_vcb"
+    ]
+   },
+   {
+    "ky": "Q3/2026",
+    "gia_tri": 11218,
+    "nguon": [
+     "dsc1226",
+     "vnf1126"
+    ]
+   }
+  ],
+  "kqkd": [
+   {
+    "chi_tieu": "Tổng thu nhập hoạt động (TOI)",
+    "gia_tri": 25431,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "dsc1226",
+     "h24_vcb"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+40,9%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 11218,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "dsc1226"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−0,2% vì đẩy mạnh trích lập",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "NIM",
+    "gia_tri": 2.72,
+    "don_vi": "%",
+    "ky": "Q3/2026",
+    "nguon": [
+     "h24_vcb"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Quý phục hồi đầu tiên sau 3 quý giảm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng thu nhập hoạt động (TOI)",
+    "gia_tri": 72983,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "dsc1226"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+37%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 40440,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "dsc1226",
+     "vnf1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chi phí nhân viên",
+    "gia_tri": 13489,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "vnf1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+28,5%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế kế hoạch",
+    "gia_tri": 46221,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2026",
+    "nguon": [
+     "bm_kh"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+5%; nợ xấu dưới 1,5%",
+    "cach_tinh": ""
+   }
+  ],
+  "can_doi": [
+   {
+    "chi_tieu": "Tiền gửi khách hàng",
+    "gia_tri": 1781703,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnf1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+6,5%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng huy động (tiền gửi và giấy tờ có giá)",
+    "gia_tri": 1829095,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnf1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+7,6%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Nợ xấu (nhóm 3–5)",
+    "gia_tri": 12818,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnf1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Tăng 0,13 điểm % từ đầu năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Số cổ phiếu lưu hành",
+    "gia_tri": 8356,
+    "don_vi": "triệu cổ phiếu",
+    "ky": "08/2026",
+    "nguon": [
+     "acbs0826"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   }
+  ],
+  "tinh_ra": [
+   {
+    "chi_tieu": "Cho vay / tiền gửi khách hàng",
+    "cong_thuc": "1.816.093 / 1.781.703",
+    "ket_qua": 101.9,
+    "don_vi": "%",
+    "ky": "30/09/2026"
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế trên mỗi nhân viên, 9 tháng",
+    "cong_thuc": "40.440 tỷ / 23.260 người",
+    "ket_qua": 1.74,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026"
+   }
+  ],
+  "ten_quy": "Lợi nhuận trước thuế",
+  "chu_thich_quy": "Q3 đi ngang so với cùng kỳ vì tăng trích lập dự phòng. Q2 có hơn 3.000 tỷ thu nhập một lần từ hợp nhất công ty con sở hữu tòa nhà Vietcombank Bến Thành."
+ },
+ "hoat_dong": [
+  {
+   "chi_tieu": "Nhân sự",
+   "gia_tri": 23260,
+   "don_vi": "người",
+   "ky": "30/09/2026",
+   "nguon": [
+    "vnf1126"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "−197 từ đầu năm",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Thu nhập bình quân",
+   "gia_tri": 64.4,
+   "don_vi": "triệu đồng/tháng",
+   "ky": "9T/2026",
+   "nguon": [
+    "vnf1126"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Tăng trưởng tín dụng",
+   "gia_tri": 8.5,
+   "don_vi": "%",
+   "ky": "9T/2026",
+   "nguon": [
+    "h24_vcb",
+    "vnf1126"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Bình quân ngành 11,6%",
+   "cach_tinh": ""
+  }
+ ],
+ "su_kien": [
+  {
+   "ngay": "2011",
+   "noi_dung": "Mizuho mua 15% vốn với 567,3 triệu USD, thành cổ đông chiến lược",
+   "loai": "von",
+   "nguon": [
+    "h24_mz"
+   ]
+  },
+  {
+   "ngay": "2026-03",
+   "noi_dung": "Áp dụng phương pháp tiêu chuẩn Basel III; Moody's nâng triển vọng lên \"Tích cực\"",
+   "loai": "quan_tri",
+   "nguon": [
+    "vnn_b3"
+   ]
+  },
+  {
+   "ngay": "2026-04-24",
+   "noi_dung": "ĐHĐCĐ thường niên: thông qua phát hành riêng lẻ hơn 543 triệu cổ phiếu (+6,5% vốn)",
+   "loai": "quan_tri",
+   "nguon": [
+    "sb_dh",
+    "vnba_dh"
+   ]
+  },
+  {
+   "ngay": "2026-06",
+   "noi_dung": "Hợp nhất công ty con sở hữu tòa nhà Vietcombank Bến Thành, ghi nhận hơn 3.000 tỷ thu nhập",
+   "loai": "tai_cau_truc",
+   "nguon": [
+    "sb_vcb"
+   ]
+  },
+  {
+   "ngay": "2026",
+   "noi_dung": "Chốt phương án chào bán riêng lẻ 17.817 tỷ cho 6 nhà đầu tư; Mizuho dự kiến mua 184,7 triệu cổ phiếu",
+   "loai": "von",
+   "nguon": [
+    "bbw_pp",
+    "vnb_pp"
+   ]
+  },
+  {
+   "ngay": "2026-10",
+   "noi_dung": "KQKD 9 tháng: LNTT 40.440 tỷ (+22,1%)",
+   "loai": "ket_qua",
+   "nguon": [
+    "vnf1126"
+   ]
+  },
+  {
+   "ngay": "2026-11-09",
+   "noi_dung": "Lãnh đạo Mizuho và Vietcombank gặp tại Tokyo về kế hoạch góp thêm vốn",
+   "loai": "von",
+   "nguon": [
+    "h24_mz"
+   ]
+  }
+ ],
+ "doi_chieu": [
+  {
+   "chi_tieu": "Lợi nhuận trước thuế 9T/2026",
+   "cac_so": [
+    [
+     "40.440 tỷ (+22,1%)",
+     "VietnamFinance, DSC, VietnamPlus",
+     "vnf1126"
+    ],
+    [
+     "43.789 tỷ (+32%)",
+     "VnBusiness",
+     "vnb1026"
+    ]
+   ],
+   "ket_luan": "Ba nguồn khớp 40.440 tỷ; số của VnBusiness nhiều khả năng nhầm với ngân hàng khác."
+  },
+  {
+   "chi_tieu": "LNTT Q3/2026",
+   "cac_so": [
+    [
+     "11.218 tỷ",
+     "DSC",
+     "dsc1226"
+    ],
+    [
+     "11.200 tỷ",
+     "VietnamPlus (làm tròn)",
+     "vnp1026"
+    ]
+   ],
+   "ket_luan": "Khớp."
+  }
+ ],
+ "chua_co": [
+  "Tỷ lệ sở hữu tại từng công ty con (thuyết minh BCTC).",
+  "Vốn chủ sở hữu và hệ số an toàn vốn (CAR) 30/09/2026.",
+  "CASA và thu nhập lãi thuần Q3/2026 từ BCTC gốc.",
+  "Danh sách đầy đủ HĐQT và Ban điều hành 2026.",
+  "Kết quả cuối cùng của đợt chào bán riêng lẻ 17.817 tỷ."
+ ],
+ "rui_ro": [
+  {
+   "muc": "Tín dụng tăng chậm",
+   "noi_dung": "Cho vay tăng 8,5% trong 9 tháng, thấp hơn bình quân ngành 11,6%.",
+   "nguon": [
+    "h24_vcb"
+   ]
+  },
+  {
+   "muc": "Chi phí dự phòng tăng",
+   "noi_dung": "Lợi nhuận Q3/2026 đi ngang so với cùng kỳ do đẩy mạnh trích lập.",
+   "nguon": [
+    "dsc1226"
+   ]
+  },
+  {
+   "muc": "Nợ xấu nhích lên",
+   "noi_dung": "Tỷ lệ nợ xấu 0,71%, tăng 0,13 điểm % so với đầu năm; vẫn thấp nhất nhóm quốc doanh.",
+   "nguon": [
+    "vnf1126"
+   ]
+  },
+  {
+   "muc": "Lợi nhuận một lần",
+   "noi_dung": "Q2/2026 có hơn 3.000 tỷ thu nhập từ hợp nhất công ty con sở hữu tòa nhà; loại khoản này thì LNTT Q2 tăng 30,7% thay vì 57,9%.",
+   "nguon": [
+    "sb_vcb"
+   ]
+  }
+ ],
+ "gioi_thieu": "Ngân hàng lợi nhuận lớn nhất Việt Nam. Nhà nước nắm 74,8%, Mizuho (Nhật Bản) là cổ đông chiến lược nước ngoài từ năm 2011. Lợi thế: chi phí vốn thấp và nợ xấu thấp nhất nhóm quốc doanh.",
+ "kiem_soat": {
+  "chu_thich_co_dong": "Danh sách cổ đông lớn tại 31/12/2025; ACBS ghi cùng tỷ lệ ở 08/2026. Khoảng 25,2% cổ phiếu tự do chuyển nhượng.",
+  "nguon_co_dong": [
+   "vs_cd",
+   "acbs0826"
+  ],
+  "ghi_chu": "Nhà nước kiểm soát tuyệt đối (74,8%). Cổ đông nước ngoài bị trần 30% tổng cộng; Mizuho đã dùng 15%.",
+  "nguon": [
+   "acbs0826"
+  ]
+ },
+ "no_vay": null
+}
