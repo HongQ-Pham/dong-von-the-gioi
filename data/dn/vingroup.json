@@ -1,0 +1,2093 @@
+{
+ "phien_ban": "2026-12-21",
+ "ten": "Tập đoàn Vingroup – CTCP",
+ "ma": "VIC",
+ "san": "HOSE",
+ "trung_tam": "vic",
+ "gioi_thieu": "Công ty mẹ của 20 đơn vị trong bản đồ này: bất động sản, ô tô điện, thép, nghỉ dưỡng, y tế, giáo dục, đường sắt tốc độ cao và năng lượng. Gia đình người sáng lập kiểm soát qua ba lớp sở hữu.",
+ "kiem_soat": {
+  "nhom": [
+   "pnv",
+   "pth",
+   "ptha",
+   "pnqa",
+   "pnmh",
+   "pnma"
+  ],
+  "ten_nhom": "Gia đình người sáng lập",
+  "chu_thich_co_dong": "Theo công bố gần nhất trước 29/09/2026.",
+  "nguon_co_dong": [
+   "tcbs0926"
+  ],
+  "ghi_chu": "Cách tính cho ông Vượng: trực tiếp 9,10% + qua VIG 94,8% × 32,59% + qua VinSpeed (51% trực tiếp và 35% qua VIG) × 10,79%. Bỏ qua vòng VIC → VinSpeed → VIC. VinEnergo chưa tính vì thiếu tỷ lệ. Cơ cấu VIG từ hồ sơ ĐHĐCĐ 04/2026, cơ cấu VinSpeed lúc thành lập.",
+  "nguon": [
+   "vg_dh",
+   "vnx_vs"
+  ]
+ },
+ "luu_y": "Bản xem trước. Chỉ dùng thông tin đã công bố công khai. Không phải khuyến nghị đầu tư.",
+ "nguon": {
+  "tcbs0926": {
+   "ten": "TCBS — Báo cáo phân tích lần đầu VIC",
+   "ngay": "29/09/2026",
+   "url": "https://www.tcbs.com.vn/wp-content/uploads/2026/09/20260929_VIC_Initiation_Report.pdf",
+   "loai": "Công ty chứng khoán"
+  },
+  "tcbs1126": {
+   "ten": "TCBS — Cập nhật KQKD Q3/2026 VIC",
+   "ngay": "16/11/2026",
+   "url": "https://www.tcbs.com.vn/wp-content/uploads/2026/11/20261116_VIC_Bao_cao_cap_nhat_KQKD_Q3_2026.pdf",
+   "loai": "Công ty chứng khoán"
+  },
+  "vcci0226": {
+   "ten": "VCCI — Doanh thu thuần hợp nhất 2025 của Vingroup",
+   "ngay": "03/02/2026",
+   "url": "https://www.vcci.com.vn/tin-tuc/doanh-thu-thuan-hop-nhat-nam-2025-cua-vingroup-dat-332770-ty-dong-tang-76",
+   "loai": "Báo chí"
+  },
+  "tbtc0126": {
+   "ten": "Thời báo Tài chính — Vingroup lãi 11.146 tỷ năm 2025",
+   "ngay": "30/01/2026",
+   "url": "https://thoibaotaichinhvietnam.vn/vingroup-lai-sau-thue-11146-ty-dong-dat-111-ke-hoach-nam-2025-191675.html",
+   "loai": "Báo chí"
+  },
+  "mka0126": {
+   "ten": "Mekong ASEAN — Vingroup lập kỷ lục doanh thu",
+   "ngay": "01/2026",
+   "url": "https://mekongasean.vn/vingroup-lap-ky-luc-doanh-thu-va-cu-a-de-da-nh-cho-nam-2026-51439.html",
+   "loai": "Báo chí"
+  },
+  "vnx0726": {
+   "ten": "VnExpress — Vingroup lãi lớn quý II/2026",
+   "ngay": "07/2026",
+   "url": "https://vnexpress.net/vingroup-lai-lon-5103671.html",
+   "loai": "Báo chí"
+  },
+  "vt0925": {
+   "ten": "VietTimes — Vingroup 6 tháng 2025",
+   "ngay": "09/2025",
+   "url": "https://viettimes.vn/vingroup-muon-huy-dong-3500-ty-tu-trai-phieu-de-co-cau-lai-no-post190001.html",
+   "loai": "Báo chí"
+  },
+  "vb1126": {
+   "ten": "Vietbao — Vingroup lãi 43.700 tỷ sau 9 tháng",
+   "ngay": "11/2026",
+   "url": "https://vietbao.vn/vingroup-bao-lai-43700-ty-dong-sau-9-thang-gap-gan-6-lan-cung-ky-613800.html",
+   "loai": "Báo chí"
+  },
+  "rfa0826": {
+   "ten": "RFA — Chủ nợ của Vingroup là ai?",
+   "ngay": "21/08/2026",
+   "url": "https://www.rfa.org/vietnamese/trong-nuoc/2026/08/21/vingroup-chu-no-ngan-hang/",
+   "loai": "Báo chí"
+  },
+  "nhdt0226": {
+   "ten": "Nhà Đầu tư — Năm 2025 thắng lớn của Vingroup",
+   "ngay": "01/02/2026",
+   "url": "https://nhadautu.vn/nam-2025-thang-lon-cua-vingroup-d102705.html",
+   "loai": "Báo chí"
+  },
+  "cafef1226": {
+   "ten": "CafeF — Vinhomes lên kế hoạch phát hành 9.000 tỷ trái phiếu",
+   "ngay": "14/12/2026",
+   "url": "https://cafef.vn/vinhomes-len-ke-hoach-phat-hanh-9000-ty-dong-trai-phieu-188261214115711942.chn",
+   "loai": "Báo chí"
+  },
+  "vnx_vs": {
+   "ten": "VnExpress International — VinSpeed tăng vốn",
+   "ngay": "2025",
+   "url": "https://e.vnexpress.net/news/business/companies/vietnam-s-richest-man-pham-nhat-vuong-hikes-capital-of-railroad-company-vinspeed-by-150-4915079.html",
+   "loai": "Báo chí"
+  },
+  "inv_vs": {
+   "ten": "The Investor — ông Vượng chuyển thêm cổ phiếu VIC cho VinEnergo, VinSpeed",
+   "ngay": "2025",
+   "url": "https://theinvestor.vn/vietnamese-billionaire-pham-nhat-vuong-transfers-more-vingroup-shares-to-vinenergo-vinspeed-d16068.html",
+   "loai": "Báo chí"
+  },
+  "vnb_vs": {
+   "ten": "VnBusiness — VinSpeed thành lập 6/5/2025, vốn 6.000 tỷ",
+   "ngay": "2025",
+   "url": "https://vnbusiness.vn/ong-pham-nhat-vuong-chuyen-hon-48-trieu-co-phieu-vic-sang-vinspeed-gia-tri-gan-11000-ty-dong.html",
+   "loai": "Báo chí"
+  },
+  "fa_ve": {
+   "ten": "FireAnt — giao dịch cổ phiếu VIC của ông Vượng với VinSpeed, VinEnergo",
+   "ngay": "12/06/2025",
+   "url": "https://static.fireant.vn/Upload/AttachedFiles/Dieu-VIC-20250612.pdf",
+   "loai": "Tổng hợp thị trường"
+  },
+  "vg_dh": {
+   "ten": "Vingroup — Công bố thông tin ĐHĐCĐ 2026 (hồ sơ ứng viên HĐQT 11/04/2026)",
+   "ngay": "04/2026",
+   "url": "https://vingroup.net/quan-he-co-dong/cong-bo-thong-tin/dai-hoi-dong-co-dong",
+   "loai": "Doanh nghiệp tự công bố"
+  },
+  "vs_agm": {
+   "ten": "Vietstock — Vingroup đặt mục tiêu lãi 25.000 tỷ năm 2026",
+   "ngay": "04/2026",
+   "url": "https://vietstock.vn/2026/04/vingroup-dat-muc-tieu-lai-sau-thue-25000-ty-dong-nam-2026-737-1421540.htm",
+   "loai": "Báo chí"
+  },
+  "cfl_agm": {
+   "ten": "CafeLand — Vingroup nâng mục tiêu lợi nhuận 2026 thêm 10.000 tỷ",
+   "ngay": "04/2026",
+   "url": "https://cafeland.vn/tin-tuc/vingroup-bat-ngo-nang-muc-tieu-loi-nhuan-2026-them-10000-ty-tiet-lo-vinfast-da-co-lai-tai-thi-truong-viet-nam-150830.html",
+   "loai": "Báo chí"
+  },
+  "dnse_ceo": {
+   "ten": "DNSE — Vingroup thông báo về vị trí Tổng giám đốc",
+   "ngay": "10/07/2026",
+   "url": "https://www.dnse.com.vn/senses/tin-tuc/vingroup-thong-bao-ve-vi-tri-tong-giam-doc-35245334",
+   "loai": "Báo chí"
+  },
+  "nqs_ceo": {
+   "ten": "Người Quan sát — Vingroup thông báo về vị trí Tổng Giám đốc",
+   "ngay": "10/07/2026",
+   "url": "https://nguoiquansat.vn/vingroup-thong-bao-ve-vi-tri-tong-giam-doc-303228.html",
+   "loai": "Báo chí"
+  },
+  "vbao_hd": {
+   "ten": "Vietbao — thù lao HĐQT Vingroup",
+   "ngay": "09/2026",
+   "url": "https://vietbao.vn/ty-phu-pham-nhat-vuong-nhan-luong-0-dong-o-ca-vingroup-va-vinhomes-587804.html",
+   "loai": "Báo chí"
+  },
+  "mka_vf": {
+   "ten": "Mekong ASEAN — Phạm Nhật Quân Anh làm Chủ tịch HĐQT VinFast",
+   "ngay": "25/05/2026",
+   "url": "https://mekongasean.vn/con-trai-ty-phu-pham-nhat-vuong-lam-chu-tich-hdqt-vinfast-55562.html",
+   "loai": "Báo chí"
+  },
+  "vtt_ma": {
+   "ten": "VietTimes — con gái ông Vượng lần đầu giữ vị trí quản trị",
+   "ngay": "08/2026",
+   "url": "https://viettimes.vn/con-gai-ong-pham-nhat-vuong-lan-dau-giu-vi-tri-quan-tri-tai-he-sinh-thai-vingroup-post204166.html",
+   "loai": "Báo chí"
+  },
+  "vcci_lpb": {
+   "ten": "VCCI — Tỷ phú Phạm Nhật Vượng mua gần 5% vốn LPBank",
+   "ngay": "23/06/2026",
+   "url": "https://www.vcci.com.vn/news/ty-phu-pham-nhat-vuong-mua-gan-5-von-lpbank",
+   "loai": "Báo chí"
+  },
+  "tl_lpb": {
+   "ten": "The Leader — Vợ chồng ông Vượng nắm gần 10% vốn LPBank",
+   "ngay": "27/07/2026",
+   "url": "https://theleader.vn/vo-chong-ty-phu-pham-nhat-vuong-nam-gan-10-von-lpbank-d47027.html",
+   "loai": "Báo chí"
+  },
+  "vtt_vm": {
+   "ten": "VietTimes — VinMotion vốn 1.000 tỷ, Vingroup góp 51%",
+   "ngay": "2025",
+   "url": "https://viettimes.vn/he-lo-ty-le-so-huu-cua-gia-dinh-ong-pham-nhat-vuong-tai-vinspeed-post185472.html",
+   "loai": "Báo chí"
+  },
+  "cafef_vf": {
+   "ten": "CafeF — VinFast huy động 14.000 tỷ trái phiếu; chia tách VinFast 6/2026",
+   "ngay": "01/09/2026",
+   "url": "https://cafef.vn/vinfast-huy-dong-14000-ty-dong-trai-phieu-188260901080557382.chn",
+   "loai": "Báo chí"
+  },
+  "cafef_usd": {
+   "ten": "CafeF — Vingroup phát hành 350 triệu USD trái phiếu quốc tế",
+   "ngay": "23/04/2026",
+   "url": "https://cafef.vn/vingroup-phat-hanh-350-trieu-usd-trai-phieu-quoc-te-188260423222828032.chn",
+   "loai": "Báo chí"
+  },
+  "vcci_bond": {
+   "ten": "VCCI (số liệu MBS) — trái phiếu doanh nghiệp tháng 4/2026",
+   "ngay": "05/2026",
+   "url": "https://www.vcci.com.vn/news/ngan-hang-va-vinhomes-tiep-tuc-thong-linh-thi-truong-trai-phieu-thang-5",
+   "loai": "Báo chí"
+  },
+  "inv_krw": {
+   "ten": "Investing.com — lô trái phiếu 230 tỷ won, lãi 8%",
+   "ngay": "24/10/2026",
+   "url": "https://vn.investing.com/news/company-news/vingroup-cong-bo-lo-trai-phieu-230-ty-won-tai-han-quoc-lai-suat-8-2743604",
+   "loai": "Báo chí"
+  },
+  "vtt_krw": {
+   "ten": "VietTimes — Vingroup phát hành thành công 230 tỷ won",
+   "ngay": "10/2026",
+   "url": "https://viettimes.vn/vingroup-hut-ve-thanh-cong-230-ty-won-trai-phieu-han-quoc-post207500.html",
+   "loai": "Báo chí"
+  },
+  "vg_h1": {
+   "ten": "Vingroup — Thông báo lãi suất kỳ 6 trái phiếu VICH2326001",
+   "ngay": "04/03/2026",
+   "url": "https://vingroup.net/quan-he-co-dong/bai-viet/4836/thong-bao-lai-suat-ky-tinh-lai-6-cua-trai-phieu-vich2326001-ma-chung-khoan-vic123029",
+   "loai": "Doanh nghiệp tự công bố"
+  },
+  "vsd_h1": {
+   "ten": "VSDC — VIC123029: trả lãi kỳ 6 và gốc",
+   "ngay": "30/07/2026",
+   "url": "https://vsd.vn/en/ad/198756",
+   "loai": "Cơ quan lưu ký"
+  },
+  "vsd_h2": {
+   "ten": "VSDC — VIC124003 (VICH2326002)",
+   "ngay": "2026",
+   "url": "https://vsd.vn/vi/s-detail/39925",
+   "loai": "Cơ quan lưu ký"
+  },
+  "vsd_h3": {
+   "ten": "VSDC — VIC124005 (VICH2326003)",
+   "ngay": "2026",
+   "url": "https://vsdc.vn/vi/s-detail/40285",
+   "loai": "Cơ quan lưu ký"
+  },
+  "dnse_cgif": {
+   "ten": "DNSE — Vingroup trả gần 1.100 tỷ gốc, lãi trái phiếu",
+   "ngay": "02/2026",
+   "url": "https://www.dnse.com.vn/senses/tin-tuc/vingroup-thanh-toan-gan-1100-ty-dong-goc-lai-trai-phieu-35195395",
+   "loai": "Báo chí"
+  },
+  "bpl_h24": {
+   "ten": "Báo Pháp luật — Vingroup tất toán VICH2426001/002/004",
+   "ngay": "05/2026",
+   "url": "https://doanhnhan.baophapluat.vn/vingroup-vic-tat-toan-hang-ngan-ty-dong-trai-phieu-lan-san-mang-thiet-bi-y-te-cong-nghe-cao.html",
+   "loai": "Báo chí"
+  },
+  "ndt_h24": {
+   "ten": "Người Đưa tin — Vingroup tiếp tục chi nghìn tỷ trả nợ trái phiếu",
+   "ngay": "14/05/2026",
+   "url": "https://www.nguoiduatin.vn/vingroup-tiep-tuc-chi-nghin-ty-tra-no-trai-phieu-204260514150920372.htm",
+   "loai": "Báo chí"
+  },
+  "wiki": {
+   "ten": "Wikipedia — Vingroup (mốc lịch sử)",
+   "ngay": "truy cập 12/2026",
+   "url": "https://en.wikipedia.org/wiki/Vingroup",
+   "loai": "Bách khoa mở — chỉ dùng cho mốc lịch sử"
+  },
+  "vnb_vsf": {
+   "ten": "VnBusiness — VinSpeed thành cổ đông lớn thứ 2 tại Vingroup",
+   "ngay": "2025",
+   "url": "https://vnbusiness.vn/vinspeed-vuot-chu-tich-pham-nhat-vuong-tro-thanh-co-dong-lon-thu-2-tai-vingroup.html",
+   "loai": "Báo chí"
+  }
+ },
+ "thuc_the": [
+  {
+   "id": "vic",
+   "ten": "Tập đoàn Vingroup – CTCP",
+   "loai": "cong_ty",
+   "ma": "VIC",
+   "san": "HOSE",
+   "nganh": "Tập đoàn đa ngành (holding)",
+   "ngan": "Vingroup",
+   "trungtam": true,
+   "mo_ta": "Công ty mẹ của hệ sinh thái: bất động sản, công nghiệp (VinFast, VinMetal), nghỉ dưỡng, y tế, giáo dục, hạ tầng mới (VinSpeed, VinEnergo)."
+  },
+  {
+   "id": "vig",
+   "ten": "CTCP Tập đoàn Đầu tư Việt Nam",
+   "loai": "holding",
+   "ngan": "VIG",
+   "nganh": "Công ty đầu tư (nắm cổ phần)",
+   "mo_ta": "Cổ đông lớn nhất của Vingroup; do gia đình ông Phạm Nhật Vượng kiểm soát."
+  },
+  {
+   "id": "pnv",
+   "ten": "Phạm Nhật Vượng",
+   "loai": "ca_nhan",
+   "vai": "Chủ tịch HĐQT Vingroup; người sáng lập"
+  },
+  {
+   "id": "pth",
+   "ten": "Phạm Thu Hương",
+   "loai": "ca_nhan",
+   "vai": "Phó Chủ tịch HĐQT Vingroup"
+  },
+  {
+   "id": "ptha",
+   "ten": "Phạm Thúy Hằng",
+   "loai": "ca_nhan",
+   "vai": "Phó Chủ tịch HĐQT Vingroup"
+  },
+  {
+   "id": "nvq",
+   "ten": "Nguyễn Việt Quang",
+   "loai": "ca_nhan",
+   "vai": "Phó Chủ tịch HĐQT kiêm Tổng Giám đốc Vingroup"
+  },
+  {
+   "id": "lttt",
+   "ten": "Lê Thị Thu Thủy",
+   "loai": "ca_nhan",
+   "vai": "Phó Chủ tịch Vingroup"
+  },
+  {
+   "id": "pnqa",
+   "ten": "Phạm Nhật Quân Anh",
+   "loai": "ca_nhan",
+   "vai": "Chủ tịch HĐQT VinFast từ 23/05/2026",
+   "an_vai": true
+  },
+  {
+   "id": "pnmh",
+   "ten": "Phạm Nhật Minh Hoàng",
+   "loai": "ca_nhan",
+   "vai": "Cổ đông sáng lập VinSpeed",
+   "an_vai": true
+  },
+  {
+   "id": "pnma",
+   "ten": "Phạm Nhật Minh Anh",
+   "loai": "ca_nhan",
+   "vai": "Thành viên HĐQT Vin New Horizon",
+   "an_vai": true
+  },
+  {
+   "id": "vhm",
+   "ten": "CTCP Vinhomes",
+   "loai": "cong_ty",
+   "ma": "VHM",
+   "san": "HOSE",
+   "nganh": "Bất động sản nhà ở, khu đô thị",
+   "ngan": "Vinhomes"
+  },
+  {
+   "id": "vpl",
+   "ten": "CTCP Vinpearl",
+   "loai": "cong_ty",
+   "ma": "VPL",
+   "san": "HOSE",
+   "nganh": "Khách sạn, nghỉ dưỡng, vui chơi, golf",
+   "ngan": "Vinpearl"
+  },
+  {
+   "id": "vre",
+   "ten": "CTCP Vincom Retail",
+   "loai": "cong_ty",
+   "ma": "VRE",
+   "san": "HOSE",
+   "nganh": "Cho thuê trung tâm thương mại",
+   "ngan": "Vincom Retail"
+  },
+  {
+   "id": "vfs",
+   "ten": "VinFast Auto Ltd.",
+   "loai": "cong_ty",
+   "ma": "VFS",
+   "san": "NASDAQ",
+   "nganh": "Ô tô điện, xe máy điện, xe buýt điện",
+   "ngan": "VinFast"
+  },
+  {
+   "id": "vinmetal",
+   "ten": "VinMetal",
+   "loai": "cong_ty",
+   "nganh": "Thép",
+   "ngan": "VinMetal"
+  },
+  {
+   "id": "gsm",
+   "ten": "Green SM (GSM)",
+   "loai": "cong_ty",
+   "nganh": "Taxi điện, gọi xe",
+   "ngan": "Xanh SM"
+  },
+  {
+   "id": "vinspeed",
+   "ten": "CTCP Đầu tư và Phát triển Đường sắt cao tốc VinSpeed",
+   "loai": "cong_ty",
+   "nganh": "Đường sắt tốc độ cao",
+   "ngan": "VinSpeed"
+  },
+  {
+   "id": "vinenergo",
+   "ten": "CTCP Năng lượng VinEnergo",
+   "loai": "cong_ty",
+   "nganh": "Điện mặt trời, gió, hydro xanh, pin lưu trữ",
+   "ngan": "VinEnergo"
+  },
+  {
+   "id": "vefac",
+   "ten": "VEFAC (Trung tâm Hội chợ Triển lãm Việt Nam)",
+   "loai": "cong_ty",
+   "ma": "VEF",
+   "san": "UPCoM",
+   "nganh": "Trung tâm triển lãm, quản lý sân vận động",
+   "ngan": "VEFAC"
+  },
+  {
+   "id": "vnh",
+   "ten": "Vin New Horizon",
+   "loai": "cong_ty",
+   "nganh": "Nhà ở cho người cao tuổi",
+   "ngan": "Vin New Horizon"
+  },
+  {
+   "id": "ytgd",
+   "ten": "Vinmec · Vinschool · VinUni",
+   "loai": "cong_ty",
+   "nganh": "Bệnh viện, phổ thông, đại học (hoạt động phi lợi nhuận)",
+   "ngan": "Y tế – Giáo dục"
+  },
+  {
+   "id": "vinbus",
+   "ten": "VinBus",
+   "loai": "cong_ty",
+   "nganh": "Xe buýt điện phi lợi nhuận",
+   "ngan": "VinBus"
+  },
+  {
+   "id": "vculture",
+   "ten": "V-Culture",
+   "loai": "cong_ty",
+   "nganh": "Văn hóa",
+   "ngan": "V-Culture"
+  },
+  {
+   "id": "vinmotion",
+   "ten": "VinMotion",
+   "loai": "cong_ty",
+   "nganh": "Người máy đa năng",
+   "ngan": "VinMotion"
+  },
+  {
+   "id": "lpb",
+   "ten": "Ngân hàng TMCP Lộc Phát Việt Nam",
+   "loai": "ngan_hang",
+   "ma": "LPB",
+   "san": "HOSE",
+   "nganh": "Ngân hàng",
+   "ngan": "LPBank"
+  }
+ ],
+ "quan_he": [
+  {
+   "tu": "vig",
+   "den": "vic",
+   "loai": "so_huu",
+   "ty_le": 32.59,
+   "ngay": "CBTT gần nhất trước 29/09/2026",
+   "nguon": [
+    "tcbs0926"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "vinspeed",
+   "den": "vic",
+   "loai": "so_huu",
+   "ty_le": 10.79,
+   "ngay": "CBTT gần nhất trước 29/09/2026",
+   "nguon": [
+    "tcbs0926"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Sở hữu chéo: Vingroup cũng nắm 10% VinSpeed."
+  },
+  {
+   "tu": "pnv",
+   "den": "vic",
+   "loai": "so_huu",
+   "ty_le": 9.1,
+   "ngay": "CBTT gần nhất trước 29/09/2026",
+   "nguon": [
+    "tcbs0926"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "pth",
+   "den": "vic",
+   "loai": "so_huu",
+   "ty_le": 4.43,
+   "ngay": "CBTT gần nhất trước 29/09/2026",
+   "nguon": [
+    "tcbs0926"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "ptha",
+   "den": "vic",
+   "loai": "so_huu",
+   "ty_le": 2.96,
+   "ngay": "CBTT gần nhất trước 29/09/2026",
+   "nguon": [
+    "tcbs0926"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "vinenergo",
+   "den": "vic",
+   "loai": "so_huu",
+   "ty_le": null,
+   "ngay": "2025",
+   "nguon": [
+    "fa_ve",
+    "inv_vs"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Nhận cổ phiếu VIC do ông Vượng chuyển nhượng để góp vốn (2025). Tỷ lệ hiện tại chưa xác minh từ nguồn mới nhất."
+  },
+  {
+   "tu": "pnv",
+   "den": "vig",
+   "loai": "so_huu",
+   "ty_le": 94.8,
+   "ngay": "hồ sơ ứng viên HĐQT, 04/2026",
+   "nguon": [
+    "vg_dh"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Cần đối chiếu lại với văn bản gốc trong hồ sơ ĐHĐCĐ."
+  },
+  {
+   "tu": "pth",
+   "den": "vig",
+   "loai": "so_huu",
+   "ty_le": 2.63,
+   "ngay": "hồ sơ ứng viên HĐQT, 04/2026",
+   "nguon": [
+    "vg_dh"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Cần đối chiếu lại với văn bản gốc trong hồ sơ ĐHĐCĐ."
+  },
+  {
+   "tu": "ptha",
+   "den": "vig",
+   "loai": "so_huu",
+   "ty_le": 2.57,
+   "ngay": "hồ sơ ứng viên HĐQT, 04/2026",
+   "nguon": [
+    "vg_dh"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Cần đối chiếu lại với văn bản gốc trong hồ sơ ĐHĐCĐ."
+  },
+  {
+   "tu": "pnv",
+   "den": "vinspeed",
+   "loai": "so_huu",
+   "ty_le": 51,
+   "ngay": "khi thành lập 05/2025",
+   "nguon": [
+    "vnx_vs",
+    "vnb_vs"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "vig",
+   "den": "vinspeed",
+   "loai": "so_huu",
+   "ty_le": 35,
+   "ngay": "khi thành lập 05/2025",
+   "nguon": [
+    "vnx_vs"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "vic",
+   "den": "vinspeed",
+   "loai": "so_huu",
+   "ty_le": 10,
+   "ngay": "31/03/2026",
+   "nguon": [
+    "tcbs0926"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Không hợp nhất."
+  },
+  {
+   "tu": "pnqa",
+   "den": "vinspeed",
+   "loai": "so_huu",
+   "ty_le": 0.5,
+   "ngay": "khi thành lập 05/2025",
+   "nguon": [
+    "vnb_vsf"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Nguồn khác ghi 1% mỗi người, hoặc bà Phạm Thúy Hằng 3% — xem mục Đối chiếu."
+  },
+  {
+   "tu": "pnmh",
+   "den": "vinspeed",
+   "loai": "so_huu",
+   "ty_le": 0.5,
+   "ngay": "khi thành lập 05/2025",
+   "nguon": [
+    "vnb_vsf"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Như trên."
+  },
+  {
+   "tu": "vic",
+   "den": "vhm",
+   "loai": "so_huu",
+   "ty_le": 73.5,
+   "ngay": "31/03/2026",
+   "nguon": [
+    "tcbs0926"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Hợp nhất."
+  },
+  {
+   "tu": "vic",
+   "den": "vpl",
+   "loai": "so_huu",
+   "ty_le": 85.6,
+   "ngay": "31/03/2026",
+   "nguon": [
+    "tcbs0926"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Hợp nhất."
+  },
+  {
+   "tu": "vic",
+   "den": "vre",
+   "loai": "so_huu",
+   "ty_le": 18.8,
+   "ngay": "31/03/2026",
+   "nguon": [
+    "tcbs0926"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Công ty liên kết, không hợp nhất."
+  },
+  {
+   "tu": "vic",
+   "den": "vfs",
+   "loai": "so_huu",
+   "ty_le": 50.7,
+   "ngay": "31/03/2026",
+   "nguon": [
+    "tcbs0926"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Hợp nhất. VinFast niêm yết Nasdaq."
+  },
+  {
+   "tu": "vic",
+   "den": "vinmetal",
+   "loai": "so_huu",
+   "ty_le": 98.0,
+   "ngay": "31/03/2026",
+   "nguon": [
+    "tcbs0926"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "vic",
+   "den": "gsm",
+   "loai": "so_huu",
+   "ty_le": 5.0,
+   "ngay": "31/03/2026",
+   "nguon": [
+    "tcbs0926"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "vic",
+   "den": "vinenergo",
+   "loai": "so_huu",
+   "ty_le": 19.0,
+   "ngay": "31/03/2026",
+   "nguon": [
+    "tcbs0926"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Không hợp nhất."
+  },
+  {
+   "tu": "vic",
+   "den": "vefac",
+   "loai": "so_huu",
+   "ty_le": 85.0,
+   "ngay": "31/03/2026",
+   "nguon": [
+    "tcbs0926"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "vic",
+   "den": "vnh",
+   "loai": "so_huu",
+   "ty_le": 65.0,
+   "ngay": "31/03/2026",
+   "nguon": [
+    "tcbs0926"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "vic",
+   "den": "vinbus",
+   "loai": "so_huu",
+   "ty_le": 100,
+   "ngay": "31/03/2026",
+   "nguon": [
+    "tcbs0926"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "vic",
+   "den": "vculture",
+   "loai": "so_huu",
+   "ty_le": 10.0,
+   "ngay": "31/03/2026",
+   "nguon": [
+    "tcbs0926"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "vic",
+   "den": "ytgd",
+   "loai": "so_huu",
+   "ty_le": null,
+   "ngay": "31/03/2026",
+   "nguon": [
+    "tcbs0926"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Báo cáo chỉ ghi khoảng 61,4–100% cho nhóm này.",
+   "ty_le_chu": "61,4–100%"
+  },
+  {
+   "tu": "vic",
+   "den": "vinmotion",
+   "loai": "so_huu",
+   "ty_le": 51,
+   "ngay": "khi thành lập",
+   "nguon": [
+    "vtt_vm"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "pnv",
+   "den": "lpb",
+   "loai": "so_huu",
+   "ty_le": 4.894,
+   "ngay": "23/06/2026",
+   "nguon": [
+    "vcci_lpb"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "pth",
+   "den": "lpb",
+   "loai": "so_huu",
+   "ty_le": 4.97,
+   "ngay": "27/07/2026",
+   "nguon": [
+    "tl_lpb"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "pnv",
+   "den": "gsm",
+   "loai": "gop_von",
+   "ty_le": null,
+   "ngay": "06/2026",
+   "nguon": [
+    "vcci_lpb"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Nguồn nói ông Vượng có góp vốn vào GSM; không nêu tỷ lệ."
+  },
+  {
+   "tu": "pnv",
+   "den": "vic",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "hiện tại",
+   "nguon": [
+    "vbao_hd"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Chủ tịch HĐQT"
+  },
+  {
+   "tu": "nvq",
+   "den": "vic",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "nhiệm kỳ 2026–2031, từ 10/07/2026",
+   "nguon": [
+    "dnse_ceo",
+    "nqs_ceo"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Phó Chủ tịch kiêm Tổng Giám đốc"
+  },
+  {
+   "tu": "pth",
+   "den": "vic",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "2026",
+   "nguon": [
+    "vbao_hd"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Phó Chủ tịch HĐQT"
+  },
+  {
+   "tu": "ptha",
+   "den": "vic",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "2026",
+   "nguon": [
+    "vbao_hd"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Phó Chủ tịch HĐQT"
+  },
+  {
+   "tu": "lttt",
+   "den": "vic",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "05/2026",
+   "nguon": [
+    "mka_vf"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Phó Chủ tịch"
+  },
+  {
+   "tu": "pnqa",
+   "den": "vfs",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "từ 23/05/2026",
+   "nguon": [
+    "mka_vf"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Chủ tịch HĐQT"
+  },
+  {
+   "tu": "pnv",
+   "den": "vinspeed",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "2025",
+   "nguon": [
+    "vnb_vsf"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "",
+   "chuc": "Tổng giám đốc, đại diện pháp luật (theo nguồn)"
+  },
+  {
+   "tu": "pnma",
+   "den": "vnh",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "BCQT 6T/2026",
+   "nguon": [
+    "vtt_ma"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Thành viên HĐQT"
+  },
+  {
+   "tu": "pth",
+   "den": "pnv",
+   "loai": "gia_dinh",
+   "ty_le": null,
+   "ngay": "",
+   "nguon": [
+    "tl_lpb"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Vợ"
+  },
+  {
+   "tu": "pnqa",
+   "den": "pnv",
+   "loai": "gia_dinh",
+   "ty_le": null,
+   "ngay": "",
+   "nguon": [
+    "vnx_vs"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Con trai"
+  },
+  {
+   "tu": "pnmh",
+   "den": "pnv",
+   "loai": "gia_dinh",
+   "ty_le": null,
+   "ngay": "",
+   "nguon": [
+    "vnx_vs"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Con trai"
+  },
+  {
+   "tu": "pnma",
+   "den": "pnv",
+   "loai": "gia_dinh",
+   "ty_le": null,
+   "ngay": "",
+   "nguon": [
+    "vtt_ma"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Con gái"
+  },
+  {
+   "tu": "gsm",
+   "den": "vfs",
+   "loai": "kinh_doanh",
+   "ty_le": null,
+   "ngay": "2025–2026",
+   "nguon": [
+    "tcbs0926"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Khách mua xe ổn định của VinFast"
+  },
+  {
+   "tu": "vic",
+   "den": "vpl",
+   "loai": "bao_dam",
+   "ty_le": null,
+   "ngay": "16/04/2026",
+   "nguon": [
+    "cafef_usd"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Cổ phiếu VPL là quyền chọn nhận của trái phiếu 350 triệu USD"
+  },
+  {
+   "tu": "vic",
+   "den": "vhm",
+   "loai": "bao_dam",
+   "ty_le": null,
+   "ngay": "10/2026",
+   "nguon": [
+    "inv_krw"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Cổ phiếu VHM/VPL làm tài sản bảo đảm trái phiếu 230 tỷ won"
+  }
+ ],
+ "tai_chinh": {
+  "chinh": [
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 372499,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "tcbs1126",
+     "vb1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Gấp 2,2 lần cùng kỳ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 43665,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "tcbs1126",
+     "vb1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Đạt 125% kế hoạch năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 1619000,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "tcbs1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng nợ vay",
+    "gia_tri": 390000,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "tcbs1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Lãi bình quân 11,0%, kỳ hạn bình quân 3,0 năm",
+    "cach_tinh": ""
+   }
+  ],
+  "quy": [
+   {
+    "ky": "6T/2025",
+    "gia_tri": 130476,
+    "so_quy": 2,
+    "nguon": [
+     "vt0925"
+    ],
+    "ghi": "Báo chỉ nêu tổng 6 tháng"
+   },
+   {
+    "ky": "Q3/2025",
+    "gia_tri": 39135,
+    "nguon": [
+     "vcci0226",
+     "vt0925"
+    ],
+    "cach_tinh": "= cả năm 2025 (332.770) − 6T/2025 (130.476) − Q4/2025 (163.159)",
+    "tin_cay": "trung_binh"
+   },
+   {
+    "ky": "Q4/2025",
+    "gia_tri": 163159,
+    "nguon": [
+     "vcci0226"
+    ]
+   },
+   {
+    "ky": "Q1/2026",
+    "gia_tri": 104352,
+    "nguon": [
+     "tcbs1126"
+    ]
+   },
+   {
+    "ky": "Q2/2026",
+    "gia_tri": 117936,
+    "nguon": [
+     "tcbs1126",
+     "vnx0726"
+    ]
+   },
+   {
+    "ky": "Q3/2026",
+    "gia_tri": 150579,
+    "nguon": [
+     "tcbs1126"
+    ]
+   }
+  ],
+  "kqkd": [
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 150579,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "tcbs1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+285% so với Q3/2025",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lãi gộp",
+    "gia_tri": 49447,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "tcbs1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Biên gộp 32,8%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 29936,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "tcbs1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "LNST cổ đông công ty mẹ",
+    "gia_tri": 22354,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "tcbs1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Q3/2025: 640",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 64336,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "tcbs1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+324%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "LNST cổ đông công ty mẹ",
+    "gia_tri": 38342,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "tcbs1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+474%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "EBITDA điều chỉnh",
+    "gia_tri": 114303,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "tcbs1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+82,6%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu tài chính (bán buôn, hợp tác KD)",
+    "gia_tri": 31197,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "tcbs1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "TCBS xếp vào rủi ro chất lượng lợi nhuận",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 332770,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "vcci0226"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+76%; số CBTT, xem Đối chiếu",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 26300,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "tbtc0126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 11146,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "tbtc0126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+111%",
+    "cach_tinh": ""
+   }
+  ],
+  "can_doi": [
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 1619000,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "tcbs1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": "",
+    "an_trong_bang": true
+   },
+   {
+    "chi_tieu": "Vốn chủ sở hữu",
+    "gia_tri": 236000,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "tcbs1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": "",
+    "an_trong_bang": true
+   },
+   {
+    "chi_tieu": "Tổng nợ phải trả",
+    "gia_tri": 1383000,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "tcbs1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": "",
+    "an_trong_bang": true
+   },
+   {
+    "chi_tieu": "  trong đó người mua trả trước",
+    "gia_tri": 183000,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "tcbs1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": "",
+    "an_trong_bang": true
+   },
+   {
+    "chi_tieu": "Tổng nợ vay",
+    "gia_tri": 390000,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "tcbs1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": "",
+    "an_trong_bang": true
+   },
+   {
+    "chi_tieu": "Nợ ròng / EBITDA",
+    "gia_tri": 2.2,
+    "don_vi": "lần",
+    "ky": "30/09/2026",
+    "nguon": [
+     "tcbs1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Theo cách tính công ty; TCBS chuẩn hóa: 7,1 lần (06/2026)",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng nợ phải trả",
+    "gia_tri": 1230000,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "rfa0826"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "Báo ghi \"gần 1.230.000\"",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 1120000,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "tbtc0126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   }
+  ],
+  "tinh_ra": [
+   {
+    "chi_tieu": "Nợ phải trả / Vốn chủ sở hữu",
+    "cong_thuc": "1.383.000 / 236.000",
+    "ket_qua": 5.86,
+    "don_vi": "lần",
+    "ky": "30/09/2026"
+   },
+   {
+    "chi_tieu": "Vốn chủ sở hữu / Tổng tài sản",
+    "cong_thuc": "236.000 / 1.619.000",
+    "ket_qua": 14.6,
+    "don_vi": "%",
+    "ky": "30/09/2026"
+   },
+   {
+    "chi_tieu": "Nợ vay / Vốn chủ sở hữu",
+    "cong_thuc": "390.000 / 236.000",
+    "ket_qua": 1.65,
+    "don_vi": "lần",
+    "ky": "30/09/2026"
+   },
+   {
+    "chi_tieu": "Tăng tổng tài sản trong 9 tháng",
+    "cong_thuc": "1.619.000 / 1.120.000 − 1",
+    "ket_qua": 44.6,
+    "don_vi": "%",
+    "ky": "31/12/2025 → 30/09/2026"
+   }
+  ],
+  "chu_thich_quy": "Năm 2025 báo chí chỉ nêu gộp 6 tháng đầu, nên cột đầu là hai quý.",
+  "mang": {
+   "ky": "9 tháng 2026",
+   "chu_thich": "Bất động sản gánh lợi nhuận; công nghiệp vẫn lỗ gộp.",
+   "nguon": [
+    "tcbs1126"
+   ],
+   "ghi": "Thương mại dịch vụ và khách sạn riêng lẻ không có trong nguồn.",
+   "rows": [
+    {
+     "mang": "Bất động sản (Vinhomes)",
+     "doanh_thu": 232600,
+     "lai_gop": 137710,
+     "bien": 61.0,
+     "tang": 234,
+     "nguon": [
+      "tcbs1126"
+     ]
+    },
+    {
+     "mang": "Công nghiệp (VinFast)",
+     "doanh_thu": 97884,
+     "lai_gop": -41123,
+     "bien": -25.6,
+     "tang": 93,
+     "nguon": [
+      "tcbs1126"
+     ]
+    },
+    {
+     "mang": "Nghỉ dưỡng (Vinpearl)",
+     "doanh_thu": 10746,
+     "lai_gop": 5856,
+     "bien": 54.5,
+     "tang": 28,
+     "nguon": [
+      "tcbs1126"
+     ],
+     "ghi": "Lãi gộp điều chỉnh"
+    },
+    {
+     "mang": "Giáo dục",
+     "doanh_thu": 5163,
+     "lai_gop": null,
+     "bien": null,
+     "tang": 12,
+     "nguon": [
+      "tcbs1126"
+     ]
+    },
+    {
+     "mang": "Y tế (Vinmec)",
+     "doanh_thu": 4689,
+     "lai_gop": null,
+     "bien": null,
+     "tang": 22,
+     "nguon": [
+      "tcbs1126"
+     ]
+    }
+   ]
+  },
+  "can_doi_bd": {
+   "ky": "30/09/2026",
+   "tong": 1619000,
+   "phan": [
+    [
+     "Nợ vay",
+     390000
+    ],
+    [
+     "Người mua trả trước",
+     183000
+    ],
+    [
+     "Nợ phải trả khác",
+     810000
+    ],
+    [
+     "Vốn chủ sở hữu",
+     236000
+    ]
+   ],
+   "nguon": [
+    "tcbs1126"
+   ],
+   "ghi": "\"Nợ phải trả khác\" = tổng nợ phải trả − nợ vay − người mua trả trước, tự tính."
+  }
+ },
+ "no_vay": {
+  "trai_phieu": [
+   {
+    "ma": "KRW 230 tỷ won",
+    "loai": "Quốc tế, riêng lẻ tại Hàn Quốc",
+    "quy_mo": "230 tỷ won (≈4.500 tỷ đồng)",
+    "lai": "8%/năm cố định",
+    "ky_han": "3 năm",
+    "phat_hanh": "CBTT 24/10/2026",
+    "dao_han": "≈10/2029 (tính: 3 năm)",
+    "bao_dam": "Cổ phiếu VHM và/hoặc VPL",
+    "trang_thai": "Đang lưu hành",
+    "nguon": [
+     "inv_krw",
+     "vtt_krw"
+    ]
+   },
+   {
+    "ma": "VICD2328003",
+    "loai": "Quốc tế, niêm yết Vienna MTF",
+    "quy_mo": "350 triệu USD (1.750 TP × 200.000 USD)",
+    "lai": "5,5%/năm (số liệu MBS)",
+    "ky_han": "5 năm",
+    "phat_hanh": "16/04/2026",
+    "dao_han": "16/04/2031",
+    "bao_dam": "Quyền chọn nhận cổ phiếu VPL",
+    "trang_thai": "Đang lưu hành",
+    "nguon": [
+     "cafef_usd",
+     "vcci_bond"
+    ]
+   },
+   {
+    "ma": "VICH2326002 (VIC124003)",
+    "loai": "Ra công chúng, niêm yết HNX",
+    "quy_mo": "—",
+    "lai": "—",
+    "ky_han": "—",
+    "phat_hanh": "24/01/2024 (suy từ lịch trả lãi)",
+    "dao_han": "—",
+    "bao_dam": "—",
+    "trang_thai": "Đang lưu hành; đã trả lãi kỳ 5 (24/07/2026)",
+    "nguon": [
+     "vsd_h2"
+    ]
+   },
+   {
+    "ma": "VICH2326003 (VIC124005)",
+    "loai": "Ra công chúng, niêm yết HNX",
+    "quy_mo": "2.000 tỷ (20 triệu TP × 100.000 đ)",
+    "lai": "15% hai kỳ đầu, sau đó 4,5% + lãi tham chiếu",
+    "ky_han": "—",
+    "phat_hanh": "—",
+    "dao_han": "—",
+    "bao_dam": "—",
+    "trang_thai": "Đang lưu hành",
+    "nguon": [
+     "vsd_h3"
+    ]
+   },
+   {
+    "ma": "VICH2326001 (VIC123029)",
+    "loai": "Ra công chúng, niêm yết HNX",
+    "quy_mo": "—",
+    "lai": "9,7%/năm (kỳ 6)",
+    "ky_han": "—",
+    "phat_hanh": "—",
+    "dao_han": "14/09/2026",
+    "bao_dam": "—",
+    "trang_thai": "Đã trả gốc 14/09/2026",
+    "nguon": [
+     "vg_h1",
+     "vsd_h1"
+    ]
+   },
+   {
+    "ma": "VICH2426004",
+    "loai": "Riêng lẻ",
+    "quy_mo": "2.000 tỷ",
+    "lai": "12,5%/năm",
+    "ky_han": "24 tháng",
+    "phat_hanh": "13/05/2024",
+    "dao_han": "13/05/2026",
+    "bao_dam": "—",
+    "trang_thai": "Đã tất toán",
+    "nguon": [
+     "ndt_h24"
+    ]
+   },
+   {
+    "ma": "VICH2426003",
+    "loai": "Riêng lẻ",
+    "quy_mo": "2.000 tỷ",
+    "lai": "—",
+    "ky_han": "24 tháng",
+    "phat_hanh": "05/2024",
+    "dao_han": "07/05/2026",
+    "bao_dam": "—",
+    "trang_thai": "Đã tất toán",
+    "nguon": [
+     "ndt_h24"
+    ]
+   },
+   {
+    "ma": "VICH2426001, VICH2426002",
+    "loai": "Riêng lẻ",
+    "quy_mo": "2 × 2.000 tỷ",
+    "lai": "12,5%/năm",
+    "ky_han": "24 tháng",
+    "phat_hanh": "04/2024",
+    "dao_han": "10/04 và 17/04/2026",
+    "bao_dam": "—",
+    "trang_thai": "Đã tất toán",
+    "nguon": [
+     "cafef_usd",
+     "bpl_h24"
+    ]
+   },
+   {
+    "ma": "VICGIFB1626002",
+    "loai": "Bảo lãnh bởi CGIF",
+    "quy_mo": "1.050 tỷ",
+    "lai": "8,5%/năm",
+    "ky_han": "10 năm",
+    "phat_hanh": "—",
+    "dao_han": "23/02/2026",
+    "bao_dam": "Bảo lãnh CGIF",
+    "trang_thai": "Đã tất toán",
+    "nguon": [
+     "dnse_cgif"
+    ]
+   }
+  ],
+  "co_cau": {
+   "ky": "30/06/2026",
+   "chu_thich": "Tổng nợ vay 355.810 tỷ tại 30/06/2026; 390.000 tỷ tại 30/09/2026.",
+   "nguon": [
+    "tcbs0926",
+    "tcbs1126"
+   ],
+   "loai": [
+    [
+     "Trái phiếu trong nước",
+     30.8
+    ],
+    [
+     "Vay hợp vốn",
+     28.6
+    ],
+    [
+     "Hạn mức ngân hàng quay vòng",
+     22.2
+    ],
+    [
+     "Vay dài hạn ngân hàng",
+     11.7
+    ],
+    [
+     "Trái phiếu hoán đổi",
+     2.9
+    ],
+    [
+     "Khác",
+     3.8
+    ]
+   ],
+   "tien_te": [
+    [
+     "VND",
+     81.9
+    ],
+    [
+     "USD",
+     16.7
+    ],
+    [
+     "Khác",
+     1.4
+    ]
+   ],
+   "lai": [
+    [
+     "Cố định",
+     49
+    ],
+    [
+     "Thả nổi",
+     51
+    ]
+   ],
+   "ghi": "Trong 137.577 tỷ đáo hạn 12 tháng có 79.635 tỷ là hạn mức quay vòng. Mỗi 1 điểm % lãi suất tăng ≈ +1.800 tỷ chi phí lãi/năm (TCBS).",
+   "dong": [
+    [
+     "Ngắn hạn / dài hạn, 30/06/2026",
+     "135.759 / 220.051"
+    ],
+    [
+     "Đáo hạn trong 12 tháng",
+     "137.577",
+     null,
+     null,
+     true
+    ],
+    [
+     "Lãi bình quân, kỳ hạn bình quân, 30/09/2026",
+     "11% · 3 năm"
+    ],
+    [
+     "Trái phiếu trong nước / nợ vay, 30/09/2026",
+     "38%"
+    ],
+    [
+     "Dư nợ trái phiếu, 05/2026",
+     "> 120.000",
+     [
+      "ndt_h24"
+     ],
+     "trung_binh"
+    ]
+   ]
+  },
+  "chu_thich_tp": "9 lô có công bố: 4 đang lưu hành, 5 đã đáo hạn hoặc tất toán trong năm 2026. Năm 2025 tập đoàn phát hành 11 lô trong nước, lãi 11–12,5%.",
+  "nguon_tp": [
+   "dnse_cgif"
+  ]
+ },
+ "su_kien": [
+  {
+   "ngay": "1993-08-08",
+   "noi_dung": "Thành lập Technocom tại Ukraine (mì Mivina)",
+   "loai": "lich_su",
+   "nguon": [
+    "wiki"
+   ]
+  },
+  {
+   "ngay": "2007",
+   "noi_dung": "Niêm yết trên HOSE (mã VIC)",
+   "loai": "von",
+   "nguon": [
+    "wiki"
+   ]
+  },
+  {
+   "ngay": "2010-02",
+   "noi_dung": "Bán nhà máy Technocom và thương hiệu Mivina cho Nestlé",
+   "loai": "thoai_von",
+   "nguon": [
+    "wiki"
+   ]
+  },
+  {
+   "ngay": "2017-09",
+   "noi_dung": "Khởi công nhà máy ô tô VinFast",
+   "loai": "mo_rong",
+   "nguon": [
+    "wiki"
+   ]
+  },
+  {
+   "ngay": "2018-05",
+   "noi_dung": "Niêm yết 10% Vinhomes trên HOSE",
+   "loai": "von",
+   "nguon": [
+    "wiki"
+   ]
+  },
+  {
+   "ngay": "2019-05",
+   "noi_dung": "SK Group mua 6,1% cổ phần với 1 tỷ USD",
+   "loai": "von",
+   "nguon": [
+    "wiki"
+   ]
+  },
+  {
+   "ngay": "2023-08",
+   "noi_dung": "VinFast niêm yết",
+   "loai": "von",
+   "nguon": [
+    "wiki"
+   ]
+  },
+  {
+   "ngay": "2025-05-06",
+   "noi_dung": "Thành lập VinSpeed, vốn 6.000 tỷ đồng",
+   "loai": "mo_rong",
+   "nguon": [
+    "vnb_vs"
+   ]
+  },
+  {
+   "ngay": "2025-11",
+   "noi_dung": "Công bố ba công ty văn hóa: V-Culture Talents, V-Film Cinema, V-Spirit",
+   "loai": "mo_rong",
+   "nguon": [
+    "wiki"
+   ]
+  },
+  {
+   "ngay": "2026-01-30",
+   "noi_dung": "Công bố KQKD 2025: doanh thu 332.770 tỷ, LNST 11.146 tỷ",
+   "loai": "ket_qua",
+   "nguon": [
+    "tbtc0126",
+    "vcci0226"
+   ]
+  },
+  {
+   "ngay": "2026-02-23",
+   "noi_dung": "Tất toán trái phiếu VICGIFB1626002 (1.050 tỷ)",
+   "loai": "no",
+   "nguon": [
+    "dnse_cgif"
+   ]
+  },
+  {
+   "ngay": "2026-04-16",
+   "noi_dung": "Phát hành 350 triệu USD trái phiếu quốc tế VICD2328003",
+   "loai": "no",
+   "nguon": [
+    "cafef_usd"
+   ]
+  },
+  {
+   "ngay": "2026-04",
+   "noi_dung": "ĐHĐCĐ thường niên: bầu HĐQT nhiệm kỳ 2026–2031 (8 thành viên); nâng kế hoạch lợi nhuận 2026",
+   "loai": "quan_tri",
+   "nguon": [
+    "vs_agm",
+    "cfl_agm"
+   ]
+  },
+  {
+   "ngay": "2026-05-13",
+   "noi_dung": "Tất toán VICH2426004 (2.000 tỷ, lãi 12,5%)",
+   "loai": "no",
+   "nguon": [
+    "ndt_h24"
+   ]
+  },
+  {
+   "ngay": "2026-05-23",
+   "noi_dung": "Phạm Nhật Quân Anh làm Chủ tịch HĐQT VinFast",
+   "loai": "quan_tri",
+   "nguon": [
+    "mka_vf"
+   ]
+  },
+  {
+   "ngay": "2026-06",
+   "noi_dung": "Chia tách VinFast, lập công ty con VinFast Việt Nam",
+   "loai": "tai_cau_truc",
+   "nguon": [
+    "cafef_vf"
+   ]
+  },
+  {
+   "ngay": "2026-06-23",
+   "noi_dung": "Ông Phạm Nhật Vượng nắm 4,894% LPBank",
+   "loai": "von",
+   "nguon": [
+    "vcci_lpb"
+   ]
+  },
+  {
+   "ngay": "2026-07-10",
+   "noi_dung": "Tái bổ nhiệm Tổng Giám đốc Nguyễn Việt Quang, nhiệm kỳ 2026–2031",
+   "loai": "quan_tri",
+   "nguon": [
+    "dnse_ceo"
+   ]
+  },
+  {
+   "ngay": "2026-07-27",
+   "noi_dung": "Bà Phạm Thu Hương nắm 4,97% LPBank; nhóm liên quan ≈9,86%",
+   "loai": "von",
+   "nguon": [
+    "tl_lpb"
+   ]
+  },
+  {
+   "ngay": "2026-09-14",
+   "noi_dung": "Trả gốc trái phiếu ra công chúng VICH2326001",
+   "loai": "no",
+   "nguon": [
+    "vsd_h1"
+   ]
+  },
+  {
+   "ngay": "2026-10-24",
+   "noi_dung": "Công bố trái phiếu 230 tỷ won, lãi 8%, bảo đảm bằng cổ phiếu VHM/VPL",
+   "loai": "no",
+   "nguon": [
+    "inv_krw"
+   ]
+  },
+  {
+   "ngay": "2026-10-31",
+   "noi_dung": "KQKD Q3/2026: doanh thu 150.579 tỷ, LNST 22.760 tỷ; 9T vượt kế hoạch năm",
+   "loai": "ket_qua",
+   "nguon": [
+    "tcbs1126"
+   ]
+  }
+ ],
+ "doi_chieu": [
+  {
+   "chi_tieu": "Doanh thu thuần 2025",
+   "cac_so": [
+    [
+     "332.770 tỷ",
+     "BCTC Q4/2025 công bố 30/01/2026",
+     "vcci0226"
+    ],
+    [
+     "331.838 tỷ",
+     "BCTC kiểm toán (TCBS dẫn)",
+     "tcbs0926"
+    ],
+    [
+     "332.808 tỷ",
+     "Mekong ASEAN",
+     "mka0126"
+    ]
+   ],
+   "ket_luan": "Ưu tiên số kiểm toán 331.838 tỷ; số 332.770 là số trước kiểm toán."
+  },
+  {
+   "chi_tieu": "Doanh thu Q4/2025",
+   "cac_so": [
+    [
+     "163.159 tỷ",
+     "VCCI",
+     "vcci0226"
+    ],
+    [
+     "163.173 tỷ",
+     "Mekong ASEAN",
+     "mka0126"
+    ]
+   ],
+   "ket_luan": "Chênh 14 tỷ; cần đối chiếu bảng KQKD gốc."
+  },
+  {
+   "chi_tieu": "LNST cổ đông mẹ 9T/2026",
+   "cac_so": [
+    [
+     "38.342 tỷ",
+     "Số 9T (TCBS)",
+     "tcbs1126"
+    ],
+    [
+     "39.633 tỷ",
+     "Cộng 3 quý: 7.276 + 10.003 + 22.354",
+     "tcbs1126"
+    ]
+   ],
+   "ket_luan": "Chính TCBS ghi nhận độ lệch; có thể do điều chỉnh hồi tố."
+  },
+  {
+   "chi_tieu": "LNST 6T/2026",
+   "cac_so": [
+    [
+     "20.375 tỷ",
+     "VnExpress",
+     "vnx0726"
+    ],
+    [
+     "43.665 − 22.760 = 20.905 tỷ",
+     "Tính ngược từ 9T và Q3 (TCBS)",
+     "tcbs1126"
+    ]
+   ],
+   "ket_luan": "Lệch 530 tỷ — dấu hiệu số quý trước đã được điều chỉnh."
+  },
+  {
+   "chi_tieu": "Cổ đông nhỏ của VinSpeed",
+   "cac_so": [
+    [
+     "mỗi con trai 0,5%",
+     "VnBusiness",
+     "vnb_vsf"
+    ],
+    [
+     "mỗi con trai 1%",
+     "VnExpress International",
+     "vnx_vs"
+    ],
+    [
+     "bà Phạm Thúy Hằng 3%",
+     "The Investor (sau tăng vốn)",
+     "inv_vs"
+    ]
+   ],
+   "ket_luan": "Cơ cấu có thể đã đổi sau các lần tăng vốn; cần đăng ký doanh nghiệp mới nhất."
+  }
+ ],
+ "chua_co": [
+  "Danh sách đầy đủ công ty con, liên kết kèm tỷ lệ trong thuyết minh BCTC Q3/2026 (hiện dùng bảng TCBS, ngày 31/03/2026).",
+  "Giao dịch với bên liên quan (mua bán, cho vay, bảo lãnh giữa VIC – VIG – VinFast – VinSpeed) từ thuyết minh BCTC.",
+  "Tỷ lệ của VIG tại VinFast và cấu trúc quyền biểu quyết của VinFast.",
+  "Danh sách 8 thành viên HĐQT nhiệm kỳ 2026–2031 theo nghị quyết ĐHĐCĐ 23/04/2026.",
+  "Quy mô, lãi suất, ngày đáo hạn đầy đủ của từng lô trái phiếu trong nước đang lưu hành (dữ liệu HNX).",
+  "Ngân hàng cho vay và tài sản bảo đảm theo từng khoản vay.",
+  "Nhà cung cấp và khách hàng lớn: doanh nghiệp Việt Nam hầu như không công bố."
+ ],
+ "hoat_dong": [
+  {
+   "chi_tieu": "Ô tô VinFast bàn giao",
+   "gia_tri": 177697,
+   "don_vi": "xe",
+   "ky": "9T/2026",
+   "nguon": [
+    "tcbs1126"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "+71%, thị phần ≈36%",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Xe máy điện bàn giao",
+   "gia_tri": 710584,
+   "don_vi": "xe",
+   "ky": "9T/2026",
+   "nguon": [
+    "tcbs1126"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "+203%, thị phần ≈26%",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Đêm phòng Vinpearl bán ra",
+   "gia_tri": 2.24,
+   "don_vi": "triệu đêm",
+   "ky": "9T/2026",
+   "nguon": [
+    "tcbs1126"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "+20%",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Dòng tiền kinh doanh Vinhomes",
+   "gia_tri": 181070,
+   "don_vi": "tỷ đồng",
+   "ky": "9T/2026",
+   "nguon": [
+    "cafef1226"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Doanh số BĐS chưa ghi nhận",
+   "gia_tri": 186400,
+   "don_vi": "tỷ đồng",
+   "ky": "31/12/2025",
+   "nguon": [
+    "tbtc0126"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "cach_tinh": ""
+  }
+ ],
+ "rui_ro": [
+  {
+   "muc": "Áp lực đáo hạn",
+   "noi_dung": "137.577 tỷ nợ vay (38%) đáo hạn trong 12 tháng tính từ 30/06/2026.",
+   "nguon": [
+    "tcbs0926"
+   ]
+  },
+  {
+   "muc": "Lỗ của mảng công nghiệp",
+   "noi_dung": "VinFast lỗ gộp 41.123 tỷ trong 9T/2026; biên gộp −25,6% (cùng kỳ −38,5%).",
+   "nguon": [
+    "tcbs1126"
+   ]
+  },
+  {
+   "muc": "Chất lượng lợi nhuận",
+   "noi_dung": "31.197 tỷ doanh thu tài chính 9T/2026 đến từ bán buôn và hợp tác kinh doanh; lợi nhuận phụ thuộc tiến độ bàn giao BĐS.",
+   "nguon": [
+    "tcbs1126"
+   ]
+  },
+  {
+   "muc": "Đòn bẩy",
+   "noi_dung": "Nợ ròng/EBITDA 2,7 lần theo cách tính công ty nhưng 7,1 lần theo cách chuẩn hóa của TCBS (06/2026).",
+   "nguon": [
+    "tcbs0926"
+   ]
+  },
+  {
+   "muc": "Tập trung quyền kiểm soát",
+   "noi_dung": "Quyết định đầu tư lớn phụ thuộc người sáng lập; sở hữu chéo VIC ↔ VinSpeed.",
+   "nguon": [
+    "tcbs0926"
+   ]
+  },
+  {
+   "muc": "Định giá",
+   "noi_dung": "P/B 10,5 lần so với trung bình 2,6 lần giai đoạn 2020–2024 (tại 29/09/2026).",
+   "nguon": [
+    "tcbs0926"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1119 @@
+{
+ "phien_ban": "2026-12-21",
+ "ten": "Công ty Cổ phần FPT",
+ "ma": "FPT",
+ "san": "HOSE",
+ "luu_y": "Chỉ dùng thông tin đã công bố công khai. Không phải khuyến nghị đầu tư.",
+ "nguon": {
+  "tcbs0626": {
+   "ten": "TCBS — Báo cáo phân tích lần đầu FPT",
+   "ngay": "29/06/2026",
+   "url": "https://www.tcbs.com.vn/wp-content/uploads/2026/06/20260629_FPT_Bao_cao_phan_tich_lan_dau-1.pdf",
+   "loai": "Công ty chứng khoán"
+  },
+  "tl1026": {
+   "ten": "The Leader — FPT báo lãi trước thuế hơn 8.700 tỷ",
+   "ngay": "21/10/2026",
+   "url": "https://theleader.vn/fpt-bao-lai-truoc-thue-hon-8700-ty-dong-d48187.html",
+   "loai": "Báo chí"
+  },
+  "nqs1026": {
+   "ten": "Người Quan sát — FPT báo lãi gần 8.800 tỷ, dịch vụ AI tăng 55%",
+   "ngay": "21/10/2026",
+   "url": "https://nguoiquansat.vn/fpt-bao-lai-gan-8-800-ty-dong-mang-dich-vu-ai-tang-truong-55-323215.html",
+   "loai": "Báo chí"
+  },
+  "bpl1026": {
+   "ten": "Báo Pháp luật — FPT báo lãi ròng quý 3 cao kỷ lục",
+   "ngay": "10/2026",
+   "url": "https://doanhnhan.baophapluat.vn/fpt-bao-lai-rong-quy-3-cao-ky-luc-mang-cong-nghe-dong-gop-89-doanh-thu.html",
+   "loai": "Báo chí"
+  },
+  "cafef1026": {
+   "ten": "CafeF — FPT lãi hơn 2.700 tỷ trong quý 3",
+   "ngay": "21/10/2026",
+   "url": "https://cafef.vn/fpt-lai-hon-2700-ty-trong-quy-3-tiep-tuc-lap-ky-luc-moi-188261021093213162.chn",
+   "loai": "Báo chí"
+  },
+  "vnx1026": {
+   "ten": "VnExpress — FPT báo lãi kỷ lục",
+   "ngay": "10/2026",
+   "url": "https://vnexpress.net/fpt-bao-lai-ky-luc-5135023.html",
+   "loai": "Báo chí"
+  },
+  "kbsv0926": {
+   "ten": "KBSV — Cập nhật FPT (Vietstock lưu)",
+   "ngay": "15/09/2026",
+   "url": "https://finance.vietstock.vn/downloadedoc/22211",
+   "loai": "Công ty chứng khoán"
+  },
+  "vb1026": {
+   "ten": "Vietbao — FPT dự chi gần 1.900 tỷ tạm ứng cổ tức",
+   "ngay": "10/2026",
+   "url": "https://vietbao.vn/fpt-du-chi-gan-1900-ty-dong-tam-ung-co-tuc-loi-nhuan-9-thang-tang-17-613630.html",
+   "loai": "Báo chí"
+  },
+  "vtt_tg": {
+   "ten": "VietTimes — FPT sắp phát hành cổ phiếu thưởng; sở hữu gia đình ông Trương Gia Bình",
+   "ngay": "2026",
+   "url": "https://viettimes.vn/fpt-sap-phat-hanh-co-phieu-thuong-gia-dinh-chu-tich-truong-gia-binh-nhan-ve-bao-nhieu-post205626.html",
+   "loai": "Báo chí"
+  },
+  "vtt_fox": {
+   "ten": "VietTimes — FPT Telecom chuyển giao về Bộ Công an",
+   "ngay": "2026",
+   "url": "https://viettimes.vn/fpt-telecom-chuyen-giao-ve-bo-cong-an-loi-nhuan-fpt-se-thay-doi-ra-sao-post196759.html",
+   "loai": "Báo chí"
+  },
+  "vnb_scic": {
+   "ten": "VnBusiness — SCIC và người đại diện vốn tại FPT",
+   "ngay": "2026",
+   "url": "https://vnbusiness.vn/fpt-ve-day-hon-1-nam-scic-mua-vao-nho-giot.html",
+   "loai": "Báo chí"
+  },
+  "nhdt_dh": {
+   "ten": "Nhà Đầu tư — ĐHĐCĐ FPT 2026, bổ sung ông Toshikazu Nambu vào HĐQT",
+   "ngay": "16/04/2026",
+   "url": "https://nhadautu.vn/chu-tich-truong-gia-binh-fpt-dang-trong-qua-trinh-tai-sinh-manh-me-d104340.html",
+   "loai": "Báo chí"
+  },
+  "ssi_fox": {
+   "ten": "Stockbiz (tổng hợp báo cáo phân tích) — FPT ghi nhận FOX là công ty liên kết từ 2026",
+   "ngay": "2026",
+   "url": "https://stockbiz.vn/ja/markets/research?ma=FPT&trang=2",
+   "loai": "Tổng hợp thị trường"
+  }
+ },
+ "thuc_the": [
+  {
+   "id": "fpt",
+   "ten": "Công ty Cổ phần FPT",
+   "loai": "cong_ty",
+   "ma": "FPT",
+   "san": "HOSE",
+   "nganh": "Công nghệ thông tin",
+   "ngan": "FPT",
+   "trungtam": true,
+   "mo_ta": "Thành lập 13/09/1988; niêm yết HOSE 13/12/2006. Ba khối: Công nghệ, Viễn thông (từ 2026 là công ty liên kết), Giáo dục – Đầu tư."
+  },
+  {
+   "id": "tgb",
+   "ten": "Trương Gia Bình",
+   "loai": "ca_nhan",
+   "vai": "Chủ tịch HĐQT; cổ đông lớn nhất"
+  },
+  {
+   "id": "tttt",
+   "ten": "Trương Thị Thanh Thanh",
+   "loai": "ca_nhan",
+   "vai": "Chị gái ông Trương Gia Bình; cổ đông",
+   "an_vai": true
+  },
+  {
+   "id": "bqn",
+   "ten": "Bùi Quang Ngọc",
+   "loai": "ca_nhan",
+   "vai": "Phó Chủ tịch HĐQT"
+  },
+  {
+   "id": "dcb",
+   "ten": "Đỗ Cao Bảo",
+   "loai": "ca_nhan",
+   "vai": "Thành viên HĐQT"
+  },
+  {
+   "id": "nvk",
+   "ten": "Nguyễn Văn Khoa",
+   "loai": "ca_nhan",
+   "vai": "Tổng Giám đốc từ 03/2019"
+  },
+  {
+   "id": "ntp",
+   "ten": "Nguyễn Thế Phương",
+   "loai": "ca_nhan",
+   "vai": "Phó Tổng Giám đốc"
+  },
+  {
+   "id": "pmt",
+   "ten": "Phạm Minh Tuấn",
+   "loai": "ca_nhan",
+   "vai": "Phó Tổng Giám đốc"
+  },
+  {
+   "id": "tn",
+   "ten": "Toshikazu Nambu",
+   "loai": "ca_nhan",
+   "vai": "Thành viên HĐQT, bổ sung tại ĐHĐCĐ 2026"
+  },
+  {
+   "id": "tthl",
+   "ten": "Trần Thị Hồng Lĩnh",
+   "loai": "ca_nhan",
+   "vai": "Thành viên HĐQT, đại diện vốn SCIC"
+  },
+  {
+   "id": "scic",
+   "ten": "Tổng Công ty Đầu tư và Kinh doanh vốn Nhà nước (SCIC)",
+   "loai": "nha_nuoc",
+   "ngan": "SCIC"
+  },
+  {
+   "id": "bca",
+   "ten": "Bộ Công an",
+   "loai": "nha_nuoc",
+   "ngan": "Bộ Công an"
+  },
+  {
+   "id": "fsoft",
+   "ten": "FPT Software",
+   "loai": "cong_ty",
+   "nganh": "Dịch vụ CNTT nước ngoài",
+   "ngan": "FPT Software"
+  },
+  {
+   "id": "fis",
+   "ten": "FPT IS",
+   "loai": "cong_ty",
+   "nganh": "Tích hợp hệ thống trong nước",
+   "ngan": "FPT IS"
+  },
+  {
+   "id": "fsc",
+   "ten": "FPT Smart Cloud",
+   "loai": "cong_ty",
+   "nganh": "Điện toán đám mây, AI",
+   "ngan": "FPT Smart Cloud"
+  },
+  {
+   "id": "fedu",
+   "ten": "Tổ chức Giáo dục FPT",
+   "loai": "cong_ty",
+   "nganh": "Giáo dục",
+   "ngan": "Giáo dục FPT"
+  },
+  {
+   "id": "fox",
+   "ten": "CTCP Viễn thông FPT",
+   "loai": "cong_ty",
+   "ma": "FOX",
+   "san": "UPCoM",
+   "nganh": "Viễn thông, internet",
+   "ngan": "FPT Telecom"
+  },
+  {
+   "id": "frt",
+   "ten": "CTCP Bán lẻ Kỹ thuật số FPT",
+   "loai": "cong_ty",
+   "ma": "FRT",
+   "san": "HOSE",
+   "nganh": "Bán lẻ (FPT Shop, Long Châu)",
+   "ngan": "FPT Retail"
+  },
+  {
+   "id": "foc",
+   "ten": "CTCP Dịch vụ Trực tuyến FPT",
+   "loai": "cong_ty",
+   "ma": "FOC",
+   "san": "UPCoM",
+   "nganh": "Quảng cáo, nội dung số",
+   "ngan": "FPT Online"
+  },
+  {
+   "id": "fts",
+   "ten": "CTCP Chứng khoán FPT",
+   "loai": "cong_ty",
+   "ma": "FTS",
+   "san": "HOSE",
+   "nganh": "Chứng khoán",
+   "ngan": "FPT Securities"
+  },
+  {
+   "id": "tpb",
+   "ten": "Ngân hàng TMCP Tiên Phong",
+   "loai": "ngan_hang",
+   "ma": "TPB",
+   "san": "HOSE",
+   "ngan": "TPBank"
+  }
+ ],
+ "quan_he": [
+  {
+   "tu": "tgb",
+   "den": "fpt",
+   "loai": "so_huu",
+   "ty_le": 6.89,
+   "ngay": "30/06/2026",
+   "nguon": [
+    "tcbs0626",
+    "vtt_tg"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "scic",
+   "den": "fpt",
+   "loai": "so_huu",
+   "ty_le": 5.67,
+   "ngay": "cuối 2025",
+   "nguon": [
+    "tcbs0626"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "tttt",
+   "den": "fpt",
+   "loai": "so_huu",
+   "ty_le": 1.47,
+   "ngay": "30/06/2026",
+   "nguon": [
+    "vtt_tg"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "bqn",
+   "den": "fpt",
+   "loai": "so_huu",
+   "ty_le": 1.48,
+   "ngay": "06/2026",
+   "nguon": [
+    "tcbs0626"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "dcb",
+   "den": "fpt",
+   "loai": "so_huu",
+   "ty_le": 0.93,
+   "ngay": "06/2026",
+   "nguon": [
+    "tcbs0626"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "ntp",
+   "den": "fpt",
+   "loai": "so_huu",
+   "ty_le": 0.36,
+   "ngay": "06/2026",
+   "nguon": [
+    "tcbs0626"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "nvk",
+   "den": "fpt",
+   "loai": "so_huu",
+   "ty_le": 0.32,
+   "ngay": "06/2026",
+   "nguon": [
+    "tcbs0626"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "pmt",
+   "den": "fpt",
+   "loai": "so_huu",
+   "ty_le": 0.17,
+   "ngay": "06/2026",
+   "nguon": [
+    "tcbs0626"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "fpt",
+   "den": "fsoft",
+   "loai": "so_huu",
+   "ty_le": 100,
+   "ngay": "06/2026",
+   "nguon": [
+    "tcbs0626"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "fpt",
+   "den": "fis",
+   "loai": "so_huu",
+   "ty_le": 100,
+   "ngay": "06/2026",
+   "nguon": [
+    "tcbs0626"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "fpt",
+   "den": "fsc",
+   "loai": "so_huu",
+   "ty_le": 100,
+   "ngay": "06/2026",
+   "nguon": [
+    "tcbs0626"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "fpt",
+   "den": "fedu",
+   "loai": "so_huu",
+   "ty_le": 100,
+   "ngay": "06/2026",
+   "nguon": [
+    "tcbs0626"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "fpt",
+   "den": "fox",
+   "loai": "so_huu",
+   "ty_le": 45.7,
+   "ngay": "06/2026",
+   "nguon": [
+    "tcbs0626"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Công ty liên kết từ năm tài chính 2026, không còn hợp nhất."
+  },
+  {
+   "tu": "fpt",
+   "den": "frt",
+   "loai": "so_huu",
+   "ty_le": 46.5,
+   "ngay": "06/2026",
+   "nguon": [
+    "tcbs0626"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "fpt",
+   "den": "foc",
+   "loai": "so_huu",
+   "ty_le": 23.9,
+   "ngay": "06/2026",
+   "nguon": [
+    "tcbs0626"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "fpt",
+   "den": "fts",
+   "loai": "so_huu",
+   "ty_le": 17.6,
+   "ngay": "06/2026",
+   "nguon": [
+    "tcbs0626"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "fpt",
+   "den": "tpb",
+   "loai": "so_huu",
+   "ty_le": 6.8,
+   "ngay": "06/2026",
+   "nguon": [
+    "tcbs0626"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "bca",
+   "den": "fox",
+   "loai": "so_huu",
+   "ty_le": 50.2,
+   "ngay": "nhận chuyển giao từ SCIC, 07/2025",
+   "nguon": [
+    "vtt_fox"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Cổ đông lớn nhất của FPT Telecom."
+  },
+  {
+   "tu": "tgb",
+   "den": "fpt",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "2026",
+   "nguon": [
+    "tcbs0626"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Chủ tịch HĐQT"
+  },
+  {
+   "tu": "bqn",
+   "den": "fpt",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "2026",
+   "nguon": [
+    "tcbs0626"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Phó Chủ tịch HĐQT"
+  },
+  {
+   "tu": "dcb",
+   "den": "fpt",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "2026",
+   "nguon": [
+    "tcbs0626"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Thành viên HĐQT"
+  },
+  {
+   "tu": "nvk",
+   "den": "fpt",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "2026",
+   "nguon": [
+    "tcbs0626"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Tổng Giám đốc"
+  },
+  {
+   "tu": "ntp",
+   "den": "fpt",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "2026",
+   "nguon": [
+    "tcbs0626"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Phó Tổng Giám đốc"
+  },
+  {
+   "tu": "pmt",
+   "den": "fpt",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "2026",
+   "nguon": [
+    "tcbs0626"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Phó Tổng Giám đốc"
+  },
+  {
+   "tu": "tn",
+   "den": "fpt",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "2026",
+   "nguon": [
+    "nhdt_dh"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Thành viên HĐQT (từ 04/2026)"
+  },
+  {
+   "tu": "tthl",
+   "den": "fpt",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "2026",
+   "nguon": [
+    "vnb_scic"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Thành viên HĐQT, đại diện vốn SCIC"
+  },
+  {
+   "tu": "tthl",
+   "den": "scic",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "2026",
+   "nguon": [
+    "vnb_scic"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Người đại diện phần vốn SCIC tại FPT"
+  },
+  {
+   "tu": "tttt",
+   "den": "tgb",
+   "loai": "gia_dinh",
+   "ty_le": null,
+   "ngay": "",
+   "nguon": [
+    "vtt_tg"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Chị gái"
+  }
+ ],
+ "tai_chinh": {
+  "chinh": [
+   {
+    "chi_tieu": "Doanh thu",
+    "gia_tri": 40023,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "tl1026",
+     "vb1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+12,4% so với cùng kỳ đã loại FPT Telecom",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 8770,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "tl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+17,0%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "LNST cổ đông công ty mẹ",
+    "gia_tri": 7778,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "vb1026",
+     "vnx1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+13,3%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 88142,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "tcbs0626"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Còn hợp nhất FPT Telecom",
+    "cach_tinh": ""
+   }
+  ],
+  "quy": [
+   {
+    "ky": "Q1/2026",
+    "gia_tri": 2487,
+    "nguon": [
+     "tcbs0626"
+    ]
+   },
+   {
+    "ky": "Q2/2026",
+    "gia_tri": 2568,
+    "nguon": [
+     "kbsv0926"
+    ]
+   },
+   {
+    "ky": "Q3/2026",
+    "gia_tri": 2723,
+    "nguon": [
+     "bpl1026"
+    ],
+    "cach_tinh": "= 9T (7.778) − Q1 (2.487) − Q2 (2.568) = 2.723, khớp số báo nêu"
+   }
+  ],
+  "kqkd": [
+   {
+    "chi_tieu": "Doanh thu",
+    "gia_tri": 40023,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "tl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Số liệu báo cáo giảm 19,9% vì không còn hợp nhất FPT Telecom",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 8770,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "tl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "LNST cổ đông công ty mẹ",
+    "gia_tri": 7778,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "vb1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "EPS 9T 4.142 đồng",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "LNST cổ đông công ty mẹ",
+    "gia_tri": 2723,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Cao nhất từ trước đến nay",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 12480,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1/2026",
+    "nguon": [
+     "tcbs0626"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−22,3% do tách FPT Telecom",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 70113,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "tcbs0626"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Còn hợp nhất FPT Telecom",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 13044,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "tcbs0626"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 11232,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "tcbs0626"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "ROE 28,3%",
+    "cach_tinh": ""
+   }
+  ],
+  "can_doi": [],
+  "tinh_ra": [
+   {
+    "chi_tieu": "Tiền và đầu tư ngắn hạn",
+    "cong_thuc": "10.522 + 29.631",
+    "ket_qua": 40153,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025"
+   },
+   {
+    "chi_tieu": "Tiền và đầu tư ngắn hạn trừ nợ vay",
+    "cong_thuc": "40.153 − 21.074",
+    "ket_qua": 19079,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025"
+   },
+   {
+    "chi_tieu": "Vốn chủ / Tổng tài sản",
+    "cong_thuc": "43.748 / 88.142",
+    "ket_qua": 49.6,
+    "don_vi": "%",
+    "ky": "31/12/2025"
+   }
+  ],
+  "ten_quy": "LNST cổ đông công ty mẹ",
+  "chu_thich_quy": "Lợi nhuận sau thuế thuộc cổ đông công ty mẹ theo quý năm 2026 (doanh thu theo quý chưa đủ nguồn).",
+  "mang": {
+   "ky": "9 tháng 2026",
+   "ten_loi": "LNTT",
+   "chu_thich": "Khối công nghệ mang 89% doanh thu nhưng chỉ 58% lợi nhuận trước thuế; giáo dục, đầu tư lãi nhờ công ty liên kết.",
+   "nguon": [
+    "tl1026",
+    "nqs1026"
+   ],
+   "rows": [
+    {
+     "mang": "Công nghệ",
+     "doanh_thu": 35515,
+     "lai_gop": 5052,
+     "tang": 14.8,
+     "nguon": [
+      "tl1026"
+     ]
+    },
+    {
+     "mang": "Giáo dục, đầu tư và khác",
+     "doanh_thu": 4508,
+     "lai_gop": 3719,
+     "tang": -3.1,
+     "nguon": [
+      "nqs1026"
+     ]
+    }
+   ]
+  },
+  "can_doi_bd": {
+   "ky": "31/12/2025",
+   "tong": 88142,
+   "phan": [
+    [
+     "Nợ vay",
+     21074
+    ],
+    [
+     "Nợ phải trả khác",
+     23320
+    ],
+    [
+     "Vốn chủ sở hữu",
+     43748
+    ]
+   ],
+   "nguon": [
+    "tcbs0626"
+   ],
+   "ghi": "Còn hợp nhất FPT Telecom. Nợ vay = ngắn hạn 19.170 + dài hạn 1.904. \"Nợ phải trả khác\" tự tính."
+  }
+ },
+ "hoat_dong": [
+  {
+   "chi_tieu": "Doanh thu CNTT nước ngoài",
+   "gia_tri": 28538,
+   "don_vi": "tỷ đồng",
+   "ky": "9T/2026",
+   "nguon": [
+    "bpl1026"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "+11,6%",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Hợp đồng ký mới CNTT nước ngoài",
+   "gia_tri": 36137,
+   "don_vi": "tỷ đồng",
+   "ky": "9T/2026",
+   "nguon": [
+    "nqs1026"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "+23,1%",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Dự án trên 10 triệu USD giành được",
+   "gia_tri": 16,
+   "don_vi": "dự án",
+   "ky": "9T/2026",
+   "nguon": [
+    "nqs1026"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Tỷ trọng Nhật Bản trong doanh thu xuất khẩu",
+   "gia_tri": 43.7,
+   "don_vi": "%",
+   "ky": "2025",
+   "nguon": [
+    "tcbs0626"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Sở hữu nước ngoài",
+   "gia_tri": 29.4,
+   "don_vi": "%",
+   "ky": "06/2026",
+   "nguon": [
+    "tcbs0626"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Room tối đa 49%",
+   "cach_tinh": ""
+  }
+ ],
+ "su_kien": [
+  {
+   "ngay": "1988-09-13",
+   "noi_dung": "Thành lập với tên Công ty Công nghệ Thực phẩm",
+   "loai": "lich_su",
+   "nguon": [
+    "tcbs0626"
+   ]
+  },
+  {
+   "ngay": "1999",
+   "noi_dung": "Đẩy mạnh xuất khẩu phần mềm, lập FPT Software",
+   "loai": "mo_rong",
+   "nguon": [
+    "tcbs0626"
+   ]
+  },
+  {
+   "ngay": "2002",
+   "noi_dung": "Cổ phần hóa",
+   "loai": "von",
+   "nguon": [
+    "tcbs0626"
+   ]
+  },
+  {
+   "ngay": "2006-12-13",
+   "noi_dung": "Niêm yết trên HOSE",
+   "loai": "von",
+   "nguon": [
+    "tcbs0626"
+   ]
+  },
+  {
+   "ngay": "2014",
+   "noi_dung": "Mua RWE IT Slovakia, thương vụ M&A nước ngoài đầu tiên",
+   "loai": "mo_rong",
+   "nguon": [
+    "tcbs0626"
+   ]
+  },
+  {
+   "ngay": "2018",
+   "noi_dung": "Bắt đầu thoái vốn mảng phân phối và bán lẻ (2018–2020)",
+   "loai": "thoai_von",
+   "nguon": [
+    "tcbs0626"
+   ]
+  },
+  {
+   "ngay": "2025-07",
+   "noi_dung": "Phần vốn nhà nước tại FPT Telecom chuyển từ SCIC sang Bộ Công an (50,2%)",
+   "loai": "von",
+   "nguon": [
+    "vtt_fox"
+   ]
+  },
+  {
+   "ngay": "2026-01-01",
+   "noi_dung": "FPT Telecom chuyển sang công ty liên kết (45,66%), không còn hợp nhất",
+   "loai": "tai_cau_truc",
+   "nguon": [
+    "ssi_fox",
+    "tcbs0626"
+   ]
+  },
+  {
+   "ngay": "2026-04-16",
+   "noi_dung": "ĐHĐCĐ thường niên: bổ sung ông Toshikazu Nambu vào HĐQT; định hướng \"AI native\"",
+   "loai": "quan_tri",
+   "nguon": [
+    "nhdt_dh"
+   ]
+  },
+  {
+   "ngay": "2026-10-21",
+   "noi_dung": "KQKD 9 tháng: doanh thu 40.023 tỷ, LNTT 8.770 tỷ (+17%)",
+   "loai": "ket_qua",
+   "nguon": [
+    "tl1026"
+   ]
+  },
+  {
+   "ngay": "2026-10",
+   "noi_dung": "Dự chi gần 1.900 tỷ tạm ứng cổ tức tiền mặt",
+   "loai": "von",
+   "nguon": [
+    "vb1026"
+   ]
+  }
+ ],
+ "doi_chieu": [
+  {
+   "chi_tieu": "LNST cổ đông mẹ Q3/2026",
+   "cac_so": [
+    [
+     "2.723 tỷ",
+     "Báo Pháp luật",
+     "bpl1026"
+    ],
+    [
+     "2.273 tỷ",
+     "CafeF (đoạn tóm tắt)",
+     "cafef1026"
+    ],
+    [
+     "7.778 − 2.487 − 2.568 = 2.723 tỷ",
+     "Tính ngược từ 9T và hai quý đầu",
+     "kbsv0926"
+    ]
+   ],
+   "ket_luan": "2.723 tỷ đúng; 2.273 nhiều khả năng là lỗi đảo số. Tiêu đề CafeF cũng ghi \"hơn 2.700 tỷ\"."
+  },
+  {
+   "chi_tieu": "Nợ vay 31/12/2025",
+   "cac_so": [
+    [
+     "21.074 tỷ",
+     "Bảng số TCBS (19.170 + 1.904)",
+     "tcbs0626"
+    ],
+    [
+     "~21.900 tỷ",
+     "Phần chữ cùng báo cáo",
+     "tcbs0626"
+    ]
+   ],
+   "ket_luan": "Dùng số trong bảng; cần đối chiếu BCTC kiểm toán 2025."
+  },
+  {
+   "chi_tieu": "Tăng trưởng doanh thu 9T/2026",
+   "cac_so": [
+    [
+     "−19,9%",
+     "Số báo cáo, không loại FPT Telecom",
+     "vnx1026"
+    ],
+    [
+     "+12,4%",
+     "So sánh tương đương đã loại FPT Telecom",
+     "tl1026"
+    ]
+   ],
+   "ket_luan": "Cả hai đúng; trang dùng số so sánh tương đương và ghi rõ."
+  }
+ ],
+ "chua_co": [
+  "Bảng cân đối 30/09/2026 sau khi tách FPT Telecom.",
+  "Doanh thu theo quý năm 2025 đã điều chỉnh loại FPT Telecom.",
+  "Danh sách đầy đủ công ty con ở nước ngoài (Nhật, Mỹ, châu Âu) từ thuyết minh BCTC.",
+  "Tỷ lệ sở hữu của SCIC sau đợt phát hành cổ phiếu thưởng 2026."
+ ],
+ "rui_ro": [
+  {
+   "muc": "AI thay đổi ngành dịch vụ CNTT",
+   "noi_dung": "Rủi ro duy nhất TCBS xếp mức \"cao\": AI có thể làm giảm nhu cầu thuê ngoài lập trình truyền thống.",
+   "nguon": [
+    "tcbs0626"
+   ]
+  },
+  {
+   "muc": "Phụ thuộc Nhật Bản",
+   "noi_dung": "Nhật chiếm 43,7% doanh thu xuất khẩu; nhạy với tỷ giá JPY/VND.",
+   "nguon": [
+    "tcbs0626"
+   ]
+  },
+  {
+   "muc": "Thị trường Mỹ chững lại",
+   "noi_dung": "Mỹ chỉ tăng 0,8%, chiếm 23,1% xuất khẩu (2025).",
+   "nguon": [
+    "tcbs0626"
+   ]
+  },
+  {
+   "muc": "Khó so sánh số liệu",
+   "noi_dung": "Từ 2026 FPT Telecom không còn hợp nhất; số báo cáo giảm dù hoạt động tăng.",
+   "nguon": [
+    "tcbs0626",
+    "vnx1026"
+   ]
+  },
+  {
+   "muc": "Pha loãng",
+   "noi_dung": "Cổ tức bằng cổ phiếu 15–20%; năm 2026 phát hành hơn 171 triệu cổ phiếu thưởng.",
+   "nguon": [
+    "tcbs0626",
+    "vtt_tg"
+   ]
+  },
+  {
+   "muc": "Khối ngoại bán ròng",
+   "noi_dung": "Sở hữu nước ngoài giảm còn 29,4% so với mức trần 49%.",
+   "nguon": [
+    "tcbs0626"
+   ]
+  }
+ ],
+ "gioi_thieu": "Tập đoàn công nghệ lớn nhất Việt Nam: dịch vụ công nghệ thông tin cho thị trường trong nước và nước ngoài, giáo dục, đầu tư. Từ năm 2026, FPT Telecom chuyển thành công ty liên kết nên doanh thu không còn gộp mảng viễn thông.",
+ "kiem_soat": {
+  "nhom": [
+   "tgb",
+   "tttt"
+  ],
+  "ten_nhom": "Gia đình ông Trương Gia Bình",
+  "chu_thich_co_dong": "Theo TCBS 06/2026 và báo cáo quản trị 30/06/2026. Sở hữu nước ngoài 29,4% (room 49%).",
+  "nguon_co_dong": [
+   "tcbs0626",
+   "vtt_tg"
+  ],
+  "ghi_chu": "Cơ cấu phân tán: không cổ đông nào trên 7%. Nhóm sáng lập và lãnh đạo khác cộng lại khoảng 10,3%; cổ đông tự do khoảng 77,1%.",
+  "nguon": [
+   "tcbs0626"
+  ]
+ },
+ "no_vay": null
+}
