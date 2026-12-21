@@ -13,6 +13,9 @@ Cách dùng:
 
   python3 scripts/phoi_hop.py ban-giao <so-issue> <claude|antigravity> "<ghi-chu>"
       Chuyển Issue sang trợ lý còn lại kèm nhãn `ban-giao`.
+
+  python3 scripts/phoi_hop.py phan-loai "<mo-ta-yeu-cau>"
+      Gợi ý phân công theo thế mạnh (Claude, Antigravity, hoặc Dây chuyền 2 nhịp).
 """
 
 from __future__ import annotations
@@ -23,6 +26,7 @@ import json
 import re
 import subprocess
 import sys
+import unicodedata
 
 DEFAULT_REPO = "HongQ-Pham/dong-von-the-gioi"
 AGENTS = ("claude", "antigravity")
@@ -283,6 +287,123 @@ def cmd_ban_giao(repo: str, issue_num: int, to_who: str, note: str) -> int:
     return 0
 
 
+def fold_vi(text: str) -> str:
+    s = unicodedata.normalize("NFD", text.lower().replace("đ", "d"))
+    return "".join(ch for ch in s if unicodedata.category(ch) != "Mn")
+
+
+CLAUDE_SIGNALS = (
+    ("bctc", "BCTC"),
+    ("bao cao tai chinh", "báo cáo tài chính"),
+    ("dhdcd", "ĐHĐCĐ"),
+    ("so lieu", "số liệu"),
+    ("du lieu", "dữ liệu"),
+    ("thu thap", "thu thập"),
+    ("doi chieu", "đối chiếu"),
+    ("nguon chinh thuc", "nguồn chính thức"),
+    ("imf", "IMF"),
+    ("world bank", "World Bank"),
+    ("bis", "BIS"),
+    ("oecd", "OECD"),
+    ("unctad", "UNCTAD"),
+    ("fdi", "FDI"),
+    ("gdp", "GDP"),
+    ("lam phat", "lạm phát"),
+    ("vn30", "VN30"),
+    ("doanh nghiep", "hồ sơ doanh nghiệp"),
+    ("trai phieu", "trái phiếu"),
+    ("no vay", "nợ vay"),
+    ("so huu", "sở hữu"),
+    ("cong thuc", "công thức"),
+    ("mo hinh", "mô hình"),
+    ("python", "Python"),
+    ("scripts/", "scripts/"),
+    ("tools/", "tools/"),
+    ("data/", "data/"),
+    (".json", "JSON"),
+    (".py", "script .py"),
+    ("cron", "cron/workflow"),
+    ("workflow", "workflow"),
+)
+
+ANTIGRAVITY_SIGNALS = (
+    ("giao dien", "giao diện"),
+    ("ui", "UI"),
+    ("ux", "UX"),
+    ("thiet ke", "thiết kế"),
+    ("dep", "thẩm mỹ"),
+    ("an tuong", "ấn tượng thị giác"),
+    ("danh bong", "đánh bóng UI"),
+    ("css", "CSS"),
+    ("mau sac", "màu sắc"),
+    ("font", "typography/font"),
+    ("bo cuc", "bố cục"),
+    ("layout", "layout"),
+    ("responsive", "responsive"),
+    ("390", "di động 390px"),
+    ("di dong", "di động"),
+    ("dien thoai", "điện thoại"),
+    ("mobile", "mobile"),
+    ("trinh duyet", "trình duyệt thật"),
+    ("browser", "browser"),
+    ("chup anh", "chụp ảnh màn hình"),
+    ("screenshot", "screenshot"),
+    ("kiem tra", "kiểm thử trực quan"),
+    ("kiem thu", "kiểm thử"),
+    ("console", "Console"),
+    ("fps", "FPS/độ mượt"),
+    ("muot", "độ mượt"),
+    ("3d", "địa cầu 3D"),
+    ("dia cau", "địa cầu"),
+    ("anh sang", "ánh sáng"),
+    ("dong ho", "đồng hồ"),
+    ("phim tat", "phím tắt"),
+    ("favicon", "favicon"),
+    ("seo", "SEO/chia sẻ"),
+    ("chong chu", "lỗi chồng chữ"),
+    ("tran", "lỗi tràn khung"),
+    ("bang gia", "giao diện bảng giá"),
+)
+
+
+def match_signals(folded: str, signals: tuple[tuple[str, str], ...]) -> list[str]:
+    found: list[str] = []
+    for needle, label in signals:
+        if "/" in needle or "." in needle:
+            ok = needle in folded
+        else:
+            ok = bool(re.search(rf"(?<![a-z0-9]){re.escape(needle)}(?![a-z0-9])", folded))
+        if ok and label not in found:
+            found.append(label)
+    return found
+
+
+def cmd_phan_loai(text: str) -> int:
+    folded = fold_vi(text)
+    c_hits = match_signals(folded, CLAUDE_SIGNALS)
+    a_hits = match_signals(folded, ANTIGRAVITY_SIGNALS)
+
+    print(f"Yêu cầu: {text}\n")
+    print(f"- Dấu hiệu thiên về Claude ({len(c_hits)}): {', '.join(c_hits) if c_hits else 'không rõ'}")
+    print(f"- Dấu hiệu thiên về Antigravity ({len(a_hits)}): {', '.join(a_hits) if a_hits else 'không rõ'}\n")
+
+    if c_hits and a_hits:
+        print("👉 Gợi ý phân công: DÂY CHUYỀN 2 NHỊP (Claude → Antigravity)")
+        print("   • Nhịp 1 [claude]: thu thập số liệu chính thức, tạo/cập nhật JSON & script, dựng khung chạy được → mở PR và bàn giao.")
+        print("   • Nhịp 2 [antigravity]: sau khi Nhịp 1 xong, kiểm thử trên trình duyệt thật (1440px & 390px), đánh bóng UI/UX, kiểm tra Console → mở PR hoàn thiện.")
+        print("   • Lưu ý: KHÔNG sửa song song cùng một tệp HTML/JS; dùng `phoi_hop.py ban-giao` để chuyển nhịp.")
+    elif c_hits:
+        print("👉 Gợi ý phân công: CLAUDE (nhãn `claude`)")
+        print("   • Lý do: thuộc thế mạnh nghiên cứu số liệu gốc/BCTC, cấu trúc JSON, script Python và logic mô hình.")
+    elif a_hits:
+        print("👉 Gợi ý phân công: ANTIGRAVITY (nhãn `antigravity`)")
+        print("   • Lý do: thuộc thế mạnh trình duyệt thật, thiết kế UI/UX, responsive 390px, tương tác 3D và kiểm thử trực quan.")
+    else:
+        print("👉 Chưa đủ tín hiệu để phân loại tự động.")
+        print("   • Chạy `python3 scripts/phoi_hop.py` để xem ai đang rảnh và không đụng tệp khóa, hoặc hỏi Minh xác nhận.")
+    return 0
+
+
 def main() -> int:
     ap = argparse.ArgumentParser(description="Bảng điều phối trực tiếp giữa Claude và Antigravity")
     ap.add_argument("-R", "--repo", default=DEFAULT_REPO, help=f"Kho GitHub (mặc định: {DEFAULT_REPO})")
@@ -306,6 +427,9 @@ def main() -> int:
     p_bg.add_argument("to", choices=AGENTS, help="Bên nhận bàn giao: claude hoặc antigravity")
     p_bg.add_argument("note", help="Nội dung bàn giao ngắn gọn")
 
+    p_pl = sub.add_parser("phan-loai", help="Phân loại yêu cầu theo thế mạnh Claude / Antigravity / 2 nhịp")
+    p_pl.add_argument("text", help="Mô tả yêu cầu của Minh")
+
     args = ap.parse_args()
     cmd = args.cmd or "xem"
     if cmd == "xem":
@@ -316,6 +440,8 @@ def main() -> int:
         return cmd_xong(args.repo, args.issue, args.pr)
     if cmd == "ban-giao":
         return cmd_ban_giao(args.repo, args.issue, args.to, args.note)
+    if cmd == "phan-loai":
+        return cmd_phan_loai(args.text)
     return 1
 
 

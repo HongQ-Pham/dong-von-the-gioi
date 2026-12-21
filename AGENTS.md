@@ -45,9 +45,16 @@ Trang chạy tại https://hongq-pham.github.io/dong-von-the-gioi/ (GitHub Pages
    ```
    Lệnh này tự kiểm tra xem tệp định sửa có đang bị bên kia khóa ở Issue `dang-lam` hoặc PR mở nào không; nếu trùng sẽ chặn và báo ngay, nếu trống sẽ gắn nhãn `dang-lam` và ghi bình luận `[NHẬN VIỆC]` công khai trên Issue.
 4. **Không hai người cùng sửa một tệp code lớn cùng lúc** (`index.html`, `bang-gia.html`, `doanh-nghiep.html`, `song.js`). Nếu tệp đang bị bên kia khóa, chọn một Issue khác không trùng tệp hoặc báo Minh. Khi mở PR, workflow `.github/workflows/kiem-tra-trung.yml` sẽ tự động kiểm tra và bình luận cảnh báo nếu phát hiện trùng tệp.
-5. **Phân vùng sở trường mặc định** (khi làm song song để không giẫm chân nhau):
-   - **Claude:** thu thập số liệu gốc/BCTC, `scripts/*.py`, `data/*.json`, và dựng khung tính năng/trang mới.
-   - **Antigravity:** kiểm thử trên trình duyệt thật (máy tính & `390 px`), đánh bóng giao diện/UX, và xác minh bảng giá.
+5. **Phân loại việc theo thế mạnh (Claude vs Antigravity):**
+   - **Thế mạnh của Claude (dữ liệu & lõi tính toán):** nghiên cứu số liệu gốc và BCTC (IMF, World Bank, BIS, OECD, UNCTAD, ĐHĐCĐ); dựng JSON nhiều lớp (`data/*.json`, `data/dn/*.json`); viết script Python thu thập/đối chiếu số (`scripts/*.py`, `tools/*.py`); kiểm tra chéo logic tài chính và dựng khung tính năng/trang mới từ dữ liệu thật.
+   - **Thế mạnh của Antigravity (trình duyệt thật, UI/UX & kiểm thử đầu-cuối):** chạy và quan sát trực tiếp trên trình duyệt thật ở cả máy tính (`1440 px`) và điện thoại (`390 px`), chụp ảnh kiểm chứng, soi lỗi Console và kiểm thử nguồn dự phòng; thiết kế/đánh bóng giao diện chuẩn tài chính, CSS, tương tác 3D, phím tắt và đồng bộ thẩm mỹ giữa các trang (`index.html`, `bang-gia.html`, `doanh-nghiep.html`).
+   - **Nguyên tắc tự phân loại khi Minh đưa ra một yêu cầu mới** (có thể chạy thử `python3 scripts/phoi_hop.py phan-loai "<yêu-cầu>"`):
+     1. *Thuần dữ liệu / BCTC / script Python / công thức mô hình* → giao thẳng **Claude** (`claude`).
+     2. *Thuần giao diện / UI-UX / di động `390 px` / kiểm thử trình duyệt / hiệu ứng* → giao thẳng **Antigravity** (`antigravity`).
+     3. *Tính năng trọn vẹn (cần cả dữ liệu lẫn giao diện ấn tượng)* → tách thành **Dây chuyền 2 nhịp** thay vì làm song song trên cùng tệp:
+        - **Nhịp 1 (`claude`):** dựng dữ liệu chuẩn nguồn + khung chạy được → mở PR → tạo hoặc bàn giao Issue nối tiếp gắn nhãn `antigravity` + `ban-giao`.
+        - **Nhịp 2 (`antigravity`):** sau khi Nhịp 1 xong, kiểm thử trên trình duyệt thật (desktop + `390 px`), đánh bóng giao diện/UX, gắn điều hướng vào trang chính và mở PR hoàn thiện.
+     4. *Khi Minh nhắn yêu cầu hỗn hợp trực tiếp cho một bên:* bên nhận lệnh chỉ làm phần đúng thế mạnh của mình, đồng thời **chủ động mở Issue gắn nhãn bên kia + `ban-giao`** cho phần còn lại để hai bên phối hợp nhịp nhàng, không làm trùng tệp.
 6. **Nhánh riêng & bàn giao:** làm trên nhánh `claude/<tên-việc>` hoặc `antigravity/<tên-việc>`. Làm xong thêm mục mới vào đầu `NHAT-KY.md` (`.gitattributes` đã bật `merge=union` để tránh xung đột nhật ký), mở **Pull Request** ghi rõ đã làm gì, đã kiểm tra gì, còn gì chưa chắc, rồi chạy:
    ```bash
    python3 scripts/phoi_hop.py xong <số-issue> <số-pr>
