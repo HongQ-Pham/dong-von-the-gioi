@@ -625,7 +625,70 @@ header{transition:left .18s ease,opacity .26s ease,transform .28s ease}
  body.fs-present #cap-hero{top:12px}
 }
 @media(prefers-reduced-motion:reduce){
- #load,#load .ld-bar i,#target-ring i,#cap-hero,#live,#flow,#mod,#layers,#nav,header{animation:none!important;transition:none!important}
+ #load,#load .ld-bar i,#target-ring i,#cap-hero,#vn-strip,#live,#flow,#mod,#layers,#nav,header{animation:none!important;transition:none!important}
+}
+/* ===== Issue #33: Dải Vốn ngoại hôm nay ở màn hình đầu ===== */
+#vn-strip{position:fixed;right:18px;top:calc(var(--toph) + 14px);z-index:12;width:414px;max-width:calc(100vw - 36px);max-height:calc(100vh - var(--toph) - 286px);overflow-x:hidden;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:#2c4062 transparent;padding:13px 14px 12px;border-radius:14px;background:linear-gradient(168deg,rgba(11,24,43,.89) 0%,rgba(6,15,29,.86) 100%);backdrop-filter:blur(22px) saturate(145%);-webkit-backdrop-filter:blur(22px) saturate(145%);border:1px solid rgba(230,179,90,.24);box-shadow:inset 0 1px 0 rgba(255,255,255,.07),0 18px 44px rgba(2,6,14,.58);display:none;transition:top .24s ease,opacity .22s ease}
+#vn-strip.show{display:block;animation:heroin .45s cubic-bezier(.22,1,.36,1) both}
+body:not(.pro-mode) #vn-strip{max-height:calc(100vh - var(--toph) - 328px)}
+body:is(.modm,.livem,.histm,.fs-present) #vn-strip,body:has(#layers.open) #vn-strip,body:has(#info.open) #vn-strip{display:none!important}
+#vn-strip.min{width:auto;max-height:none;overflow:visible;padding:7px 10px 7px 13px;border-radius:999px}
+#vn-strip.min .vn-body{display:none}
+#vn-strip .vn-mini{display:none;align-items:center;gap:8px;font-size:12px}
+#vn-strip.min .vn-mini{display:flex}
+#vn-strip .vn-mini b{font-family:var(--serif);font-weight:600;color:#fff}
+#vn-strip .vn-mini span{font-family:var(--mono);font-size:11.5px;font-weight:600}
+#vn-strip .vn-top{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:9px}
+#vn-strip .vn-hd{display:flex;align-items:center;gap:7px;flex-wrap:wrap;min-width:0}
+#vn-strip .vn-eye{font-size:10.5px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--gold);white-space:nowrap}
+#vn-strip .vn-scope{font-size:10px;font-weight:600;padding:2px 7px;border-radius:999px;background:rgba(230,179,90,.12);border:1px solid rgba(230,179,90,.3);color:#f3d69a;white-space:nowrap}
+#vn-strip .vn-min{width:24px;height:24px;min-height:24px;padding:0;border-radius:6px;border:1px solid var(--line);background:rgba(255,255,255,.03);color:var(--mute);font-size:14px;line-height:1;display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto}
+#vn-strip .vn-min:hover{border-color:var(--line-hi);color:#fff}
+#vn-strip .vn-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+#vn-strip .vn-tile{padding:8px 10px 7px;border-radius:10px;background:rgba(16,31,56,.62);border:1px solid var(--line);display:flex;flex-direction:column;gap:3px;min-width:0}
+#vn-strip .vn-tile.spot{grid-column:1/-1;background:linear-gradient(135deg,rgba(20,38,68,.78) 0%,rgba(12,24,44,.72) 100%);border-color:rgba(148,176,216,.24);padding:9px 11px 8px}
+#vn-strip .vn-tile.ftse{grid-column:1/-1;background:linear-gradient(135deg,rgba(230,179,90,.1) 0%,rgba(16,31,56,.64) 100%);border-color:rgba(230,179,90,.32);padding:8px 11px}
+#vn-strip .vn-mkt{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+#vn-strip .vn-mkt .vn-tile{padding:7px 8px 6px}
+#vn-strip .vn-lbl{display:flex;align-items:center;justify-content:space-between;gap:6px;font-size:10.5px;font-weight:600;color:var(--mute);line-height:1.25}
+#vn-strip .vn-val-row{display:flex;align-items:baseline;justify-content:space-between;gap:8px;flex-wrap:wrap}
+#vn-strip .vn-val{font-family:var(--mono);font-size:16.5px;font-weight:700;letter-spacing:-.025em;line-height:1.15;color:var(--ink);font-variant-numeric:tabular-nums}
+#vn-strip .vn-tile.spot .vn-val{font-size:21px}
+#vn-strip .vn-mkt .vn-val{font-size:14px}
+#vn-strip .vn-val.up{color:var(--up)}#vn-strip .vn-val.dn{color:var(--dn)}
+#vn-strip .vn-pill{display:inline-flex;align-items:center;padding:2px 7px;border-radius:999px;font-size:10.5px;font-weight:600;line-height:1.25;white-space:nowrap}
+#vn-strip .vn-pill.up{background:rgba(76,212,169,.14);border:1px solid rgba(76,212,169,.32);color:#7ae4c2}
+#vn-strip .vn-pill.dn{background:rgba(242,135,110,.14);border:1px solid rgba(242,135,110,.34);color:#f7a794}
+#vn-strip .vn-pill.neu{background:rgba(148,176,216,.12);border:1px solid rgba(148,176,216,.28);color:#c9d8ec}
+#vn-strip .vn-pill.gold{background:rgba(230,179,90,.16);border:1px solid rgba(230,179,90,.38);color:#f6dca2;font-family:var(--mono)}
+#vn-strip .vn-sub{font-size:11px;color:#c3d3ea;line-height:1.35;font-variant-numeric:tabular-nums}
+#vn-strip .vn-meta{font-size:10px;color:var(--mute);line-height:1.35;margin-top:auto;padding-top:2px;border-top:1px solid rgba(148,176,216,.1);overflow-wrap:anywhere}
+#vn-strip .vn-meta b{color:#b7c8e0;font-weight:500}
+#vn-strip .vn-kl{margin:9px 0 9px;padding:8px 10px;border-radius:9px;background:rgba(230,179,90,.07);border:1px solid rgba(230,179,90,.2);border-left:3px solid var(--gold);font-size:12px;line-height:1.48;color:#dce7f7}
+#vn-strip .vn-miss-hd{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:2px 0 6px;font-size:10px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--faint)}
+#vn-strip .vn-miss-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+#vn-strip .vn-miss{padding:7px 8px;border-radius:8px;background:rgba(148,176,216,.04);border:1px dashed rgba(148,176,216,.22);display:flex;flex-direction:column;gap:3px;min-width:0}
+#vn-strip .vn-miss-top{display:flex;align-items:center;justify-content:space-between;gap:4px}
+#vn-strip .vn-miss-top b{font-size:11px;font-weight:600;color:#9eb0c9;line-height:1.25}
+#vn-strip .vn-miss-tag{font-size:9.5px;font-weight:600;padding:1px 5px;border-radius:4px;background:rgba(148,176,216,.1);color:#8ea1bd;white-space:nowrap;flex:0 0 auto}
+#vn-strip .vn-miss p{margin:0;font-size:10.5px;line-height:1.38;color:#7e93b2;overflow-wrap:anywhere}
+#vn-strip .vn-err{margin:0;font-size:12px;line-height:1.45;color:var(--mute)}
+@media(max-width:1420px) and (min-width:761px){
+ #vn-strip{top:calc(var(--toph) + 68px);width:378px;max-height:calc(100vh - var(--toph) - 340px)}
+ body:not(.pro-mode) #vn-strip{max-height:calc(100vh - var(--toph) - 382px)}
+}
+@media(max-width:1240px) and (min-width:761px){
+ body.capital.flow-open #vn-strip{display:none!important}
+}
+@media(max-width:760px){
+ #vn-strip{left:10px;right:10px;top:var(--vn-top-m,206px);width:auto;max-width:none;max-height:var(--vn-maxh-m,236px);padding:10px 11px 9px;border-radius:12px}
+ body.capital.flow-open #vn-strip{display:none!important}
+ #vn-strip.min{left:10px;right:auto;width:auto;padding:6px 9px 6px 12px}
+ #vn-strip .vn-tile.spot .vn-val{font-size:18px}
+ #vn-strip .vn-val{font-size:15px}
+ #vn-strip .vn-mkt{grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}
+ #vn-strip .vn-mkt .vn-val{font-size:12.5px}
+ #vn-strip .vn-miss-grid{grid-template-columns:1fr}
 }
 </style>
 </head>
@@ -644,6 +707,7 @@ header{transition:left .18s ease,opacity .26s ease,transform .28s ease}
 <div id="fps-dbg" aria-hidden="true"></div>
 <button id="fs-exit" type="button" aria-label="Thoát chế độ trình chiếu">Thoát trình chiếu <span>Esc</span></button>
 <aside id="cap-hero" aria-label="Tóm tắt dòng vốn"></aside>
+<section id="vn-strip" aria-label="Vốn ngoại hôm nay"></section>
 <nav id="nav" aria-label="Điều hướng chính">
   <a class="brand" href="./" title="Dòng vốn thế giới"><svg class="bmark" viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="11.5" fill="#0b1829" stroke="#e6b35a" stroke-width="1.6"/><ellipse cx="14" cy="14" rx="5.5" ry="11.5" fill="none" stroke="#e6b35a" stroke-width="1.2" opacity=".85"/><path d="M2.8 14h22.4M4.8 8.5h18.4M4.8 19.5h18.4" fill="none" stroke="#e6b35a" stroke-width="1.1" opacity=".75"/></svg><h1><b>Dòng vốn</b> thế giới</h1></a>
   <div class="nav-items">
@@ -1028,7 +1092,156 @@ function liveDraw(){if(!LM||!LF)return;songMuon();liveClear();liveHead();for(con
 const tgv=new THREE.Vector3();
 function updTags(){if(!tagL.length)return;const B=[],pl=(paneEl()||$('nav')).getBoundingClientRect(),tm=$('time').getBoundingClientRect(),dh=$('dh').getBoundingClientRect(),inf=$('info');B.push([pl.left,pl.top,pl.right,pl.bottom],[tm.left,tm.top,tm.right,tm.bottom],[dh.left,dh.top,dh.right,dh.bottom],[0,0,innerWidth,phone()?104:72],[0,innerHeight-(phone()?66:34),innerWidth,innerHeight]);if(inf.classList.contains('open')){const ir=inf.getBoundingClientRect();B.push([ir.left,ir.top,ir.right,ir.bottom])}
  for(const q of tagL){let ok=q.v.dot(camera.position)>1.03,x,y;if(ok){tgv.copy(q.v).project(camera);x=(tgv.x+1)/2*innerWidth;y=(1-tgv.y)/2*innerHeight;ok=false;for(const [dx,dy] of [[12,-q.H/2],[-q.w-12,-q.H/2],[-q.w/2,12],[-q.w/2,-q.H-12],[14,14],[-q.w-14,14],[14,-q.H-14],[-q.w-14,-q.H-14]]){const r=[x+dx,y+dy,x+dx+q.w,y+dy+q.H];if(r[0]<4||r[2]>innerWidth-4||B.some(b=>r[0]<b[2]+3&&r[2]>b[0]-3&&r[1]<b[3]+2&&r[3]>b[1]-2))continue;B.push(r);q.el.style.transform=`translate(${r[0].toFixed(1)}px,${r[1].toFixed(1)}px)`;ok=true;break}}q.el.style.visibility=ok?'visible':'hidden'}}
-function liveInit(){$('liveb').onclick=()=>setLive(!opt.live);$('lx').onclick=()=>setLive(false);for(const b of $('lv').children)b.onclick=()=>{liveV=b.dataset.v;$('live').scrollTop=0;liveDraw()};if(opt.cap)opt.live=false;if(opt.live)setLive(true);liveLoad();setInterval(liveLoad,300000);setInterval(()=>{if(opt.live)liveHead()},30000)}
+function liveInit(){$('liveb').onclick=()=>setLive(!opt.live);$('lx').onclick=()=>setLive(false);for(const b of $('lv').children)b.onclick=()=>{liveV=b.dataset.v;$('live').scrollTop=0;liveDraw()};if(opt.cap)opt.live=false;if(opt.live)setLive(true);liveLoad();vnInit();setInterval(liveLoad,300000);setInterval(()=>{if(opt.live)liveHead()},30000)}
+
+/* ---------- Issue #33: Dải Vốn ngoại hôm nay ở màn hình đầu ---------- */
+let VN_DATA=null,VN_LICH=null,vnMin=false;
+const VN_CHUA_CO_LBL={
+ TY_GIA_TRUNG_TAM:'Tỷ giá trung tâm',
+ LS_LIEN_NGAN_HANG:'LS liên ngân hàng',
+ OMO:'Thị trường mở (OMO)',
+ ETF:'Dòng vốn ETF ngoại',
+ NGOAI_THEO_MA:'Khối ngoại theo mã',
+ ROOM:'Room ngoại VSDC'
+};
+function vnDate(s){
+ if(!s)return '—';
+ const p=String(s).split('-');
+ if(p.length===3)return `${+p[2]}/${+p[1]}/${p[0]}`;
+ if(p.length===2)return `Tháng ${+p[1]}/${p[0]}`;
+ return String(s);
+}
+function vnSignedTy(v,unit='tỷ'){
+ if(v==null||Number.isNaN(+v))return '—';
+ const n=+v,sgn=n>0?'+':n<0?'−':'';
+ return `${sgn}${nf(Math.abs(n),0)} ${unit}`;
+}
+function vnCls(v){return v>0?'up':v<0?'dn':''}
+function syncVnPos(){
+ const el=$('vn-strip');if(!el)return;
+ if(innerWidth>760){el.style.removeProperty('--vn-top-m');el.style.removeProperty('--vn-maxh-m');return}
+ const hero=$('cap-hero');
+ let top=62;
+ if(hero&&hero.classList.contains('show')&&getComputedStyle(hero).display!=='none'){
+  const hr=hero.getBoundingClientRect();
+  if(hr.height>0)top=Math.ceil(hr.bottom+8);
+ }
+ let botLim=innerHeight-124;
+ for(const id of ['cap-lgd','dh','fbar']){
+  const n=$(id);if(!n||getComputedStyle(n).display==='none')continue;
+  const r=n.getBoundingClientRect();
+  if(r.height>0&&r.top>top+60)botLim=Math.min(botLim,Math.floor(r.top-12));
+ }
+ const maxH=Math.max(120,Math.min(242,botLim-top));
+ el.style.setProperty('--vn-top-m',`${top}px`);
+ el.style.setProperty('--vn-maxh-m',`${maxH}px`);
+}
+function renderVnStrip(){
+ const el=$('vn-strip');if(!el)return;
+ el.classList.toggle('min',vnMin);
+ if(!VN_DATA){
+  el.innerHTML=`<div class="vn-mini"><b>Vốn ngoại hôm nay</b><span>Chưa có số</span><button type="button" class="vn-min" data-vn-tog aria-label="Mở rộng bảng vốn ngoại">＋</button></div>
+   <div class="vn-body">
+    <div class="vn-top"><div class="vn-hd"><span class="vn-eye">Vốn ngoại hôm nay</span><span class="vn-scope">gộp HOSE, HNX, UPCoM</span></div><button type="button" class="vn-min" data-vn-tog aria-label="Thu gọn bảng vốn ngoại">−</button></div>
+    <p class="vn-err">Chưa tải được dữ liệu vốn ngoại hằng ngày (von-ngoai.json). Không hiển thị số cũ.</p>
+   </div>`;
+  for(const b of el.querySelectorAll('[data-vn-tog]'))b.onclick=()=>{vnMin=!vnMin;el.classList.toggle('min',vnMin);syncVnPos()};
+  el.classList.add('show');syncVnPos();return;
+ }
+ const d=VN_DATA,kn=d.khoi_ngoai||{},tt=d.thi_truong||{},ft=d.ftse_ke_tiep,lich=VN_LICH;
+ const miniVal=kn.rong_ty!=null?`${vnSignedTy(kn.rong_ty)}`:'Chưa có số';
+ const miniCls=kn.rong_ty!=null?vnCls(kn.rong_ty):'';
+ const knDate=vnDate(kn.phien);
+ const knSrc=kn.nguon||'VNDirect tổng hợp từ ba sở';
+ let knTiles='';
+ if(kn.chua_co||kn.rong_ty==null){
+  knTiles=`<article class="vn-tile spot"><div class="vn-lbl"><span>Khối ngoại ròng (gộp HOSE, HNX, UPCoM)</span><span class="vn-miss-tag">Chưa có số</span></div><p class="vn-err">${esc(kn.chua_co||'Chưa đủ dữ liệu khối ngoại.')}</p></article>`;
+ }else{
+  const chieuTxt=kn.chieu==='mua'?'Mua ròng':kn.chieu==='ban'?'Bán ròng':'Cân bằng';
+  const chieuCls=kn.chieu==='mua'?'up':kn.chieu==='ban'?'dn':'neu';
+  const chuoiTxt=kn.chuoi?`${chieuTxt} · ${kn.chuoi} phiên liên tiếp`:chieuTxt;
+  const pv3=kn.t20_phan_vi_3_nam!=null?`Phân vị 3 năm: <b>${kn.t20_phan_vi_3_nam}%</b>`:'Lũy kế 20 phiên gần nhất';
+  const namLbl=kn.phien?`Lũy kế năm ${kn.phien.slice(0,4)}`:'Từ đầu năm';
+  knTiles=`
+   <article class="vn-tile spot">
+    <div class="vn-lbl"><span>Khối ngoại ròng phiên gần nhất</span><span class="vn-pill ${chieuCls}">${esc(chuoiTxt)}</span></div>
+    <div class="vn-val-row"><strong class="vn-val ${vnCls(kn.rong_ty)}">${esc(vnSignedTy(kn.rong_ty,'tỷ đồng'))}</strong></div>
+    <div class="vn-meta"><b>gộp HOSE, HNX, UPCoM</b> · Phiên ${esc(knDate)} · Nguồn: ${esc(knSrc)}</div>
+   </article>
+   <article class="vn-tile">
+    <div class="vn-lbl"><span>Lũy kế 20 phiên</span></div>
+    <strong class="vn-val ${vnCls(kn.t20_ty)}">${esc(vnSignedTy(kn.t20_ty))}</strong>
+    <div class="vn-sub">${pv3}</div>
+    <div class="vn-meta"><b>gộp HOSE, HNX, UPCoM</b> · ${esc(knDate)} · ${esc(knSrc)}</div>
+   </article>
+   <article class="vn-tile">
+    <div class="vn-lbl"><span>Từ đầu năm</span></div>
+    <strong class="vn-val ${vnCls(kn.tu_dau_nam_ty)}">${esc(vnSignedTy(kn.tu_dau_nam_ty))}</strong>
+    <div class="vn-sub">${esc(namLbl)}</div>
+    <div class="vn-meta"><b>gộp HOSE, HNX, UPCoM</b> · ${esc(knDate)} · ${esc(knSrc)}</div>
+   </article>`;
+ }
+ const mktSpecs=[
+  ['USDVND','USD/VND',v=>nf(v,0),'%'],
+  ['DXY','DXY',v=>nf(v,2),'%'],
+  ['US10Y','US10Y',v=>`${nf(v,2)}%`,' đ%']
+ ];
+ const mktHtml=mktSpecs.map(([k,lbl,fmt,unit])=>{
+  const m=tt[k];
+  if(!m||m.v==null)return `<article class="vn-tile"><div class="vn-lbl"><span>${lbl}</span></div><span class="vn-miss-tag">Chưa có số</span><div class="vn-meta">Chưa có số liệu</div></article>`;
+  const d5=m.d5!=null?`${m.d5>0?'▲ +':m.d5<0?'▼ −':'■ '}${nf(Math.abs(m.d5),2)}${unit} (5p)`:'—';
+  const pv=m.pv!=null?`PV 1N: ${m.pv}%`:'';
+  return `<article class="vn-tile">
+   <div class="vn-lbl"><span>${lbl}</span></div>
+   <strong class="vn-val">${esc(fmt(m.v))}</strong>
+   <div class="vn-sub">${esc(d5)}${pv?`<br>${esc(pv)}`:''}</div>
+   <div class="vn-meta">${esc(vnDate(m.n))} · ${esc(m.nguon||'Yahoo Finance')}</div>
+  </article>`;
+ }).join('');
+ let ftseHtml='';
+ if(ft&&ft.ky){
+  const ftDate=lich&&lich.cap_nhat?`Cập nhật ${vnDate(lich.cap_nhat)}`:`Kỳ ${vnDate(ft.ky)}`;
+  const estSrc=lich&&lich.ftse&&lich.ftse.nguon_uoc_tinh?lich.ftse.nguon_uoc_tinh.ten:'KIS Việt Nam';
+  ftseHtml=`<article class="vn-tile ftse">
+   <div class="vn-lbl"><span>Đợt FTSE kế tiếp</span><span class="vn-pill gold">Ước ~${esc(nf(ft.uoc_tinh_trieu_usd,0))} triệu USD</span></div>
+   <div class="vn-val-row"><strong class="vn-val">${esc(vnDate(ft.ky))}</strong><span class="vn-sub">Tăng <b>+${esc(String(ft.ty_trong_pct))}%</b> tỷ trọng (lũy kế ${esc(String(ft.luy_ke_pct))}%)</span></div>
+   <div class="vn-meta">${esc(ftDate)} · Nguồn: FTSE Russell (lịch/tỷ trọng); ước tính dòng tiền: ${esc(estSrc)}</div>
+  </article>`;
+ }else{
+  ftseHtml=`<article class="vn-tile ftse"><div class="vn-lbl"><span>Đợt FTSE kế tiếp</span><span class="vn-miss-tag">Chưa có số</span></div><p class="vn-err">Chưa có đợt FTSE sắp tới trong lịch chỉ số.</p></article>`;
+ }
+ const klHtml=d.ket_luan?`<p class="vn-kl">${esc(d.ket_luan)}</p>`:'';
+ const missEntries=Object.entries(d.chua_co||{});
+ const missHtml=missEntries.length?`<div class="vn-miss-hd"><span>Chưa có số liệu tự động (${missEntries.length} mục)</span></div>
+  <div class="vn-miss-grid">${missEntries.map(([k,lyDo])=>`<article class="vn-miss"><div class="vn-miss-top"><b>${esc(VN_CHUA_CO_LBL[k]||k)}</b><span class="vn-miss-tag">Chưa có số</span></div><p>${esc(lyDo)}</p></article>`).join('')}</div>`:'';
+ el.innerHTML=`
+  <div class="vn-mini"><b>Vốn ngoại hôm nay</b><span class="${miniCls}">${esc(miniVal)}</span><button type="button" class="vn-min" data-vn-tog aria-label="Mở rộng bảng vốn ngoại">＋</button></div>
+  <div class="vn-body">
+   <div class="vn-top">
+    <div class="vn-hd"><span class="vn-eye">Vốn ngoại hôm nay</span><span class="vn-scope">gộp HOSE, HNX, UPCoM</span></div>
+    <button type="button" class="vn-min" data-vn-tog title="Thu gọn bảng vốn ngoại" aria-label="Thu gọn bảng vốn ngoại">−</button>
+   </div>
+   <div class="vn-grid">${knTiles}<div class="vn-mkt">${mktHtml}</div>${ftseHtml}</div>
+   ${klHtml}
+   ${missHtml}
+  </div>`;
+ for(const b of el.querySelectorAll('[data-vn-tog]'))b.onclick=()=>{vnMin=!vnMin;el.classList.toggle('min',vnMin);syncVnPos()};
+ el.classList.add('show');
+ syncVnPos();
+}
+async function vnLoad(){
+ const fetchVn=async()=>{
+  const u=liveURL('von-ngoai.json');
+  if(u)try{const d=await getJSON(u);if(d&&d.t)return d}catch(e){}
+  try{const d=await getJSON('data/live/von-ngoai.json');if(d&&d.t)return d}catch(e){}
+  try{const d=await getJSON(`https://raw.githubusercontent.com/HongQ-Pham/dong-von-the-gioi/live/von-ngoai.json?t=${Math.floor(Date.now()/240000)}`);if(d&&d.t)return d}catch(e){}
+  return null;
+ };
+ const [d,lich]=await Promise.all([fetchVn(),VN_LICH?Promise.resolve(VN_LICH):getJSON('data/von-ngoai/lich-chi-so.json').catch(()=>null)]);
+ VN_DATA=d;if(lich)VN_LICH=lich;
+ renderVnStrip();
+}
+function vnInit(){vnLoad();setInterval(vnLoad,300000);addEventListener('resize',syncVnPos)}
 
 /* ---------- mây, khí quyển, sao ---------- */
 let clouds=null;
@@ -1193,11 +1406,12 @@ function updCapHero(me,y,yt,tot,klCau,hasData){
    <div class="ch-types" role="group" aria-label="Chọn nhanh loại dòng vốn">${types.map(k=>`<button type="button" data-ch-t="${k}" aria-pressed="${k===opt.ct}">${esc(CAP_SHORT[k])}</button>`).join('')}</div>
    <div class="ch-foot"><button type="button" class="ch-open" id="ch-open">Xem bảng số liệu &amp; nguồn →</button><span class="ch-src">${esc(CAP_SRC[opt.ct]||'IMF')}</span></div>
   </div>`;
- for(const b of el.querySelectorAll('[data-ch-tog]'))b.onclick=()=>{heroMin=!heroMin;el.classList.toggle('min',heroMin)};
+ for(const b of el.querySelectorAll('[data-ch-tog]'))b.onclick=()=>{heroMin=!heroMin;el.classList.toggle('min',heroMin);syncVnPos()};
  for(const b of el.querySelectorAll('[data-ch-d]'))b.onclick=()=>{opt.cd=b.dataset.chD;capP=null;capDraw()};
  for(const b of el.querySelectorAll('[data-ch-t]'))b.onclick=()=>{opt.ct=b.dataset.chT;$('fk').value=opt.ct;capP=null;capDraw()};
  const ob=$('ch-open');if(ob)ob.onclick=()=>setFlowOpen(true);
  el.classList.add('show');
+ requestAnimationFrame(syncVnPos);
 }
 const FP=$('fp'),FL=$('fl');let capD={},capTot=null,capC='VNM',capP=null,arcs=null,arcT=0;const IX={};
 const usd=m=>{const a=Math.abs(m);return a>=1e6?`${nf(m/1e6,2)} nghìn tỷ USD`:a>=1e3?`${nf(m/1e3,a<1e4?2:1)} tỷ USD`:`${nf(m,a<10?1:0)} triệu USD`};
@@ -1207,7 +1421,7 @@ function updFlowBar(){const open=opt.cap&&flowOpen;document.body.classList.toggl
 function setFlowOpen(open){flowOpen=!!open;if(flowOpen&&!opt.cap){setCap(true,true);return}updFlowBar();dirty=true}
 function capInit(){countries.forEach((c,i)=>IX[c.a]=i);klLoad();ppLoad();const hasLenh=/^#lenh=/.test(location.hash);const tq0=!hasLenh&&opt.tq===true;if(tq0)opt.cap=opt.live=false;if(!hasLenh&&opt.cap)setCap(true,false);liveInit();if(tq0)setMod(true,'t');else if(!opt.cap&&!opt.live)shStep();updFlowBar();applyHash()}
 async function capLoad(){const k=opt.ct;if(!capTot)capTot=getJSON('data/cap_totals.json');if(!capD[k])capD[k]=getJSON(`data/cap_${k}.json`);try{[capTot,capD[k]]=await Promise.all([capTot,capD[k],klLoad()])}catch(e){capD[k]=null;capTot=null;throw e}return capD[k]}
-function setCap(on,openDrawer){if(on){hist0(false);lyClose()}if(on&&modOn)setMod(false);if(on&&opt.live)setLive(false);opt.cap=on;if(on)opt.tq=false;store.set('opt',opt);if(typeof openDrawer==='boolean')flowOpen=on&&openDrawer;else if(!on)flowOpen=false;document.body.classList.toggle('capital',on);$('capb').setAttribute('aria-pressed',on);updFlowBar();if(on)capDraw();else{$('cap-lgd')?.classList.remove('show');$('cap-hero')?.classList.remove('show');locMode(false);clearArcs();dirty=true;if(document.body.classList.contains('capyr')){document.body.classList.remove('capyr');if(year!==Y1)setYear(Y1)}}}
+function setCap(on,openDrawer){if(on){hist0(false);lyClose()}if(on&&modOn)setMod(false);if(on&&opt.live)setLive(false);opt.cap=on;if(on)opt.tq=false;store.set('opt',opt);if(typeof openDrawer==='boolean')flowOpen=on&&openDrawer;else if(!on)flowOpen=false;document.body.classList.toggle('capital',on);$('capb').setAttribute('aria-pressed',on);updFlowBar();if(on)capDraw();else{$('cap-lgd')?.classList.remove('show');$('cap-hero')?.classList.remove('show');locMode(false);clearArcs();dirty=true;if(document.body.classList.contains('capyr')){document.body.classList.remove('capyr');if(year!==Y1)setYear(Y1)}}requestAnimationFrame(syncVnPos)}
 $('capb').onclick=()=>{if(!opt.cap)setCap(true,false);else setFlowOpen(!flowOpen)};
 $('fx').onclick=()=>setFlowOpen(false);
 $('cap-off').onclick=()=>setCap(false);
