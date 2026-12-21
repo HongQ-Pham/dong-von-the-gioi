@@ -22,6 +22,7 @@ jobs:
           sparse-checkout: |
             scripts
             data/live
+            data/von-ngoai
       - name: Lấy số cũ
         run: |
           mkdir -p live && cp data/live/*.json live/
@@ -50,6 +51,8 @@ jobs:
         run: cp scripts/LICH-SU.md lich-su/README.md; python3 scripts/mohinh.py live lich-su || true
       - name: Gộp số cho mục Tổng quan
         run: python3 scripts/tongquan.py live lich-su || true
+      - name: Bảng vốn ngoại cho màn hình đầu
+        run: python3 scripts/von_ngoai.py live data || true
       - name: Kiểm sức khỏe từng nguồn giá, hỏng 3 lượt liền thì mở Issue
         env: { GH_TOKEN: "${{ github.token }}" }
         run: python3 scripts/suckhoe.py live || true

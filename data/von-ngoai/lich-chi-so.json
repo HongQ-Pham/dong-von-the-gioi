@@ -1,0 +1,29 @@
+{
+  "cap_nhat": "2026-12-21",
+  "ghi_chu": "Lịch đưa cổ phiếu Việt Nam vào chỉ số quốc tế. Tỷ trọng và ngày theo công bố của FTSE Russell; dòng tiền là ước tính của công ty chứng khoán, không phải số của FTSE.",
+  "ftse": {
+    "hang": "Thị trường mới nổi thứ cấp (Secondary Emerging)",
+    "hieu_luc": "2026-09-21",
+    "so_ma_all_cap": 27,
+    "so_ma_micro_cap": 90,
+    "nguon": [
+      {"ten": "The Investor, 8/4/2026: FTSE Russell xác nhận nâng hạng từ 21/9/2026", "url": "https://theinvestor.vn/ftse-russell-confirms-vietnams-market-status-upgrade-to-secondary-emerging-from-sept-21-d18799.html"},
+      {"ten": "VietnamNet, 2/9/2026: 27 mã vào FTSE Global All Cap", "url": "https://vietnamnet.vn/en/27-vn-stocks-join-ftse-index-who-benefits-most-from-1-5b-inflows-2548735.html"}
+    ],
+    "dot": [
+      {"ky": "2026-09", "ty_trong_pct": 10, "luy_ke_pct": 10, "uoc_tinh_trieu_usd": 230, "trang_thai": "da_xong"},
+      {"ky": "2027-03", "ty_trong_pct": 20, "luy_ke_pct": 30, "uoc_tinh_trieu_usd": 461, "trang_thai": "sap_toi"},
+      {"ky": "2027-06", "ty_trong_pct": 35, "luy_ke_pct": 65, "uoc_tinh_trieu_usd": 807, "trang_thai": "sap_toi"},
+      {"ky": "2027-09", "ty_trong_pct": 35, "luy_ke_pct": 100, "uoc_tinh_trieu_usd": 807, "trang_thai": "sap_toi"}
+    ],
+    "nguon_uoc_tinh": {"ten": "KIS Việt Nam, 26/8/2026", "url": "https://kisvn.vn/en/phan-tich-thi-truong/investment-topic-20260826-vietnams-entry-into-ftse-geis"},
+    "chua_co": "Ngày hiệu lực chính xác của từng đợt 2027 chưa ghi: lấy từ thông báo kỳ xét lại của FTSE khi có."
+  },
+  "msci": {
+    "hang": "Thị trường cận biên (Frontier)",
+    "ky_xet_gan_nhat": "2026-06-23",
+    "ket_qua": "Không vào danh sách theo dõi nâng hạng",
+    "rao_can": ["Giới hạn sở hữu nước ngoài ảnh hưởng hơn 10% thị trường", "Thị trường ngoại hối hạn chế, không có thị trường nước ngoài", "Mở tài khoản phải qua VSDC; chưa bỏ hẳn ký quỹ trước", "Công bố thông tin tiếng Anh chưa đủ"],
+    "nguon": {"ten": "The Investor, 24/6/2026", "url": "https://theinvestor.vn/vietnam-left-off-msci-watch-list-despite-market-reforms-d19394.html"}
+  }
+}
