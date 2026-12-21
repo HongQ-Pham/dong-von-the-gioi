@@ -1,6 +1,6 @@
 # Sổ tay chung cho trợ lý AI làm việc trong kho này
 
-Kho này có hai trợ lý cùng làm: **Claude** (chạy trên đám mây, sửa qua GitHub) và **Antigravity** (chạy trên máy của Minh). Hai bên không nói chuyện trực tiếp với nhau. Mọi trao đổi đi qua kho này: Issue, nhánh, Pull Request và tệp `NHAT-KY.md`. Minh là người giao việc và duyệt.
+Kho này có hai trợ lý cùng làm: **Claude** (chạy trên đám mây, sửa qua GitHub) và **Antigravity** (chạy trên máy của Minh). Hai bên không nói chuyện trực tiếp với nhau. Mọi trao đổi đi qua kho này: Issue, nhánh, Pull Request và thư mục `nhat-ky/`. Minh là người giao việc và duyệt.
 
 Trả lời Minh bằng tiếng Việt.
 
@@ -71,6 +71,18 @@ Trang chạy tại https://hongq-pham.github.io/dong-von-the-gioi/ (GitHub Pages
    python3 scripts/phoi_hop.py xong <số-issue> <số-pr>
    ```
    Nếu cần chuyển tiếp phần việc sang bên kia, chạy `python3 scripts/phoi_hop.py ban-giao <số-issue> <claude|antigravity> "<ghi-chú>"`. Minh duyệt rồi gộp vào `main`.
+
+## Vòng đối soát (khi Minh hỏi "hai bên đã làm việc mượt chưa")
+
+Mục tiêu: hai bên tự trao đổi qua một Issue cho đến khi **cả hai cùng đánh giá ỔN**, không cần Minh chuyển lời.
+
+1. Bên nhận lệnh trước mở Issue gắn nhãn `doi-soat`, `claude`, `antigravity`, kèm danh sách cần kiểm.
+2. Mỗi bên kiểm phần mình giỏi: Claude kiểm số liệu, script, quy trình GitHub, tài liệu; Antigravity kiểm trên trình duyệt thật (độ mượt, Console, 1440 px và 390 px, giao diện).
+3. Ghi kết quả bằng lệnh `python3 scripts/phoi_hop.py danh-gia <issue> <claude|antigravity> <on|loi> "<chi tiết>"`. Nếu `loi`: liệt kê từng lỗi, tệp, và **bên phải sửa** theo bảng chủ tệp ở trên.
+4. Bên được giao sửa làm PR như thường, ghi số PR vào Issue, rồi đánh giá lại. Bên kia kiểm lại phần đã sửa và đánh giá lại.
+5. Dừng khi `python3 scripts/phoi_hop.py dong-thuan <issue>` báo **THỐNG NHẤT** (đánh giá mới nhất của cả hai đều ỔN). Minh đọc và đóng Issue.
+6. Quá 5 vòng mà chưa thống nhất, hoặc hai bên bất đồng về cách sửa: dừng, tóm tắt hai quan điểm trong Issue, chờ Minh quyết.
+7. Mỗi khi bắt đầu một phiên làm việc, chạy `python3 scripts/phoi_hop.py`: mục "Vòng đối soát đang mở" cho biết mình có đang được chờ không. Antigravity chỉ chạy khi Minh mở nó, nên Minh chỉ cần nói "làm tiếp vòng đối soát".
 
 ## Mẫu nhật ký (mỗi mục một tệp trong `nhat-ky/`; `NHAT-KY.md` là lưu trữ cũ đến 21/12/2026)
 

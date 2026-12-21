@@ -235,6 +235,15 @@ def cmd_xem(repo: str) -> int:
         tag = " [BÀN GIAO]" if "ban-giao" in lnames else ""
         print(f"   • #{iss['number']} [{who}]{tag} {iss['title']}")
 
+    audits = [i for i in issues if any(l["name"] == "doi-soat" for l in i.get("labels", []))]
+    if audits:
+        print(f"\n6. VÒNG ĐỐI SOÁT ĐANG MỞ ({len(audits)}):")
+        for iss in audits:
+            st = consensus(fetch_comments(repo, iss["number"]))
+            state = "THỐNG NHẤT ỔN, chờ Minh đóng" if st["done"] else "chờ đánh giá từ: " + ", ".join(st["waiting"])
+            print(f"   • #{iss['number']} {iss['title']} — {state}")
+            print(f"     Ai đang được chờ thì đọc Issue, sửa phần thuộc mình, rồi chạy: python3 scripts/phoi_hop.py danh-gia {iss['number']} <claude|antigravity> <on|loi> \"<ghi chú>\"")
+
     if waiting_review:
         print(f"\n5. CHỜ MINH DUYỆT ({len(waiting_review)} Issue có nhãn `cho-duyet`):")
         for iss in waiting_review:
@@ -329,6 +338,50 @@ def cmd_ban_giao(repo: str, issue_num: int, to_who: str, note: str) -> int:
     post_comment(repo, issue_num, f"[BÀN GIAO → {to_title}] {note}")
     print(f"✅ Đã bàn giao Issue #{issue_num} sang {to_title} kèm nhãn `ban-giao`.")
     return 0
+
+
+VERDICT_RE = re.compile(r"\[ĐÁNH GIÁ\]\s*(?P<who>Claude|Antigravity)\s*\|\s*(?P<v>ỔN|CÒN LỖI)", re.IGNORECASE)
+
+
+def fetch_comments(repo: str, issue_num: int) -> list[dict]:
+    return [{"body": c.get("body", ""), "at": c.get("created_at", "")}
+            for c in _rest(f"repos/{repo}/issues/{issue_num}/comments?per_page=100")]
+
+
+def consensus(comments: list[dict]) -> dict:
+    """Lấy đánh giá mới nhất của mỗi bên. Thống nhất khi cả hai mới nhất đều ỔN."""
+    last: dict[str, dict] = {}
+    for c in comments:
+        m = VERDICT_RE.search(c["body"] or "")
+        if m:
+            last[m.group("who").lower()] = {"ok": m.group("v").upper() == "ỔN", "at": c["at"], "body": c["body"]}
+    done = all(a in last and last[a]["ok"] for a in AGENTS)
+    waiting = [a for a in AGENTS if a not in last or not last[a]["ok"]]
+    return {"last": last, "done": done, "waiting": waiting}
+
+
+def cmd_danh_gia(repo: str, issue_num: int, who: str, verdict: str, note: str) -> int:
+    who_title = "Claude" if who == "claude" else "Antigravity"
+    v = "ỔN" if verdict == "on" else "CÒN LỖI"
+    now_vn = (dt.datetime.now(dt.timezone.utc) + dt.timedelta(hours=7)).strftime("%Y-%m-%d %H:%M GMT+7")
+    body = f"[ĐÁNH GIÁ] {who_title} | {v}\nThời điểm: {now_vn}\n\n{note}".rstrip()
+    post_comment(repo, issue_num, body)
+    st = consensus(fetch_comments(repo, issue_num))
+    print(f"✅ Đã ghi đánh giá {v} của {who_title} vào Issue #{issue_num}.")
+    print("🤝 HAI BÊN ĐÃ THỐNG NHẤT: ỔN." if st["done"] else f"⏳ Chưa thống nhất; đang chờ: {', '.join(st['waiting'])}.")
+    return 0
+
+
+def cmd_dong_thuan(repo: str, issue_num: int) -> int:
+    st = consensus(fetch_comments(repo, issue_num))
+    for a in AGENTS:
+        x = st["last"].get(a)
+        print(f"- {a}: " + ("chưa đánh giá" if not x else ("ỔN" if x["ok"] else "CÒN LỖI") + f" (lúc {x['at']})"))
+    if st["done"]:
+        print("🤝 THỐNG NHẤT: cả hai bên đều đánh giá ỔN.")
+        return 0
+    print(f"⏳ CHƯA THỐNG NHẤT. Cần đánh giá (lại) từ: {', '.join(st['waiting'])}.")
+    return 3
 
 
 def fold_vi(text: str) -> str:
@@ -517,6 +570,15 @@ def main() -> int:
     p_pl = sub.add_parser("phan-loai", help="Phân loại yêu cầu theo thế mạnh Claude / Antigravity / 2 nhịp")
     p_pl.add_argument("text", help="Mô tả yêu cầu của Minh")
 
+    p_dg = sub.add_parser("danh-gia", help="Ghi đánh giá ỔN / CÒN LỖI vào Issue đối soát")
+    p_dg.add_argument("issue", type=int)
+    p_dg.add_argument("who", choices=AGENTS)
+    p_dg.add_argument("verdict", choices=("on", "loi"), help="on = ỔN, loi = CÒN LỖI")
+    p_dg.add_argument("note", nargs="?", default="", help="Chi tiết: lỗi gì, tệp nào, bên nào sửa")
+
+    p_dt = sub.add_parser("dong-thuan", help="Kiểm tra hai bên đã thống nhất ỔN chưa (mã thoát 0 = thống nhất)")
+    p_dt.add_argument("issue", type=int)
+
     args = ap.parse_args()
     cmd = args.cmd or "xem"
     if cmd == "xem":
@@ -527,6 +589,10 @@ def main() -> int:
         return cmd_xong(args.repo, args.issue, args.pr)
     if cmd == "ban-giao":
         return cmd_ban_giao(args.repo, args.issue, args.to, args.note)
+    if cmd == "danh-gia":
+        return cmd_danh_gia(args.repo, args.issue, args.who, args.verdict, args.note)
+    if cmd == "dong-thuan":
+        return cmd_dong_thuan(args.repo, args.issue)
     if cmd == "phan-loai":
         return cmd_phan_loai(args.text)
     return 1
