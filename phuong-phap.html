@@ -7,6 +7,7 @@
 <link rel="icon" href="favicon.ico">
 <meta name="theme-color" content="#090b0f">
 <script>try{if(localStorage.getItem('dv_theme')==='ivory'){document.documentElement.dataset.theme='ivory';document.querySelector('meta[name=theme-color]').content='#f6f1e7'}}catch(e){}</script>
+<script src="i18n.js"></script>
 <meta name="description" content="Phương pháp, kiểm định ngoài mẫu và mức độ tin cậy của ba mô hình định lượng trên Dòng vốn thế giới.">
 <meta property="og:type" content="article">
 <meta property="og:locale" content="vi_VN">
@@ -104,34 +105,50 @@ html[data-theme=ivory] .act a{background:rgba(155,44,59,.1);border-color:rgba(15
 html[data-theme=ivory] .act a:hover{background:rgba(155,44,59,.18);color:#5e131e}
 html[data-theme=ivory] .act a.sec{background:#f6f1e7;color:var(--ink)}
 @media(max-width:760px){html[data-theme=ivory] #gnav{background:rgba(255,253,248,.97);box-shadow:0 -8px 20px rgba(23,27,36,.08)}}
+/* ===== Issue #45: Hiện hết 7 tab & nút VI/EN ===== */
+#gnav .nav-items{gap:2px;overflow-x:auto;scrollbar-width:none}
+#gnav .nav-items>a{padding:0 9px;font-size:13px;gap:5px;flex:0 0 auto}
+#gnav .nav-items>a.primary{padding:0 11px}
+#gnav .nav-items>a[aria-current=page]{color:#fff;background:rgba(217,176,97,.18);box-shadow:inset 0 1px 0 rgba(255,255,255,.08)}
+#gnav .nav-items>a[aria-current=page]::before{content:"";position:absolute;left:10px;right:10px;bottom:-8px;height:2.5px;border-radius:2px;background:var(--gold)}
+#gnav .nav-items>a[aria-current=page] svg{stroke:var(--gold)}
+html[data-theme=ivory] #gnav .nav-items>a[aria-current=page]{color:#85202e;background:rgba(155,44,59,.1);box-shadow:none}
+#lang-btn{display:inline-flex;align-items:center;gap:4px;height:30px;padding:0 9px;border-radius:999px;border:1px solid var(--line-hi);background:rgba(255,255,255,.04);color:var(--mute);font-family:var(--mono);font-size:11px;font-weight:500;white-space:nowrap;flex:0 0 auto;margin-left:6px}
+#lang-btn:hover{border-color:var(--gold);color:var(--ink)}
+#lang-btn b{color:var(--gold);font-weight:700}
+html[data-theme=ivory] #lang-btn{background:#fffdf8;color:var(--mute)}
+#theme-btn{margin-left:6px}
+@media(max-width:1280px) and (min-width:761px){#gnav .nav-items>a{padding:0 7px;font-size:12.5px}}
+@media(max-width:760px){
+ #gnav{display:flex;align-items:center;gap:4px;padding:4px 6px calc(4px + env(safe-area-inset-bottom))}
+ #gnav .nav-items{display:flex!important;flex:1 1 auto;overflow-x:auto;scrollbar-width:none;scroll-snap-type:x proximity;gap:2px;width:auto}
+ #gnav .nav-items>a{flex:0 0 auto;min-width:66px;width:auto!important;padding:4px 7px;scroll-snap-align:start}
+ #gnav .nav-items>a[aria-current=page]::before{top:0;bottom:auto;left:12px;right:12px}
+ #lang-btn{height:38px;padding:0 7px;margin-left:2px;font-size:10.5px}
+ #theme-btn{display:inline-flex!important;height:38px;padding:0 8px;margin-left:0;font-size:11px}
+}
 </style>
 </head>
 <body>
 <nav id="gnav" aria-label="Điều hướng chính">
-  <a class="brand" href="./" title="Dòng vốn thế giới"><svg viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="11.5" fill="#11151d" stroke="#d9b061" stroke-width="1.6"/><ellipse cx="14" cy="14" rx="5.5" ry="11.5" fill="none" stroke="#d9b061" stroke-width="1.2" opacity=".85"/><path d="M2.8 14h22.4M4.8 8.5h18.4M4.8 19.5h18.4" fill="none" stroke="#d9b061" stroke-width="1.1" opacity=".75"/></svg><span><b>Dòng vốn</b> thế giới</span></a>
+  <a class="brand" href="./" title="Dòng vốn thế giới"><svg viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="11.5" fill="#11151d" stroke="#d9b061" stroke-width="1.6"/><ellipse cx="14" cy="14" rx="5.5" ry="11.5" fill="none" stroke="#d9b061" stroke-width="1.2" opacity=".85"/><path d="M2.8 14h22.4M4.8 8.5h18.4M4.8 19.5h18.4" fill="none" stroke="#d9b061" stroke-width="1.1" opacity=".75"/></svg><span data-i18n-html="brand.html"><b>Dòng vốn</b> thế giới</span></a>
   <div class="nav-items">
-    <a href="./#lenh=dong-von"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8h15l-4-4M21 16H6l4 4"/></svg><span>Dòng vốn</span></a>
-    <a class="primary" href="doanh-nghiep.html"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="6" r="2.5"/><circle cx="6" cy="18" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="M10.8 8.2 7.2 15.8M13.2 8.2l3.6 7.6"/></svg><span>Doanh nghiệp</span></a>
-    <a href="bang-gia.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17l5-6 4 3 8-9M15 5h5v5"/></svg><span>Bảng giá</span></a>
-    <div class="nav-dd" id="them-wrap">
-      <button id="them-btn" type="button" aria-pressed="true" aria-expanded="false" aria-controls="them-menu"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="12" r="1.7"/><circle cx="12" cy="12" r="1.7"/><circle cx="18" cy="12" r="1.7"/></svg><span>Thêm</span></button>
-      <div id="them-menu" role="menu" aria-label="Mục mở rộng">
-        <a href="./#lenh=lich-su">Lịch sử kinh tế</a>
-        <a href="./#lenh=tin-tuc">Tin tức chính thức</a>
-        <div class="nav-sep" role="separator"></div>
-        <a href="phuong-phap.html" aria-current="page">Phương pháp mô hình</a>
-        <button id="theme-m" type="button">☀ Chế độ Giấy ngà</button>
-      </div>
-    </div>
-    <a href="./#lenh=cai-dat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4l9 4.5-9 4.5-9-4.5zM3 13l9 4.5 9-4.5"/></svg><span>Cài đặt</span></a>
+    <a href="./#lenh=dong-von"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8h15l-4-4M21 16H6l4 4"/></svg><span data-i18n="nav.flows">Dòng vốn</span></a>
+    <a class="primary" href="doanh-nghiep.html"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="6" r="2.5"/><circle cx="6" cy="18" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="M10.8 8.2 7.2 15.8M13.2 8.2l3.6 7.6"/></svg><span data-i18n="nav.companies">Doanh nghiệp</span></a>
+    <a href="bang-gia.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17l5-6 4 3 8-9M15 5h5v5"/></svg><span data-i18n="nav.markets">Bảng giá</span></a>
+    <a href="./#lenh=lich-su"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7v5.2l3.5 2"/></svg><span data-i18n="nav.history">Lịch sử kinh tế</span></a>
+    <a href="./#lenh=tin-tuc"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h14v16H5zM8.5 8.5h7M8.5 12h7M8.5 15.5h4"/></svg><span data-i18n="nav.news">Tin tức</span></a>
+    <a href="phuong-phap.html" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h9l3 3v13H6zM9 11h6M9 15h6"/></svg><span data-i18n="nav.methods">Phương pháp</span></a>
+    <a href="./#lenh=cai-dat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4l9 4.5-9 4.5-9-4.5zM3 13l9 4.5 9-4.5"/></svg><span data-i18n="nav.settings">Cài đặt</span></a>
   </div>
+  <button id="lang-btn" type="button" aria-pressed="false" title="Switch to English"><b>VI</b> · <span>EN</span></button>
   <button id="theme-btn" type="button" aria-pressed="false" title="Chuyển giữa Đen đá núi lửa và Giấy ngà biên tập">☀ Giấy ngà</button>
 </nav>
 
 <main class="wrap">
-  <p class="eyebrow">Tài liệu chuyên môn · Minh bạch kiểm định</p>
-  <h1>Phương pháp và độ chính xác của ba mô hình</h1>
-  <p class="lede">Trang này dành cho người dùng chuyên môn: mỗi mô hình làm gì, học từ số nào, chấm ngoài mẫu ra sao, và <strong>nên tin đến mức nào</strong>. Số liệu lấy từ <code>data/model_risk.json</code> (cập nhật 18/12/2026). Đây không phải khuyến nghị đầu tư.</p>
+  <p class="eyebrow" data-i18n="pp.eyebrow">Tài liệu chuyên môn · Minh bạch kiểm định</p>
+  <h1 data-i18n="pp.title">Phương pháp và độ chính xác của ba mô hình</h1>
+  <p class="lede" data-i18n="pp.lede">Trang này dành cho người dùng chuyên môn: mỗi mô hình làm gì, học từ số nào, chấm ngoài mẫu ra sao, và nên tin đến mức nào. Số liệu lấy từ data/model_risk.json (cập nhật 18/12/2026). Đây không phải khuyến nghị đầu tư.</p>
   <div class="meta">
     <span>Nguồn tệp: <a href="docs/phuong-phap-mo-hinh.md">docs/phuong-phap-mo-hinh.md</a></span>
     <span>Chỉ số tóm tắt: <a href="data/phuong-phap.json">data/phuong-phap.json</a></span>
@@ -139,7 +156,7 @@ html[data-theme=ivory] .act a.sec{background:#f6f1e7;color:var(--ink)}
   </div>
 
   <section>
-    <h2>Kết luận nhanh</h2>
+    <h2 data-i18n="pp.quick">Kết luận nhanh</h2>
     <div class="tbl-wrap"><table>
       <thead><tr><th>Mô hình</th><th>Câu hỏi</th><th>Độ chính xác ngoài mẫu</th><th>Nên dùng để</th></tr></thead>
       <tbody>
@@ -166,7 +183,7 @@ html[data-theme=ivory] .act a.sec{background:#f6f1e7;color:var(--ink)}
   </section>
 
   <section id="mang-luoi">
-    <h2>1. Sốc rút vốn qua mạng lưới ngân hàng <span class="rel-tag tham_khao">Tham khảo: đo mức phơi nhiễm</span></h2>
+    <h2><span data-i18n="pp.m1">1. Sốc rút vốn qua mạng lưới ngân hàng</span> <span class="rel-tag tham_khao">Tham khảo: đo mức phơi nhiễm</span></h2>
     <ul>
       <li><strong>Dữ liệu:</strong> dư nợ ngân hàng theo từng cặp nước cho vay – nước vay, BIS Locational Banking Statistics (<code>data/cap_bank.json</code>), 1990–2025.</li>
       <li><strong>Cách làm:</strong> với mỗi nước vay <em>i</em> và năm <em>t</em>, đo xem các ngân hàng cho vay <em>i</em> đã rút hay tăng vốn ở <strong>mọi nước khác trừ i</strong> (để tránh đo vòng), có trọng số theo phần của từng bên cho vay trong dư nợ của <em>i</em>. So với thay đổi dư nợ thực tế vào <em>i</em>, sau khi trừ trung bình từng năm (loại cú sốc chung toàn cầu).</li>
@@ -176,7 +193,7 @@ html[data-theme=ivory] .act a.sec{background:#f6f1e7;color:var(--ink)}
   </section>
 
   <section id="xac-suat">
-    <h2>2. Xác suất ngân hàng nước ngoài rút vốn năm tới <span class="rel-tag trung_binh">Độ chính xác trung bình (AUC 0,64)</span></h2>
+    <h2><span data-i18n="pp.m2">2. Xác suất ngân hàng nước ngoài rút vốn năm tới</span> <span class="rel-tag trung_binh">Độ chính xác trung bình (AUC 0,64)</span></h2>
     <ul>
       <li><strong>Sự kiện:</strong> dư nợ ngân hàng nước ngoài vào một nước năm sau thấp hơn 85% năm nay. Tỷ lệ nền 11,1% (5.654 quan sát nước–năm, từ 1983).</li>
       <li><strong>Biến:</strong> tăng dư nợ 1 năm và 3 năm, dư nợ trên GDP, GDP đầu người, tăng trưởng, lạm phát, nợ công, cán cân ngân sách, cán cân vãng lai, quy mô GDP. Số vĩ mô trong <code>data/macro.json</code>.</li>
@@ -189,7 +206,7 @@ html[data-theme=ivory] .act a.sec{background:#f6f1e7;color:var(--ink)}
   </section>
 
   <section id="khoi-ngoai">
-    <h2>3. Dòng tiền khối ngoại trên HOSE theo tuần <span class="rel-tag thu_nghiem">Thử nghiệm</span></h2>
+    <h2><span data-i18n="pp.m3">3. Dòng tiền khối ngoại trên HOSE theo tuần</span> <span class="rel-tag thu_nghiem">Thử nghiệm</span></h2>
     <ul>
       <li><strong>Dữ liệu:</strong> giá trị mua bán ròng của khối ngoại theo tuần (nhánh <code>lich-su</code>), cùng VIX, chỉ số USD, lợi suất Mỹ 10 năm, S&amp;P 500, USD/VND.</li>
       <li><strong>Mô hình:</strong> hồi quy tuyến tính trên quán tính (tuần trước, trung bình 4 tuần), thử thêm các yếu tố toàn cầu.</li>
@@ -201,31 +218,26 @@ html[data-theme=ivory] .act a.sec{background:#f6f1e7;color:var(--ink)}
   </section>
 
   <section>
-    <h2>Còn thiếu</h2>
+    <h2 data-i18n="pp.gap">Còn thiếu</h2>
     <ul>
       <li>Ghi rõ nguồn gốc từng chuỗi trong <code>data/macro.json</code>. Hiện chưa có script dựng tệp này trong kho, cần bổ sung.</li>
       <li>Kiểm định mô hình 2 riêng cho nhóm nước mới nổi châu Á.</li>
     </ul>
     <div class="act">
-      <a href="./#lenh=mo-hinh">Mở Mô hình rủi ro trên địa cầu →</a>
-      <a class="sec" href="./#lenh=dong-von">Quay về Dòng vốn</a>
-      <a class="sec" href="docs/phuong-phap-mo-hinh.md">Xem bản Markdown gốc</a>
+      <a href="./#lenh=mo-hinh" data-i18n="pp.openModel">Mở Mô hình rủi ro trên địa cầu →</a>
+      <a class="sec" href="./#lenh=dong-von" data-i18n="pp.backFlows">Quay về Dòng vốn</a>
+      <a class="sec" href="docs/phuong-phap-mo-hinh.md" data-i18n="pp.viewMd">Xem bản Markdown gốc</a>
     </div>
   </section>
 </main>
 <script>
 (function(){
- const btn=document.getElementById('them-btn'),menu=document.getElementById('them-menu');
- const close=()=>{menu.classList.remove('open');btn.setAttribute('aria-expanded','false')};
- btn.onclick=e=>{e.stopPropagation();const o=menu.classList.toggle('open');btn.setAttribute('aria-expanded',o)};
  const isIvory=()=>document.documentElement.dataset.theme==='ivory';
- const setTheme=iv=>{if(iv)document.documentElement.dataset.theme='ivory';else delete document.documentElement.dataset.theme;try{localStorage.setItem('dv_theme',iv?'ivory':'obsidian')}catch(e){}const mc=document.querySelector('meta[name=theme-color]');if(mc)mc.content=iv?'#f6f1e7':'#090b0f';const b=document.getElementById('theme-btn'),m=document.getElementById('theme-m');if(b){b.setAttribute('aria-pressed',iv);b.textContent=iv?'☾ Đá núi lửa':'☀ Giấy ngà'}if(m)m.textContent=iv?'☾ Chế độ Đá núi lửa':'☀ Chế độ Giấy ngà'};
- const thb=document.getElementById('theme-btn'),thm=document.getElementById('theme-m');
+ const setTheme=iv=>{if(iv)document.documentElement.dataset.theme='ivory';else delete document.documentElement.dataset.theme;try{localStorage.setItem('dv_theme',iv?'ivory':'obsidian')}catch(e){}const mc=document.querySelector('meta[name=theme-color]');if(mc)mc.content=iv?'#f6f1e7':'#090b0f';const b=document.getElementById('theme-btn');if(b){b.setAttribute('aria-pressed',iv);b.textContent=window.DVLang?DVLang.t(iv?'theme.toObsidian':'theme.toIvory'):(iv?'☾ Đá núi lửa':'☀ Giấy ngà')}};
+ const thb=document.getElementById('theme-btn');
  if(thb)thb.onclick=()=>setTheme(!isIvory());
- if(thm)thm.onclick=()=>{setTheme(!isIvory());close()};
  setTheme(isIvory());
- document.addEventListener('click',e=>{if(!e.target.closest('#them-wrap'))close()});
- addEventListener('keydown',e=>{if(e.key==='Escape')close()});
+ addEventListener('dv:lang',()=>{setTheme(isIvory());if(window.DVLang)document.title=DVLang.isEn()?'Methodology & Model Accuracy — Capital Atlas':'Phương pháp và độ chính xác của ba mô hình — Dòng vốn thế giới'});
 })();
 </script>
 </body>

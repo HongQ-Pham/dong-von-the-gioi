@@ -23,6 +23,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500;600;700&family=Literata:opsz,wght@7..72,500;7..72,600&display=swap" rel="stylesheet">
+<script src="i18n.js"></script>
 <style>
 :root{color-scheme:dark;--bg:#04060c;--ink:#eef3f8;--mute:#9fb0c3;--panel:rgba(10,16,28,.82);--line:rgba(255,255,255,.12);--acc:#ff7a59;--sea:#8fd3ff}
 *{box-sizing:border-box;min-width:0}
@@ -755,6 +756,24 @@ body{background:radial-gradient(ellipse 84% 80% at 56% 48%,#161b24 0%,#090b0f 58
 #mod details.r,#mod .un,#mod .ev,.mq,.mc,.pj,.lo{border-color:rgba(235,225,206,.09)}
 .kl-box{background:rgba(235,225,206,.05);color:#e5dfd3}.kl-box p{color:#e5dfd3}
 @media(max-width:760px){#nav{background:rgba(11,13,18,.96)}}
+/* ===== Issue #45: Hiện hết toàn bộ 7 tab điều hướng & nút ngôn ngữ VI/EN ===== */
+#nav .nav-items{gap:2px;overflow-x:auto;scrollbar-width:none}
+#nav .nav-items button,#nav .nav-items a.nlink{padding:0 9px;font-size:13px;gap:5px;flex:0 0 auto}
+#nav .nav-items a.nlink.primary{padding:0 11px}
+#lang-btn{display:inline-flex;align-items:center;gap:4px;height:30px;min-height:30px;padding:0 9px;border-radius:999px;border:1px solid var(--line-hi);background:rgba(255,255,255,.04);color:var(--mute);font-family:var(--mono);font-size:11px;font-weight:500;white-space:nowrap;flex:0 0 auto;margin-left:6px}
+#lang-btn:hover{border-color:var(--gold);color:var(--ink)}
+#lang-btn b{color:var(--gold);font-weight:700}
+#fresh{margin-left:6px}
+@media(max-width:1280px) and (min-width:761px){
+ #fresh{display:none}
+ #nav .nav-items button,#nav .nav-items a.nlink{padding:0 7px;font-size:12.5px}
+}
+@media(max-width:760px){
+ #nav{display:flex;align-items:center;gap:4px;padding:4px 6px calc(4px + env(safe-area-inset-bottom))}
+ #nav .nav-items{display:flex!important;flex:1 1 auto;overflow-x:auto;scrollbar-width:none;scroll-snap-type:x proximity;gap:2px;width:auto}
+ #nav .nav-items button,#nav .nav-items a.nlink{flex:0 0 auto;min-width:66px;width:auto!important;padding:4px 7px;scroll-snap-align:start}
+ #lang-btn{height:38px;min-height:38px;padding:0 8px;margin-left:2px;font-size:10.5px}
+}
 </style>
 </head>
 <body>
@@ -765,31 +784,26 @@ body{background:radial-gradient(ellipse 84% 80% at 56% 48%,#161b24 0%,#090b0f 58
 <div id="flare"></div>
 <div id="load" role="status" aria-live="polite">
   <svg class="ld-mark" viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="11.5" fill="#11151d" stroke="#d9b061" stroke-width="1.4"/><ellipse cx="14" cy="14" rx="5.5" ry="11.5" fill="none" stroke="#d9b061" stroke-width="1.1" opacity=".85"/><path d="M2.8 14h22.4M4.8 8.5h18.4M4.8 19.5h18.4" fill="none" stroke="#d9b061" stroke-width="1" opacity=".72"/></svg>
-  <p class="ld-title"><b>Dòng vốn</b> thế giới</p>
-  <p class="ld-sub">Bản đồ tài chính quốc tế</p>
+  <p class="ld-title" data-i18n-html="brand.html"><b>Dòng vốn</b> thế giới</p>
+  <p class="ld-sub" data-i18n="brand.sub">Bản đồ tài chính quốc tế</p>
   <div class="ld-bar"><i></i></div>
 </div>
 <div id="fps-dbg" aria-hidden="true"></div>
-<button id="fs-exit" type="button" aria-label="Thoát chế độ trình chiếu">Thoát trình chiếu <span>Esc</span></button>
+<button id="fs-exit" type="button" aria-label="Thoát chế độ trình chiếu"><span data-i18n="fs.exit">Thoát trình chiếu</span> <span>Esc</span></button>
 <aside id="cap-hero" aria-label="Tóm tắt dòng vốn"></aside>
 <section id="vn-strip" aria-label="Vốn ngoại hôm nay"></section>
 <nav id="nav" aria-label="Điều hướng chính">
-  <a class="brand" href="./" title="Dòng vốn thế giới"><svg class="bmark" viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="11.5" fill="#11151d" stroke="#d9b061" stroke-width="1.6"/><ellipse cx="14" cy="14" rx="5.5" ry="11.5" fill="none" stroke="#d9b061" stroke-width="1.2" opacity=".85"/><path d="M2.8 14h22.4M4.8 8.5h18.4M4.8 19.5h18.4" fill="none" stroke="#d9b061" stroke-width="1.1" opacity=".75"/></svg><h1><b>Dòng vốn</b> thế giới</h1></a>
+  <a class="brand" href="./" title="Dòng vốn thế giới"><svg class="bmark" viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="11.5" fill="#11151d" stroke="#d9b061" stroke-width="1.6"/><ellipse cx="14" cy="14" rx="5.5" ry="11.5" fill="none" stroke="#d9b061" stroke-width="1.2" opacity=".85"/><path d="M2.8 14h22.4M4.8 8.5h18.4M4.8 19.5h18.4" fill="none" stroke="#d9b061" stroke-width="1.1" opacity=".75"/></svg><h1 data-i18n-html="brand.html"><b>Dòng vốn</b> thế giới</h1></a>
   <div class="nav-items">
-    <button id="capb" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8h15l-4-4M21 16H6l4 4"/></svg><span>Dòng vốn</span></button>
-    <a class="nlink primary" href="doanh-nghiep.html" title="Bản đồ sở hữu và tài chính doanh nghiệp"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="6" r="2.5"/><circle cx="6" cy="18" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="M10.8 8.2 7.2 15.8M13.2 8.2l3.6 7.6"/></svg><span>Doanh nghiệp</span></a>
-    <a class="nlink" href="bang-gia.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17l5-6 4 3 8-9M15 5h5v5"/></svg><span>Bảng giá</span></a>
-    <div class="nav-dd" id="them-wrap">
-      <button id="them-btn" type="button" aria-expanded="false" aria-controls="them-menu"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="12" r="1.7"/><circle cx="12" cy="12" r="1.7"/><circle cx="18" cy="12" r="1.7"/></svg><span>Thêm</span></button>
-      <div id="them-menu" role="menu" aria-label="Mục mở rộng">
-        <button id="hb" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7v5.2l3.5 2"/></svg><span>Lịch sử kinh tế</span></button>
-        <button id="nb" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h14v16H5zM8.5 8.5h7M8.5 12h7M8.5 15.5h4"/></svg><span>Tin tức chính thức</span></button>
-        <div class="nav-sep" role="separator"></div>
-        <a href="phuong-phap.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h9l3 3v13H6zM9 11h6M9 15h6"/></svg><span>Phương pháp mô hình ↗</span></a>
-      </div>
-    </div>
-    <button id="lyr" type="button" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4l9 4.5-9 4.5-9-4.5zM3 13l9 4.5 9-4.5"/></svg><span>Cài đặt</span></button>
+    <button id="capb" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8h15l-4-4M21 16H6l4 4"/></svg><span data-i18n="nav.flows">Dòng vốn</span></button>
+    <a class="nlink primary" href="doanh-nghiep.html" title="Bản đồ sở hữu và tài chính doanh nghiệp"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="6" r="2.5"/><circle cx="6" cy="18" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="M10.8 8.2 7.2 15.8M13.2 8.2l3.6 7.6"/></svg><span data-i18n="nav.companies">Doanh nghiệp</span></a>
+    <a class="nlink" href="bang-gia.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17l5-6 4 3 8-9M15 5h5v5"/></svg><span data-i18n="nav.markets">Bảng giá</span></a>
+    <button id="hb" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7v5.2l3.5 2"/></svg><span data-i18n="nav.history">Lịch sử kinh tế</span></button>
+    <button id="nb" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h14v16H5zM8.5 8.5h7M8.5 12h7M8.5 15.5h4"/></svg><span data-i18n="nav.news">Tin tức</span></button>
+    <a class="nlink" href="phuong-phap.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h9l3 3v13H6zM9 11h6M9 15h6"/></svg><span data-i18n="nav.methods">Phương pháp</span></a>
+    <button id="lyr" type="button" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4l9 4.5-9 4.5-9-4.5zM3 13l9 4.5 9-4.5"/></svg><span data-i18n="nav.settings">Cài đặt</span></button>
   </div>
+  <button id="lang-btn" type="button" aria-pressed="false" title="Switch to English"><b>VI</b> · <span>EN</span></button>
   <p id="fresh" role="status"></p>
 </nav>
 <button id="nav-more" type="button" aria-label="Cuộn sang phải xem thêm mục" hidden>›</button>
@@ -797,7 +811,7 @@ body{background:radial-gradient(ellipse 84% 80% at 56% 48%,#161b24 0%,#090b0f 58
   <div class="gsearch">
     <div class="gsearch-box">
       <svg class="gs-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg>
-      <input id="q" type="search" placeholder="Tìm doanh nghiệp, mã giá, quốc gia, thành phố…" autocomplete="off" aria-label="Tìm kiếm trên Dòng vốn thế giới" aria-autocomplete="list" aria-controls="res">
+      <input id="q" type="search" placeholder="Tìm doanh nghiệp, mã giá, quốc gia, thành phố…" data-i18n-ph="search.index" autocomplete="off" aria-label="Tìm kiếm trên Dòng vốn thế giới" aria-autocomplete="list" aria-controls="res">
       <button id="q-clr" class="gs-clr" type="button" aria-label="Xóa từ khóa">✕</button>
       <kbd class="kbd" aria-hidden="true">/</kbd>
     </div>
@@ -806,55 +820,55 @@ body{background:radial-gradient(ellipse 84% 80% at 56% 48%,#161b24 0%,#090b0f 58
   <div id="ks" aria-label="Các chỉ số chính" hidden></div>
 </header>
 <div id="fbar" aria-label="Điều khiển nhanh">
-  <button id="flow-btn" type="button" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19h16M7 15V9M12 15V5M17 15v-3"/></svg><span id="flow-lbl">Hiện bảng số liệu</span><span class="badge" id="flow-ctx">Việt Nam · FDI</span></button>
+  <button id="flow-btn" type="button" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19h16M7 15V9M12 15V5M17 15v-3"/></svg><span id="flow-lbl" data-i18n="fbar.show">Hiện bảng số liệu</span><span class="badge" id="flow-ctx">Việt Nam · FDI</span></button>
   <div class="more-wrap">
-    <button id="more-btn" type="button" aria-expanded="false" aria-controls="more-menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg><span>Phân tích ▾</span></button>
+    <button id="more-btn" type="button" aria-expanded="false" aria-controls="more-menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg><span data-i18n="fbar.analytics">Phân tích ▾</span></button>
     <div id="more-menu" role="menu" aria-label="Các bảng phân tích khác">
-      <button id="tqb" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 17a8 8 0 1 1 16 0M12 17l4-6"/></svg><span>Tổng quan vĩ mô</span></button>
-      <button id="liveb" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17l5-6 4 3 8-9M15 5h5v5"/></svg><span>Thị trường hằng ngày</span></button>
-      <button id="wb" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c3 3 3 14 0 17M12 3.5c-3 3-3 14 0 17"/></svg><span>Kinh tế thế giới</span></button>
-      <button id="modb" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4v16M12 4v16M19 4v16"/><circle cx="5" cy="9" r="2.2"/><circle cx="12" cy="15" r="2.2"/><circle cx="19" cy="8" r="2.2"/></svg><span>Mô hình rủi ro</span></button>
+      <button id="tqb" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 17a8 8 0 1 1 16 0M12 17l4-6"/></svg><span data-i18n="fbar.macro">Tổng quan vĩ mô</span></button>
+      <button id="liveb" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17l5-6 4 3 8-9M15 5h5v5"/></svg><span data-i18n="fbar.daily">Thị trường hằng ngày</span></button>
+      <button id="wb" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c3 3 3 14 0 17M12 3.5c-3 3-3 14 0 17"/></svg><span data-i18n="fbar.world">Kinh tế thế giới</span></button>
+      <button id="modb" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4v16M12 4v16M19 4v16"/><circle cx="5" cy="9" r="2.2"/><circle cx="12" cy="15" r="2.2"/><circle cx="19" cy="8" r="2.2"/></svg><span data-i18n="fbar.models">Mô hình rủi ro</span></button>
       <div id="mod-badges" aria-label="Mức tin cậy của các mô hình"></div>
     </div>
   </div>
-  <button id="fsbtn" type="button" aria-pressed="false" title="Toàn màn hình (phím F)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3H5a2 2 0 0 0-2 2v3m18 0V5a2 2 0 0 0-2-2h-3m0 18h3a2 2 0 0 0 2-2v-3M3 16v3a2 2 0 0 0 2 2h3"/></svg><span class="fst">Toàn màn hình</span><kbd class="fsk" aria-hidden="true">F</kbd></button>
+  <button id="fsbtn" type="button" aria-pressed="false" title="Toàn màn hình (phím F)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3H5a2 2 0 0 0-2 2v3m18 0V5a2 2 0 0 0-2-2h-3m0 18h3a2 2 0 0 0 2-2v-3M3 16v3a2 2 0 0 0 2 2h3"/></svg><span class="fst" data-i18n="fs.enter">Toàn màn hình</span><kbd class="fsk" aria-hidden="true">F</kbd></button>
 </div>
-<div id="layers" role="dialog" aria-label="Tùy chỉnh bản đồ"><button class="x" id="lyx" aria-label="Đóng tùy chỉnh">✕</button><h3>Cài đặt</h3>
-  <div style="display:flex;gap:8px;margin-bottom:12px"><button id="home">Về Việt Nam</button><button id="spin" aria-pressed="false">Tự xoay</button></div>
-  <label class="pro-sw"><input type="checkbox" id="l-full"><span><b>Chế độ trình bày đầy đủ</b><small>Hiện thêm biểu tượng công trình, thành phố, tên biển/núi, tọa độ con trỏ và gợi ý phóng to.</small></span></label>
-  <h2>Đồng hồ</h2>
-  <label class="lo2">Hiện giờ của<select id="mg"></select></label>
-  <label class="lo2">Thêm đồng hồ thứ hai<select id="mg2"></select></label>
-  <h2>Ánh sáng địa cầu</h2>
-  <select id="mode" aria-label="Kiểu ánh sáng"><option value="real">Theo mặt trời thật, đúng giờ này</option><option value="night">Luôn ban đêm</option><option value="day">Luôn ban ngày</option></select>
-  <label class="lo2">Xem thử ánh sáng lúc khác trong ngày<input type="range" id="th" min="0" max="95" step="1"></label><p id="tho" style="margin:2px 0 6px"></p><button id="thx">Về giờ hiện tại</button>
-  <h2>Ảnh nền</h2>
-  <label><input type="radio" name="base" id="b-ne" value="ne" checked> Địa hình tự nhiên (rất chi tiết)</label>
-  <label><input type="radio" name="base" id="b-sat" value="sat"> Ảnh vệ tinh (4K)</label>
-  <h2>Lớp vẽ</h2>
-  <label><input type="checkbox" id="l-borders" checked> Biên giới quốc gia</label>
-  <label><input type="checkbox" id="l-admin1" checked> Ranh giới tỉnh, bang</label>
-  <label><input type="checkbox" id="l-coast" checked> Đường bờ biển</label>
-  <label><input type="checkbox" id="l-rivers" checked> Sông</label>
-  <label><input type="checkbox" id="l-lakes" checked> Hồ</label>
-  <label><input type="checkbox" id="l-grid"> Lưới kinh tuyến, vĩ tuyến</label>
-  <label><input type="checkbox" id="l-labels" checked> Tên địa danh</label>
-  <label><input type="checkbox" id="l-must"> Luôn hiện thủ đô (cam) và đô thị trên 3 triệu dân (trắng)</label>
-  <label><input type="checkbox" id="l-ico"> Biểu tượng công trình của từng thành phố</label>
+<div id="layers" role="dialog" aria-label="Tùy chỉnh bản đồ"><button class="x" id="lyx" aria-label="Đóng tùy chỉnh">✕</button><h3 data-i18n="set.title">Cài đặt</h3>
+  <div style="display:flex;gap:8px;margin-bottom:12px"><button id="home" data-i18n="set.home">Về Việt Nam</button><button id="spin" aria-pressed="false" data-i18n="set.spin">Tự xoay</button></div>
+  <h2 data-i18n="set.lang">Ngôn ngữ / Language</h2>
+  <select id="lang" aria-label="Ngôn ngữ / Language" style="margin-bottom:10px"><option value="vi">Tiếng Việt</option><option value="en">English</option></select>
+  <label class="pro-sw"><input type="checkbox" id="l-full"><span><b data-i18n="set.fullTitle">Chế độ trình bày đầy đủ</b><small data-i18n="set.fullDesc">Hiện thêm biểu tượng công trình, thành phố, tên biển/núi, tọa độ con trỏ và gợi ý phóng to.</small></span></label>
+  <h2 data-i18n="set.clock">Đồng hồ</h2>
+  <label class="lo2"><span data-i18n="set.clock1">Hiện giờ của</span><select id="mg"></select></label>
+  <label class="lo2"><span data-i18n="set.clock2">Thêm đồng hồ thứ hai</span><select id="mg2"></select></label>
+  <h2 data-i18n="set.light">Ánh sáng địa cầu</h2>
+  <select id="mode" aria-label="Kiểu ánh sáng"><option value="real" data-i18n="set.lightReal">Theo mặt trời thật, đúng giờ này</option><option value="night" data-i18n="set.lightNight">Luôn ban đêm</option><option value="day" data-i18n="set.lightDay">Luôn ban ngày</option></select>
+  <label class="lo2"><span data-i18n="set.lightTry">Xem thử ánh sáng lúc khác trong ngày</span><input type="range" id="th" min="0" max="95" step="1"></label><p id="tho" style="margin:2px 0 6px"></p><button id="thx" data-i18n="set.lightNow">Về giờ hiện tại</button>
+  <h2 data-i18n="set.base">Ảnh nền</h2>
+  <label><input type="radio" name="base" id="b-ne" value="ne" checked> <span data-i18n="set.baseNe">Địa hình tự nhiên (rất chi tiết)</span></label>
+  <label><input type="radio" name="base" id="b-sat" value="sat"> <span data-i18n="set.baseSat">Ảnh vệ tinh (4K)</span></label>
+  <h2 data-i18n="set.layers">Lớp vẽ</h2>
+  <label><input type="checkbox" id="l-borders" checked> <span data-i18n="set.borders">Biên giới quốc gia</span></label>
+  <label><input type="checkbox" id="l-admin1" checked> <span data-i18n="set.admin1">Ranh giới tỉnh, bang</span></label>
+  <label><input type="checkbox" id="l-coast" checked> <span data-i18n="set.coast">Đường bờ biển</span></label>
+  <label><input type="checkbox" id="l-rivers" checked> <span data-i18n="set.rivers">Sông</span></label>
+  <label><input type="checkbox" id="l-lakes" checked> <span data-i18n="set.lakes">Hồ</span></label>
+  <label><input type="checkbox" id="l-grid"> <span data-i18n="set.grid">Lưới kinh tuyến, vĩ tuyến</span></label>
+  <label><input type="checkbox" id="l-labels" checked> <span data-i18n="set.labels">Tên địa danh</span></label>
+  <label><input type="checkbox" id="l-must"> <span data-i18n="set.must">Luôn hiện thủ đô (cam) và đô thị trên 3 triệu dân (trắng)</span></label>
+  <label><input type="checkbox" id="l-ico"> <span data-i18n="set.ico">Biểu tượng công trình của từng thành phố</span></label>
   <h2>Mô phỏng</h2>
-  <label><input type="checkbox" id="l-anim" checked> Chuyển động (dòng vốn, xe, máy bay, băng giá)</label>
-  <label style="gap:8px;white-space:nowrap">Tốc độ dòng vốn <select id="fsp" aria-label="Tốc độ dòng vốn"><option value="0.5">Rất chậm</option><option value="1">Chậm</option><option value="2.5">Nhanh</option></select></label>
+  <label><input type="checkbox" id="l-anim" checked> <span data-i18n="set.anim">Chuyển động (dòng vốn, xe, máy bay, băng giá)</span></label>
+  <label style="gap:8px;white-space:nowrap"><span data-i18n="set.speed">Tốc độ dòng vốn</span> <select id="fsp" aria-label="Tốc độ dòng vốn"><option value="0.5">0.5×</option><option value="1">1×</option><option value="2.5">2.5×</option></select></label>
 
-  <label><input type="checkbox" id="l-lights" checked> Ánh đèn thành phố ban đêm</label>
-  <label><input type="checkbox" id="l-clouds"> Mây</label>
-  <label><input type="checkbox" id="l-atmo" checked> Khí quyển</label>
-  <label><input type="checkbox" id="l-hd" checked> Ảnh vệ tinh Sentinel-2 khi phóng gần</label>
-  <label><input type="checkbox" id="l-st" checked> Đường phố thật khi phóng vào thành phố</label>
-  <label><input type="checkbox" id="l-move"> Máy bay, tàu biển, xe chạy (minh họa)</label>
-  <h2>Tô màu từng nước theo năm đang chọn</h2>
-  <select id="tint" aria-label="Tô màu từng nước"><option value="none">Không tô</option><option value="k">Điện mỗi người</option><option value="g">GDP mỗi người</option><option value="a">Tỷ lệ dân có điện (từ 1990)</option></select>
-  <h2>Ngôn ngữ tên</h2>
-  <select id="lang"><option value="vi">Tiếng Việt</option><option value="en">English</option></select>
+  <label><input type="checkbox" id="l-lights" checked> <span data-i18n="set.lights">Ánh đèn thành phố ban đêm</span></label>
+  <label><input type="checkbox" id="l-clouds"> <span data-i18n="set.clouds">Mây</span></label>
+  <label><input type="checkbox" id="l-atmo" checked> <span data-i18n="set.atmo">Khí quyển</span></label>
+  <label><input type="checkbox" id="l-hd" checked> <span data-i18n="set.hd">Ảnh vệ tinh Sentinel-2 khi phóng gần</span></label>
+  <label><input type="checkbox" id="l-st" checked> <span data-i18n="set.st">Đường phố thật khi phóng vào thành phố</span></label>
+  <label><input type="checkbox" id="l-move"> <span data-i18n="set.move">Máy bay, tàu biển, xe chạy (minh họa)</span></label>
+  <h2 data-i18n="set.tint">Tô màu từng nước theo năm đang chọn</h2>
+  <select id="tint" aria-label="Tô màu từng nước"><option value="none">Không tô / None</option><option value="k">Điện mỗi người / Power</option><option value="g">GDP mỗi người / GDP pc</option><option value="a">Tỷ lệ có điện / Access</option></select>
   <p>Biên giới theo góc nhìn Việt Nam (Natural Earth). Ranh giới tỉnh của Việt Nam không vẽ vì dữ liệu gốc vẫn là 63 tỉnh cũ, chưa theo 34 tỉnh từ 1/7/2025.</p>
   <p>Đèn theo năm là mô phỏng, không phải ảnh chụp: trước 1992 không có ảnh vệ tinh số. Ảnh đèn tháng 11/2024 được giảm theo căn bậc hai của tỷ lệ sản lượng điện năm đó so với 2024, tính riêng từng nước và cho thành phố đông dân sáng trước, vùng nông nghiệp và mỏ khí sau. Vì vậy vị trí đèn trong mỗi nước theo bản đồ 2024, và biên giới là biên giới ngày nay.</p>
   <p>Nguồn lịch sử: CHAT của Comin và Hobijn, NBER (điện 1895–1984); niên giám Liên Xô 1958, 1970 (từng cộng hòa); Our World in Data từ Ember, Energy Institute (1985–2025); World Bank (dân có điện 1990–2024); Maddison (GDP đến 2022). Nơi có điện đầu tiên lấy từ tài liệu riêng của 35 nước.</p>
@@ -1349,62 +1363,75 @@ function syncVnPos(){
  el.style.setProperty('--vn-top-m',`${top}px`);
  el.style.setProperty('--vn-maxh-m',`${maxH}px`);
 }
+const VN_CHUA_CO_EN={
+ TY_GIA_TRUNG_TAM:['SBV Central Rate','No automated SBV central rate feed yet. USD/VND shown above is market rate (Yahoo).'],
+ LS_LIEN_NGAN_HANG:['Interbank Rates','No automated SBV interbank interest-rate feed yet.'],
+ OMO:['Open Market Ops (OMO)','No automated SBV open-market operations feed yet.'],
+ ETF:['Foreign ETF Flows','No automated foreign ETF outstanding shares feed yet.'],
+ NGOAI_THEO_MA:['Per-Ticker Foreign Flow','Exchange-licensed paid data; requires license before display.'],
+ ROOM:['VSDC Foreign Room','No automated daily VSDC foreign ownership limit feed yet.']
+};
 function renderVnStrip(){
  const el=$('vn-strip');if(!el)return;
+ const en=opt.lang==='en';
  el.classList.toggle('min',vnMin);
+ const titleTxt=en?'Foreign Flows Today':'Vốn ngoại hôm nay';
+ const scopeTxt=en?'combined HOSE, HNX, UPCoM':'gộp HOSE, HNX, UPCoM';
+ const noDataTag=en?'No data yet':'Chưa có số';
  if(!VN_DATA){
-  el.innerHTML=`<div class="vn-mini"><b>Vốn ngoại hôm nay</b><span>Chưa có số</span><button type="button" class="vn-min" data-vn-tog aria-label="Mở rộng bảng vốn ngoại">＋</button></div>
+  el.innerHTML=`<div class="vn-mini"><b>${titleTxt}</b><span>${noDataTag}</span><button type="button" class="vn-min" data-vn-tog aria-label="${en?'Expand foreign flows':'Mở rộng bảng vốn ngoại'}">＋</button></div>
    <div class="vn-body">
-    <div class="vn-top"><div class="vn-hd"><span class="vn-eye">Vốn ngoại hôm nay</span><span class="vn-scope">gộp HOSE, HNX, UPCoM</span></div><button type="button" class="vn-min" data-vn-tog aria-label="Thu gọn bảng vốn ngoại">−</button></div>
-    <p class="vn-err">Chưa tải được dữ liệu vốn ngoại hằng ngày (von-ngoai.json). Không hiển thị số cũ.</p>
+    <div class="vn-top"><div class="vn-hd"><span class="vn-eye">${titleTxt}</span><span class="vn-scope">${scopeTxt}</span></div><button type="button" class="vn-min" data-vn-tog aria-label="${en?'Collapse foreign flows':'Thu gọn bảng vốn ngoại'}">−</button></div>
+    <p class="vn-err">${en?'Daily foreign-flow feed (von-ngoai.json) unavailable. Stale figures are never shown.':'Chưa tải được dữ liệu vốn ngoại hằng ngày (von-ngoai.json). Không hiển thị số cũ.'}</p>
    </div>`;
   for(const b of el.querySelectorAll('[data-vn-tog]'))b.onclick=()=>{vnMin=!vnMin;store.set('vnMin',vnMin);el.classList.toggle('min',vnMin);syncVnPos()};
   el.classList.add('show');syncVnPos();return;
  }
  const d=VN_DATA,kn=d.khoi_ngoai||{},tt=d.thi_truong||{},ft=d.ftse_ke_tiep,lich=VN_LICH;
- const miniVal=kn.rong_ty!=null?`${vnSignedTy(kn.rong_ty)}`:'Chưa có số';
+ const unitShort=en?'bn VND':'tỷ',unitFull=en?'bn VND':'tỷ đồng';
+ const miniVal=kn.rong_ty!=null?`${vnSignedTy(kn.rong_ty,unitShort)}`:noDataTag;
  const miniCls=kn.rong_ty!=null?vnCls(kn.rong_ty):'';
  const knDate=vnDate(kn.phien);
- const knSrc=kn.nguon||'VNDirect tổng hợp từ ba sở';
+ const knSrc=en?'VNDirect (3 exchanges combined)':(kn.nguon||'VNDirect tổng hợp từ ba sở');
  let knTiles='';
  if(kn.chua_co||kn.rong_ty==null){
-  knTiles=`<article class="vn-tile spot"><div class="vn-lbl"><span>Khối ngoại ròng (gộp HOSE, HNX, UPCoM)</span><span class="vn-miss-tag">Chưa có số</span></div><p class="vn-err">${esc(kn.chua_co||'Chưa đủ dữ liệu khối ngoại.')}</p></article>`;
+  knTiles=`<article class="vn-tile spot"><div class="vn-lbl"><span>${en?'Net Foreign Flow':'Khối ngoại ròng'} (${scopeTxt})</span><span class="vn-miss-tag">${noDataTag}</span></div><p class="vn-err">${esc(kn.chua_co||(en?'Insufficient foreign-flow session data.':'Chưa đủ dữ liệu khối ngoại.'))}</p></article>`;
  }else{
-  const chieuTxt=kn.chieu==='mua'?'Mua ròng':kn.chieu==='ban'?'Bán ròng':'Cân bằng';
+  const chieuTxt=en?(kn.chieu==='mua'?'Net Buy':kn.chieu==='ban'?'Net Sell':'Flat'):(kn.chieu==='mua'?'Mua ròng':kn.chieu==='ban'?'Bán ròng':'Cân bằng');
   const chieuCls=kn.chieu==='mua'?'up':kn.chieu==='ban'?'dn':'neu';
-  const chuoiTxt=kn.chuoi?`${chieuTxt} · ${kn.chuoi} phiên liên tiếp`:chieuTxt;
-  const pv3=kn.t20_phan_vi_3_nam!=null?`Phân vị 3 năm: <b>${kn.t20_phan_vi_3_nam}%</b>`:'Lũy kế 20 phiên gần nhất';
-  const namLbl=kn.phien?`Lũy kế năm ${kn.phien.slice(0,4)}`:'Từ đầu năm';
+  const chuoiTxt=kn.chuoi?(en?`${chieuTxt} · ${kn.chuoi}-day streak`:`${chieuTxt} · ${kn.chuoi} phiên liên tiếp`):chieuTxt;
+  const pv3=kn.t20_phan_vi_3_nam!=null?(en?`3Y percentile: <b>${kn.t20_phan_vi_3_nam}%</b>`:`Phân vị 3 năm: <b>${kn.t20_phan_vi_3_nam}%</b>`):(en?'20-session cumulative':'Lũy kế 20 phiên gần nhất');
+  const namLbl=kn.phien?(en?`YTD ${kn.phien.slice(0,4)}`:`Lũy kế năm ${kn.phien.slice(0,4)}`):(en?'Year-to-date':'Từ đầu năm');
   knTiles=`
    <article class="vn-tile spot">
-    <div class="vn-lbl"><span>Khối ngoại ròng phiên gần nhất</span><span class="vn-pill ${chieuCls}">${esc(chuoiTxt)}</span></div>
-    <div class="vn-val-row"><strong class="vn-val ${vnCls(kn.rong_ty)}">${esc(vnSignedTy(kn.rong_ty,'tỷ đồng'))}</strong></div>
+    <div class="vn-lbl"><span>${en?'Latest Net Foreign Flow':'Khối ngoại ròng phiên gần nhất'}</span><span class="vn-pill ${chieuCls}">${esc(chuoiTxt)}</span></div>
+    <div class="vn-val-row"><strong class="vn-val ${vnCls(kn.rong_ty)}">${esc(vnSignedTy(kn.rong_ty,unitFull))}</strong></div>
     ${vnBarsSvg()}
-    <div class="vn-meta"><b>gộp HOSE, HNX, UPCoM</b> · Phiên ${esc(knDate)} · Nguồn: ${esc(knSrc)}</div>
+    <div class="vn-meta"><b>${scopeTxt}</b> · ${en?'Session':'Phiên'} ${esc(knDate)} · ${en?'Source':'Nguồn'}: ${esc(knSrc)}</div>
    </article>
    <article class="vn-tile">
-    <div class="vn-lbl"><span>Lũy kế 20 phiên</span></div>
-    <strong class="vn-val ${vnCls(kn.t20_ty)}">${esc(vnSignedTy(kn.t20_ty))}</strong>
+    <div class="vn-lbl"><span>${en?'20-Session Total':'Lũy kế 20 phiên'}</span></div>
+    <strong class="vn-val ${vnCls(kn.t20_ty)}">${esc(vnSignedTy(kn.t20_ty,unitShort))}</strong>
     <div class="vn-sub">${pv3}</div>
-    <div class="vn-meta"><b>gộp HOSE, HNX, UPCoM</b> · ${esc(knDate)} · ${esc(knSrc)}</div>
+    <div class="vn-meta"><b>${scopeTxt}</b> · ${esc(knDate)} · ${esc(knSrc)}</div>
    </article>
    <article class="vn-tile">
-    <div class="vn-lbl"><span>Từ đầu năm</span></div>
-    <strong class="vn-val ${vnCls(kn.tu_dau_nam_ty)}">${esc(vnSignedTy(kn.tu_dau_nam_ty))}</strong>
+    <div class="vn-lbl"><span>${en?'Year-to-Date':'Từ đầu năm'}</span></div>
+    <strong class="vn-val ${vnCls(kn.tu_dau_nam_ty)}">${esc(vnSignedTy(kn.tu_dau_nam_ty,unitShort))}</strong>
     <div class="vn-sub">${esc(namLbl)}</div>
-    <div class="vn-meta"><b>gộp HOSE, HNX, UPCoM</b> · ${esc(knDate)} · ${esc(knSrc)}</div>
+    <div class="vn-meta"><b>${scopeTxt}</b> · ${esc(knDate)} · ${esc(knSrc)}</div>
    </article>`;
  }
  const mktSpecs=[
   ['USDVND','USD/VND',v=>nf(v,0),'%'],
   ['DXY','DXY',v=>nf(v,2),'%'],
-  ['US10Y','US10Y',v=>`${nf(v,2)}%`,' đ%']
+  ['US10Y','US10Y',v=>`${nf(v,2)}%`,en?' pp':' đ%']
  ];
  const mktHtml=mktSpecs.map(([k,lbl,fmt,unit])=>{
   const m=tt[k];
-  if(!m||m.v==null)return `<article class="vn-tile"><div class="vn-lbl"><span>${lbl}</span></div><span class="vn-miss-tag">Chưa có số</span><div class="vn-meta">Chưa có số liệu</div></article>`;
-  const d5=m.d5!=null?`${m.d5>0?'▲ +':m.d5<0?'▼ −':'■ '}${nf(Math.abs(m.d5),2)}${unit} (5p)`:'—';
-  const pv=m.pv!=null?`PV 1N: ${m.pv}%`:'';
+  if(!m||m.v==null)return `<article class="vn-tile"><div class="vn-lbl"><span>${lbl}</span></div><span class="vn-miss-tag">${noDataTag}</span><div class="vn-meta">${noDataTag}</div></article>`;
+  const d5=m.d5!=null?`${m.d5>0?'▲ +':m.d5<0?'▼ −':'■ '}${nf(Math.abs(m.d5),2)}${unit} (${en?'5d':'5p'})`:'—';
+  const pv=m.pv!=null?`${en?'1Y Pct':'PV 1N'}: ${m.pv}%`:'';
   return `<article class="vn-tile">
    <div class="vn-lbl"><span>${lbl}</span></div>
    <strong class="vn-val">${esc(fmt(m.v))}</strong>
@@ -1414,30 +1441,36 @@ function renderVnStrip(){
  }).join('');
  let ftseHtml='';
  if(ft&&ft.ky){
-  const ftDate=lich&&lich.cap_nhat?`Cập nhật ${vnDate(lich.cap_nhat)}`:`Kỳ ${vnDate(ft.ky)}`;
-  const estSrc=lich&&lich.ftse&&lich.ftse.nguon_uoc_tinh?lich.ftse.nguon_uoc_tinh.ten:'KIS Việt Nam';
+  const ftDate=lich&&lich.cap_nhat?`${en?'Updated':'Cập nhật'} ${vnDate(lich.cap_nhat)}`:`${en?'Period':'Kỳ'} ${vnDate(ft.ky)}`;
+  const estSrc=lich&&lich.ftse&&lich.ftse.nguon_uoc_tinh?lich.ftse.nguon_uoc_tinh.ten:'KIS Vietnam';
+  const ftKy=en?ft.ky:vnDate(ft.ky);
   ftseHtml=`<article class="vn-tile ftse">
-   <div class="vn-lbl"><span>Đợt FTSE kế tiếp</span><span class="vn-pill gold">Ước ~${esc(nf(ft.uoc_tinh_trieu_usd,0))} triệu USD</span></div>
-   <div class="vn-val-row"><strong class="vn-val">${esc(vnDate(ft.ky))}</strong><span class="vn-sub">Tăng <b>+${esc(String(ft.ty_trong_pct))}%</b> tỷ trọng (lũy kế ${esc(String(ft.luy_ke_pct))}%)</span></div>
-   <div class="vn-meta">${esc(ftDate)} · Nguồn: FTSE Russell (lịch/tỷ trọng); ước tính dòng tiền: ${esc(estSrc)}</div>
+   <div class="vn-lbl"><span>${en?'Next FTSE Tranche':'Đợt FTSE kế tiếp'}</span><span class="vn-pill gold">${en?'Est.':'Ước'} ~${esc(nf(ft.uoc_tinh_trieu_usd,0))} ${en?'M USD':'triệu USD'}</span></div>
+   <div class="vn-val-row"><strong class="vn-val">${esc(ftKy)}</strong><span class="vn-sub">${en?`Add <b>+${esc(String(ft.ty_trong_pct))}%</b> weight (cum. ${esc(String(ft.luy_ke_pct))}%)`:`Tăng <b>+${esc(String(ft.ty_trong_pct))}%</b> tỷ trọng (lũy kế ${esc(String(ft.luy_ke_pct))}%)`}</span></div>
+   <div class="vn-meta">${esc(ftDate)} · ${en?`Source: FTSE Russell (schedule/weights); flow est.: ${esc(estSrc)}`:`Nguồn: FTSE Russell (lịch/tỷ trọng); ước tính dòng tiền: ${esc(estSrc)}`}</div>
    ${vnFtseDetails(lich)}
   </article>`;
  }else{
-  ftseHtml=`<article class="vn-tile ftse"><div class="vn-lbl"><span>Đợt FTSE kế tiếp</span><span class="vn-miss-tag">Chưa có số</span></div><p class="vn-err">Chưa có đợt FTSE sắp tới trong lịch chỉ số.</p>${vnFtseDetails(lich)}</article>`;
+  ftseHtml=`<article class="vn-tile ftse"><div class="vn-lbl"><span>${en?'Next FTSE Tranche':'Đợt FTSE kế tiếp'}</span><span class="vn-miss-tag">${noDataTag}</span></div><p class="vn-err">${en?'No upcoming FTSE tranche in index schedule.':'Chưa có đợt FTSE sắp tới trong lịch chỉ số.'}</p>${vnFtseDetails(lich)}</article>`;
  }
- const klHtml=d.ket_luan?`<p class="vn-kl">${esc(d.ket_luan)}</p>`:'';
+ const klTxt=en?(d.ket_luan_en||d.ket_luan):d.ket_luan;
+ const klHtml=klTxt?`<p class="vn-kl">${esc(klTxt)}</p>`:'';
  const missEntries=Object.entries(d.chua_co||{});
- const missHtml=missEntries.length?`<div class="vn-miss-hd"><span>Chưa có số liệu tự động (${missEntries.length} mục)</span></div>
-  <div class="vn-miss-grid">${missEntries.map(([k,lyDo])=>`<article class="vn-miss"><div class="vn-miss-top"><b>${esc(VN_CHUA_CO_LBL[k]||k)}</b><span class="vn-miss-tag">Chưa có số</span></div><p>${esc(lyDo)}</p></article>`).join('')}</div>`:'';
+ const missHtml=missEntries.length?`<div class="vn-miss-hd"><span>${en?`Awaiting automated feed (${missEntries.length} items)`:`Chưa có số liệu tự động (${missEntries.length} mục)`}</span></div>
+  <div class="vn-miss-grid">${missEntries.map(([k,lyDo])=>{
+   const lbl=en?(VN_CHUA_CO_EN[k]?.[0]||k):(VN_CHUA_CO_LBL[k]||k);
+   const rsn=en?((d.chua_co_en&&d.chua_co_en[k])||VN_CHUA_CO_EN[k]?.[1]||lyDo):lyDo;
+   return `<article class="vn-miss"><div class="vn-miss-top"><b>${esc(lbl)}</b><span class="vn-miss-tag">${noDataTag}</span></div><p>${esc(rsn)}</p></article>`;
+  }).join('')}</div>`:'';
  el.innerHTML=`
-  <div class="vn-mini"><b>Vốn ngoại hôm nay</b><span class="${miniCls}">${esc(miniVal)}</span><button type="button" class="vn-min" data-vn-tog aria-label="Mở rộng bảng vốn ngoại">＋</button></div>
+  <div class="vn-mini"><b>${titleTxt}</b><span class="${miniCls}">${esc(miniVal)}</span><button type="button" class="vn-min" data-vn-tog aria-label="${en?'Expand':'Mở rộng'}">＋</button></div>
   <div class="vn-body">
    <div class="vn-top">
-    <div class="vn-hd"><span class="vn-eye">Vốn ngoại hôm nay</span><span class="vn-scope">gộp HOSE, HNX, UPCoM</span></div>
+    <div class="vn-hd"><span class="vn-eye">${titleTxt}</span><span class="vn-scope">${scopeTxt}</span></div>
     <div class="vn-acts">
-     <button type="button" class="vn-act" data-vn-copy title="Sao chép bản tin tóm tắt kèm nguồn">Sao chép</button>
-     <button type="button" class="vn-act" data-vn-png title="Tải ảnh tóm tắt 16:9 (PNG)">PNG</button>
-     <button type="button" class="vn-min" data-vn-tog title="Thu gọn bảng vốn ngoại" aria-label="Thu gọn bảng vốn ngoại">−</button>
+     <button type="button" class="vn-act" data-vn-copy title="${en?'Copy daily summary with sources':'Sao chép bản tin tóm tắt kèm nguồn'}">${en?'Copy':'Sao chép'}</button>
+     <button type="button" class="vn-act" data-vn-png title="${en?'Download 16:9 PNG briefing card':'Tải ảnh tóm tắt 16:9 (PNG)'}">PNG</button>
+     <button type="button" class="vn-min" data-vn-tog title="${en?'Collapse':'Thu gọn bảng vốn ngoại'}" aria-label="${en?'Collapse':'Thu gọn bảng vốn ngoại'}">−</button>
     </div>
    </div>
    <div class="vn-grid">${knTiles}<div class="vn-mkt">${mktHtml}</div>${ftseHtml}</div>
@@ -1449,8 +1482,8 @@ function renderVnStrip(){
  if(cpBtn)cpBtn.onclick=async()=>{
   const txt=vnBriefText();if(!txt)return;
   try{await navigator.clipboard.writeText(txt)}catch(e){const ta=document.createElement('textarea');ta.value=txt;ta.style.cssText='position:fixed;opacity:0';document.body.append(ta);ta.select();try{document.execCommand('copy')}catch(e2){}ta.remove()}
-  cpBtn.classList.add('ok');cpBtn.textContent='Đã chép ✓';
-  setTimeout(()=>{cpBtn.classList.remove('ok');cpBtn.textContent='Sao chép'},1800);
+  cpBtn.classList.add('ok');cpBtn.textContent=en?'Copied ✓':'Đã chép ✓';
+  setTimeout(()=>{cpBtn.classList.remove('ok');cpBtn.textContent=en?'Copy':'Sao chép'},1800);
  };
  const pngBtn=el.querySelector('[data-vn-png]');
  if(pngBtn)pngBtn.onclick=()=>vnExportPng();
@@ -1598,41 +1631,45 @@ function ppBanner(key){
 function updCapLegend(L,y,yt){
  const el=$('cap-lgd');if(!el)return;
  if(!opt.cap||opt.cv!=='f'||!L||!L.length){el.classList.remove('show');return}
- const me=capC!=null&&IX[capC]!=null?cname(IX[capC]):'Toàn cầu';
- const dirTxt=capC==null?'toàn cầu':(opt.cd==='in'?`vào ${me}`:`từ ${me} ra`);
+ const en=opt.lang==='en';
+ const me=capC!=null&&IX[capC]!=null?cname(IX[capC]):(en?'Global':'Toàn cầu');
+ const dirTxt=capC==null?(en?'global':'toàn cầu'):(opt.cd==='in'?(en?`into ${me}`:`vào ${me}`):(en?`from ${me}`:`từ ${me} ra`));
  const mx=L[0]?.v||0,lo=L[L.length-1]?.v||0,md=mx&&lo?Math.sqrt(mx*lo):mx/3;
- const fAmt=v=>v>=1e6?`${nf(v/1e6,1)} nghìn tỷ`:v>=1e3?`${nf(v/1e3,v<1e4?1:0)} tỷ`:`${nf(v,0)} triệu`;
+ const fAmt=v=>en?(v>=1e6?`${nf(v/1e6,1)}T`:v>=1e3?`${nf(v/1e3,v<1e4?1:0)}B`:`${nf(v,0)}M`):(v>=1e6?`${nf(v/1e6,1)} nghìn tỷ`:v>=1e3?`${nf(v/1e3,v<1e4?1:0)} tỷ`:`${nf(v,0)} triệu`);
  const hasHub=L.some(r=>HUB.has(countries[r.o].a));
- el.innerHTML=`<div class="cl-hd"><b>${esc(CAP_SHORT[opt.ct]||'FDI')} ${esc(dirTxt)}</b><span>${esc(yt)}</span></div>
-  <div class="cl-row"><span class="cl-sw dir"></span><span><b>Nơi gửi → Nơi nhận</b> (hạt chạy theo chiều vốn)</span></div>
-  ${hasHub?'<div class="cl-row"><span class="cl-sw hub"></span><span><b>Trung tâm trung chuyển</b> (IMF 2019)</span></div>':''}
-  <div class="cl-sz" aria-label="Độ lớn quy mô dòng vốn"><span><i class="cl-dot" style="width:6px;height:6px"></i>${esc(fAmt(lo))}</span><span><i class="cl-dot" style="width:9px;height:9px"></i>${esc(fAmt(md))}</span><span><i class="cl-dot" style="width:13px;height:13px"></i>${esc(fAmt(mx))} USD</span></div>
-  <div class="cl-src">Kỳ: ${esc(y===2026&&opt.ct==='bank'?'Q2/2026':`cuối ${yt}`)} · Nguồn: ${esc(CAP_SRC[opt.ct]||'IMF')}</div>`;
+ el.innerHTML=`<div class="cl-hd"><b>${esc(capShort(opt.ct))} ${esc(dirTxt)}</b><span>${esc(yt)}</span></div>
+  <div class="cl-row"><span class="cl-sw dir"></span><span><b>${en?'Origin → Destination':'Nơi gửi → Nơi nhận'}</b> ${en?'(particles follow flow)':'(hạt chạy theo chiều vốn)'}</span></div>
+  ${hasHub?`<div class="cl-row"><span class="cl-sw hub"></span><span><b>${en?'Conduit financial hub':'Trung tâm trung chuyển'}</b> (IMF 2019)</span></div>`:''}
+  <div class="cl-sz" aria-label="${en?'Capital flow magnitude':'Độ lớn quy mô dòng vốn'}"><span><i class="cl-dot" style="width:6px;height:6px"></i>${esc(fAmt(lo))}</span><span><i class="cl-dot" style="width:9px;height:9px"></i>${esc(fAmt(md))}</span><span><i class="cl-dot" style="width:13px;height:13px"></i>${esc(fAmt(mx))} USD</span></div>
+  <div class="cl-src">${en?'Period':'Kỳ'}: ${esc(y===2026&&opt.ct==='bank'?'Q2/2026':(en?`end-${yt}`:`cuối ${yt}`))} · ${en?'Source':'Nguồn'}: ${esc(CAP_SRC[opt.ct]||'IMF')}</div>`;
  el.classList.add('show');
 }
 let heroMin=!!store.get('heroMin',false);
 function updCapHero(me,y,yt,tot,klCau,hasData){
  const el=$('cap-hero');if(!el)return;
  if(!opt.cap||opt.cv!=='f'){el.classList.remove('show');return}
- const title=me==null?'Toàn cầu':cname(me);
- const dirLbl=me==null?'Xuyên biên giới':(opt.cd==='in'?'Vốn vào':'Vốn ra');
- const numTxt=hasData&&tot?usd(tot):'Chưa có số liệu';
- const take=klCau&&klCau.length?(klCau[1]||klCau[0]):(me==null?`Tổng ${CN[opt.ct][0].toLowerCase()} các cặp nước có số liệu (${yt}). Bấm một quốc gia trên địa cầu để xem chi tiết.`:(hasData?`${CN[opt.ct][0]}, ${y===2026?'dư nợ':CN[opt.ct][1]} ${yt}.`:`Chưa có số liệu ${CN[opt.ct][0].toLowerCase()} ${opt.cd==='in'?'vào':'ra từ'} ${title} năm ${y}.`));
+ const en=opt.lang==='en';
+ const title=me==null?(en?'Global':'Toàn cầu'):cname(me);
+ const dirLbl=me==null?(en?'Cross-border':'Xuyên biên giới'):(opt.cd==='in'?(en?'Inward':'Vốn vào'):(en?'Outward':'Vốn ra'));
+ const numTxt=hasData&&tot?usd(tot):(en?'No data':'Chưa có số liệu');
+ const take=en
+  ?(me==null?`Total reported cross-border ${capShort(opt.ct)} flows (${yt}). Click any country on the globe for details.`:(hasData?`${capShort(opt.ct)} ${opt.cd==='in'?'into':'out of'} ${title} (${yt}). Click below for full partner breakdown & sources.`:`No ${capShort(opt.ct)} data for ${title} in ${y}.`))
+  :(klCau&&klCau.length?(klCau[1]||klCau[0]):(me==null?`Tổng ${CN[opt.ct][0].toLowerCase()} các cặp nước có số liệu (${yt}). Bấm một quốc gia trên địa cầu để xem chi tiết.`:(hasData?`${CN[opt.ct][0]}, ${y===2026?'dư nợ':CN[opt.ct][1]} ${yt}.`:`Chưa có số liệu ${CN[opt.ct][0].toLowerCase()} ${opt.cd==='in'?'vào':'ra từ'} ${title} năm ${y}.`)));
  const types=['fdi','eq','bond','bank','gov','rem'];
  el.classList.toggle('min',heroMin);
- el.innerHTML=`<div class="ch-mini"><b>${esc(title)}</b><span>${esc(CAP_SHORT[opt.ct]||'FDI')} · ${esc(numTxt)}</span><button type="button" class="ch-min" data-ch-tog aria-label="Mở rộng tóm tắt">＋</button></div>
+ el.innerHTML=`<div class="ch-mini"><b>${esc(title)}</b><span>${esc(capShort(opt.ct))} · ${esc(numTxt)}</span><button type="button" class="ch-min" data-ch-tog aria-label="${en?'Expand summary':'Mở rộng tóm tắt'}">＋</button></div>
   <div class="ch-body">
    <div class="ch-top">
-    <span class="ch-eye">${esc(CAP_SHORT[opt.ct]||'FDI')} · ${esc(dirLbl)} · ${esc(yt)}</span>
+    <span class="ch-eye">${esc(capShort(opt.ct))} · ${esc(dirLbl)} · ${esc(yt)}</span>
     <div class="ch-acts">
-     ${me!=null?`<span class="ch-dir" role="group" aria-label="Chiều dòng vốn"><button type="button" data-ch-d="in" aria-pressed="${opt.cd==='in'}">Vào</button><button type="button" data-ch-d="out" aria-pressed="${opt.cd==='out'}">Ra</button></span>`:''}
-     <button type="button" class="ch-min" data-ch-tog title="Thu gọn thẻ tóm tắt" aria-label="Thu gọn thẻ tóm tắt">−</button>
+     ${me!=null?`<span class="ch-dir" role="group" aria-label="${en?'Flow direction':'Chiều dòng vốn'}"><button type="button" data-ch-d="in" aria-pressed="${opt.cd==='in'}">${en?'In':'Vào'}</button><button type="button" data-ch-d="out" aria-pressed="${opt.cd==='out'}">${en?'Out':'Ra'}</button></span>`:''}
+     <button type="button" class="ch-min" data-ch-tog title="${en?'Collapse summary':'Thu gọn thẻ tóm tắt'}" aria-label="${en?'Collapse summary':'Thu gọn thẻ tóm tắt'}">−</button>
     </div>
    </div>
    <div class="ch-head"><h2>${esc(title)}</h2><strong class="ch-num">${esc(numTxt)}</strong></div>
    <p class="ch-take">${esc(take)}</p>
-   <div class="ch-types" role="group" aria-label="Chọn nhanh loại dòng vốn">${types.map(k=>`<button type="button" data-ch-t="${k}" aria-pressed="${k===opt.ct}">${esc(CAP_SHORT[k])}</button>`).join('')}</div>
-   <div class="ch-foot"><button type="button" class="ch-open" id="ch-open">Xem bảng số liệu &amp; nguồn →</button><span class="ch-src">${esc(CAP_SRC[opt.ct]||'IMF')}</span></div>
+   <div class="ch-types" role="group" aria-label="${en?'Select capital type':'Chọn nhanh loại dòng vốn'}">${types.map(k=>`<button type="button" data-ch-t="${k}" aria-pressed="${k===opt.ct}">${esc(capShort(k))}</button>`).join('')}</div>
+   <div class="ch-foot"><button type="button" class="ch-open" id="ch-open">${en?'View data table & sources →':'Xem bảng số liệu &amp; nguồn →'}</button><span class="ch-src">${esc(CAP_SRC[opt.ct]||'IMF')}</span></div>
   </div>`;
  for(const b of el.querySelectorAll('[data-ch-tog]'))b.onclick=()=>{heroMin=!heroMin;store.set('heroMin',heroMin);el.classList.toggle('min',heroMin);syncVnPos()};
  for(const b of el.querySelectorAll('[data-ch-d]'))b.onclick=()=>{opt.cd=b.dataset.chD;capP=null;capDraw()};
@@ -1642,10 +1679,12 @@ function updCapHero(me,y,yt,tot,klCau,hasData){
  requestAnimationFrame(syncVnPos);
 }
 const FP=$('fp'),FL=$('fl');let capD={},capTot=null,capC='VNM',capP=null,arcs=null,arcT=0;const IX={};
-const usd=m=>{const a=Math.abs(m);return a>=1e6?`${nf(m/1e6,2)} nghìn tỷ USD`:a>=1e3?`${nf(m/1e3,a<1e4?2:1)} tỷ USD`:`${nf(m,a<10?1:0)} triệu USD`};
+const usd=m=>{const a=Math.abs(m),en=opt.lang==='en';return en?(a>=1e6?`$${nf(m/1e6,2)}T`:a>=1e3?`$${nf(m/1e3,a<1e4?2:1)}B`:`$${nf(m,a<10?1:0)}M`):(a>=1e6?`${nf(m/1e6,2)} nghìn tỷ USD`:a>=1e3?`${nf(m/1e3,a<1e4?2:1)} tỷ USD`:`${nf(m,a<10?1:0)} triệu USD`)};
 const cname=i=>{const c=countries[i];return opt.lang==='vi'?(SHORT[c.a]||c.v||c.n):c.n};
 const CAP_SHORT={fdi:'FDI',eq:'Cổ phiếu',bond:'Trái phiếu',bank:'Ngân hàng',gov:'Chính phủ',rem:'Kiều hối'};
-function updFlowBar(){const open=opt.cap&&flowOpen;document.body.classList.toggle('flow-open',open);const btn=$('flow-btn'),lbl=$('flow-lbl'),ctx=$('flow-ctx');if(btn)btn.setAttribute('aria-expanded',open);if(lbl)lbl.textContent=open?'Thu gọn bảng':'Hiện bảng số liệu';if(ctx){const me=capC!=null&&IX[capC]!=null?cname(IX[capC]):'Thế giới';ctx.textContent=`${me} · ${CAP_SHORT[opt.ct]||'FDI'}`;ctx.hidden=!opt.cap}}
+const CAP_SHORT_EN={fdi:'FDI',eq:'Equity',bond:'Bonds',bank:'Banking',gov:'Official',rem:'Remittances'};
+const capShort=k=>(opt.lang==='en'?CAP_SHORT_EN[k]:CAP_SHORT[k])||'FDI';
+function updFlowBar(){const open=opt.cap&&flowOpen,en=opt.lang==='en';document.body.classList.toggle('flow-open',open);const btn=$('flow-btn'),lbl=$('flow-lbl'),ctx=$('flow-ctx');if(btn)btn.setAttribute('aria-expanded',open);if(lbl)lbl.textContent=open?(en?'Hide Table':'Thu gọn bảng'):(en?'Show Data Table':'Hiện bảng số liệu');if(ctx){const me=capC!=null&&IX[capC]!=null?cname(IX[capC]):(en?'Global':'Thế giới');ctx.textContent=`${me} · ${capShort(opt.ct)}`;ctx.hidden=!opt.cap}}
 function setFlowOpen(open){flowOpen=!!open;if(flowOpen&&!opt.cap){setCap(true,true);return}updFlowBar();dirty=true}
 function capInit(){countries.forEach((c,i)=>IX[c.a]=i);klLoad();ppLoad();const hasLenh=/^#lenh=/.test(location.hash);const tq0=!hasLenh&&opt.tq===true;if(tq0)opt.cap=opt.live=false;if(!hasLenh&&opt.cap)setCap(true,false);liveInit();if(tq0)setMod(true,'t');else if(!opt.cap&&!opt.live)shStep();updFlowBar();applyHash()}
 async function capLoad(){const k=opt.ct;if(!capTot)capTot=getJSON('data/cap_totals.json');if(!capD[k])capD[k]=getJSON(`data/cap_${k}.json`);try{[capTot,capD[k]]=await Promise.all([capTot,capD[k],klLoad()])}catch(e){capD[k]=null;capTot=null;throw e}return capD[k]}
@@ -2365,7 +2404,17 @@ const fullEl=$('l-full');if(fullEl){fullEl.checked=!!opt.full;fullEl.onchange=()
 for(const k of ['borders','admin1','coast','rivers','lakes','grid','labels','must','ico','hd','st','move','lights','clouds','atmo']){const el=$('l-'+k);el.checked=opt[k];el.onchange=()=>{opt[k]=el.checked;applyOpt();if(k==='must'&&places)labelsInit()}}
 $('b-'+opt.base).checked=true;for(const r of document.querySelectorAll('input[name=base]'))r.onchange=()=>{opt.base=r.value;applyOpt()};
 $('mode').value=opt.mode;$('mode').onchange=()=>{opt.mode=$('mode').value;applyOpt()};
-$('lang').value=opt.lang;$('lang').onchange=()=>{opt.lang=$('lang').value;store.set('opt',opt);dirty=true;for(const el of pool)el._s=null;timeUI();if(opt.cap)capDraw()};
+if(window.DVLang)opt.lang=DVLang.get();
+$('lang').value=opt.lang;
+function onLangSync(lang){
+ opt.lang=lang==='en'?'en':'vi';$('lang').value=opt.lang;store.set('opt',opt);dirty=true;
+ for(const el of pool)el._s=null;
+ timeUI();if(opt.cap)capDraw();renderVnStrip();updFlowBar();updFs();
+ document.title=opt.lang==='en'?'Capital Atlas — Global Capital Flows':'Dòng vốn thế giới';
+}
+$('lang').onchange=()=>{if(window.DVLang)DVLang.set($('lang').value);else onLangSync($('lang').value)};
+addEventListener('dv:lang',e=>onLangSync(e.detail?.lang||'vi'));
+if(opt.lang==='en')document.title='Capital Atlas — Global Capital Flows';
 $('tint').value=opt.tint;$('tint').onchange=()=>{opt.tint=$('tint').value;store.set('opt',opt);applyYear();legend()};legend();timeUI();
 $('lyr').onclick=()=>{const o=$('layers').classList.toggle('open');if(o)$('layers').scrollTop=0;$('lyr').setAttribute('aria-expanded',o)};
 $('home').onclick=()=>flyTo(106.5,15.5,1.75);
@@ -2374,9 +2423,8 @@ $('spin').onclick=()=>{spin=!spin;$('spin').setAttribute('aria-pressed',spin)};
 dhOK=true;applyOpt();setInterval(updSun,15000);
 
 const themBtn=$('them-btn'),themMenu=$('them-menu');
-const closeThem=()=>{themMenu.classList.remove('open');themBtn.setAttribute('aria-expanded','false')};
-themBtn.onclick=e=>{e.stopPropagation();const o=themMenu.classList.toggle('open');themBtn.setAttribute('aria-expanded',o)};
-themMenu.addEventListener('click',e=>{if(e.target.closest('button,a'))closeThem()});
+const closeThem=()=>{if(themMenu){themMenu.classList.remove('open');themBtn?.setAttribute('aria-expanded','false')}};
+if(themBtn&&themMenu){themBtn.onclick=e=>{e.stopPropagation();const o=themMenu.classList.toggle('open');themBtn.setAttribute('aria-expanded',o)};themMenu.addEventListener('click',e=>{if(e.target.closest('button,a'))closeThem()})}
 const moreBtn=$('more-btn'),moreMenu=$('more-menu');
 const closeMore=()=>{moreMenu.classList.remove('open');moreBtn.setAttribute('aria-expanded','false')};
 moreBtn.onclick=e=>{e.stopPropagation();const o=moreMenu.classList.toggle('open');moreBtn.setAttribute('aria-expanded',o)};
@@ -2384,7 +2432,7 @@ moreMenu.addEventListener('click',e=>{if(e.target.closest('button,a'))closeMore(
 document.addEventListener('click',e=>{if(!e.target.closest('.more-wrap'))closeMore();if(!e.target.closest('#them-wrap'))closeThem()});
 const fsBtn=$('fsbtn'),fsExit=$('fs-exit');
 let presentOn=false,hadNativeFs=false,fsEnterAt=0;
-function updFs(){const on=!!document.fullscreenElement||presentOn;document.body.classList.toggle('fs-present',on);fsBtn.setAttribute('aria-pressed',on);const t=fsBtn.querySelector('.fst');if(t)t.textContent=on?'Thoát trình chiếu':'Toàn màn hình'}
+function updFs(){const on=!!document.fullscreenElement||presentOn,en=opt.lang==='en';document.body.classList.toggle('fs-present',on);fsBtn.setAttribute('aria-pressed',on);const t=fsBtn.querySelector('.fst');if(t)t.textContent=on?(en?'Exit Presentation':'Thoát trình chiếu'):(en?'Fullscreen':'Toàn màn hình')}
 function setPresent(on){
  presentOn=!!on;
  if(on){
