@@ -1,7 +1,30 @@
 {
  "phien_ban": "2026-12-21",
  "ten": "Tập đoàn Vingroup – CTCP",
+ "ma": "VIC",
+ "san": "HOSE",
  "trung_tam": "vic",
+ "gioi_thieu": "Công ty mẹ của 20 đơn vị trong bản đồ này: bất động sản, ô tô điện, thép, nghỉ dưỡng, y tế, giáo dục, đường sắt tốc độ cao và năng lượng. Gia đình người sáng lập kiểm soát qua ba lớp sở hữu.",
+ "kiem_soat": {
+  "nhom": [
+   "pnv",
+   "pth",
+   "ptha",
+   "pnqa",
+   "pnmh",
+   "pnma"
+  ],
+  "ten_nhom": "Gia đình người sáng lập",
+  "chu_thich_co_dong": "Theo công bố gần nhất trước 29/09/2026.",
+  "nguon_co_dong": [
+   "tcbs0926"
+  ],
+  "ghi_chu": "Cách tính cho ông Vượng: trực tiếp 9,10% + qua VIG 94,8% × 32,59% + qua VinSpeed (51% trực tiếp và 35% qua VIG) × 10,79%. Bỏ qua vòng VIC → VinSpeed → VIC. VinEnergo chưa tính vì thiếu tỷ lệ. Cơ cấu VIG từ hồ sơ ĐHĐCĐ 04/2026, cơ cấu VinSpeed lúc thành lập.",
+  "nguon": [
+   "vg_dh",
+   "vnx_vs"
+  ]
+ },
  "luu_y": "Bản xem trước. Chỉ dùng thông tin đã công bố công khai. Không phải khuyến nghị đầu tư.",
  "nguon": {
   "tcbs0926": {
@@ -299,19 +322,22 @@
    "id": "pnqa",
    "ten": "Phạm Nhật Quân Anh",
    "loai": "ca_nhan",
-   "vai": "Chủ tịch HĐQT VinFast từ 23/05/2026"
+   "vai": "Chủ tịch HĐQT VinFast từ 23/05/2026",
+   "an_vai": true
   },
   {
    "id": "pnmh",
    "ten": "Phạm Nhật Minh Hoàng",
    "loai": "ca_nhan",
-   "vai": "Cổ đông sáng lập VinSpeed"
+   "vai": "Cổ đông sáng lập VinSpeed",
+   "an_vai": true
   },
   {
    "id": "pnma",
    "ten": "Phạm Nhật Minh Anh",
    "loai": "ca_nhan",
-   "vai": "Thành viên HĐQT Vin New Horizon"
+   "vai": "Thành viên HĐQT Vin New Horizon",
+   "an_vai": true
   },
   {
    "id": "vhm",
@@ -1229,59 +1255,6 @@
     "cach_tinh": ""
    }
   ],
-  "mang_9t26": [
-   {
-    "mang": "Bất động sản (Vinhomes)",
-    "doanh_thu": 232600,
-    "lai_gop": 137710,
-    "bien": 61.0,
-    "tang": 234,
-    "nguon": [
-     "tcbs1126"
-    ]
-   },
-   {
-    "mang": "Công nghiệp (VinFast)",
-    "doanh_thu": 97884,
-    "lai_gop": -41123,
-    "bien": -25.6,
-    "tang": 93,
-    "nguon": [
-     "tcbs1126"
-    ]
-   },
-   {
-    "mang": "Nghỉ dưỡng (Vinpearl)",
-    "doanh_thu": 10746,
-    "lai_gop": 5856,
-    "bien": 54.5,
-    "tang": 28,
-    "nguon": [
-     "tcbs1126"
-    ],
-    "ghi": "Lãi gộp điều chỉnh"
-   },
-   {
-    "mang": "Giáo dục",
-    "doanh_thu": 5163,
-    "lai_gop": null,
-    "bien": null,
-    "tang": 12,
-    "nguon": [
-     "tcbs1126"
-    ]
-   },
-   {
-    "mang": "Y tế (Vinmec)",
-    "doanh_thu": 4689,
-    "lai_gop": null,
-    "bien": null,
-    "tang": 22,
-    "nguon": [
-     "tcbs1126"
-    ]
-   }
-  ],
   "can_doi": [
    {
     "chi_tieu": "Tổng tài sản",
@@ -1293,7 +1266,8 @@
     ],
     "tin_cay": "cao",
     "ghi_chu": "",
-    "cach_tinh": ""
+    "cach_tinh": "",
+    "an_trong_bang": true
    },
    {
     "chi_tieu": "Vốn chủ sở hữu",
@@ -1305,7 +1279,8 @@
     ],
     "tin_cay": "cao",
     "ghi_chu": "",
-    "cach_tinh": ""
+    "cach_tinh": "",
+    "an_trong_bang": true
    },
    {
     "chi_tieu": "Tổng nợ phải trả",
@@ -1317,7 +1292,8 @@
     ],
     "tin_cay": "cao",
     "ghi_chu": "",
-    "cach_tinh": ""
+    "cach_tinh": "",
+    "an_trong_bang": true
    },
    {
     "chi_tieu": "  trong đó người mua trả trước",
@@ -1329,7 +1305,8 @@
     ],
     "tin_cay": "cao",
     "ghi_chu": "",
-    "cach_tinh": ""
+    "cach_tinh": "",
+    "an_trong_bang": true
    },
    {
     "chi_tieu": "Tổng nợ vay",
@@ -1341,7 +1318,8 @@
     ],
     "tin_cay": "cao",
     "ghi_chu": "",
-    "cach_tinh": ""
+    "cach_tinh": "",
+    "an_trong_bang": true
    },
    {
     "chi_tieu": "Nợ ròng / EBITDA",
@@ -1409,93 +1387,97 @@
     "don_vi": "%",
     "ky": "31/12/2025 → 30/09/2026"
    }
-  ]
- },
- "no_vay": {
-  "co_cau_0626": {
-   "ky": "30/06/2026",
-   "nguon": [
-    "tcbs0926"
-   ],
-   "tong": 355810,
-   "ngan_han": 135759,
-   "dai_han": 220051,
-   "loai": [
-    [
-     "Trái phiếu trong nước",
-     30.8
-    ],
-    [
-     "Vay hợp vốn",
-     28.6
-    ],
-    [
-     "Hạn mức ngân hàng quay vòng",
-     22.2
-    ],
-    [
-     "Vay dài hạn ngân hàng",
-     11.7
-    ],
-    [
-     "Trái phiếu hoán đổi",
-     2.9
-    ],
-    [
-     "Khác",
-     3.8
-    ]
-   ],
-   "tien_te": [
-    [
-     "VND",
-     81.9
-    ],
-    [
-     "USD",
-     16.7
-    ],
-    [
-     "Khác",
-     1.4
-    ]
-   ],
-   "lai": [
-    [
-     "Cố định",
-     49
-    ],
-    [
-     "Thả nổi",
-     51
-    ]
-   ],
-   "dao_han_12t": 137577,
-   "ghi": "Trong 137.577 tỷ đáo hạn 12 tháng có 79.635 tỷ là hạn mức quay vòng. Mỗi 1 điểm % lãi suất tăng ≈ +1.800 tỷ chi phí lãi/năm (TCBS)."
-  },
-  "co_cau_0926": {
-   "ky": "30/09/2026",
+  ],
+  "chu_thich_quy": "Năm 2025 báo chí chỉ nêu gộp 6 tháng đầu, nên cột đầu là hai quý.",
+  "mang": {
+   "ky": "9 tháng 2026",
+   "chu_thich": "Bất động sản gánh lợi nhuận; công nghiệp vẫn lỗ gộp.",
    "nguon": [
     "tcbs1126"
    ],
-   "tong": 390000,
-   "lai_bq": 11.0,
-   "ky_han_bq": 3.0,
-   "vnd": 83,
-   "trai_phieu_trong_nuoc": 38
+   "ghi": "Thương mại dịch vụ và khách sạn riêng lẻ không có trong nguồn.",
+   "rows": [
+    {
+     "mang": "Bất động sản (Vinhomes)",
+     "doanh_thu": 232600,
+     "lai_gop": 137710,
+     "bien": 61.0,
+     "tang": 234,
+     "nguon": [
+      "tcbs1126"
+     ]
+    },
+    {
+     "mang": "Công nghiệp (VinFast)",
+     "doanh_thu": 97884,
+     "lai_gop": -41123,
+     "bien": -25.6,
+     "tang": 93,
+     "nguon": [
+      "tcbs1126"
+     ]
+    },
+    {
+     "mang": "Nghỉ dưỡng (Vinpearl)",
+     "doanh_thu": 10746,
+     "lai_gop": 5856,
+     "bien": 54.5,
+     "tang": 28,
+     "nguon": [
+      "tcbs1126"
+     ],
+     "ghi": "Lãi gộp điều chỉnh"
+    },
+    {
+     "mang": "Giáo dục",
+     "doanh_thu": 5163,
+     "lai_gop": null,
+     "bien": null,
+     "tang": 12,
+     "nguon": [
+      "tcbs1126"
+     ]
+    },
+    {
+     "mang": "Y tế (Vinmec)",
+     "doanh_thu": 4689,
+     "lai_gop": null,
+     "bien": null,
+     "tang": 22,
+     "nguon": [
+      "tcbs1126"
+     ]
+    }
+   ]
   },
-  "du_no_trai_phieu": {
-   "chi_tieu": "Dư nợ trái phiếu",
-   "gia_tri": 120000,
-   "don_vi": "tỷ đồng",
-   "ky": "05/2026",
-   "nguon": [
-    "ndt_h24"
+  "can_doi_bd": {
+   "ky": "30/09/2026",
+   "tong": 1619000,
+   "phan": [
+    [
+     "Nợ vay",
+     390000
+    ],
+    [
+     "Người mua trả trước",
+     183000
+    ],
+    [
+     "Nợ phải trả khác",
+     810000
+    ],
+    [
+     "Vốn chủ sở hữu",
+     236000
+    ]
    ],
-   "tin_cay": "trung_binh",
-   "ghi_chu": "Báo ghi \"hơn 120.000 tỷ\"",
-   "cach_tinh": ""
-  },
+   "nguon": [
+    "tcbs1126"
+   ],
+   "ghi": "\"Nợ phải trả khác\" = tổng nợ phải trả − nợ vay − người mua trả trước, tự tính."
+  }
+ },
+ "no_vay": {
   "trai_phieu": [
    {
     "ma": "KRW 230 tỷ won",
@@ -1627,6 +1609,98 @@
      "dnse_cgif"
     ]
    }
+  ],
+  "co_cau": {
+   "ky": "30/06/2026",
+   "chu_thich": "Tổng nợ vay 355.810 tỷ tại 30/06/2026; 390.000 tỷ tại 30/09/2026.",
+   "nguon": [
+    "tcbs0926",
+    "tcbs1126"
+   ],
+   "loai": [
+    [
+     "Trái phiếu trong nước",
+     30.8
+    ],
+    [
+     "Vay hợp vốn",
+     28.6
+    ],
+    [
+     "Hạn mức ngân hàng quay vòng",
+     22.2
+    ],
+    [
+     "Vay dài hạn ngân hàng",
+     11.7
+    ],
+    [
+     "Trái phiếu hoán đổi",
+     2.9
+    ],
+    [
+     "Khác",
+     3.8
+    ]
+   ],
+   "tien_te": [
+    [
+     "VND",
+     81.9
+    ],
+    [
+     "USD",
+     16.7
+    ],
+    [
+     "Khác",
+     1.4
+    ]
+   ],
+   "lai": [
+    [
+     "Cố định",
+     49
+    ],
+    [
+     "Thả nổi",
+     51
+    ]
+   ],
+   "ghi": "Trong 137.577 tỷ đáo hạn 12 tháng có 79.635 tỷ là hạn mức quay vòng. Mỗi 1 điểm % lãi suất tăng ≈ +1.800 tỷ chi phí lãi/năm (TCBS).",
+   "dong": [
+    [
+     "Ngắn hạn / dài hạn, 30/06/2026",
+     "135.759 / 220.051"
+    ],
+    [
+     "Đáo hạn trong 12 tháng",
+     "137.577",
+     null,
+     null,
+     true
+    ],
+    [
+     "Lãi bình quân, kỳ hạn bình quân, 30/09/2026",
+     "11% · 3 năm"
+    ],
+    [
+     "Trái phiếu trong nước / nợ vay, 30/09/2026",
+     "38%"
+    ],
+    [
+     "Dư nợ trái phiếu, 05/2026",
+     "> 120.000",
+     [
+      "ndt_h24"
+     ],
+     "trung_binh"
+    ]
+   ]
+  },
+  "chu_thich_tp": "9 lô có công bố: 4 đang lưu hành, 5 đã đáo hạn hoặc tất toán trong năm 2026. Năm 2025 tập đoàn phát hành 11 lô trong nước, lãi 11–12,5%.",
+  "nguon_tp": [
+   "dnse_cgif"
   ]
  },
  "su_kien": [

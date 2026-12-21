@@ -1,0 +1,217 @@
+{
+ "cap_nhat": "2026-12-21",
+ "ro": "VN30 hiệu lực từ 03/08/2026 (kỳ rà soát 7/2026: thêm MCH, TCX; bỏ PLX, TPB)",
+ "nguon_ro": "https://tapchikinhtetaichinh.vn/hose-cong-bo-danh-muc-vn30-ky-thang-7-2026-bo-sung-mch-va-tcx-161885.html",
+ "cong_ty": [
+  {
+   "ma": "ACB",
+   "ten": "Ngân hàng TMCP Á Châu",
+   "nganh": "Ngân hàng",
+   "ro": "VN30",
+   "tep": null
+  },
+  {
+   "ma": "BID",
+   "ten": "Ngân hàng TMCP Đầu tư và Phát triển Việt Nam",
+   "nganh": "Ngân hàng",
+   "ro": "VN30",
+   "tep": null
+  },
+  {
+   "ma": "CTG",
+   "ten": "Ngân hàng TMCP Công Thương Việt Nam",
+   "nganh": "Ngân hàng",
+   "ro": "VN30",
+   "tep": null
+  },
+  {
+   "ma": "DGC",
+   "ten": "CTCP Tập đoàn Hóa chất Đức Giang",
+   "nganh": "Hóa chất",
+   "ro": "VN30",
+   "tep": null
+  },
+  {
+   "ma": "FPT",
+   "ten": "CTCP FPT",
+   "nganh": "Công nghệ",
+   "ro": "VN30",
+   "tep": "fpt.json"
+  },
+  {
+   "ma": "GAS",
+   "ten": "Tổng Công ty Khí Việt Nam – CTCP",
+   "nganh": "Dầu khí",
+   "ro": "VN30",
+   "tep": null
+  },
+  {
+   "ma": "GVR",
+   "ten": "Tập đoàn Công nghiệp Cao su Việt Nam – CTCP",
+   "nganh": "Cao su, khu công nghiệp",
+   "ro": "VN30",
+   "tep": null
+  },
+  {
+   "ma": "HDB",
+   "ten": "Ngân hàng TMCP Phát triển TP.HCM",
+   "nganh": "Ngân hàng",
+   "ro": "VN30",
+   "tep": null
+  },
+  {
+   "ma": "HPG",
+   "ten": "CTCP Tập đoàn Hòa Phát",
+   "nganh": "Thép",
+   "ro": "VN30",
+   "tep": "hoa-phat.json"
+  },
+  {
+   "ma": "LPB",
+   "ten": "Ngân hàng TMCP Lộc Phát Việt Nam",
+   "nganh": "Ngân hàng",
+   "ro": "VN30",
+   "tep": null
+  },
+  {
+   "ma": "MBB",
+   "ten": "Ngân hàng TMCP Quân đội",
+   "nganh": "Ngân hàng",
+   "ro": "VN30",
+   "tep": null
+  },
+  {
+   "ma": "MCH",
+   "ten": "CTCP Hàng tiêu dùng Masan",
+   "nganh": "Hàng tiêu dùng",
+   "ro": "VN30",
+   "tep": null
+  },
+  {
+   "ma": "MSN",
+   "ten": "CTCP Tập đoàn Masan",
+   "nganh": "Tập đoàn đa ngành",
+   "ro": "VN30",
+   "tep": null
+  },
+  {
+   "ma": "MWG",
+   "ten": "CTCP Đầu tư Thế Giới Di Động",
+   "nganh": "Bán lẻ",
+   "ro": "VN30",
+   "tep": null
+  },
+  {
+   "ma": "SAB",
+   "ten": "Tổng Công ty CP Bia – Rượu – Nước giải khát Sài Gòn",
+   "nganh": "Đồ uống",
+   "ro": "VN30",
+   "tep": null
+  },
+  {
+   "ma": "SHB",
+   "ten": "Ngân hàng TMCP Sài Gòn – Hà Nội",
+   "nganh": "Ngân hàng",
+   "ro": "VN30",
+   "tep": null
+  },
+  {
+   "ma": "SSB",
+   "ten": "Ngân hàng TMCP Đông Nam Á",
+   "nganh": "Ngân hàng",
+   "ro": "VN30",
+   "tep": null
+  },
+  {
+   "ma": "SSI",
+   "ten": "CTCP Chứng khoán SSI",
+   "nganh": "Chứng khoán",
+   "ro": "VN30",
+   "tep": null
+  },
+  {
+   "ma": "STB",
+   "ten": "Ngân hàng TMCP Sài Gòn Thương Tín",
+   "nganh": "Ngân hàng",
+   "ro": "VN30",
+   "tep": null
+  },
+  {
+   "ma": "TCB",
+   "ten": "Ngân hàng TMCP Kỹ Thương Việt Nam",
+   "nganh": "Ngân hàng",
+   "ro": "VN30",
+   "tep": null
+  },
+  {
+   "ma": "TCX",
+   "ten": "CTCP Chứng khoán Kỹ Thương",
+   "nganh": "Chứng khoán",
+   "ro": "VN30",
+   "tep": null
+  },
+  {
+   "ma": "VCB",
+   "ten": "Ngân hàng TMCP Ngoại thương Việt Nam",
+   "nganh": "Ngân hàng",
+   "ro": "VN30",
+   "tep": "vietcombank.json"
+  },
+  {
+   "ma": "VHM",
+   "ten": "CTCP Vinhomes",
+   "nganh": "Bất động sản",
+   "ro": "VN30",
+   "tep": null
+  },
+  {
+   "ma": "VIB",
+   "ten": "Ngân hàng TMCP Quốc tế Việt Nam",
+   "nganh": "Ngân hàng",
+   "ro": "VN30",
+   "tep": null
+  },
+  {
+   "ma": "VIC",
+   "ten": "Tập đoàn Vingroup – CTCP",
+   "nganh": "Tập đoàn đa ngành",
+   "ro": "VN30",
+   "tep": "vingroup.json"
+  },
+  {
+   "ma": "VJC",
+   "ten": "CTCP Hàng không VietJet",
+   "nganh": "Hàng không",
+   "ro": "VN30",
+   "tep": null
+  },
+  {
+   "ma": "VNM",
+   "ten": "CTCP Sữa Việt Nam",
+   "nganh": "Thực phẩm",
+   "ro": "VN30",
+   "tep": null
+  },
+  {
+   "ma": "VPB",
+   "ten": "Ngân hàng TMCP Việt Nam Thịnh Vượng",
+   "nganh": "Ngân hàng",
+   "ro": "VN30",
+   "tep": null
+  },
+  {
+   "ma": "VPL",
+   "ten": "CTCP Vinpearl",
+   "nganh": "Du lịch, nghỉ dưỡng",
+   "ro": "VN30",
+   "tep": null
+  },
+  {
+   "ma": "VRE",
+   "ten": "CTCP Vincom Retail",
+   "nganh": "Bất động sản bán lẻ",
+   "ro": "VN30",
+   "tep": null
+  }
+ ]
+}
