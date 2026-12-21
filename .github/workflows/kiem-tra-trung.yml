@@ -1,0 +1,137 @@
+name: Kiểm tra trùng tệp giữa các PR
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened]
+
+permissions:
+  contents: read
+  pull-requests: write
+
+jobs:
+  kiem-tra-trung:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Đối chiếu tệp sửa với các PR đang mở khác
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const { owner, repo } = context.repo;
+            const curNum = context.payload.pull_request.number;
+            const curHead = context.payload.pull_request.head.ref || '';
+            const whoOf = (ref) => {
+              const r = (ref || '').toLowerCase();
+              if (r.startsWith('claude/')) return 'claude';
+              if (r.startsWith('antigravity/')) return 'antigravity';
+              return 'khác';
+            };
+            const ignored = (p) =>
+              p === 'NHAT-KY.md' ||
+              p === '.gitattributes' ||
+              p.startsWith('docs/kiem-tra/');
+
+            const curFiles = (
+              await github.paginate(github.rest.pulls.listFiles, {
+                owner,
+                repo,
+                pull_number: curNum,
+                per_page: 100,
+              })
+            )
+              .map((f) => f.filename)
+              .filter((p) => !ignored(p));
+
+            const curSet = new Set(curFiles);
+            const curWho = whoOf(curHead);
+
+            const openPrs = await github.paginate(github.rest.pulls.list, {
+              owner,
+              repo,
+              state: 'open',
+              per_page: 50,
+            });
+
+            const crossHits = [];
+            const sameHits = [];
+
+            for (const pr of openPrs) {
+              if (pr.number === curNum) continue;
+              const files = (
+                await github.paginate(github.rest.pulls.listFiles, {
+                  owner,
+                  repo,
+                  pull_number: pr.number,
+                  per_page: 100,
+                })
+              )
+                .map((f) => f.filename)
+                .filter((p) => curSet.has(p));
+
+              if (!files.length) continue;
+              const otherWho = whoOf(pr.head.ref);
+              const entry = {
+                number: pr.number,
+                title: pr.title,
+                branch: pr.head.ref,
+                who: otherWho,
+                files,
+              };
+              if (curWho !== 'khác' && otherWho !== 'khác' && curWho !== otherWho) {
+                crossHits.push(entry);
+              } else {
+                sameHits.push(entry);
+              }
+            }
+
+            const marker = '<!-- kiem-tra-trung -->';
+            const comments = await github.paginate(github.rest.issues.listComments, {
+              owner,
+              repo,
+              issue_number: curNum,
+              per_page: 100,
+            });
+            const existing = comments.find((c) => (c.body || '').includes(marker));
+
+            let body = '';
+            if (crossHits.length || sameHits.length) {
+              const lines = [marker];
+              if (crossHits.length) {
+                lines.push('### ⚠️ Cảnh báo: trùng tệp sửa với PR của trợ lý còn lại');
+                for (const h of crossHits) {
+                  lines.push(
+                    `- **PR #${h.number}** (\`${h.branch}\` — ${h.who}): ${h.files.map((f) => '`' + f + '`').join(', ')}`
+                  );
+                }
+                lines.push('');
+                lines.push('Cần thống nhất thứ tự gộp hoặc báo Minh trước khi tiếp tục sửa chung tệp.');
+              }
+              if (sameHits.length) {
+                lines.push('### ℹ️ Lưu ý: cùng chạm tệp với PR khác đang mở');
+                for (const h of sameHits) {
+                  lines.push(
+                    `- **PR #${h.number}** (\`${h.branch}\`): ${h.files.map((f) => '`' + f + '`').join(', ')}`
+                  );
+                }
+              }
+              body = lines.join('\n');
+            } else if (existing) {
+              body = `${marker}\n✅ Không còn trùng tệp code với các PR đang mở khác.`;
+            }
+
+            if (body) {
+              if (existing) {
+                await github.rest.issues.updateComment({
+                  owner,
+                  repo,
+                  comment_id: existing.id,
+                  body,
+                });
+              } else {
+                await github.rest.issues.createComment({
+                  owner,
+                  repo,
+                  issue_number: curNum,
+                  body,
+                });
+              }
+            }

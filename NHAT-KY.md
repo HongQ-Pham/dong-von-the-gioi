@@ -2,6 +2,15 @@
 
 Mục mới nhất ở trên cùng. Mẫu và quy tắc xem trong AGENTS.md.
 
+## 2026-12-21 · Claude · Issue #12 (rà soát hệ thống phối hợp)
+Đã làm: rà soát PR #14 của Antigravity. Sửa `scripts/phoi_hop.py`: (1) đọc bảng việc qua REST khi GraphQL bị chặn, trước đó Claude không chạy được lệnh xem/nhận; (2) khóa Issue quá 48 giờ coi là hết hạn, không chặn mãi; (3) bộ phân loại: thêm dấu hiệu "tính năng mới" → 2 nhịp, "kiểm tra số/đúng không/nguồn" → Claude, bỏ từ quá chung ("kiểm tra", "doanh nghiệp", "tràn"). Thêm bảng chủ mặc định theo tệp, việc tự động hằng ngày, quy tắc không chồng nhánh vào AGENTS.md. Gộp main mới nhất để PR #14 hết xung đột NHAT-KY.md.
+Đã kiểm tra: py_compile; chạy `phoi_hop.py` xem bảng việc thật; 8 câu thử phân loại đều ra đúng bên.
+Chưa chắc / để lại cho người sau: PR #4, #6, #11 chồng lên nhau (#11 chứa cả #4 và #6); nên gộp #11 rồi đóng #4, #6. Workflow `kiem-tra-trung.yml` chỉ chạy được sau khi PR #14 vào main.
+
+## 2026-12-21 · Antigravity · Issue #12
+Đã làm: thiết lập hệ thống phối hợp 4 lớp giữa Claude và Antigravity ngay trên kho GitHub: (1) tạo 3 nhãn trạng thái sống `dang-lam`, `cho-duyet`, `ban-giao`; (2) viết script điều phối `scripts/phoi_hop.py` (xem bảng việc/khóa tệp, lệnh `nhan` tự chặn trùng tệp trước khi sửa code, lệnh `xong` đổi sang `cho-duyet`, lệnh `ban-giao` chuyển tiếp giữa hai bên, lệnh `phan-loai` phân loại yêu cầu theo thế mạnh Claude / Antigravity / Dây chuyền 2 nhịp, có dự phòng REST API khi chặn ghi GraphQL); (3) thêm GitHub Actions `.github/workflows/kiem-tra-trung.yml` tự kiểm tra và bình luận cảnh báo nếu hai PR đang mở cùng sửa chung tệp code; (4) thêm `.gitattributes` (`NHAT-KY.md merge=union`) để tránh xung đột nhật ký và cập nhật quy trình phối hợp kèm ma trận phân loại việc theo thế mạnh vào `AGENTS.md`.
+Đã kiểm tra: biên dịch kiểm tra cú pháp `scripts/phoi_hop.py`, chạy thử trực tiếp `python3 scripts/phoi_hop.py` và 3 kịch bản `phoi_hop.py phan-loai` (thuần Claude, thuần Antigravity, và Dây chuyền 2 nhịp), xác nhận phát hiện đúng tệp đang khóa và kiểm tra hợp lệ cú pháp JS/YAML của `.github/workflows/kiem-tra-trung.yml`.
+Chưa chắc / để lại cho người sau: workflow `.github/workflows/kiem-tra-trung.yml` sẽ tự kích hoạt từ các PR sau khi PR #14 được Minh duyệt gộp vào `main`; cũng nên chạy `phoi_hop.py xong` cho các Issue đã có PR mở trước đó (#1, #3, #5, #10) để đồng bộ nhãn `cho-duyet`.
 ## 2026-12-21 · Claude · Bản đồ doanh nghiệp: khuôn chung và đợt 1 VN30
 Đã làm: tách mã trang ra `dn.js` thành khuôn chung cho mọi công ty (`doanh-nghiep.html?ma=XXX`); tự xếp tầng bản đồ; hỗ trợ ngân hàng (không có mục nợ vay), cổ đông nhà nước, nước ngoài. Thêm `data/dn/danh-sach.json` (30 mã VN30 hiệu lực 03/08/2026) và 3 hồ sơ mới: FPT, VCB, HPG. Script dựng dữ liệu đặt ở `tools/dn/`, có kiểm tra toàn vẹn nguồn. Quy trình ghi trong `docs/cau-truc-du-lieu.md`.
 Đã kiểm tra: node --check; chụp 4 hồ sơ ở 1440 px và 390 px, không tràn ngang, không lỗi (trừ phông Google bị chặn ở máy thử).
