@@ -1,0 +1,1108 @@
+{
+ "phien_ban": "2026-12-21",
+ "ten": "Ngân hàng TMCP Công Thương Việt Nam",
+ "ma": "CTG",
+ "san": "HOSE",
+ "luu_y": "Chỉ dùng thông tin đã công bố công khai. Không phải khuyến nghị đầu tư.",
+ "nguon": {
+  "ir_cd": {
+   "ten": "VietinBank — Thông tin cổ đông sở hữu trên 1% vốn điều lệ",
+   "ngay": "18/06/2025",
+   "url": "https://investor.vietinbank.vn/en/w/thong-tin-co-dong-so-huu-tren-1-von-dieu-le-cua-vietinbank",
+   "loai": "Doanh nghiệp tự công bố"
+  },
+  "ir_tt": {
+   "ten": "VietinBank — Thông tin chung (vốn điều lệ)",
+   "ngay": "truy cập 21/12/2026",
+   "url": "https://investor.vietinbank.vn/en/investmenthighlights.aspx",
+   "loai": "Doanh nghiệp tự công bố"
+  },
+  "tcbs1126": {
+   "ten": "TCBS — Cập nhật KQKD quý III CTG (Vietstock lưu)",
+   "ngay": "03/11/2026",
+   "url": "https://finance.vietstock.vn/downloadedoc/22810",
+   "loai": "Công ty chứng khoán"
+  },
+  "dsc1226": {
+   "ten": "DSC — CTG (Q3/2026): Dư địa tiếp tục cải thiện NIM hạn chế",
+   "ngay": "02/12/2026",
+   "url": "https://www.dsc.com.vn/bao-cao-phan-tich/ctg_capnhat26q3",
+   "loai": "Công ty chứng khoán"
+  },
+  "ssv0326": {
+   "ten": "Shinhan Securities — Cập nhật CTG (danh sách công ty con)",
+   "ngay": "26/03/2026",
+   "url": "https://shinhansec.com.vn/uploads/report/SSV_EN_Bao_cao_cap_nhat_CTG_Q1_2026.pdf",
+   "loai": "Công ty chứng khoán"
+  },
+  "vnbiz1026": {
+   "ten": "VietnamBiz — VietinBank dẫn đầu lợi nhuận quý III/2026",
+   "ngay": "31/10/2026",
+   "url": "https://vietnambiz.vn/vietinbank-vuot-vietcombank-vuon-len-dan-dau-loi-nhuan-quy-iii2026-20261031102916834.htm",
+   "loai": "Báo chí"
+  },
+  "ma1126": {
+   "ten": "Mekong ASEAN — VietinBank soán ngôi vương lợi nhuận quý 3",
+   "ngay": "02/11/2026",
+   "url": "https://mekongasean.vn/vietinbank-soan-ngoi-vuong-ve-loi-nhuan-quy-3-cua-vietcombank-61386.html",
+   "loai": "Báo chí"
+  },
+  "nskd1026": {
+   "ten": "Nhịp sống Kinh doanh — VietinBank lãi gần 39.600 tỷ sau 9 tháng",
+   "ngay": "31/10/2026",
+   "url": "https://nhipsongkinhdoanh.vn/vietinbank-lai-gan-39-600-ty-dong-sau-9-thang-34638.htm",
+   "loai": "Báo chí"
+  },
+  "ma0826": {
+   "ten": "Mekong ASEAN — VietinBank được yêu cầu nâng sở hữu Nhà nước lên tối thiểu 65%",
+   "ngay": "07/08/2026",
+   "url": "https://mekongasean.vn/vietinbank-duoc-yeu-cau-nang-so-huu-nha-nuoc-len-toi-thieu-65-58221.html",
+   "loai": "Báo chí"
+  },
+  "vnp1226": {
+   "ten": "VietnamPlus — VietinBank dành hơn 14.100 tỷ lợi nhuận giữ lại để chia cổ tức",
+   "ngay": "18/12/2026",
+   "url": "https://www.vietnamplus.vn/vietinbank-danh-hon-14100-ty-dong-loi-nhuan-giu-lai-de-chia-co-tuc-post1155428.vnp",
+   "loai": "Báo chí"
+  },
+  "ma0726": {
+   "ten": "Mekong ASEAN — VietinBank chốt ngày chia gần 3.500 tỷ cổ tức",
+   "ngay": "10/07/2026",
+   "url": "https://mekongasean.vn/vietinbank-chot-ngay-chia-gan-3500-ty-dong-co-tuc-57220.html",
+   "loai": "Báo chí"
+  },
+  "ma0426": {
+   "ten": "Mekong ASEAN — ĐHĐCĐ VietinBank 2026, dự án VietinBank Tower",
+   "ngay": "24/04/2026",
+   "url": "https://mekongasean.vn/vietinbank-chuan-bi-ban-du-an-vietinbank-tower-54512.html",
+   "loai": "Báo chí"
+  },
+  "dnse0426": {
+   "ten": "DNSE (VietnamBiz) — Tường thuật ĐHĐCĐ VietinBank 2026",
+   "ngay": "24/04/2026",
+   "url": "https://www.dnse.com.vn/senses/tin-tuc/live-dhdcd-vietinbank-nam-2026-se-tap-trung-xu-ly-no-du-kien-thu-hoi-khoang-10000-ty-tai-chinh-tieu-dung-la-mang-tiem-nang-35220064",
+   "loai": "Báo chí"
+  },
+  "cafef0726": {
+   "ten": "CafeF — Ông Nguyễn Thanh Tùng làm Phó Tổng Giám đốc VietinBank",
+   "ngay": "02/07/2026",
+   "url": "https://cafef.vn/ong-nguyen-thanh-tung-giu-chuc-vu-pho-tong-giam-doc-vietinbank-18826070214321938.chn",
+   "loai": "Báo chí"
+  },
+  "mt1226": {
+   "ten": "MarketTimes — VietinBank bổ nhiệm thêm một Phó Tổng giám đốc",
+   "ngay": "13/12/2026",
+   "url": "https://markettimes.vn/vietinbank-bo-nhiem-them-mot-pho-tong-giam-doc-135717.html",
+   "loai": "Báo chí"
+  },
+  "tttt0425": {
+   "ten": "Thị trường Tài chính Tiền tệ — ĐHĐCĐ VietinBank 2025",
+   "ngay": "18/04/2025",
+   "url": "https://thitruongtaichinhtiente.vn/dhdcd-vietinbank-tiep-tuc-ke-hoach-tang-manh-von-dieu-le-trong-trung-han-67111.html",
+   "loai": "Báo chí"
+  }
+ },
+ "thuc_the": [
+  {
+   "id": "ctg",
+   "ten": "Ngân hàng TMCP Công Thương Việt Nam",
+   "loai": "ngan_hang",
+   "ma": "CTG",
+   "san": "HOSE",
+   "ngan": "VietinBank",
+   "trungtam": true,
+   "mo_ta": "Thành lập năm 1988. Vốn điều lệ 77.669 tỷ đồng."
+  },
+  {
+   "id": "sbv",
+   "ten": "Ngân hàng Nhà nước Việt Nam",
+   "loai": "nha_nuoc",
+   "ngan": "NHNN"
+  },
+  {
+   "id": "mufg",
+   "ten": "MUFG Bank, Ltd.",
+   "loai": "ngan_hang",
+   "ngan": "MUFG Bank",
+   "nuoc_ngoai": true,
+   "nganh": "Ngân hàng Nhật Bản"
+  },
+  {
+   "id": "cdoan",
+   "ten": "Công đoàn VietinBank",
+   "loai": "holding",
+   "ngan": "Công đoàn VietinBank",
+   "mo_ta": "Tổ chức công đoàn của ngân hàng, đứng tên cổ phần."
+  },
+  {
+   "id": "pru",
+   "ten": "Công ty TNHH Bảo hiểm Nhân thọ Prudential Việt Nam",
+   "loai": "cong_ty",
+   "ngan": "Prudential VN",
+   "nganh": "Bảo hiểm nhân thọ",
+   "nuoc_ngoai": true
+  },
+  {
+   "id": "tmb",
+   "ten": "Trần Minh Bình",
+   "loai": "ca_nhan",
+   "vai": "Chủ tịch HĐQT",
+   "an_vai": false
+  },
+  {
+   "id": "ntmt",
+   "ten": "Nguyễn Trần Mạnh Trung",
+   "loai": "ca_nhan",
+   "vai": "Thành viên HĐQT, Tổng Giám đốc",
+   "an_vai": true
+  },
+  {
+   "id": "ptth",
+   "ten": "Phạm Thị Thanh Hoài",
+   "loai": "ca_nhan",
+   "vai": "Thành viên HĐQT",
+   "an_vai": true
+  },
+  {
+   "id": "nth",
+   "ten": "Nguyễn Thế Huân",
+   "loai": "ca_nhan",
+   "vai": "Thành viên HĐQT",
+   "an_vai": true
+  },
+  {
+   "id": "dtvh",
+   "ten": "Đặng Thị Việt Hà",
+   "loai": "ca_nhan",
+   "vai": "Thành viên HĐQT (bầu bổ sung 04/2026)",
+   "an_vai": true
+  },
+  {
+   "id": "ltt",
+   "ten": "Lê Thanh Tùng",
+   "loai": "ca_nhan",
+   "vai": "Thành viên HĐQT",
+   "an_vai": true
+  },
+  {
+   "id": "ntt",
+   "ten": "Nguyễn Thanh Tùng",
+   "loai": "ca_nhan",
+   "vai": "Phó Tổng Giám đốc",
+   "an_vai": true
+  },
+  {
+   "id": "lvd",
+   "ten": "Lê Việt Đức",
+   "loai": "ca_nhan",
+   "vai": "Phó Tổng Giám đốc",
+   "an_vai": true
+  },
+  {
+   "id": "vgold",
+   "ten": "Công ty TNHH MTV Vàng bạc Đá quý VietinBank",
+   "loai": "cong_ty",
+   "ngan": "Vàng bạc VietinBank",
+   "nganh": "Vàng bạc, đá quý"
+  },
+  {
+   "id": "vmt",
+   "ten": "Công ty TNHH MTV Chuyển tiền Toàn cầu VietinBank",
+   "loai": "cong_ty",
+   "ngan": "Chuyển tiền VietinBank",
+   "nganh": "Chuyển tiền"
+  },
+  {
+   "id": "vleas",
+   "ten": "Công ty TNHH MTV Cho thuê Tài chính VietinBank",
+   "loai": "cong_ty",
+   "ngan": "VietinBank Leasing",
+   "nganh": "Cho thuê tài chính"
+  },
+  {
+   "id": "vcap",
+   "ten": "Công ty TNHH MTV Quản lý Quỹ VietinBank",
+   "loai": "cong_ty",
+   "ngan": "VietinBank Capital",
+   "nganh": "Quản lý quỹ"
+  },
+  {
+   "id": "vlao",
+   "ten": "Ngân hàng TNHH Công Thương Việt Nam tại Lào",
+   "loai": "ngan_hang",
+   "ngan": "VietinBank Lào",
+   "nganh": "Ngân hàng tại Lào"
+  },
+  {
+   "id": "cts",
+   "ten": "CTCP Chứng khoán VietinBank",
+   "loai": "cong_ty",
+   "ngan": "Chứng khoán VietinBank",
+   "nganh": "Chứng khoán",
+   "ma": "CTS",
+   "san": "HOSE"
+  },
+  {
+   "id": "vbi",
+   "ten": "Tổng CTCP Bảo hiểm VietinBank",
+   "loai": "cong_ty",
+   "ngan": "VBI",
+   "nganh": "Bảo hiểm"
+  }
+ ],
+ "quan_he": [
+  {
+   "tu": "tmb",
+   "den": "ctg",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "07/2026",
+   "nguon": [
+    "cafef0726"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Chủ tịch HĐQT"
+  },
+  {
+   "tu": "ntmt",
+   "den": "ctg",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "07/2026",
+   "nguon": [
+    "cafef0726",
+    "ma0426"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Thành viên HĐQT, Tổng Giám đốc"
+  },
+  {
+   "tu": "ptth",
+   "den": "ctg",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "04/2026",
+   "nguon": [
+    "ma0426",
+    "dnse0426"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Thành viên HĐQT"
+  },
+  {
+   "tu": "nth",
+   "den": "ctg",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "04/2026",
+   "nguon": [
+    "ma0426"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Thành viên HĐQT"
+  },
+  {
+   "tu": "dtvh",
+   "den": "ctg",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "24/04/2026",
+   "nguon": [
+    "ma0426"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Thành viên HĐQT (bầu bổ sung 04/2026)"
+  },
+  {
+   "tu": "ltt",
+   "den": "ctg",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "04/2025",
+   "nguon": [
+    "tttt0425"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Chức danh theo nguồn 04/2025; chưa xác nhận lại năm 2026.",
+   "chuc": "Thành viên HĐQT"
+  },
+  {
+   "tu": "ntt",
+   "den": "ctg",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "01/07/2026",
+   "nguon": [
+    "cafef0726"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Phó Tổng Giám đốc"
+  },
+  {
+   "tu": "lvd",
+   "den": "ctg",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "12/12/2026",
+   "nguon": [
+    "mt1226"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Phó Tổng Giám đốc"
+  },
+  {
+   "tu": "sbv",
+   "den": "ctg",
+   "loai": "so_huu",
+   "ty_le": 64.46,
+   "ngay": "30/09/2026",
+   "nguon": [
+    "nskd1026",
+    "vnp1226",
+    "ir_cd"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Đại diện chủ sở hữu phần vốn nhà nước."
+  },
+  {
+   "tu": "mufg",
+   "den": "ctg",
+   "loai": "so_huu",
+   "ty_le": 19.73,
+   "ngay": "30/09/2026",
+   "nguon": [
+    "nskd1026",
+    "vnp1226",
+    "ir_cd"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Cổ đông chiến lược từ 2013 (khi đó là BTMU)."
+  },
+  {
+   "tu": "cdoan",
+   "den": "ctg",
+   "loai": "so_huu",
+   "ty_le": 1.15,
+   "ngay": "18/06/2025",
+   "nguon": [
+    "ir_cd"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "61.633.846 cổ phiếu tại thời điểm công bố."
+  },
+  {
+   "tu": "pru",
+   "den": "ctg",
+   "loai": "so_huu",
+   "ty_le": 1.07,
+   "ngay": "18/06/2025",
+   "nguon": [
+    "ir_cd"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "57.619.985 cổ phiếu tại thời điểm công bố."
+  },
+  {
+   "tu": "ctg",
+   "den": "vgold",
+   "loai": "so_huu",
+   "ty_le": 100,
+   "ngay": "03/2026",
+   "nguon": [
+    "ssv0326"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "ctg",
+   "den": "vmt",
+   "loai": "so_huu",
+   "ty_le": 100,
+   "ngay": "03/2026",
+   "nguon": [
+    "ssv0326"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "ctg",
+   "den": "vleas",
+   "loai": "so_huu",
+   "ty_le": 100,
+   "ngay": "03/2026",
+   "nguon": [
+    "ssv0326"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "ctg",
+   "den": "vcap",
+   "loai": "so_huu",
+   "ty_le": 100,
+   "ngay": "03/2026",
+   "nguon": [
+    "ssv0326"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "ctg",
+   "den": "vlao",
+   "loai": "so_huu",
+   "ty_le": 100,
+   "ngay": "03/2026",
+   "nguon": [
+    "ssv0326"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "ctg",
+   "den": "cts",
+   "loai": "so_huu",
+   "ty_le": 75.64,
+   "ngay": "03/2026",
+   "nguon": [
+    "ssv0326"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "ctg",
+   "den": "vbi",
+   "loai": "so_huu",
+   "ty_le": 73.4,
+   "ngay": "03/2026",
+   "nguon": [
+    "ssv0326"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  }
+ ],
+ "tai_chinh": {
+  "chinh": [
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 39557,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "tcbs1126",
+     "dsc1226",
+     "vnbiz1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+33,9%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 2951845,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "tcbs1126",
+     "ma1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+6,7% từ đầu năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Cho vay khách hàng",
+    "gia_tri": 2141458,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "tcbs1126",
+     "ma1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+7,5% từ đầu năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tỷ lệ nợ xấu",
+    "gia_tri": 1.2,
+    "don_vi": "%",
+    "ky": "30/09/2026",
+    "nguon": [
+     "tcbs1126",
+     "vnbiz1026",
+     "ma1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Cuối 2025: 1,1%. Bao phủ 160,4%",
+    "cach_tinh": ""
+   }
+  ],
+  "quy": [
+   {
+    "ky": "Q3/2025",
+    "gia_tri": 10614,
+    "nguon": [
+     "tcbs1126"
+    ]
+   },
+   {
+    "ky": "Q1/2026",
+    "gia_tri": 11139,
+    "nguon": [
+     "tcbs1126"
+    ]
+   },
+   {
+    "ky": "Q2/2026",
+    "gia_tri": 14729,
+    "nguon": [
+     "tcbs1126"
+    ]
+   },
+   {
+    "ky": "Q3/2026",
+    "gia_tri": 13689,
+    "nguon": [
+     "tcbs1126",
+     "dsc1226"
+    ]
+   }
+  ],
+  "kqkd": [
+   {
+    "chi_tieu": "Thu nhập lãi thuần",
+    "gia_tri": 21816,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "tcbs1126",
+     "ma1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+27%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng thu nhập hoạt động (TOI)",
+    "gia_tri": 28654,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "tcbs1126",
+     "dsc1226"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+27,4%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chi phí hoạt động",
+    "gia_tri": 7185,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "tcbs1126",
+     "ma1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+19,3%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chi phí dự phòng",
+    "gia_tri": 7780,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "tcbs1126",
+     "ma1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+32,7%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 13689,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "tcbs1126",
+     "dsc1226"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+29,0%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 10871,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "tcbs1126",
+     "nskd1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+27,7%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "NIM",
+    "gia_tri": 3.0,
+    "don_vi": "%",
+    "ky": "Q3/2026",
+    "nguon": [
+     "tcbs1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Q3/2025: 2,6%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Thu nhập lãi thuần",
+    "gia_tri": 61931,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "ma1126",
+     "nskd1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+27,7%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chi phí dự phòng",
+    "gia_tri": 20781,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "ma1126",
+     "nskd1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+22,6%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 31615,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "ma1126",
+     "nskd1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+33%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 43446,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "ssv0326"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+36,8%",
+    "cach_tinh": ""
+   }
+  ],
+  "can_doi": [
+   {
+    "chi_tieu": "Tiền gửi khách hàng",
+    "gia_tri": 1944301,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "tcbs1126",
+     "ma1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+8,4%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Giấy tờ có giá phát hành",
+    "gia_tri": 123087,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "tcbs1126",
+     "nskd1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−29,3% từ đầu năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Nợ xấu (nhóm 3–5)",
+    "gia_tri": 25781,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "tcbs1126",
+     "ma1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+17,6% từ đầu năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Nợ nhóm 2",
+    "gia_tri": 23063,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "tcbs1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+17,9% so với quý trước",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Số dư dự phòng cho vay",
+    "gia_tri": 41353,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "tcbs1126",
+     "ma1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Cuối 2025: 34.810 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vốn điều lệ",
+    "gia_tri": 77669,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "ir_tt",
+     "ma1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   }
+  ],
+  "tinh_ra": [
+   {
+    "chi_tieu": "Cho vay / tiền gửi khách hàng",
+    "cong_thuc": "2.141.458 / 1.944.301",
+    "ket_qua": 110.1,
+    "don_vi": "%",
+    "ky": "30/09/2026"
+   },
+   {
+    "chi_tieu": "Vốn chủ / Tổng tài sản",
+    "cong_thuc": "207.466 / 2.951.845",
+    "ket_qua": 7.0,
+    "don_vi": "%",
+    "ky": "30/09/2026"
+   }
+  ],
+  "ten_quy": "Lợi nhuận trước thuế",
+  "chu_thich_quy": "Q3 tăng 29% so với cùng kỳ, cao hơn Vietcombank (11.218 tỷ). Giảm so với Q2 vì dự phòng tăng từ 5.300 lên 7.780 tỷ.",
+  "can_doi_bd": {
+   "ky": "30/09/2026",
+   "tong": 2951845,
+   "phan": [
+    [
+     "Tiền gửi khách hàng",
+     1944301
+    ],
+    [
+     "Nợ phải trả khác",
+     800078
+    ],
+    [
+     "Vốn chủ sở hữu",
+     207466
+    ]
+   ],
+   "nguon": [
+    "tcbs1126"
+   ],
+   "ghi": "\"Nợ phải trả khác\" tự tính, trong đó nợ Chính phủ và NHNN 173.263 tỷ, giấy tờ có giá 123.087 tỷ."
+  }
+ },
+ "hoat_dong": [
+  {
+   "chi_tieu": "CASA",
+   "gia_tri": 22.7,
+   "don_vi": "%",
+   "ky": "30/09/2026",
+   "nguon": [
+    "tcbs1126"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Cuối 2025: 24,8%",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "CIR",
+   "gia_tri": 24.7,
+   "don_vi": "%",
+   "ky": "9T/2026",
+   "nguon": [
+    "tcbs1126",
+    "nskd1026"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Cùng kỳ: 27,2%",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "CAR hợp nhất",
+   "gia_tri": 10.1,
+   "don_vi": "%",
+   "ky": "30/06/2026",
+   "nguon": [
+    "tcbs1126"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Vốn cấp 1: 7,7%",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "ROE trượt 4 quý",
+   "gia_tri": 22.1,
+   "don_vi": "%",
+   "ky": "Q3/2026",
+   "nguon": [
+    "tcbs1126"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Dư nợ bán lẻ trên tổng dư nợ",
+   "gia_tri": 38.4,
+   "don_vi": "%",
+   "ky": "30/09/2026",
+   "nguon": [
+    "tcbs1126"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Cuối 2025: 40,7%",
+   "cach_tinh": ""
+  }
+ ],
+ "su_kien": [
+  {
+   "ngay": "1988",
+   "noi_dung": "Thành lập, tách từ Ngân hàng Nhà nước",
+   "loai": "lich_su",
+   "nguon": [
+    "ssv0326"
+   ]
+  },
+  {
+   "ngay": "2008-12",
+   "noi_dung": "Đấu giá cổ phần lần đầu",
+   "loai": "von",
+   "nguon": [
+    "ssv0326"
+   ]
+  },
+  {
+   "ngay": "2013",
+   "noi_dung": "Hoàn tất bán 20% cho BTMU (nay là MUFG Bank)",
+   "loai": "von",
+   "nguon": [
+    "ssv0326"
+   ]
+  },
+  {
+   "ngay": "2026-04-24",
+   "noi_dung": "ĐHĐCĐ: tổng tài sản tăng 5–10%, nợ xấu dưới 1,8%; bầu bổ sung bà Đặng Thị Việt Hà vào HĐQT",
+   "loai": "quan_tri",
+   "nguon": [
+    "ma0426"
+   ]
+  },
+  {
+   "ngay": "2026-07-01",
+   "noi_dung": "Ông Nguyễn Thanh Tùng làm Phó Tổng Giám đốc",
+   "loai": "quan_tri",
+   "nguon": [
+    "cafef0726"
+   ]
+  },
+  {
+   "ngay": "2026-08-05",
+   "noi_dung": "Quyết định 40/2026/QĐ-TTg có hiệu lực: nâng vốn Nhà nước tại VietinBank lên tối thiểu 65%",
+   "loai": "phap_ly",
+   "nguon": [
+    "ma0826"
+   ]
+  },
+  {
+   "ngay": "2026-08-27",
+   "noi_dung": "Ngày dự kiến trả cổ tức tiền mặt 450 đồng/cổ phiếu, khoảng 3.495 tỷ (chốt quyền 24/07)",
+   "loai": "von",
+   "nguon": [
+    "ma0726"
+   ]
+  },
+  {
+   "ngay": "2026-10-31",
+   "noi_dung": "KQKD 9 tháng: LNTT 39.557 tỷ (+33,9%); dẫn đầu ngành trong quý III",
+   "loai": "ket_qua",
+   "nguon": [
+    "vnbiz1026",
+    "nskd1026"
+   ]
+  },
+  {
+   "ngay": "2026-12-12",
+   "noi_dung": "Ông Lê Việt Đức làm Phó Tổng Giám đốc",
+   "loai": "quan_tri",
+   "nguon": [
+    "mt1226"
+   ]
+  },
+  {
+   "ngay": "2026-12-18",
+   "noi_dung": "Báo đưa tin HĐQT thông qua phương án cổ tức cổ phiếu khoảng 14.119 tỷ (18,2%), chờ phê duyệt",
+   "loai": "von",
+   "nguon": [
+    "vnp1226"
+   ]
+  }
+ ],
+ "doi_chieu": [
+  {
+   "chi_tieu": "Tỷ lệ nợ xấu 30/09/2026",
+   "cac_so": [
+    [
+     "1,2%",
+     "TCBS, VietnamBiz, Mekong ASEAN",
+     "tcbs1126"
+    ],
+    [
+     "2,89%",
+     "Nhịp sống Kinh doanh",
+     "nskd1026"
+    ]
+   ],
+   "ket_luan": "1,2% đúng: 25.781 / 2.141.458 = 1,20%. Số 2,89% mâu thuẫn với chính dữ liệu trong bài đó."
+  },
+  {
+   "chi_tieu": "Sở hữu của NHNN và MUFG",
+   "cac_so": [
+    [
+     "64,46% và 19,73%",
+     "VietinBank công bố",
+     "ir_cd"
+    ],
+    [
+     "NHNN 54,46%",
+     "DNSE",
+     "dnse0426"
+    ],
+    [
+     "MUFG 15,81%",
+     "Mekong ASEAN 08/2026",
+     "ma0826"
+    ],
+    [
+     "NHNN 64,49%",
+     "Shinhan",
+     "ssv0326"
+    ]
+   ],
+   "ket_luan": "Dùng số VietinBank công bố. DNSE nhiều khả năng gõ nhầm; Mekong ASEAN đảo tỷ lệ của MUFG với nhóm cổ đông còn lại (15,81%)."
+  },
+  {
+   "chi_tieu": "CASA Q3/2026",
+   "cac_so": [
+    [
+     "22,7%",
+     "TCBS, bảng số",
+     "tcbs1126"
+    ],
+    [
+     "23,4%",
+     "TCBS, phần chữ, theo công bố ngân hàng",
+     "tcbs1126"
+    ]
+   ],
+   "ket_luan": "Khác mẫu số: 23,4% tính trên tổng nguồn huy động. Trang dùng số trong bảng."
+  }
+ ],
+ "chua_co": [
+  "Danh sách đầy đủ HĐQT và Ban điều hành tháng 12/2026, gồm đại diện của MUFG.",
+  "Tỷ lệ của Công đoàn VietinBank và Prudential sau 06/2025.",
+  "Công ty liên doanh, liên kết (ví dụ Ngân hàng Indovina) và tỷ lệ, từ thuyết minh BCTC.",
+  "CAR và nhân sự tại 30/09/2026.",
+  "Kế hoạch lợi nhuận 2026 bằng số (ngân hàng chưa công bố).",
+  "Tình trạng chuyển nhượng dự án VietinBank Tower sau 04/2026."
+ ],
+ "rui_ro": [
+  {
+   "muc": "Dư địa cải thiện biên lãi hạn chế",
+   "noi_dung": "Chi phí huy động cao, định hướng giảm lãi suất cho vay. NIM đã lên 3,0%.",
+   "nguon": [
+    "dsc1226",
+    "tcbs1126"
+   ]
+  },
+  {
+   "muc": "Nợ nhóm 2 đang tăng",
+   "noi_dung": "Nợ nhóm 2 tăng 17,9% trong quý III, nợ nhóm 3 tăng 50,3%; có thể thành nợ xấu trong một đến hai quý tới.",
+   "nguon": [
+    "tcbs1126"
+   ]
+  },
+  {
+   "muc": "Tín dụng bán lẻ chậm",
+   "noi_dung": "Bán lẻ chỉ tăng 1,4% từ đầu năm; tăng trưởng dựa vào FDI (+25,1%) và doanh nghiệp lớn (+11,7%).",
+   "nguon": [
+    "tcbs1126"
+   ]
+  },
+  {
+   "muc": "Vốn và tỷ lệ Nhà nước",
+   "noi_dung": "CAR 10,1%; phải tăng vốn mà vẫn nâng tỷ lệ Nhà nước lên tối thiểu 65%. Phương án cổ tức cổ phiếu còn chờ phê duyệt.",
+   "nguon": [
+    "tcbs1126",
+    "ma0826",
+    "vnp1226"
+   ]
+  }
+ ],
+ "gioi_thieu": "Ngân hàng dẫn đầu lợi nhuận quý III/2026, vượt Vietcombank. Nhà nước nắm 64,46%, MUFG Bank (Nhật Bản) nắm 19,73%. Thủ tướng yêu cầu nâng phần vốn Nhà nước lên tối thiểu 65%.",
+ "kiem_soat": {
+  "chu_thich_co_dong": "NHNN và MUFG tại 30/09/2026; Công đoàn và Prudential theo công bố 18/06/2025 (chưa thấy bản mới hơn).",
+  "nguon_co_dong": [
+   "nskd1026",
+   "ir_cd"
+  ],
+  "ghi_chu": "Nhà nước chi phối. Quyết định 40/2026/QĐ-TTg yêu cầu nâng lên tối thiểu 65%, tức còn thiếu 0,54 điểm %.",
+  "nguon": [
+   "ma0826"
+  ]
+ },
+ "no_vay": null
+}

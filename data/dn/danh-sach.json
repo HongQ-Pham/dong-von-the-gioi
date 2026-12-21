@@ -8,21 +8,21 @@
    "ten": "Ngân hàng TMCP Á Châu",
    "nganh": "Ngân hàng",
    "ro": "VN30",
-   "tep": null
+   "tep": "acb.json"
   },
   {
    "ma": "BID",
    "ten": "Ngân hàng TMCP Đầu tư và Phát triển Việt Nam",
    "nganh": "Ngân hàng",
    "ro": "VN30",
-   "tep": null
+   "tep": "bidv.json"
   },
   {
    "ma": "CTG",
    "ten": "Ngân hàng TMCP Công Thương Việt Nam",
    "nganh": "Ngân hàng",
    "ro": "VN30",
-   "tep": null
+   "tep": "vietinbank.json"
   },
   {
    "ma": "DGC",

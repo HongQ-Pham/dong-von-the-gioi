@@ -1,0 +1,1302 @@
+{
+ "phien_ban": "2026-12-21",
+ "ten": "Ngân hàng TMCP Đầu tư và Phát triển Việt Nam",
+ "ma": "BID",
+ "san": "HOSE",
+ "luu_y": "Chỉ dùng thông tin đã công bố công khai. Không phải khuyến nghị đầu tư.",
+ "nguon": {
+  "cbtt0626": {
+   "ten": "BIDV — Báo cáo công bố thông tin tỷ lệ an toàn vốn 30/06/2026",
+   "ngay": "30/06/2026",
+   "url": "https://bidv.com.vn/wps/wcm/connect/b2f1a1ab-2711-461b-828f-a07bc0dd22a0/Bao+cao+CBTT+30.06.2026_VIE.pdf?MOD=AJPERES&CACHEID=ROOTWORKSPACE-b2f1a1ab-2711-461b-828f-a07bc0dd22a0-q2aSuuC",
+   "loai": "Doanh nghiệp tự công bố"
+  },
+  "bidv_ld": {
+   "ten": "BIDV — Trang ban lãnh đạo",
+   "ngay": "truy cập 21/12/2026",
+   "url": "https://bidv.com.vn/en/ve-bidv/ban-lanh-dao?tab=1",
+   "loai": "Doanh nghiệp tự công bố"
+  },
+  "tcbs0726": {
+   "ten": "TCBS — Báo cáo phân tích lần đầu BID",
+   "ngay": "02/07/2026",
+   "url": "https://www.tcbs.com.vn/wp-content/uploads/2026/07/20260702_BID_Bao_cao_phan_tich_chi_tiet.pdf",
+   "loai": "Công ty chứng khoán"
+  },
+  "vs_hs": {
+   "ten": "Vietstock — Hồ sơ doanh nghiệp BID (số cổ phần cổ đông lớn 31/12/2025)",
+   "ngay": "2026",
+   "url": "https://finance.vietstock.vn/BID/ho-so-doanh-nghiep.htm",
+   "loai": "Tổng hợp thị trường"
+  },
+  "vs1026": {
+   "ten": "Vietstock — Giảm dự phòng, BIDV tăng 39% LNTT quý 3",
+   "ngay": "30/10/2026",
+   "url": "https://vietstock.vn/2026/10/giam-du-phong-rui-ro-bidv-tang-39-loi-nhuan-truoc-thue-quy-3-737-1509741.htm",
+   "loai": "Báo chí"
+  },
+  "nqs1026": {
+   "ten": "Người Quan sát — BIDV lãi gần 29.500 tỷ sau 9 tháng, nợ dưới tiêu chuẩn tăng gần 3 lần",
+   "ngay": "31/10/2026",
+   "url": "https://nguoiquansat.vn/ngan-hang-co-tong-tai-san-lon-nhat-viet-nam-lai-gan-29-500-ty-sau-9-thang-no-duoi-tieu-chuan-tang-gan-3-lan-325369.html",
+   "loai": "Báo chí"
+  },
+  "ma1126": {
+   "ten": "Mekong ASEAN — BIDV tăng lợi nhuận, tổng tài sản gần 3,5 triệu tỷ",
+   "ngay": "02/11/2026",
+   "url": "https://mekongasean.vn/bidv-tang-loi-nhuan-tong-tai-san-gan-35-trieu-ty-dong-61354.html",
+   "loai": "Báo chí"
+  },
+  "vnb1226": {
+   "ten": "VnBusiness — Lợi nhuận tăng 39,3%, BIDV vẫn chịu sức ép từ nợ xấu",
+   "ngay": "09/12/2026",
+   "url": "https://vnbusiness.vn/loi-nhuan-tang-393-bidv-van-chiu-suc-ep-tu-no-xau.html",
+   "loai": "Báo chí"
+  },
+  "ma0626": {
+   "ten": "Mekong ASEAN — BIDV thay Chủ tịch HĐQT và Tổng giám đốc",
+   "ngay": "17/06/2026",
+   "url": "https://mekongasean.vn/bidv-thay-chu-tich-hdqt-va-tong-giam-doc-56378.html",
+   "loai": "Báo chí"
+  },
+  "ma0426": {
+   "ten": "Mekong ASEAN — ĐHĐCĐ BIDV 2026",
+   "ngay": "24/04/2026",
+   "url": "https://mekongasean.vn/dhdcd-bidv-chu-tich-phan-duc-tu-nghi-huu-tu-17-tang-von-len-ga-n-100000-ty-do-ng-54470.html",
+   "loai": "Báo chí"
+  },
+  "vnf0826": {
+   "ten": "VietnamFinance — BIDV phát hành gần 500 triệu cổ phiếu",
+   "ngay": "26/08/2026",
+   "url": "https://vietnamfinance.vn/bidv-phat-hanh-gan-500-trieu-co-phieu-tang-von-dieu-le-len-gan-77800-ty-d149734.html",
+   "loai": "Báo chí"
+  },
+  "vb0726": {
+   "ten": "Vietbao — Big 3 chi hơn 10.500 tỷ đồng cổ tức",
+   "ngay": "15/07/2026",
+   "url": "https://vietbao.vn/big-3-chi-hon-10500-ty-dong-co-tuc-ngan-hang-nha-nuoc-nhan-gan-70-599036.html",
+   "loai": "Báo chí"
+  },
+  "vs0326": {
+   "ten": "Vietstock — Hoàn tất chào bán riêng lẻ, BIDV tăng vốn lên hơn 72.800 tỷ",
+   "ngay": "26/03/2026",
+   "url": "https://vietstock.vn/2026/03/hoan-tat-chao-ban-rieng-le-bidv-tang-von-dieu-le-len-hon-72800-ty-757-1416714.htm",
+   "loai": "Báo chí"
+  },
+  "nqs1226": {
+   "ten": "Người Quan sát — BIDV dẫn đầu Big 4 về vốn điều lệ",
+   "ngay": "17/12/2026",
+   "url": "https://nguoiquansat.vn/vuot-vietcombank-bidv-vuon-len-dan-dau-nhom-big-4-ve-von-dieu-le-333824.html",
+   "loai": "Báo chí"
+  }
+ },
+ "thuc_the": [
+  {
+   "id": "bid",
+   "ten": "Ngân hàng TMCP Đầu tư và Phát triển Việt Nam",
+   "loai": "ngan_hang",
+   "ma": "BID",
+   "san": "HOSE",
+   "ngan": "BIDV",
+   "trungtam": true,
+   "mo_ta": "Thành lập 26/04/1957; niêm yết HOSE 24/01/2014. Vốn điều lệ 91.754 tỷ đồng sau đợt phát hành kết thúc 09/12/2026."
+  },
+  {
+   "id": "sbv",
+   "ten": "Ngân hàng Nhà nước Việt Nam",
+   "loai": "nha_nuoc",
+   "ngan": "NHNN"
+  },
+  {
+   "id": "scic",
+   "ten": "Tổng Công ty Đầu tư và Kinh doanh vốn Nhà nước (SCIC)",
+   "loai": "nha_nuoc",
+   "ngan": "SCIC"
+  },
+  {
+   "id": "hana",
+   "ten": "KEB Hana Bank",
+   "loai": "ngan_hang",
+   "ngan": "KEB Hana",
+   "nuoc_ngoai": true,
+   "nganh": "Ngân hàng Hàn Quốc"
+  },
+  {
+   "id": "lnl",
+   "ten": "Lê Ngọc Lâm",
+   "loai": "ca_nhan",
+   "vai": "Chủ tịch HĐQT",
+   "an_vai": false
+  },
+  {
+   "id": "hvh",
+   "ten": "Hoàng Việt Hùng",
+   "loai": "ca_nhan",
+   "vai": "Thành viên HĐQT, Tổng Giám đốc",
+   "an_vai": true
+  },
+  {
+   "id": "kss",
+   "ten": "Kim Sang Soo",
+   "loai": "ca_nhan",
+   "vai": "Thành viên HĐQT, đại diện KEB Hana Bank",
+   "an_vai": true
+  },
+  {
+   "id": "txh",
+   "ten": "Trần Xuân Hoàng",
+   "loai": "ca_nhan",
+   "vai": "Thành viên HĐQT",
+   "an_vai": true
+  },
+  {
+   "id": "nvd",
+   "ten": "Ngô Văn Dũng",
+   "loai": "ca_nhan",
+   "vai": "Thành viên HĐQT",
+   "an_vai": true
+  },
+  {
+   "id": "pqt",
+   "ten": "Phạm Quang Tùng",
+   "loai": "ca_nhan",
+   "vai": "Thành viên HĐQT",
+   "an_vai": true
+  },
+  {
+   "id": "lkh",
+   "ten": "Lê Kim Hòa",
+   "loai": "ca_nhan",
+   "vai": "Thành viên HĐQT",
+   "an_vai": true
+  },
+  {
+   "id": "dvt",
+   "ten": "Đặng Văn Tuyên",
+   "loai": "ca_nhan",
+   "vai": "Thành viên HĐQT",
+   "an_vai": true
+  },
+  {
+   "id": "qhh",
+   "ten": "Quách Hùng Hiệp",
+   "loai": "ca_nhan",
+   "vai": "Thành viên HĐQT",
+   "an_vai": true
+  },
+  {
+   "id": "nvt",
+   "ten": "Nguyễn Văn Thạnh",
+   "loai": "ca_nhan",
+   "vai": "Thành viên độc lập HĐQT",
+   "an_vai": true
+  },
+  {
+   "id": "bamc",
+   "ten": "Công ty TNHH Quản lý Nợ và Khai thác Tài sản BIDV",
+   "loai": "cong_ty",
+   "ngan": "BAMC",
+   "nganh": "Quản lý nợ và tài sản"
+  },
+  {
+   "id": "bidc",
+   "ten": "Ngân hàng Đầu tư và Phát triển Campuchia",
+   "loai": "ngan_hang",
+   "ngan": "BIDC",
+   "nganh": "Ngân hàng tại Campuchia"
+  },
+  {
+   "id": "lvb",
+   "ten": "Ngân hàng Liên doanh Lào – Việt",
+   "loai": "ngan_hang",
+   "ngan": "LaoVietBank",
+   "nganh": "Ngân hàng tại Lào"
+  },
+  {
+   "id": "mhbs",
+   "ten": "CTCP Chứng khoán MHB",
+   "loai": "cong_ty",
+   "ngan": "MHBS",
+   "nganh": "Chứng khoán"
+  },
+  {
+   "id": "bsi",
+   "ten": "CTCP Chứng khoán BIDV",
+   "loai": "cong_ty",
+   "ngan": "BSC",
+   "nganh": "Chứng khoán",
+   "ma": "BSI",
+   "san": "HOSE"
+  },
+  {
+   "id": "bic",
+   "ten": "Tổng CTCP Bảo hiểm BIDV",
+   "loai": "cong_ty",
+   "ngan": "BIC",
+   "nganh": "Bảo hiểm phi nhân thọ",
+   "ma": "BIC",
+   "san": "HOSE"
+  },
+  {
+   "id": "bsl",
+   "ten": "Công ty TNHH Cho thuê Tài chính BIDV – SuMi TRUST",
+   "loai": "cong_ty",
+   "ngan": "BSL",
+   "nganh": "Cho thuê tài chính"
+  },
+  {
+   "id": "tower",
+   "ten": "Công ty Liên doanh Tháp BIDV",
+   "loai": "cong_ty",
+   "ngan": "BIDV Tower",
+   "nganh": "Bất động sản văn phòng (liên doanh)"
+  },
+  {
+   "id": "vrb",
+   "ten": "Ngân hàng Liên doanh Việt – Nga",
+   "loai": "ngan_hang",
+   "ngan": "VRB",
+   "nganh": "Ngân hàng (liên doanh)"
+  },
+  {
+   "id": "metlife",
+   "ten": "Công ty TNHH Bảo hiểm Nhân thọ BIDV MetLife",
+   "loai": "cong_ty",
+   "ngan": "BIDV MetLife",
+   "nganh": "Bảo hiểm nhân thọ (liên doanh)"
+  },
+  {
+   "id": "valc",
+   "ten": "CTCP Cho thuê Máy bay Việt Nam",
+   "loai": "cong_ty",
+   "ngan": "VALC",
+   "nganh": "Cho thuê máy bay (liên kết)"
+  },
+  {
+   "id": "cvs",
+   "ten": "CTCP Chứng khoán Campuchia – Việt Nam",
+   "loai": "cong_ty",
+   "ngan": "CVS",
+   "nganh": "Chứng khoán tại Campuchia"
+  },
+  {
+   "id": "lvi",
+   "ten": "Công ty Liên doanh Bảo hiểm Lào – Việt",
+   "loai": "cong_ty",
+   "ngan": "LVI",
+   "nganh": "Bảo hiểm tại Lào"
+  },
+  {
+   "id": "cvi",
+   "ten": "Công ty Bảo hiểm Campuchia – Việt Nam",
+   "loai": "cong_ty",
+   "ngan": "CVI",
+   "nganh": "Bảo hiểm tại Campuchia"
+  }
+ ],
+ "quan_he": [
+  {
+   "tu": "lnl",
+   "den": "bid",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "01/07/2026",
+   "nguon": [
+    "bidv_ld",
+    "ma0626"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Chủ tịch HĐQT"
+  },
+  {
+   "tu": "hvh",
+   "den": "bid",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "01/07/2026",
+   "nguon": [
+    "bidv_ld",
+    "ma0626"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Thành viên HĐQT, Tổng Giám đốc"
+  },
+  {
+   "tu": "kss",
+   "den": "bid",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "24/04/2026",
+   "nguon": [
+    "bidv_ld",
+    "ma0426"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Thành viên HĐQT, đại diện KEB Hana Bank"
+  },
+  {
+   "tu": "txh",
+   "den": "bid",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "2026",
+   "nguon": [
+    "bidv_ld"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Thành viên HĐQT"
+  },
+  {
+   "tu": "nvd",
+   "den": "bid",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "2026",
+   "nguon": [
+    "bidv_ld"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Thành viên HĐQT"
+  },
+  {
+   "tu": "pqt",
+   "den": "bid",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "2026",
+   "nguon": [
+    "bidv_ld"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Thành viên HĐQT"
+  },
+  {
+   "tu": "lkh",
+   "den": "bid",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "2026",
+   "nguon": [
+    "bidv_ld"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Thành viên HĐQT"
+  },
+  {
+   "tu": "dvt",
+   "den": "bid",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "2026",
+   "nguon": [
+    "bidv_ld"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Thành viên HĐQT"
+  },
+  {
+   "tu": "qhh",
+   "den": "bid",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "2026",
+   "nguon": [
+    "bidv_ld"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Thành viên HĐQT"
+  },
+  {
+   "tu": "nvt",
+   "den": "bid",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "2026",
+   "nguon": [
+    "bidv_ld"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Thành viên độc lập HĐQT"
+  },
+  {
+   "tu": "kss",
+   "den": "hana",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "04/2026",
+   "nguon": [
+    "ma0426"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Giám đốc điều hành Khối Toàn cầu; đại diện phần vốn tại BIDV"
+  },
+  {
+   "tu": "sbv",
+   "den": "bid",
+   "loai": "so_huu",
+   "ty_le": 76.73,
+   "ngay": "07/2026",
+   "nguon": [
+    "tcbs0726",
+    "vs_hs"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "5.586.154.083 cổ phần (31/12/2025) trên 7,28 tỷ cổ phiếu sau đợt riêng lẻ. Hai đợt phát hành sau chia đều cho cổ đông nên không đổi tỷ lệ."
+  },
+  {
+   "tu": "hana",
+   "den": "bid",
+   "loai": "so_huu",
+   "ty_le": 14.21,
+   "ngay": "07/2026",
+   "nguon": [
+    "tcbs0726",
+    "ma0426"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Cổ đông chiến lược từ 11/2019; giảm từ 15% vì không tham gia đợt riêng lẻ Q1/2026."
+  },
+  {
+   "tu": "scic",
+   "den": "bid",
+   "loai": "gop_von",
+   "ty_le": null,
+   "ngay": "03/2026",
+   "nguon": [
+    "vs0326"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Có tên trong danh sách mua đợt chào bán riêng lẻ; nguồn không nêu số cổ phiếu. Cổ phiếu bị hạn chế chuyển nhượng 1 năm từ 24/03/2026."
+  },
+  {
+   "tu": "bid",
+   "den": "bamc",
+   "loai": "so_huu",
+   "ty_le": 100,
+   "ngay": "07/2026",
+   "nguon": [
+    "tcbs0726",
+    "cbtt0626"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "bid",
+   "den": "bidc",
+   "loai": "so_huu",
+   "ty_le": 98.5,
+   "ngay": "07/2026",
+   "nguon": [
+    "tcbs0726",
+    "cbtt0626"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "bid",
+   "den": "lvb",
+   "loai": "so_huu",
+   "ty_le": 65,
+   "ngay": "07/2026",
+   "nguon": [
+    "tcbs0726",
+    "cbtt0626"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "bid",
+   "den": "mhbs",
+   "loai": "so_huu",
+   "ty_le": 60,
+   "ngay": "07/2026",
+   "nguon": [
+    "tcbs0726",
+    "cbtt0626"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "bid",
+   "den": "bsi",
+   "loai": "so_huu",
+   "ty_le": 51.97,
+   "ngay": "07/2026",
+   "nguon": [
+    "tcbs0726",
+    "cbtt0626"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "bid",
+   "den": "bic",
+   "loai": "so_huu",
+   "ty_le": 51.01,
+   "ngay": "07/2026",
+   "nguon": [
+    "tcbs0726",
+    "cbtt0626"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "bid",
+   "den": "bsl",
+   "loai": "so_huu",
+   "ty_le": 50,
+   "ngay": "07/2026",
+   "nguon": [
+    "tcbs0726",
+    "cbtt0626"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "bid",
+   "den": "tower",
+   "loai": "so_huu",
+   "ty_le": 55,
+   "ngay": "07/2026",
+   "nguon": [
+    "tcbs0726"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "bid",
+   "den": "vrb",
+   "loai": "so_huu",
+   "ty_le": 49.5,
+   "ngay": "07/2026",
+   "nguon": [
+    "tcbs0726"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "bid",
+   "den": "metlife",
+   "loai": "so_huu",
+   "ty_le": 37.25,
+   "ngay": "07/2026",
+   "nguon": [
+    "tcbs0726"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "bid",
+   "den": "valc",
+   "loai": "so_huu",
+   "ty_le": 18.52,
+   "ngay": "07/2026",
+   "nguon": [
+    "tcbs0726"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "bid",
+   "den": "cvs",
+   "loai": "so_huu",
+   "ty_le": 98.5,
+   "ngay": "07/2026",
+   "nguon": [
+    "tcbs0726"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Tỷ lệ lợi ích gián tiếp của BIDV, qua BIDC."
+  },
+  {
+   "tu": "bidc",
+   "den": "cvs",
+   "loai": "gop_von",
+   "ty_le": null,
+   "ngay": "30/06/2026",
+   "nguon": [
+    "cbtt0626"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Đơn vị trực tiếp nắm vốn; tỷ lệ trực tiếp chưa có."
+  },
+  {
+   "tu": "bid",
+   "den": "lvi",
+   "loai": "so_huu",
+   "ty_le": 33.15,
+   "ngay": "07/2026",
+   "nguon": [
+    "tcbs0726"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Tỷ lệ lợi ích gián tiếp của BIDV, qua BIC."
+  },
+  {
+   "tu": "bic",
+   "den": "lvi",
+   "loai": "gop_von",
+   "ty_le": null,
+   "ngay": "30/06/2026",
+   "nguon": [
+    "cbtt0626"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Đơn vị trực tiếp nắm vốn; tỷ lệ trực tiếp chưa có."
+  },
+  {
+   "tu": "bid",
+   "den": "cvi",
+   "loai": "so_huu",
+   "ty_le": 26.01,
+   "ngay": "07/2026",
+   "nguon": [
+    "tcbs0726"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Tỷ lệ lợi ích gián tiếp của BIDV, qua BIC."
+  },
+  {
+   "tu": "bic",
+   "den": "cvi",
+   "loai": "gop_von",
+   "ty_le": null,
+   "ngay": "30/06/2026",
+   "nguon": [
+    "cbtt0626"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Đơn vị trực tiếp nắm vốn; tỷ lệ trực tiếp chưa có."
+  }
+ ],
+ "tai_chinh": {
+  "chinh": [
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 29483,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "nqs1026",
+     "vs1026",
+     "vnb1226"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+24,8%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 3493271,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "ma1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+4,9% từ đầu năm; lớn nhất ngành",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Cho vay khách hàng",
+    "gia_tri": 2561795,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "ma1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+8% từ đầu năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tỷ lệ nợ xấu",
+    "gia_tri": 1.85,
+    "don_vi": "%",
+    "ky": "30/09/2026",
+    "nguon": [
+     "nqs1026",
+     "vs1026",
+     "ma1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Cuối 2025: 1,47%. Bao phủ 73,4%",
+    "cach_tinh": ""
+   }
+  ],
+  "quy": [
+   {
+    "ky": "Q1/2026",
+    "gia_tri": 8572,
+    "nguon": [
+     "ma0626"
+    ]
+   },
+   {
+    "ky": "Q2/2026",
+    "gia_tri": 10333,
+    "nguon": [
+     "vnf0826",
+     "ma0626"
+    ],
+    "cach_tinh": "= 6T (18.905) − Q1 (8.572)"
+   },
+   {
+    "ky": "Q3/2026",
+    "gia_tri": 10579,
+    "nguon": [
+     "nqs1026",
+     "vs1026"
+    ]
+   }
+  ],
+  "kqkd": [
+   {
+    "chi_tieu": "Thu nhập lãi thuần",
+    "gia_tri": 17056,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "ma1126",
+     "nqs1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+12,4%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng thu nhập hoạt động (TOI)",
+    "gia_tri": 23206,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "ma1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+9,7%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chi phí hoạt động",
+    "gia_tri": 7987,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "ma1126",
+     "vs1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+8,3%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chi phí dự phòng",
+    "gia_tri": 4640,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "ma1126",
+     "nqs1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−25%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 10579,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "nqs1026",
+     "vs1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+39,3%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 8473,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "nqs1026",
+     "ma1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+39,2%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "NIM",
+    "gia_tri": 2.07,
+    "don_vi": "%",
+    "ky": "Q3/2026",
+    "nguon": [
+     "vnb1226"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "Nguồn ghi \"khoảng\"",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Thu nhập lãi thuần",
+    "gia_tri": 50594,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "ma1126",
+     "nqs1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+14,7%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chi phí dự phòng",
+    "gia_tri": 15959,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "vs1026",
+     "nqs1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−5,4%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 23647,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "nqs1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+24,8%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 37788,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "tcbs0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Hợp nhất",
+    "cach_tinh": ""
+   }
+  ],
+  "can_doi": [
+   {
+    "chi_tieu": "Tiền gửi khách hàng",
+    "gia_tri": 2360525,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "ma1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+6,2%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Giấy tờ có giá phát hành",
+    "gia_tri": 311013,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "nqs1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+38%, chủ yếu chứng chỉ tiền gửi",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Nợ xấu (nhóm 3–5)",
+    "gia_tri": 47486,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "nqs1026",
+     "vs1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+35,8%; nhóm 5 là 26.973 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Nợ nhóm 2",
+    "gia_tri": 39505,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "nqs1026",
+     "vnb1226"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+25,6%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Số dư dự phòng cho vay",
+    "gia_tri": 34871,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "ma1126",
+     "nqs1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Gần như không đổi so với cuối 2025",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vốn tự có hợp nhất",
+    "gia_tri": 269065,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "cbtt0626"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Vốn cấp 1: 191.499 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vốn điều lệ",
+    "gia_tri": 91754,
+    "don_vi": "tỷ đồng",
+    "ky": "09/12/2026",
+    "nguon": [
+     "nqs1226"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Đầu năm: 70.214 tỷ",
+    "cach_tinh": ""
+   }
+  ],
+  "tinh_ra": [
+   {
+    "chi_tieu": "Cho vay / tiền gửi khách hàng",
+    "cong_thuc": "2.561.795 / 2.360.525",
+    "ket_qua": 108.5,
+    "don_vi": "%",
+    "ky": "30/09/2026"
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế trên mỗi nhân viên, 9 tháng",
+    "cong_thuc": "29.483 tỷ / 28.769 người",
+    "ket_qua": 1.02,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026"
+   }
+  ],
+  "ten_quy": "Lợi nhuận trước thuế",
+  "chu_thich_quy": "Q3 tăng 39,3% so với cùng kỳ; khoảng một nửa mức tăng đến từ giảm trích lập dự phòng, theo Người Quan sát."
+ },
+ "hoat_dong": [
+  {
+   "chi_tieu": "CAR hợp nhất",
+   "gia_tri": 10.01,
+   "don_vi": "%",
+   "ky": "30/06/2026",
+   "nguon": [
+    "cbtt0626"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Cấp 1: 7,12%. Riêng lẻ: 9,84%",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Tỷ trọng tiền gửi không kỳ hạn",
+   "gia_tri": 19.9,
+   "don_vi": "%",
+   "ky": "30/09/2026",
+   "nguon": [
+    "nqs1026"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Đầu năm: 21,1%",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "CIR",
+   "gia_tri": 32.7,
+   "don_vi": "%",
+   "ky": "9T/2026",
+   "nguon": [
+    "nqs1026"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Cùng kỳ: 33,8%",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Nhân sự",
+   "gia_tri": 28769,
+   "don_vi": "người",
+   "ky": "30/09/2026",
+   "nguon": [
+    "ma1126"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "−504 từ đầu năm",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Sở hữu nước ngoài",
+   "gia_tri": 18.1,
+   "don_vi": "%",
+   "ky": "07/2026",
+   "nguon": [
+    "tcbs0726"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Trần 30%",
+   "cach_tinh": ""
+  }
+ ],
+ "su_kien": [
+  {
+   "ngay": "1957-04-26",
+   "noi_dung": "Thành lập với tên Ngân hàng Kiến thiết Việt Nam",
+   "loai": "lich_su",
+   "nguon": [
+    "tcbs0726"
+   ]
+  },
+  {
+   "ngay": "2011-12-28",
+   "noi_dung": "Phát hành cổ phiếu lần đầu ra công chúng",
+   "loai": "von",
+   "nguon": [
+    "tcbs0726"
+   ]
+  },
+  {
+   "ngay": "2014-01-24",
+   "noi_dung": "Niêm yết trên HOSE",
+   "loai": "von",
+   "nguon": [
+    "tcbs0726"
+   ]
+  },
+  {
+   "ngay": "2015-05-25",
+   "noi_dung": "Sáp nhập Ngân hàng MHB",
+   "loai": "tai_cau_truc",
+   "nguon": [
+    "tcbs0726"
+   ]
+  },
+  {
+   "ngay": "2019-11-11",
+   "noi_dung": "KEB Hana Bank mua 603,3 triệu cổ phiếu, khoảng 20.300 tỷ đồng",
+   "loai": "von",
+   "nguon": [
+    "tcbs0726"
+   ]
+  },
+  {
+   "ngay": "2026-03-24",
+   "noi_dung": "Hoàn tất chào bán riêng lẻ 258,7 triệu cổ phiếu, giá bình quân 38.900 đồng, thu khoảng 10.064 tỷ",
+   "loai": "von",
+   "nguon": [
+    "vs0326"
+   ]
+  },
+  {
+   "ngay": "2026-04-24",
+   "noi_dung": "ĐHĐCĐ: kế hoạch nâng vốn điều lệ lên tối đa 99.558 tỷ; ông Kim Sang Soo thay đại diện KEB Hana",
+   "loai": "quan_tri",
+   "nguon": [
+    "ma0426",
+    "bidv_ld"
+   ]
+  },
+  {
+   "ngay": "2026-07-01",
+   "noi_dung": "Ông Lê Ngọc Lâm làm Chủ tịch HĐQT, ông Hoàng Việt Hùng làm Tổng Giám đốc; ông Phan Đức Tú nghỉ hưu",
+   "loai": "quan_tri",
+   "nguon": [
+    "ma0626",
+    "bidv_ld"
+   ]
+  },
+  {
+   "ngay": "2026-08-18",
+   "noi_dung": "Phát hành 498 triệu cổ phiếu thưởng từ quỹ dự trữ, vốn lên 77.782 tỷ",
+   "loai": "von",
+   "nguon": [
+    "vnf0826"
+   ]
+  },
+  {
+   "ngay": "2026-08-20",
+   "noi_dung": "Ngày dự kiến trả cổ tức tiền mặt khoảng 3.276 tỷ (chốt quyền 20/07)",
+   "loai": "von",
+   "nguon": [
+    "vb0726"
+   ]
+  },
+  {
+   "ngay": "2026-10-30",
+   "noi_dung": "KQKD 9 tháng: LNTT 29.483 tỷ (+24,8%), nợ xấu 47.486 tỷ",
+   "loai": "ket_qua",
+   "nguon": [
+    "vs1026",
+    "nqs1026"
+   ]
+  },
+  {
+   "ngay": "2026-12-09",
+   "noi_dung": "Kết thúc phát hành 1,397 tỷ cổ phiếu trả cổ tức (tỷ lệ 17,96%), vốn lên 91.754 tỷ",
+   "loai": "von",
+   "nguon": [
+    "nqs1226"
+   ]
+  }
+ ],
+ "doi_chieu": [
+  {
+   "chi_tieu": "Sở hữu của NHNN và KEB Hana",
+   "cac_so": [
+    [
+     "76,73% và 14,21%",
+     "TCBS, 07/2026",
+     "tcbs0726"
+    ],
+    [
+     "80,99% và 15%",
+     "Vietbao 07/2026",
+     "vb0726"
+    ],
+    [
+     "80,99% và 15%",
+     "VietnamFinance 08/2026",
+     "vnf0826"
+    ],
+    [
+     "5.586.154.083 và 1.034.627.290 cổ phần",
+     "Vietstock, 31/12/2025",
+     "vs_hs"
+    ]
+   ],
+   "ket_luan": "Dùng số TCBS: số cổ phần chia cho 7,28 tỷ cổ phiếu ra đúng 76,73% và 14,21%. Mức 80,99% và 15% khớp với vốn cũ 68.975 tỷ (đầu 2025), trước các đợt phát hành riêng lẻ. Vì vậy số cổ tức báo chí ước tính theo tỷ lệ cũ cũng cao hơn thực tế."
+  },
+  {
+   "chi_tieu": "LNTT 9T/2026",
+   "cac_so": [
+    [
+     "29.483 tỷ (+24,8%)",
+     "Người Quan sát, Vietstock, VnBusiness",
+     "nqs1026"
+    ],
+    [
+     "28.483 tỷ (+20,5%)",
+     "Mekong ASEAN",
+     "ma1126"
+    ]
+   ],
+   "ket_luan": "29.483 tỷ đúng: bằng 6T (18.905) cộng Q3 (10.579), lệch 1 do làm tròn."
+  },
+  {
+   "chi_tieu": "Ngày của cổ tức tiền mặt",
+   "cac_so": [
+    [
+     "Chốt quyền 20/07, trả 20/08",
+     "Vietbao",
+     "vb0726"
+    ],
+    [
+     "Chốt danh sách ngày 20/08",
+     "VietnamFinance",
+     "vnf0826"
+    ]
+   ],
+   "ket_luan": "Dùng 20/07 và 20/08; VietnamFinance nhiều khả năng lẫn ngày trả với ngày chốt quyền."
+  }
+ ],
+ "chua_co": [
+  "Vốn chủ sở hữu và CAR tại 30/09/2026.",
+  "Số cổ phiếu SCIC và từng nhà đầu tư mua trong đợt riêng lẻ 03/2026.",
+  "Chỉ tiêu lợi nhuận 2026 bằng số (phụ thuộc phê duyệt của cơ quan nhà nước).",
+  "Tỷ lệ trực tiếp của BIC tại LVI, CVI và của BIDC tại CVS.",
+  "Công ty Lương thực Campuchia – Việt Nam (lợi ích gián tiếp 32,51% theo TCBS) chưa đưa lên bản đồ vì chưa rõ đơn vị nắm vốn."
+ ],
+ "rui_ro": [
+  {
+   "muc": "An toàn vốn mỏng và pha loãng",
+   "noi_dung": "CAR hợp nhất 10,01%, vốn cấp 1 chỉ 7,12%. Số cổ phiếu tăng từ 7,02 lên 9,18 tỷ trong năm 2026.",
+   "nguon": [
+    "tcbs0726",
+    "cbtt0626",
+    "nqs1226"
+   ]
+  },
+  {
+   "muc": "Nợ xấu tăng mạnh",
+   "noi_dung": "Nợ xấu tăng 35,8% trong 9 tháng; nợ nhóm 3 gấp 2,9 lần, nợ nhóm 2 tăng 25,6%.",
+   "nguon": [
+    "nqs1026",
+    "vnb1226"
+   ]
+  },
+  {
+   "muc": "Bộ đệm dự phòng giảm",
+   "noi_dung": "Bao phủ nợ xấu từ 99,9% xuống 73,4%; có thể phải tăng trích lập trong quý IV.",
+   "nguon": [
+    "vnb1226",
+    "nqs1026"
+   ]
+  },
+  {
+   "muc": "Biên lãi mỏng",
+   "noi_dung": "Chi phí lãi Q3 tăng 57,4%, nhanh hơn thu nhập lãi (+39,7%). TCBS xếp biên lãi mỏng và áp lực thanh khoản vào nhóm rủi ro chính.",
+   "nguon": [
+    "nqs1026",
+    "tcbs0726"
+   ]
+  }
+ ],
+ "gioi_thieu": "Ngân hàng có tổng tài sản lớn nhất Việt Nam, gần 3,5 triệu tỷ đồng. Nhà nước nắm 76,7%, KEB Hana Bank (Hàn Quốc) là cổ đông chiến lược. Năm 2026 tăng vốn ba lần, thay cả Chủ tịch lẫn Tổng Giám đốc; nợ xấu tăng mạnh trong khi trích lập giảm.",
+ "kiem_soat": {
+  "chu_thich_co_dong": "Theo TCBS 07/2026, sau đợt chào bán riêng lẻ. Sở hữu nước ngoài khoảng 18,1%, trần 30%.",
+  "nguon_co_dong": [
+   "tcbs0726"
+  ],
+  "ghi_chu": "Nhà nước kiểm soát tuyệt đối. Nhiều báo năm 2026 vẫn ghi 80,99% và 15%, là tỷ lệ cũ; xem mục Đối chiếu.",
+  "nguon": [
+   "tcbs0726",
+   "vs_hs"
+  ]
+ },
+ "no_vay": null
+}

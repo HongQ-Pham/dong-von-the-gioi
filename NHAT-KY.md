@@ -2,6 +2,11 @@
 
 Mục mới nhất ở trên cùng. Mẫu và quy tắc xem trong AGENTS.md.
 
+## 2026-12-21 · Claude · Hồ sơ doanh nghiệp: ACB, BID, CTG
+Đã làm: thêm 3 hồ sơ ngân hàng VN30: `data/dn/acb.json` (15 nguồn), `bidv.json` (14 nguồn), `vietinbank.json` (16 nguồn), kèm script `tools/dn/dn_acb.py`, `dn_bid.py`, `dn_ctg.py`; cập nhật `danh-sach.json`.
+Đã kiểm tra: dnlib kiểm tra khóa nguồn; node --check dn.js; mở 3 trang ở 1440 px và 390 px bằng Playwright, không lỗi JavaScript, không tràn ngang (chỉ phông Google bị chặn ở máy thử); cộng lại LNTT các quý khớp số 9 tháng.
+Chưa chắc / để lại cho người sau: phần lớn số Q3/2026 lấy từ báo chí và công ty chứng khoán, chưa đối chiếu BCTC gốc. Nhóm Âu Lạc tại ACB: 9,59% hay 7,39%, chưa rõ. NHNN tại BIDV dùng 76,73% (nhiều báo ghi 80,99% theo vốn cũ). Ban lãnh đạo VietinBank và cổ đông nhỏ của CTG chưa có danh sách mới. Bố cục bản đồ: khi hai hàng cổ đông đều có nút ở giữa thì đường nối đi xuyên qua nút dưới (ACB: bà Đặng Ngọc Lan qua Nhóm Âu Lạc; CTG: NHNN qua MUFG), dễ hiểu nhầm; nên sửa trong `dn.js` ở một việc riêng.
+
 ## 2026-12-21 · Claude · Bản đồ doanh nghiệp: khuôn chung và đợt 1 VN30
 Đã làm: tách mã trang ra `dn.js` thành khuôn chung cho mọi công ty (`doanh-nghiep.html?ma=XXX`); tự xếp tầng bản đồ; hỗ trợ ngân hàng (không có mục nợ vay), cổ đông nhà nước, nước ngoài. Thêm `data/dn/danh-sach.json` (30 mã VN30 hiệu lực 03/08/2026) và 3 hồ sơ mới: FPT, VCB, HPG. Script dựng dữ liệu đặt ở `tools/dn/`, có kiểm tra toàn vẹn nguồn. Quy trình ghi trong `docs/cau-truc-du-lieu.md`.
 Đã kiểm tra: node --check; chụp 4 hồ sơ ở 1440 px và 390 px, không tràn ngang, không lỗi (trừ phông Google bị chặn ở máy thử).
