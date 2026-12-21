@@ -80,7 +80,7 @@ Mục tiêu: hai bên tự trao đổi qua một Issue cho đến khi **cả hai
 2. Mỗi bên kiểm phần mình giỏi: Claude kiểm số liệu, script, quy trình GitHub, tài liệu; Antigravity kiểm trên trình duyệt thật (độ mượt, Console, 1440 px và 390 px, giao diện).
 3. Ghi kết quả bằng lệnh `python3 scripts/phoi_hop.py danh-gia <issue> <claude|antigravity> <on|loi> "<chi tiết>"`. Nếu `loi`: liệt kê từng lỗi, tệp, và **bên phải sửa** theo bảng chủ tệp ở trên.
 4. Bên được giao sửa làm PR như thường, ghi số PR vào Issue, rồi đánh giá lại. Bên kia kiểm lại phần đã sửa và đánh giá lại.
-5. Dừng khi `python3 scripts/phoi_hop.py dong-thuan <issue>` báo **THỐNG NHẤT** (đánh giá mới nhất của cả hai đều ỔN). Minh đọc và đóng Issue.
+5. Dừng khi `python3 scripts/phoi_hop.py dong-thuan <issue>` báo **THỐNG NHẤT** (đánh giá mới nhất của cả hai đều ỔN và đều ghi sau lần CÒN LỖI cuối cùng; chỉ dòng đầu comment mới được tính là đánh giá). Minh đọc và đóng Issue.
 6. Quá 5 vòng mà chưa thống nhất, hoặc hai bên bất đồng về cách sửa: dừng, tóm tắt hai quan điểm trong Issue, chờ Minh quyết.
 7. Mỗi khi bắt đầu một phiên làm việc, chạy `python3 scripts/phoi_hop.py`: mục "Vòng đối soát đang mở" cho biết mình có đang được chờ không. Antigravity chỉ chạy khi Minh mở nó, nên Minh chỉ cần nói "làm tiếp vòng đối soát".
 
