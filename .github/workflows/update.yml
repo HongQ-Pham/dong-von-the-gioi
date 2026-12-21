@@ -53,6 +53,8 @@ jobs:
         run: python3 scripts/tongquan.py live lich-su || true
       - name: Bảng vốn ngoại cho màn hình đầu
         run: python3 scripts/von_ngoai.py live data || true
+      - name: Xuất CSV cho người dùng tải về
+        run: python3 scripts/xuat_csv.py live live || true
       - name: Kiểm sức khỏe từng nguồn giá, hỏng 3 lượt liền thì mở Issue
         env: { GH_TOKEN: "${{ github.token }}" }
         run: python3 scripts/suckhoe.py live || true
