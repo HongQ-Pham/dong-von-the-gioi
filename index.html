@@ -419,28 +419,102 @@ body:is(.modm,.livem) #fbar,body.capital.flow-open #fbar,body:has(#layers.open) 
  #nav .brand{padding-right:10px;margin-right:4px}
  #fresh{display:none}
 }
+/* ===== Issue #28: Chế độ chuyên nghiệp, chú giải dòng vốn, kết luận, nhãn mô hình, ưu tiên Doanh nghiệp ===== */
+#nav .nav-items a.nlink.primary{background:rgba(233,188,98,.12);border:1px solid rgba(233,188,98,.38);color:#f7dca0;font-weight:600;padding:0 13px}
+#nav .nav-items a.nlink.primary svg{stroke:var(--acc)}
+#nav .nav-items a.nlink.primary:hover{background:rgba(233,188,98,.22);border-color:rgba(233,188,98,.68);color:#fff6dc}
+.nav-dd{position:relative;display:inline-flex}
+#them-menu{position:absolute;top:calc(100% + 8px);left:0;min-width:196px;padding:6px;border-radius:12px;background:rgba(10,17,31,.97);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border:1px solid var(--line-hi);box-shadow:0 16px 40px rgba(2,6,14,.74);display:none;flex-direction:column;gap:2px;z-index:30}
+#them-menu.open{display:flex}
+#them-menu button,#them-menu a{width:100%;justify-content:flex-start;height:38px;min-height:38px;padding:0 10px;border-radius:8px;border:0;background:none;color:var(--mute);font-size:13.5px;font-weight:500;display:flex;align-items:center;gap:8px;text-decoration:none}
+#them-menu button:hover,#them-menu a:hover{background:rgba(148,176,216,.1);color:var(--ink)}
+#them-menu button[aria-pressed=true]{background:rgba(233,188,98,.16);color:#fff}
+#them-menu button[aria-pressed=true]::before{display:none}
+#them-menu button[aria-pressed=true] svg{stroke:var(--acc)}
+#them-menu .nav-sep{height:1px;background:var(--line);margin:4px 6px}
+/* Chế độ chuyên nghiệp mặc định */
+body.pro-mode footer{display:none!important}
+body.pro-mode #dh{bottom:14px;right:16px;padding:5px 11px 6px;border-radius:8px}
+body.pro-mode #dh b{font-size:16px;letter-spacing:-.02em}
+body.pro-mode #dh span{font-size:10.5px}
+body.pro-mode #dh p{font-size:11px;margin-top:1px}
+body.pro-mode #fbar{bottom:16px}
+body.pro-mode #lgd,body.pro-mode .tick #lgd{bottom:86px}
+body.pro-mode #time,body.pro-mode .tick #time{bottom:86px}
+/* Công tắc Chế độ trình bày đầy đủ trong Cài đặt */
+#layers label.pro-sw{display:grid;grid-template-columns:20px 1fr;gap:2px 10px;align-items:start;padding:10px 12px;margin:0 0 12px;border-radius:10px;background:rgba(233,188,98,.08);border:1px solid rgba(233,188,98,.28);min-height:0}
+#layers label.pro-sw input{margin-top:2px}
+#layers label.pro-sw b{display:block;font-size:13.5px;color:var(--ink);font-weight:600;line-height:1.35}
+#layers label.pro-sw small{display:block;margin-top:3px;font-size:12px;color:var(--mute);line-height:1.45}
+/* Chú giải dòng vốn cố định ở góc dưới phải */
+#cap-lgd{position:fixed;right:16px;bottom:76px;z-index:11;width:274px;max-width:calc(100vw - 32px);padding:11px 13px 10px;border-radius:12px;background:rgba(9,16,30,.86);backdrop-filter:blur(18px) saturate(140%);-webkit-backdrop-filter:blur(18px) saturate(140%);border:1px solid var(--line-hi);box-shadow:inset 0 1px 0 rgba(255,255,255,.06),0 12px 32px rgba(2,6,14,.55);font-size:12px;line-height:1.4;color:var(--mute);display:none}
+body.capital #cap-lgd.show{display:block}
+body:not(.pro-mode) #cap-lgd{bottom:118px}
+#cap-lgd .cl-hd{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:7px;padding-bottom:6px;border-bottom:1px solid var(--line)}
+#cap-lgd .cl-hd b{color:var(--ink);font-size:12.5px;font-weight:600;letter-spacing:-.01em}
+#cap-lgd .cl-hd span{font-family:var(--mono);font-size:10.5px;color:var(--acc);white-space:nowrap}
+#cap-lgd .cl-row{display:flex;align-items:center;gap:8px;margin:4px 0}
+#cap-lgd .cl-sw{width:34px;height:5px;border-radius:999px;flex:0 0 auto}
+#cap-lgd .cl-sw.dir{background:linear-gradient(90deg,#4de6db 0%,#ff8566 100%)}
+#cap-lgd .cl-sw.hub{background:linear-gradient(90deg,#fac752 0%,#ff8566 100%)}
+#cap-lgd .cl-row b{color:var(--ink);font-weight:500}
+#cap-lgd .cl-sz{display:flex;align-items:center;justify-content:space-between;gap:6px;margin:7px 0 6px;padding:6px 0 5px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+#cap-lgd .cl-sz span{display:inline-flex;align-items:center;gap:5px;font-family:var(--mono);font-size:11px;color:var(--ink)}
+#cap-lgd .cl-dot{display:inline-block;border-radius:50%;background:radial-gradient(circle,#fff 0,#4de6db 55%,rgba(77,230,219,.2) 100%);flex:0 0 auto}
+#cap-lgd .cl-src{font-size:11px;color:var(--mute);line-height:1.35}
+/* Câu kết luận tự động dưới số tổng trong bảng số liệu */
+.kl-box{margin:10px 0 12px;padding:10px 12px;border-radius:10px;background:rgba(148,176,216,.07);border:1px solid var(--line);border-left:3px solid var(--acc);font-size:13px;line-height:1.5;color:#dbe6f5}
+.kl-box p{margin:0 0 6px;color:#dbe6f5}.kl-box p:last-child{margin-bottom:0}
+/* Chưa phân bổ theo nước: màu xám trung tính, không cảnh báo */
+.fr.unk b,.fr.unk span,.fr.unk em,.fr.unk i{color:var(--mute)!important}
+.fr.unk u{background:rgba(148,176,216,.28)!important}
+/* Nhãn mức tin cậy mô hình trong menu Phân tích và bảng Mô hình */
+#more-menu{min-width:296px;max-width:calc(100vw - 24px)}
+#mod-badges{margin:4px 0 2px;padding:6px 6px 4px;border-top:1px solid var(--line);display:flex;flex-direction:column;gap:4px}
+#mod-badges .mb-row{display:flex;align-items:center;justify-content:space-between;gap:8px;width:100%;height:auto;min-height:30px;padding:4px 6px;border-radius:7px;border:0;background:none;box-shadow:none;text-align:left;font-size:12px;color:var(--mute)}
+#mod-badges .mb-row:hover{background:rgba(148,176,216,.09);color:var(--ink)}
+#mod-badges .mb-t{color:var(--ink);font-weight:500;font-size:12.5px}
+.rel-tag{display:inline-flex;align-items:center;padding:2px 7px;border-radius:999px;font-size:10.5px;font-weight:600;line-height:1.3;white-space:nowrap;border:1px solid var(--line-hi);background:rgba(148,176,216,.1);color:#c8d8ee}
+.rel-tag.thu_nghiem{background:rgba(148,176,216,.12);border-color:rgba(148,176,216,.3);color:#b8c7dc}
+.rel-tag.trung_binh{background:rgba(233,188,98,.13);border-color:rgba(233,188,98,.38);color:#f3d287}
+.rel-tag.tham_khao{background:rgba(71,209,165,.12);border-color:rgba(71,209,165,.34);color:#8be2c7}
+#mod-badges .mb-link{display:inline-flex;align-items:center;gap:4px;padding:4px 6px 2px;font-size:12px;color:#8fd3ff;text-decoration:none;font-weight:500}
+#mod-badges .mb-link:hover{text-decoration:underline;text-underline-offset:3px}
+.pp-banner{margin:0 0 12px;padding:9px 11px;border-radius:9px;background:rgba(148,176,216,.07);border:1px solid var(--line);font-size:12.5px;line-height:1.45}
+.pp-banner .pp-top{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:4px}
+.pp-banner p{margin:0!important;color:var(--mute);font-size:12.5px!important}
+.pp-banner a{color:#8fd3ff;font-size:12px;font-weight:500;text-decoration:none;white-space:nowrap}
+.pp-banner a:hover{text-decoration:underline}
+#fps-dbg{position:fixed;top:62px;right:14px;z-index:40;padding:3px 8px;border-radius:6px;background:rgba(5,9,18,.88);border:1px solid var(--line-hi);color:#8be2c7;font-family:var(--mono);font-size:11.5px;pointer-events:none;display:none}
 @media(max-width:760px){
  :root{--toph:0px;--pane:100%}
- #nav{top:auto;bottom:0;left:0;right:0;height:auto;padding:4px 2px calc(4px + env(safe-area-inset-bottom));border-bottom:0;border-top:1px solid var(--line);background:rgba(7,13,25,.95);box-shadow:0 -10px 24px rgba(2,6,14,.65)}
+ #nav{top:auto;bottom:0;left:0;right:0;height:auto;padding:4px 2px calc(4px + env(safe-area-inset-bottom));border-bottom:0;border-top:1px solid var(--line);background:rgba(7,13,25,.95);box-shadow:0 -10px 24px rgba(2,6,14,.65);overflow:visible}
  #nav .brand,#fresh{display:none!important}
- #nav .nav-items{display:grid;grid-template-columns:1fr .98fr 1.32fr .92fr .86fr .92fr;gap:0;width:100%}
- #nav .nav-items button,#nav .nav-items a.nlink{flex-direction:column;gap:3px;height:52px;min-height:52px;padding:4px 1px;font-size:10px;letter-spacing:-.02em;border-radius:8px;overflow:hidden}
+ #nav .nav-items{display:grid;grid-template-columns:1fr 1.24fr .96fr .9fr .9fr;gap:2px;width:100%}
+ #nav .nav-items button,#nav .nav-items a.nlink,#nav .nav-items .nav-dd{width:100%}
+ #nav .nav-items button,#nav .nav-items a.nlink{flex-direction:column;gap:3px;height:52px;min-height:52px;padding:4px 2px;font-size:10.5px;letter-spacing:-.01em;border-radius:8px;overflow:hidden}
+ #nav .nav-items a.nlink.primary{padding:4px 2px;border-color:rgba(233,188,98,.42)}
  #nav .nav-items button span,#nav .nav-items a.nlink span{display:block;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
  #nav .nav-items svg{width:18px;height:18px}
  #nav .nav-items button[aria-pressed=true]::before,#nav .nav-items button[aria-expanded=true]::before,#nav .nav-items a.nlink[aria-current=page]::before{top:0;bottom:auto;left:12px;right:12px;height:2.5px}
+ #them-menu{top:auto;bottom:calc(100% + 8px);left:auto;right:0;min-width:186px}
  header,body:is(.modm,.livem,.capital) header,body:has(#layers.open) header{top:10px;left:0;right:0;padding:0 10px}
  .gsearch input{height:44px;padding:0 42px 0 40px;font-size:15px}
  .gsearch .gs-ico{left:13px;width:17px;height:17px}
  .gsearch .gs-clr{right:10px}
  .gsearch .kbd{display:none}
  #res{top:48px;border-radius:14px;max-height:58vh}
- #fbar,body:is(.modm,.livem) #fbar,body.capital.flow-open #fbar,body:has(#layers.open) #fbar{left:10px;right:10px;bottom:68px;gap:6px}
+ #fbar,body.pro-mode #fbar,body:is(.modm,.livem) #fbar,body.capital.flow-open #fbar,body:has(#layers.open) #fbar{left:10px;right:10px;bottom:68px;gap:6px}
  #fbar button{height:38px;min-height:38px;padding:0 12px;font-size:12.5px}
  #fbar #flow-btn .badge,#fbar #fsbtn .fsk,#fbar #fsbtn .fst{display:none}
  #fbar #fsbtn{width:38px;padding:0;justify-content:center}
  body:is(.modm,.livem) #fbar,body.capital.flow-open #fbar,body:has(#layers.open) #fbar{display:none}
  #live,#flow,#mod,#layers,.tick #flow,.tick #mod,.capital #flow,.capital.flow-open #flow{top:auto;bottom:60px;left:0;right:0;width:auto;height:56%;padding:14px 16px 28px}
- #dh{right:10px;bottom:114px;padding:5px 9px 6px}
+ #dh,body.pro-mode #dh{right:10px;bottom:114px;padding:4px 9px 5px}
+ body.pro-mode #dh b{font-size:15px}
+ #cap-lgd,body:not(.pro-mode) #cap-lgd{left:10px;right:auto;bottom:114px;width:214px;padding:8px 10px;font-size:11px}
+ #cap-lgd .cl-sz{display:none}
+ body.capital.flow-open #cap-lgd,body:is(.modm,.livem) #cap-lgd,body:has(#layers.open) #cap-lgd,body:has(#info.open) #cap-lgd{display:none!important}
  body:is(.modm,.livem) #dh,body.capital.flow-open #dh,body:has(#layers.open) #dh,body:has(#info.open) #dh{bottom:calc(56% + 66px)}
  #info,.tick #info,.histm #info{top:auto;bottom:60px;max-height:56%}
  #time,.tick #time{top:64px;bottom:118px}
@@ -453,14 +527,22 @@ body:is(.modm,.livem) #fbar,body.capital.flow-open #fbar,body:has(#layers.open) 
 <div id="pin"><svg width="18" height="18" viewBox="0 0 18 18"><path d="M9 17 3.5 8.5A6 6 0 1 1 14.5 8.5Z" fill="#f2c063" stroke="#fff" stroke-width="1.5"/><circle cx="9" cy="6.5" r="2.2" fill="#fff"/></svg></div>
 <div id="flare"></div>
 <div id="load">Đang dựng địa cầu…</div>
+<div id="fps-dbg" aria-hidden="true"></div>
 <nav id="nav" aria-label="Điều hướng chính">
   <a class="brand" href="./" title="Dòng vốn thế giới"><svg class="bmark" viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="11.5" fill="#0d182b" stroke="#e9bc62" stroke-width="1.6"/><ellipse cx="14" cy="14" rx="5.5" ry="11.5" fill="none" stroke="#e9bc62" stroke-width="1.2" opacity=".85"/><path d="M2.8 14h22.4M4.8 8.5h18.4M4.8 19.5h18.4" fill="none" stroke="#e9bc62" stroke-width="1.1" opacity=".75"/></svg><h1><b>Dòng vốn</b> thế giới</h1></a>
   <div class="nav-items">
     <button id="capb" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8h15l-4-4M21 16H6l4 4"/></svg><span>Dòng vốn</span></button>
+    <a class="nlink primary" href="doanh-nghiep.html" title="Bản đồ sở hữu và tài chính doanh nghiệp"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="6" r="2.5"/><circle cx="6" cy="18" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="M10.8 8.2 7.2 15.8M13.2 8.2l3.6 7.6"/></svg><span>Doanh nghiệp</span></a>
     <a class="nlink" href="bang-gia.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17l5-6 4 3 8-9M15 5h5v5"/></svg><span>Bảng giá</span></a>
-    <a class="nlink" href="doanh-nghiep.html"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="6" r="2.5"/><circle cx="6" cy="18" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="M10.8 8.2 7.2 15.8M13.2 8.2l3.6 7.6"/></svg><span>Doanh nghiệp</span></a>
-    <button id="hb" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7v5.2l3.5 2"/></svg><span>Lịch sử</span></button>
-    <button id="nb" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h14v16H5zM8.5 8.5h7M8.5 12h7M8.5 15.5h4"/></svg><span>Tin tức</span></button>
+    <div class="nav-dd" id="them-wrap">
+      <button id="them-btn" type="button" aria-expanded="false" aria-controls="them-menu"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="12" r="1.7"/><circle cx="12" cy="12" r="1.7"/><circle cx="18" cy="12" r="1.7"/></svg><span>Thêm</span></button>
+      <div id="them-menu" role="menu" aria-label="Mục mở rộng">
+        <button id="hb" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7v5.2l3.5 2"/></svg><span>Lịch sử kinh tế</span></button>
+        <button id="nb" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h14v16H5zM8.5 8.5h7M8.5 12h7M8.5 15.5h4"/></svg><span>Tin tức chính thức</span></button>
+        <div class="nav-sep" role="separator"></div>
+        <a href="phuong-phap.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h9l3 3v13H6zM9 11h6M9 15h6"/></svg><span>Phương pháp mô hình ↗</span></a>
+      </div>
+    </div>
     <button id="lyr" type="button" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4l9 4.5-9 4.5-9-4.5zM3 13l9 4.5 9-4.5"/></svg><span>Cài đặt</span></button>
   </div>
   <p id="fresh" role="status"></p>
@@ -487,12 +569,14 @@ body:is(.modm,.livem) #fbar,body.capital.flow-open #fbar,body:has(#layers.open) 
       <button id="liveb" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17l5-6 4 3 8-9M15 5h5v5"/></svg><span>Thị trường hằng ngày</span></button>
       <button id="wb" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c3 3 3 14 0 17M12 3.5c-3 3-3 14 0 17"/></svg><span>Kinh tế thế giới</span></button>
       <button id="modb" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4v16M12 4v16M19 4v16"/><circle cx="5" cy="9" r="2.2"/><circle cx="12" cy="15" r="2.2"/><circle cx="19" cy="8" r="2.2"/></svg><span>Mô hình rủi ro</span></button>
+      <div id="mod-badges" aria-label="Mức tin cậy của các mô hình"></div>
     </div>
   </div>
   <button id="fsbtn" type="button" aria-pressed="false" title="Toàn màn hình (phím F)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3H5a2 2 0 0 0-2 2v3m18 0V5a2 2 0 0 0-2-2h-3m0 18h3a2 2 0 0 0 2-2v-3M3 16v3a2 2 0 0 0 2 2h3"/></svg><span class="fst">Toàn màn hình</span><kbd class="fsk" aria-hidden="true">F</kbd></button>
 </div>
 <div id="layers" role="dialog" aria-label="Tùy chỉnh bản đồ"><button class="x" id="lyx" aria-label="Đóng tùy chỉnh">✕</button><h3>Cài đặt</h3>
   <div style="display:flex;gap:8px;margin-bottom:12px"><button id="home">Về Việt Nam</button><button id="spin" aria-pressed="false">Tự xoay</button></div>
+  <label class="pro-sw"><input type="checkbox" id="l-full"><span><b>Chế độ trình bày đầy đủ</b><small>Hiện thêm biểu tượng công trình, thành phố, tên biển/núi, tọa độ con trỏ và gợi ý phóng to.</small></span></label>
   <h2>Đồng hồ</h2>
   <label class="lo2">Hiện giờ của<select id="mg"></select></label>
   <label class="lo2">Thêm đồng hồ thứ hai<select id="mg2"></select></label>
@@ -510,8 +594,8 @@ body:is(.modm,.livem) #fbar,body.capital.flow-open #fbar,body:has(#layers.open) 
   <label><input type="checkbox" id="l-lakes" checked> Hồ</label>
   <label><input type="checkbox" id="l-grid"> Lưới kinh tuyến, vĩ tuyến</label>
   <label><input type="checkbox" id="l-labels" checked> Tên địa danh</label>
-  <label><input type="checkbox" id="l-must" checked> Luôn hiện thủ đô (cam) và đô thị trên 3 triệu dân (trắng)</label>
-  <label><input type="checkbox" id="l-ico" checked> Biểu tượng công trình của từng thành phố</label>
+  <label><input type="checkbox" id="l-must"> Luôn hiện thủ đô (cam) và đô thị trên 3 triệu dân (trắng)</label>
+  <label><input type="checkbox" id="l-ico"> Biểu tượng công trình của từng thành phố</label>
   <h2>Mô phỏng</h2>
   <label><input type="checkbox" id="l-anim" checked> Chuyển động (dòng vốn, xe, máy bay, băng giá)</label>
   <label style="gap:8px;white-space:nowrap">Tốc độ dòng vốn <select id="fsp" aria-label="Tốc độ dòng vốn"><option value="0.5">Rất chậm</option><option value="1">Chậm</option><option value="2.5">Nhanh</option></select></label>
@@ -521,7 +605,7 @@ body:is(.modm,.livem) #fbar,body.capital.flow-open #fbar,body:has(#layers.open) 
   <label><input type="checkbox" id="l-atmo" checked> Khí quyển</label>
   <label><input type="checkbox" id="l-hd" checked> Ảnh vệ tinh Sentinel-2 khi phóng gần</label>
   <label><input type="checkbox" id="l-st" checked> Đường phố thật khi phóng vào thành phố</label>
-  <label><input type="checkbox" id="l-move" checked> Máy bay, tàu biển, xe chạy (minh họa)</label>
+  <label><input type="checkbox" id="l-move"> Máy bay, tàu biển, xe chạy (minh họa)</label>
   <h2>Tô màu từng nước theo năm đang chọn</h2>
   <select id="tint" aria-label="Tô màu từng nước"><option value="none">Không tô</option><option value="k">Điện mỗi người</option><option value="g">GDP mỗi người</option><option value="a">Tỷ lệ dân có điện (từ 1990)</option></select>
   <h2>Ngôn ngữ tên</h2>
@@ -559,6 +643,7 @@ body:is(.modm,.livem) #fbar,body.capital.flow-open #fbar,body:has(#layers.open) 
   <button id="cap-off" class="flow-off" type="button">Tắt lớp dòng vốn trên địa cầu</button>
 </section>
 <div id="info"><button class="x" id="ix" aria-label="Đóng">✕</button><h3 id="it"></h3><div class="sub" id="is"></div><div id="ct"></div><div id="sp"></div><dl id="id"></dl><div class="src" id="isrc"></div></div>
+<aside id="cap-lgd" aria-label="Chú giải dòng vốn"></aside>
 <div id="dh" role="timer" aria-label="Đồng hồ"><div><b id="dg">--:--:--</b><span id="dn">Việt Nam</span></div><p id="dv"></p><p id="d2" hidden></p></div>
 <footer>
   <span>Con trỏ: <b id="cur">—</b></span>
@@ -576,8 +661,9 @@ const store={get(k,d){try{const v=localStorage.getItem('diacau.'+k);return v==nu
 
 let reduce=store.get('still',false);
 const savedOpt=store.get('opt',null);
-const opt=Object.assign({base:'ne',borders:true,admin1:true,coast:true,rivers:true,lakes:true,grid:false,labels:true,mode:'night',lights:true,clouds:false,atmo:true,lang:'vi',tint:'none',must:true,cap:true,tq:false,ct:'fdi',cd:'in',cv:'f',ico:true,mk:'y',live:false,hd:true,st:true,move:true},savedOpt||{});if(!opt.gt){opt.mode='real';opt.gt=1}
+const opt=Object.assign({base:'ne',borders:true,admin1:true,coast:true,rivers:true,lakes:true,grid:false,labels:true,mode:'night',lights:true,clouds:false,atmo:true,lang:'vi',tint:'none',full:false,must:false,cap:true,tq:false,ct:'fdi',cd:'in',cv:'f',ico:false,mk:'y',live:false,hd:true,st:true,move:false},savedOpt||{});if(!opt.gt){opt.mode='real';opt.gt=1}
 if(savedOpt&&savedOpt.cap===undefined&&savedOpt.tq===undefined){opt.cap=true;opt.tq=false}
+if(savedOpt&&savedOpt.full===undefined){opt.full=false;opt.ico=false;opt.must=false;opt.move=false}
 let flowOpen=false;
 /* ---------- toạ độ ---------- */
 function ll2v(lon,lat,r=1,o=new THREE.Vector3()){const p=(lon+180)*RAD,c=Math.cos(lat*RAD);return o.set(-Math.cos(p)*c*r,Math.sin(lat*RAD)*r,Math.sin(p)*c*r)}
@@ -927,20 +1013,52 @@ const TOTN={fdi:'UNCTAD',bank:'BIS',gov:'World Bank'},UNK={fdi:'Có trong tổng
 // 10 nơi vốn hay đi qua: Damgaard, Elkjaer và Johannesen, IMF F&D 9/2019
 const HUB=new Set(['NLD','LUX','HKG','VGB','BMU','SGP','CYM','CHE','IRL','MUS']);
 const SRC={
-fdi:`<p><b>IMF, Direct Investment Positions (tên cũ CDIS), 2013–2025.</b> Số do nước đi đầu tư tự báo cáo. Nơi không báo cáo (Singapore, Đài Loan, quần đảo Virgin thuộc Anh…) được lấp bằng số do nước nhận báo cáo, có ở 44 nước nhận, đến 2023.</p><p><b>UNCTAD, 1990–2025:</b> dòng vốn ròng mỗi năm và tổng FDI tích lũy, dùng để tính phần chưa rõ nguồn.</p><p><b>Kiểm định:</b> số của Mỹ đầu tư vào Anh, Hà Lan, Luxembourg năm 2024 lệch dưới 2% so với Cục Phân tích Kinh tế Mỹ. Nhưng khi hai nước cùng báo cáo về một khoản, hai con số chênh nhau trung vị 46% ở các cặp trên 1 tỷ USD. Hãy đọc thứ hạng và độ lớn, đừng đọc đến từng tỷ.</p>`,
+fdi:`<p><b>IMF, Direct Investment Positions (tên cũ CDIS), 2013–2025.</b> Số do nước đi đầu tư tự báo cáo. Nơi không báo cáo (Singapore, Đài Loan, quần đảo Virgin thuộc Anh…) được lấp bằng số do nước nhận báo cáo, có ở 44 nước nhận, đến 2023.</p><p><b>UNCTAD, 1990–2025:</b> dòng vốn ròng mỗi năm và tổng FDI tích lũy, dùng để tính phần chưa phân bổ theo nước.</p><p><b>Kiểm định:</b> số của Mỹ đầu tư vào Anh, Hà Lan, Luxembourg năm 2024 lệch dưới 2% so với Cục Phân tích Kinh tế Mỹ. Nhưng khi hai nước cùng báo cáo về một khoản, hai con số chênh nhau trung vị 46% ở các cặp trên 1 tỷ USD. Hãy đọc thứ hạng và độ lớn, đừng đọc đến từng tỷ.</p>`,
 eq:`<p><b>IMF, Portfolio Investment Positions (tên cũ CPIS), 2013–2025.</b> Số do nước nắm giữ báo cáo, khoảng 80 nước. Không gồm dự trữ ngoại hối.</p><p>Quỹ đặt tại Luxembourg hay Ireland được ghi là nhà đầu tư, dù tiền của người nước khác.</p>`,
-bank:`<p><b>BIS, Locational Banking Statistics, 1977–2025.</b> Dư nợ xuyên biên giới của ngân hàng đặt tại 48 nơi báo cáo, gồm cho vay, tiền gửi và chứng khoán. Lấy qua bảng của Hernandez Soto (Harvard Dataverse, 2026), đã khớp mã băm tệp gốc.</p><p><b>Kiểm định:</b> khớp với một kênh trích BIS độc lập (tương quan 0,96 trên 1.193 cặp năm 2024). Cộng các nước công khai được trung vị 79% tổng BIS công bố; phần còn lại là số BIS giữ kín, hiện ở dòng "chưa rõ nguồn".</p>`,
+bank:`<p><b>BIS, Locational Banking Statistics, 1977–2025.</b> Dư nợ xuyên biên giới của ngân hàng đặt tại 48 nơi báo cáo, gồm cho vay, tiền gửi và chứng khoán. Lấy qua bảng của Hernandez Soto (Harvard Dataverse, 2026), đã khớp mã băm tệp gốc.</p><p><b>Kiểm định:</b> khớp với một kênh trích BIS độc lập (tương quan 0,96 trên 1.193 cặp năm 2024). Cộng các nước công khai được trung vị 79% tổng BIS công bố; phần còn lại là số BIS giữ kín, hiện ở dòng "Chưa phân bổ theo nước".</p>`,
 rem:`<p><b>Center for Global Development, ma trận kiều hối song phương, 2021 và 2024.</b> Đây là <b>mô hình ước tính</b>: tổng nhận theo World Bank, chia theo nước gửi dựa trên số người di cư và thu nhập. Không nước nào đo trực tiếp từng cặp.</p>`};
 SRC.bond=SRC.eq;
+const CAP_SRC={fdi:'IMF (CDIS), UNCTAD',eq:'IMF (CPIS)',bond:'IMF (CPIS)',bank:'BIS (LBS)',gov:'World Bank (IDS)',rem:'World Bank, CGD'};
+let KL=null,klP=null,PP=null,ppP=null;
+const klLoad=()=>klP||(klP=getJSON('data/ket-luan.json').then(d=>KL=d).catch(()=>null));
+const ppLoad=()=>ppP||(ppP=getJSON('data/phuong-phap.json').then(d=>{PP=d;renderModBadges();return d}).catch(()=>null));
+function renderModBadges(){
+ const el=$('mod-badges');if(!el||!PP||!PP.mo_hinh)return;
+ const rows=[['khoi_ngoai','k','Khối ngoại'],['xac_suat','r','Rủi ro rút vốn'],['mang_luoi','s','Thử sốc mạng lưới']];
+ el.innerHTML=rows.map(([k,v,lbl])=>{const m=PP.mo_hinh[k];if(!m)return '';
+  const tag=m.muc==='tham_khao'?'Tham khảo':m.nhan;
+  return `<button type="button" class="mb-row" data-mv="${v}" title="${esc(m.tom_tat)}"><span class="mb-t">${esc(lbl)}</span><span class="rel-tag ${esc(m.muc)}">${esc(tag)}</span></button>`}).join('')
+  +`<a class="mb-link" href="phuong-phap.html">Phương pháp &amp; kiểm định ↗</a>`;
+ for(const b of el.querySelectorAll('[data-mv]'))b.onclick=()=>setMod(true,b.dataset.mv);
+}
+function ppBanner(key){
+ const m=PP&&PP.mo_hinh&&PP.mo_hinh[key];if(!m)return '';
+ return `<div class="pp-banner"><div class="pp-top"><span class="rel-tag ${esc(m.muc)}">${esc(m.nhan)}</span><a href="phuong-phap.html">Phương pháp ↗</a></div><p>${esc(m.tom_tat)}</p></div>`;
+}
+function updCapLegend(L,y,yt){
+ const el=$('cap-lgd');if(!el)return;
+ if(!opt.cap||opt.cv!=='f'||!L||!L.length){el.classList.remove('show');return}
+ const me=capC!=null&&IX[capC]!=null?cname(IX[capC]):'Toàn cầu';
+ const dirTxt=capC==null?'toàn cầu':(opt.cd==='in'?`vào ${me}`:`từ ${me} ra`);
+ const mx=L[0]?.v||0,lo=L[L.length-1]?.v||0,md=mx&&lo?Math.sqrt(mx*lo):mx/3;
+ const fAmt=v=>v>=1e6?`${nf(v/1e6,1)} nghìn tỷ`:v>=1e3?`${nf(v/1e3,v<1e4?1:0)} tỷ`:`${nf(v,0)} triệu`;
+ const hasHub=L.some(r=>HUB.has(countries[r.o].a));
+ el.innerHTML=`<div class="cl-hd"><b>${esc(CAP_SHORT[opt.ct]||'FDI')} ${esc(dirTxt)}</b><span>${esc(yt)}</span></div>
+  <div class="cl-row"><span class="cl-sw dir"></span><span><b>Nơi gửi → Nơi nhận</b> (hạt chạy theo chiều vốn)</span></div>
+  ${hasHub?'<div class="cl-row"><span class="cl-sw hub"></span><span><b>Trung tâm trung chuyển</b> (IMF 2019)</span></div>':''}
+  <div class="cl-sz" aria-label="Độ lớn quy mô dòng vốn"><span><i class="cl-dot" style="width:6px;height:6px"></i>${esc(fAmt(lo))}</span><span><i class="cl-dot" style="width:9px;height:9px"></i>${esc(fAmt(md))}</span><span><i class="cl-dot" style="width:13px;height:13px"></i>${esc(fAmt(mx))} USD</span></div>
+  <div class="cl-src">Kỳ: ${esc(y===2026&&opt.ct==='bank'?'Q2/2026':`cuối ${yt}`)} · Nguồn: ${esc(CAP_SRC[opt.ct]||'IMF')}</div>`;
+ el.classList.add('show');
+}
 const FP=$('fp'),FL=$('fl');let capD={},capTot=null,capC='VNM',capP=null,arcs=null,arcT=0;const IX={};
 const usd=m=>{const a=Math.abs(m);return a>=1e6?`${nf(m/1e6,2)} nghìn tỷ USD`:a>=1e3?`${nf(m/1e3,a<1e4?2:1)} tỷ USD`:`${nf(m,a<10?1:0)} triệu USD`};
 const cname=i=>{const c=countries[i];return opt.lang==='vi'?(SHORT[c.a]||c.v||c.n):c.n};
 const CAP_SHORT={fdi:'FDI',eq:'Cổ phiếu',bond:'Trái phiếu',bank:'Ngân hàng',gov:'Chính phủ',rem:'Kiều hối'};
 function updFlowBar(){const open=opt.cap&&flowOpen;document.body.classList.toggle('flow-open',open);const btn=$('flow-btn'),lbl=$('flow-lbl'),ctx=$('flow-ctx');if(btn)btn.setAttribute('aria-expanded',open);if(lbl)lbl.textContent=open?'Thu gọn bảng':'Hiện bảng số liệu';if(ctx){const me=capC!=null&&IX[capC]!=null?cname(IX[capC]):'Thế giới';ctx.textContent=`${me} · ${CAP_SHORT[opt.ct]||'FDI'}`;ctx.hidden=!opt.cap}}
 function setFlowOpen(open){flowOpen=!!open;if(flowOpen&&!opt.cap){setCap(true,true);return}updFlowBar();dirty=true}
-function capInit(){countries.forEach((c,i)=>IX[c.a]=i);const hasLenh=/^#lenh=/.test(location.hash);const tq0=!hasLenh&&opt.tq===true;if(tq0)opt.cap=opt.live=false;if(!hasLenh&&opt.cap)setCap(true,false);liveInit();if(tq0)setMod(true,'t');else if(!opt.cap&&!opt.live)shStep();updFlowBar();applyHash()}
-async function capLoad(){const k=opt.ct;if(!capTot)capTot=getJSON('data/cap_totals.json');if(!capD[k])capD[k]=getJSON(`data/cap_${k}.json`);try{[capTot,capD[k]]=await Promise.all([capTot,capD[k]])}catch(e){capD[k]=null;capTot=null;throw e}return capD[k]}
-function setCap(on,openDrawer){if(on){hist0(false);lyClose()}if(on&&modOn)setMod(false);if(on&&opt.live)setLive(false);opt.cap=on;if(on)opt.tq=false;store.set('opt',opt);if(typeof openDrawer==='boolean')flowOpen=on&&openDrawer;else if(!on)flowOpen=false;document.body.classList.toggle('capital',on);$('capb').setAttribute('aria-pressed',on);updFlowBar();if(on)capDraw();else{locMode(false);clearArcs();dirty=true;if(document.body.classList.contains('capyr')){document.body.classList.remove('capyr');if(year!==Y1)setYear(Y1)}}}
+function capInit(){countries.forEach((c,i)=>IX[c.a]=i);klLoad();ppLoad();const hasLenh=/^#lenh=/.test(location.hash);const tq0=!hasLenh&&opt.tq===true;if(tq0)opt.cap=opt.live=false;if(!hasLenh&&opt.cap)setCap(true,false);liveInit();if(tq0)setMod(true,'t');else if(!opt.cap&&!opt.live)shStep();updFlowBar();applyHash()}
+async function capLoad(){const k=opt.ct;if(!capTot)capTot=getJSON('data/cap_totals.json');if(!capD[k])capD[k]=getJSON(`data/cap_${k}.json`);try{[capTot,capD[k]]=await Promise.all([capTot,capD[k],klLoad()])}catch(e){capD[k]=null;capTot=null;throw e}return capD[k]}
+function setCap(on,openDrawer){if(on){hist0(false);lyClose()}if(on&&modOn)setMod(false);if(on&&opt.live)setLive(false);opt.cap=on;if(on)opt.tq=false;store.set('opt',opt);if(typeof openDrawer==='boolean')flowOpen=on&&openDrawer;else if(!on)flowOpen=false;document.body.classList.toggle('capital',on);$('capb').setAttribute('aria-pressed',on);updFlowBar();if(on)capDraw();else{$('cap-lgd')?.classList.remove('show');locMode(false);clearArcs();dirty=true;if(document.body.classList.contains('capyr')){document.body.classList.remove('capyr');if(year!==Y1)setYear(Y1)}}}
 $('capb').onclick=()=>{if(!opt.cap)setCap(true,false);else setFlowOpen(!flowOpen)};
 $('fx').onclick=()=>setFlowOpen(false);
 $('cap-off').onclick=()=>setCap(false);
@@ -950,25 +1068,31 @@ for(const b of $('fd').children)b.onclick=()=>{opt.cd=b.dataset.v;capP=null;capD
 for(const b of $('fv').children)b.onclick=()=>{opt.cv=b.dataset.v;capP=null;locSel=null;locP='';if(opt.cv==='d'){if(capC==='VNM')flyTo(107.2,16.4,1.42);else if(capC&&capC!=='CHN'){const p=at(IX[capC]);flyTo(p[0],p[1],1.8)}}capDraw()};
 const capYear=D=>{let r=null;for(const y of Object.keys(D).map(Number))if(y<=year&&(r==null||y>r))r=y;return r};
 let capSeq=0;
-async function capDraw(){store.set('opt',opt);updFlowBar();for(const b of $('fv').children)b.setAttribute('aria-pressed',b.dataset.v===opt.cv);const fv=opt.cv;$('fl').className=fv==='f'?'run '+opt.cd:'';$('fk').style.display=fv==='f'?'':'none';$('fd').style.display=fv==='f'||fv==='c'?'':'none';$('fz').style.display=fv==='c'?'':'none';locMode(fv==='d');if(fv!=='m')clearBars();$('flow').scrollTop=0;if(fv!=='f')return viewDraw();for(const b of $('fd').children)b.setAttribute('aria-pressed',b.dataset.v===opt.cd);$('fn').innerHTML=SRC[opt.ct];
+async function capDraw(){store.set('opt',opt);updFlowBar();for(const b of $('fv').children)b.setAttribute('aria-pressed',b.dataset.v===opt.cv);const fv=opt.cv;$('fl').className=fv==='f'?'run '+opt.cd:'';$('fk').style.display=fv==='f'?'':'none';$('fd').style.display=fv==='f'||fv==='c'?'':'none';$('fz').style.display=fv==='c'?'':'none';locMode(fv==='d');if(fv!=='m')clearBars();$('flow').scrollTop=0;if(fv!=='f'){$('cap-lgd')?.classList.remove('show');return viewDraw()}for(const b of $('fd').children)b.setAttribute('aria-pressed',b.dataset.v===opt.cd);$('fn').innerHTML=SRC[opt.ct];
  const me=capC==null?null:IX[capC],inn=opt.cd==='in',t=++capSeq;$('ft').textContent=me==null?'Thế giới':cname(me);let D;
- try{D=await capLoad()}catch(e){$('fs').innerHTML='<span>Không tải được dữ liệu dòng vốn. Bấm lại nút Dòng vốn để thử lại.</span>';return}
+ try{D=await capLoad()}catch(e){$('fs').innerHTML='<span>Không tải được dữ liệu dòng vốn. Bấm lại nút Dòng vốn để thử lại.</span>';$('cap-lgd')?.classList.remove('show');return}
  if(t!==capSeq||!opt.cap)return;
  const y=capYear(D),ys=Object.keys(D),yt=y===2026&&opt.ct==='bank'?'giữa năm 2026 (quý 2)':y,kn=y===2026?'dư nợ':CN[opt.ct][1];FP.innerHTML='';FL.after(FP);
- if(y==null){$('fs').innerHTML=`<span>Chưa có số liệu theo từng cặp nước trước năm ${ys[0]}. Kéo cột thời gian từ ${ys[0]} trở đi.</span>`;$('fl').innerHTML='';clearArcs();dirty=true;return}
+ if(y==null){$('fs').innerHTML=`<span>Chưa có số liệu theo từng cặp nước trước năm ${ys[0]}. Kéo cột thời gian từ ${ys[0]} trở đi.</span>`;$('fl').innerHTML='';$('cap-lgd')?.classList.remove('show');clearArcs();dirty=true;return}
  const E=D[y],L=[];for(let k=0;k<E.l.length;k+=4){const o=E.l[k],i=E.l[k+1];if(me==null||(inn?i:o)===me)L.push({o,i,v:E.l[k+2],f:E.l[k+3]})}
  if(me==null){const w=Object.values(E.i).reduce((s,x)=>s+x[0],0),top=L.slice(0,40);
   $('fs').innerHTML=`<strong data-n="${w}">${usd(w)}</strong><span>${CN[opt.ct][0]}, ${kn} ${yt}, cộng mọi cặp nước có số liệu. Dưới đây là 12 cặp lớn nhất; bấm một nước trên địa cầu để xem chi tiết.</span>`;
-  $('fl').innerHTML=top.slice(0,12).map(r=>row(`${cname(r.o)} → ${cname(r.i)}`,r.v,w,top[0].v,HUB.has(countries[r.o].a)||HUB.has(countries[r.i].a)?'hub':'',`${r.o}_${r.i}`,r.f)).join('');makeArcs(top);bindRows(D,y);return}
+  $('fl').innerHTML=top.slice(0,12).map(r=>row(`${cname(r.o)} → ${cname(r.i)}`,r.v,w,top[0].v,HUB.has(countries[r.o].a)||HUB.has(countries[r.i].a)?'hub':'',`${r.o}_${r.i}`,r.f)).join('');makeArcs(top);updCapLegend(top,y,yt);bindRows(D,y);return}
  const S=(inn?E.i:E.o)[me],sum=S?S[0]:0,pub=inn&&E.t?E.t[me]:0,tot=Math.max(sum,pub||0);
  const ann=opt.ct==='fdi'&&capTot[me]?capTot[me][inn?'i':'o'][Math.min(2025,year)-1990]:null;
- $('fs').innerHTML=sum?`<strong data-n="${tot}">${usd(tot)}</strong><span>${CN[opt.ct][0]}, ${kn} ${yt}${pub?` (tổng theo ${TOTN[opt.ct]})`:', cộng từ các cặp nước'}. ${S[1]} ${inn?'nơi gửi vốn':'nơi nhận vốn'} có số liệu.</span>`+(ann!=null?`<br><span>Dòng FDI ròng ${inn?'vào':'ra'} trong năm ${Math.min(2025,year)}: <b style="color:var(--ink)">${usd(ann)}</b> (UNCTAD)</span>`:''):`<span>Không có số liệu ${CN[opt.ct][0].toLowerCase()} ${inn?'vào':'ra'} của ${esc(cname(me))} năm ${y}${opt.ct==='gov'?(inn?'. World Bank chỉ theo dõi nợ của khoảng 120 nước thu nhập thấp và trung bình':''):inn?'':'. Nhiều nước, trong đó có Việt Nam, không báo cáo vốn ra theo từng nước'}.</span>`;
+ const klEntry=KL&&KL.nuoc&&KL.nuoc[capC]&&KL.nuoc[capC][opt.ct]&&KL.nuoc[capC][opt.ct][inn?'vao':'ra'];
+ const klCau=klEntry&&klEntry.cau&&klEntry.cau.length&&klEntry.nam===y?klEntry.cau.slice(0,3):null;
+ const klHtml=klCau?`<div class="kl-box">${klCau.map(c=>`<p>${esc(c)}</p>`).join('')}</div>`:'';
+ $('fs').innerHTML=sum?`<strong data-n="${tot}">${usd(tot)}</strong>${klHtml}<span>${CN[opt.ct][0]}, ${kn} ${yt}${pub?` (tổng theo ${TOTN[opt.ct]})`:', cộng từ các cặp nước'}. ${S[1]} ${inn?'nơi gửi vốn':'nơi nhận vốn'} có số liệu.</span>`+(ann!=null?`<br><span>Dòng FDI ròng ${inn?'vào':'ra'} trong năm ${Math.min(2025,year)}: <b style="color:var(--ink)">${usd(ann)}</b> (UNCTAD)</span>`:''):`<span>Không có số liệu ${CN[opt.ct][0].toLowerCase()} ${inn?'vào':'ra'} của ${esc(cname(me))} năm ${y}${opt.ct==='gov'?(inn?'. World Bank chỉ theo dõi nợ của khoảng 120 nước thu nhập thấp và trung bình':''):inn?'':'. Nhiều nước, trong đó có Việt Nam, không báo cáo vốn ra theo từng nước'}.</span>`;
  const top=L.slice(0,12),mx=Math.max(top[0]?.v||1,pub?pub-sum:0);let h=top.map(r=>{const q=inn?r.o:r.i;return row(cname(q),r.v,tot,mx,HUB.has(countries[q].a)?'hub':'',`${r.o}_${r.i}`,r.f)}).join('');
  const rest=sum-top.reduce((s,r)=>s+r.v,0);if(rest>sum*.005&&rest>1)h+=row(`Các nơi khác (${S[1]-top.length})`,rest,tot,mx,'unk');
- if(pub&&pub-sum>pub*.02)h+=row('Chưa rõ nguồn',pub-sum,tot,mx,'unk',0,0,UNK[opt.ct]);
+ const unLab=(KL&&KL.nhan_chua_phan_bo&&KL.nhan_chua_phan_bo[opt.ct])||'Chưa phân bổ theo nước';
+ const rawWhy=(KL&&KL.ly_do_chua_phan_bo&&KL.ly_do_chua_phan_bo[opt.ct])||UNK[opt.ct];
+ const unWhy=rawWhy?rawWhy[0].toUpperCase()+rawWhy.slice(1):'';
+ if(pub&&pub-sum>pub*.02)h+=row(unLab,pub-sum,tot,mx,'unk',0,0,unWhy);
  if(sum&&pub&&sum>pub*1.1)h+=`<p style="color:var(--mute);font-size:13px">Các nước đầu tư báo cáo tổng ${usd(sum)}, cao hơn ${usd(pub)} theo UNCTAD, do khác cách định giá và vốn đi vòng.</p>`;
  if(capC==='VNM'&&inn&&opt.ct==='fdi')h+=`<p style="font-size:13px;color:var(--mute);border-top:1px solid var(--line);padding-top:8px"><b style="color:var(--ink);font-weight:500">Phía Việt Nam công bố (vốn đăng ký lũy kế đến 31/5/2026):</b> Hàn Quốc 101,2 tỷ, Singapore 97,8 tỷ, Nhật Bản 80,7 tỷ, trong tổng 549,5 tỷ USD. Đây là vốn <b>đăng ký</b>, không phải vốn đã vào, nên không cộng với bảng trên. Singapore vắng ở bảng trên vì không báo cáo cho IMF theo từng nước.</p>`;
- $('fl').innerHTML=h;makeArcs(L.slice(0,16));bindRows(D,y)}
+ $('fl').innerHTML=h;const drawn=L.slice(0,16);makeArcs(drawn);updCapLegend(drawn,y,yt);bindRows(D,y)}
 function row(n,v,tot,mx,cls,k,f,note){const p=tot?v/tot*100:0,tag=k?'button':'div';return `<${tag} class="fr ${cls||''}" ${k?`data-k="${k}"`:''}><b>${esc(n)}</b><span>${usd(v)} <em>${p<.1?'<0,1':nf(p,p<10?1:0)}%</em></span><u style="width:${Math.max(1,v/mx*100)}%"></u>${note?`<i>${note}</i>`:''}${f===1?'<i>Số do nước nhận báo cáo</i>':f===2?'<i>Số năm 2023, do nước nhận báo cáo</i>':''}</${tag}>`}
 function bindRows(D,y){for(const b of $('fl').querySelectorAll('[data-k]'))b.onclick=()=>{capP=capP===b.dataset.k?null:b.dataset.k;for(const c of $('fl').querySelectorAll('[data-k]'))c.setAttribute('aria-pressed',c.dataset.k===capP);pairInfo(D,y);hiArc()};
  if(capP){const b=$('fl').querySelector(`[data-k="${capP}"]`);if(b){b.setAttribute('aria-pressed',true);pairInfo(D,y);hiArc()}else capP=null}}
@@ -991,9 +1115,10 @@ const RN=['Vốn ngân hàng tăng trong năm qua','Vốn ngân hàng tăng 3 n�
 const pc1=v=>nf(v,1)+'%',tyd=v=>`${nf(Math.abs(v)/(Math.abs(v)>=1e4?1e3:1),Math.abs(v)>=1e4?1:0)}${Math.abs(v)>=1e4?' nghìn':''} tỷ đồng`,rong=v=>`${v>=0?'mua':'bán'} ròng ${tyd(v)}`;
 function modPaint(T,L){MODT=T;MODL=L;applyYear();legend()}
 const MT={t:'Tổng quan',w:'Kinh tế thế giới',n:'Tin chính thức',h:'Lịch sử'};
-function setMod(on,v){if(v)modV=v;else if(on&&MT[modV])modV='k';document.body.classList.toggle('ovm',on&&!!MT[modV]);for(const [id,m] of [['tqb','t'],['wb','w'],['nb','n']])$(id).setAttribute('aria-pressed',on&&modV===m);$('mod').querySelector('h3').textContent=MT[modV]||'Mô hình';$('mod').setAttribute('aria-label',MT[modV]||'Mô hình');if(on){$('mod').scrollTop=0;if(opt.live)setLive(false);if(opt.cap)setCap(false)}modOn=on;document.body.classList.toggle('modm',on);if(on){$('mod').scrollTop=0;lyClose()}hist0(on&&modV==='h');$('modb').setAttribute('aria-pressed',on&&!MT[modV]);if(mustPts)mustPts.visible=opt.must&&!on&&!opt.live;$('tags').textContent='';tagL=[];if(on){$('info').classList.remove('open');modDraw()}else{modSeq++;modPaint(null,null);clearArcs()}dirty=true}
+function updThemActive(){const tb=$('them-btn');if(tb)tb.setAttribute('aria-pressed',modOn&&(modV==='h'||modV==='n'))}
+function setMod(on,v){if(v)modV=v;else if(on&&MT[modV])modV='k';document.body.classList.toggle('ovm',on&&!!MT[modV]);for(const [id,m] of [['tqb','t'],['wb','w'],['nb','n']])$(id).setAttribute('aria-pressed',on&&modV===m);$('mod').querySelector('h3').textContent=MT[modV]||'Mô hình';$('mod').setAttribute('aria-label',MT[modV]||'Mô hình');if(on){$('mod').scrollTop=0;if(opt.live)setLive(false);if(opt.cap)setCap(false)}modOn=on;document.body.classList.toggle('modm',on);if(on){$('mod').scrollTop=0;lyClose()}hist0(on&&modV==='h');$('modb').setAttribute('aria-pressed',on&&!MT[modV]);updThemActive();if(mustPts)mustPts.visible=opt.must&&!on&&!opt.live;$('tags').textContent='';tagL=[];if(on){$('info').classList.remove('open');modDraw()}else{modSeq++;modPaint(null,null);clearArcs()}dirty=true}
 $('modb').onclick=()=>setMod(!(modOn&&!MT[modV]),MT[modV]?'k':modV);for(const [id,m] of [['tqb','t'],['wb','w'],['nb','n']])$(id).onclick=()=>{const v=!(modOn&&modV===m);if(m==='t')tqKeep(v);if(m==='w')WC=null;setMod(v,m)};$('mx').onclick=()=>{if(modV==='t')tqKeep(false);setMod(false)};
-function hist0(on){if(document.body.classList.contains('histm')===on)return;document.body.classList.toggle('histm',on);$('hb').setAttribute('aria-pressed',on);if(!on&&!document.body.classList.contains('capyr')&&year!==Y1)setYear(Y1)}
+function hist0(on){if(document.body.classList.contains('histm')===on)return;document.body.classList.toggle('histm',on);$('hb').setAttribute('aria-pressed',on);updThemActive();if(!on&&!document.body.classList.contains('capyr')&&year!==Y1)setYear(Y1)}
 $('hb').onclick=()=>setMod(!(modOn&&modV==='h'),'h');const lyClose=()=>{$('layers').classList.remove('open');$('lyr').setAttribute('aria-expanded',false)};$('lyx').onclick=lyClose;
 for(const b of $('mv').children)b.onclick=()=>{modV=b.dataset.v;$('mod').scrollTop=0;modDraw()};
 async function modDraw(){const t=++modSeq,v=modV;for(const b of $('mv').children)b.setAttribute('aria-pressed',b.dataset.v===v);$('tags').textContent='';tagL=[];
@@ -1142,7 +1267,7 @@ const tqKeep=v=>{opt.tq=v;store.set('opt',opt)};
 /* khối ngoại */
 function modK(){const m=MK,q=m.toi,A=m.ve,n=A.length+1,hi=Math.max(...A.map(r=>Math.max(r[1],r[4]||0)),q.cao,1),lo=Math.min(...A.map(r=>Math.min(r[1],r[3]||0)),q.thap),H=120,Y=v=>(4+(hi-v)/(hi-lo)*(H-8)).toFixed(1),w=300/n;
  const B=[...A.map(r=>[r[3],r[4]]),[q.thap,q.cao]],up=B.map((b,i)=>`${(i*w+w/2).toFixed(1)} ${Y(b[1])}`),dn=B.map((b,i)=>`${(i*w+w/2).toFixed(1)} ${Y(b[0])}`).reverse(),last=A[A.length-1],L=m.so_cai||[],ch=L.filter(r=>r[6]!=='');
- $('mb').innerHTML=`<p>Dự báo tuần kết thúc ${dmy(q.tuan)}, khối ngoại ở chứng khoán Việt Nam</p><strong class="k ${q.giua>=0?'up':'dn'}">${rong(q.giua)}</strong><p>Khoảng 80%: từ ${rong(q.thap)} đến ${rong(q.cao)}. Xác suất bán ròng <b>${nf(q.xs_ban*100)}%</b>. Số học đến ${dmy(m.den)}${MKl?', tính lại mỗi ngày':', bản chụp'}.</p>
+ $('mb').innerHTML=ppBanner('khoi_ngoai')+`<p>Dự báo tuần kết thúc ${dmy(q.tuan)}, khối ngoại ở chứng khoán Việt Nam</p><strong class="k ${q.giua>=0?'up':'dn'}">${rong(q.giua)}</strong><p>Khoảng 80%: từ ${rong(q.thap)} đến ${rong(q.cao)}. Xác suất bán ròng <b>${nf(q.xs_ban*100)}%</b>. Số học đến ${dmy(m.den)}${MKl?', tính lại mỗi ngày':', bản chụp'}.</p>
  <svg viewBox="0 0 300 ${H}" role="img" aria-label="Dòng vốn ngoại từng tuần so với khoảng mô hình dự báo trước đó"><path d="M${up.join('L')}L${dn.join('L')}Z" fill="rgba(143,211,255,.16)"/><path d="M0 ${Y(0)}H300" stroke="rgba(255,255,255,.35)"/>${A.map((r,i)=>`<rect x="${(i*w+w*.18).toFixed(1)}" y="${Math.min(Y(r[1]),Y(0))}" width="${(w*.64).toFixed(1)}" height="${Math.max(1,Math.abs(Y(r[1])-Y(0))).toFixed(1)}" fill="${r[1]>=0?'#3fb6a8':'#f0806a'}"/>`).join('')}<path d="M${((n-.5)*w).toFixed(1)} ${Y(q.cao)}V${Y(q.thap)}" stroke="#8fd3ff" stroke-width="3"/></svg><p class="ax"><span>${dmy(A[0][0])}</span><span>${dmy(q.tuan)}</span></p><p>Cột: thực tế từng tuần. Dải xanh: khoảng 80% mô hình dự báo trước tuần đó. Vạch xanh: tuần tới.</p>
  <h4>Điều mô hình tìm thấy</h4><p class="verd">${m.r2>=.05&&m.r2_yt-m.r2<.02?'Khối ngoại chạy theo quán tính của chính họ. Biết VIX, USD, lãi suất Mỹ và S&P 500 trong cùng tuần không giúp đoán khá hơn.':m.r2_yt-m.r2>=.02?'Các yếu tố toàn cầu giúp giải thích thêm dòng vốn, ngoài quán tính.':'Mô hình hiện không đoán được dòng vốn tốt hơn mức trung bình.'}</p>
  <table><tr><th>Chấm ngoài mẫu, ${m.cham} tuần</th><th>Mô hình</th><th>Mốc so sánh</th></tr><tr><td>Phần biến động giải thích được</td><td>${nf(m.r2*100)}%</td><td>0%</td></tr><tr><td>Thêm 5 yếu tố toàn cầu</td><td>${nf(m.r2_yt*100)}%</td><td>${nf(m.r2*100)}%</td></tr><tr><td>Đoán đúng chiều mua hay bán</td><td>${nf(m.dau*100)}%</td><td>${nf(m.dau_nen*100)}%</td></tr><tr><td>Thực tế rơi vào khoảng 80%</td><td>${nf(m.phu80*100)}%</td><td>80%</td></tr></table>
@@ -1155,7 +1280,7 @@ function modK(){const m=MK,q=m.toi,A=m.ve,n=A.length+1,hi=Math.max(...A.map(r=>M
 /* rủi ro ngân hàng ngoại rút vốn */
 const RC=p=>Math.max(0,Math.min(1,p/.25));
 function modR(){const C=MR.c,me=C[modC]?modC:null,r=me&&C[me],ks=Object.keys(C).filter(a=>IX[a]!=null),big=ks.filter(a=>C[a][2]>=1e4&&!OFF.has(a)).sort((a,b)=>C[b][0]-C[a][0]),all=ks.slice().sort((a,b)=>C[b][0]-C[a][0]),f=p=>nf(p*100,p<.1?1:0)+'%';
- let h=`<p>Xác suất dư nợ của ngân hàng nước ngoài với một nước <b>giảm từ 15% trở lên trong năm ${MR.nam}</b>. Bấm một nước trên địa cầu.</p>`;
+ let h=ppBanner('xac_suat')+`<p>Xác suất dư nợ của ngân hàng nước ngoài với một nước <b>giảm từ 15% trở lên trong năm ${MR.nam}</b>. Bấm một nước trên địa cầu.</p>`;
  if(!r)h+=`<p class="verd">${esc(CNAME(modC))}: không đủ số liệu để tính.</p>`;
  else{const F=r[1].map((v,i)=>[v,i]).filter(q=>!r[5].includes(q[1])).sort((a,b)=>Math.abs(b[0])-Math.abs(a[0])).slice(0,5),mx=Math.max(...F.map(q=>Math.abs(q[0])),.01);
   h+=`<p style="margin-top:12px">${esc(CNAME(me))}</p><strong class="k">${f(r[0])}</strong><p>Mức thường gặp của mọi nước: ${f(MR.nen)}. Đứng thứ ${all.indexOf(me)+1} trong ${all.length} nước, tính từ rủi ro cao nhất. Ngân hàng ngoại đang cho vay ${usd(r[2])} (cuối 2025, BIS).</p><p>${r[3].length?`Từ ${r[4]} đến 2025 đã bị rút từ 15% trở lên ${r[3].length} lần: ${r[3].slice(-8).join(', ')}.`:r[4]?`Từ ${r[4]} đến 2025 chưa năm nào bị rút từ 15% trở lên.`:''}</p>
@@ -1173,7 +1298,7 @@ function shockRun(q){const n=countries.length,H=[],Out=new Float64Array(n);for(c
  return {L1,L2,t1,t2,Out,nb:!!q.bank&&!H.some(h=>h[0]===o&&h[3])}}
 const gdpOf=i=>{const a=mac.c[i]&&mac.c[i].y;return a?a[2025-mac.y0]:null};
 function modS(){const q=shk,r=shockRun(q),n=countries.length,o=IX[q.o];if(!modS.L){const z=shockRun({o:q.o,p:0,b:0,bank:1,bond:1,eq:1}).Out;modS.L=countries.map((c,i)=>[c.a,z[i]]).filter(x=>x[1]>5e4).sort((a,b)=>b[1]-a[1])}
- $('mb').innerHTML=`<p>Nếu nhà đầu tư và ngân hàng của một nước rút bớt tiền ở nước ngoài, nước nào mất nhiều nhất so với quy mô kinh tế?</p><label>Nước rút vốn<select id="so">${modS.L.map(x=>`<option value="${x[0]}"${x[0]===q.o?' selected':''}>${esc(CNAME(x[0]))} (đang nắm ${usd(x[1])})</option>`).join('')}</select></label>
+ $('mb').innerHTML=ppBanner('mang_luoi')+`<p>Nếu nhà đầu tư và ngân hàng của một nước rút bớt tiền ở nước ngoài, nước nào mất nhiều nhất so với quy mô kinh tế?</p><label>Nước rút vốn<select id="so">${modS.L.map(x=>`<option value="${x[0]}"${x[0]===q.o?' selected':''}>${esc(CNAME(x[0]))} (đang nắm ${usd(x[1])})</option>`).join('')}</select></label>
  <label>Rút bao nhiêu <output id="spo"></output><input type="range" id="sp" min="5" max="50" step="5" value="${q.p}"></label><label>Mức lan truyền vòng hai <output id="sbo"></output><input type="range" id="sb" min="0" max="100" step="10" value="${q.b}"></label>
  ${[['bank','Ngân hàng'],['bond','Trái phiếu'],['eq','Cổ phiếu']].map(([k,t])=>`<label class="c"><input type="checkbox" data-k="${k}"${q[k]?' checked':''}> ${t}</label>`).join('')}<div id="sr"></div>
  <details><summary>Cách tính và giới hạn</summary><p>Vòng một: nước rút vốn giảm đều cùng tỷ lệ ở mọi nơi đang nắm giữ. Vòng hai: nước vừa mất vốn cũng giảm tài sản của mình ở nước khác; mức 50% nghĩa là một nửa số mất được bù bằng cách đó. Mức này do bạn chọn, không phải số đo được.</p><p><b>Đã thử với lịch sử:</b> ${nf(MR.net.n)} nước-năm từ 1990, riêng vốn ngân hàng. Trong cùng một năm, khi các chủ nợ của một nước rút 10% ở những nơi khác, nước đó mất thêm trung bình khoảng ${nf(MR.net.b*10,0)}%. Liên hệ có thật (t = ${nf(MR.net.t,1)}) nhưng chỉ giải thích chưa đến 1% khác biệt giữa các nước. Vì vậy hãy đọc bảng này là <b>ai đang phơi nhiễm</b>, đừng đọc là dự báo.</p><p>Không tính FDI, vay chính phủ, phản ứng của tỷ giá, ngân hàng trung ương hay giá tài sản. Nơi trung chuyển hay ghi sổ tàu biển, công ty vỏ như Luxembourg, Cayman, Panama, Liberia vẫn được tính nhưng không xếp hạng. Nguồn: BIS và IMF, cuối 2025.</p></details>`;
@@ -1440,7 +1565,7 @@ const pv=new THREE.Vector3(),fv2=new THREE.Vector3();
 function updLabels(){let used=0;if(icoTo&&!opt.labels)icoTo.fill(0);
  if(opt.labels&&cands.length){const z=zoomLevel(),W=innerWidth,H=innerHeight,cp=camera.position,boxes=[];if(icoTo)icoTo.fill(0);icoPx=Math.round(Math.min(38,19+Math.max(0,z-1)*4.5));if(mustPts){mustPts.material.uniforms.sz.value=icoPx;mustPts.material.uniforms.H.value=H}
   const fonts={co:'700 14px "Be Vietnam Pro"',ci:'12.5px "Be Vietnam Pro"'};
-  for(const c of cands){if((c.z0??c.z)>z)continue;if(c.fy!=null&&!(year<=1925&&year>=c.fy&&year<=Math.max(c.fy,1880)+6))continue;
+  for(const c of cands){if(!opt.full&&c.t!=='co'&&c.t!=='fe'&&!(c.t==='mu'&&opt.must)&&!(c.t==='ci'&&z>=4.2))continue;if((c.z0??c.z)>z)continue;if(c.fy!=null&&!(year<=1925&&year>=c.fy&&year<=Math.max(c.fy,1880)+6))continue;
    fv2.copy(cp).sub(c.v);if(c.v.dot(fv2)/fv2.length()<(c.t==='ci'||c.t==='fe'?.1:.2))continue;pv.copy(c.v).project(camera);if(pv.z>1)continue;
    const x=(pv.x+1)/2*W,y=(1-pv.y)/2*H;if(x<-50||x>W+50||y<-20||y>H+20)continue;
    const s=txt(c.n,c.vi)+(c.t==='pk'&&c.e?` ${c.e.toLocaleString('vi-VN')} m`:'');
@@ -1640,7 +1765,9 @@ $('q').addEventListener('blur',()=>setTimeout(()=>$('res').style.display='none',
 
 /* ---------- tuỳ chọn ---------- */
 function applyOpt(){for(const k of ['borders','admin1','coast','rivers','lakes','grid'])if(layers[k])layers[k].visible=opt[k];if(layers.special)layers.special.visible=opt.grid;
+ document.body.classList.toggle('pro-mode',!opt.full);
  U.lights.value=opt.lights?1:0;updSun();document.body.classList.toggle('night',isN());atmo.visible=opt.atmo;if(mustPts)mustPts.visible=opt.must&&!opt.live;if(opt.clouds&&!clouds)makeClouds();if(clouds)clouds.visible=opt.clouds;zoomRanges();setBase();store.set('opt',opt);dirty=true}
+const fullEl=$('l-full');if(fullEl){fullEl.checked=!!opt.full;fullEl.onchange=()=>{const on=fullEl.checked;opt.full=on;opt.ico=on;opt.must=on;opt.move=on;for(const k of ['ico','must','move']){const c=$('l-'+k);if(c)c.checked=on}if(places)labelsInit();applyOpt()}}
 for(const k of ['borders','admin1','coast','rivers','lakes','grid','labels','must','ico','hd','st','move','lights','clouds','atmo']){const el=$('l-'+k);el.checked=opt[k];el.onchange=()=>{opt[k]=el.checked;applyOpt();if(k==='must'&&places)labelsInit()}}
 $('b-'+opt.base).checked=true;for(const r of document.querySelectorAll('input[name=base]'))r.onchange=()=>{opt.base=r.value;applyOpt()};
 $('mode').value=opt.mode;$('mode').onchange=()=>{opt.mode=$('mode').value;applyOpt()};
@@ -1652,11 +1779,15 @@ $('gl').addEventListener('pointerdown',()=>{if(spin){spin=false;$('spin').setAtt
 $('spin').onclick=()=>{spin=!spin;$('spin').setAttribute('aria-pressed',spin)};
 dhOK=true;applyOpt();setInterval(updSun,15000);
 
+const themBtn=$('them-btn'),themMenu=$('them-menu');
+const closeThem=()=>{themMenu.classList.remove('open');themBtn.setAttribute('aria-expanded','false')};
+themBtn.onclick=e=>{e.stopPropagation();const o=themMenu.classList.toggle('open');themBtn.setAttribute('aria-expanded',o)};
+themMenu.addEventListener('click',e=>{if(e.target.closest('button,a'))closeThem()});
 const moreBtn=$('more-btn'),moreMenu=$('more-menu');
 const closeMore=()=>{moreMenu.classList.remove('open');moreBtn.setAttribute('aria-expanded','false')};
 moreBtn.onclick=e=>{e.stopPropagation();const o=moreMenu.classList.toggle('open');moreBtn.setAttribute('aria-expanded',o)};
-moreMenu.addEventListener('click',e=>{if(e.target.closest('button'))closeMore()});
-document.addEventListener('click',e=>{if(!e.target.closest('.more-wrap'))closeMore()});
+moreMenu.addEventListener('click',e=>{if(e.target.closest('button,a'))closeMore()});
+document.addEventListener('click',e=>{if(!e.target.closest('.more-wrap'))closeMore();if(!e.target.closest('#them-wrap'))closeThem()});
 const fsBtn=$('fsbtn');
 function updFs(){const on=!!document.fullscreenElement;fsBtn.setAttribute('aria-pressed',on);const t=fsBtn.querySelector('.fst');if(t)t.textContent=on?'Thoát toàn màn hình':'Toàn màn hình'}
 function toggleFs(){if(!document.fullscreenEnabled)return;if(document.fullscreenElement)document.exitFullscreen().catch(()=>{});else document.documentElement.requestFullscreen().catch(()=>{})}
@@ -1671,6 +1802,7 @@ addEventListener('keydown',e=>{
  if((e.key==='f'||e.key==='F')&&!e.ctrlKey&&!e.metaKey&&!e.altKey&&!inField){e.preventDefault();toggleFs();return}
  if(e.key==='Escape'){
   if($('res').style.display==='block'){$('res').style.display='none';$('q').blur();return}
+  if(themMenu.classList.contains('open')){closeThem();return}
   if(moreMenu.classList.contains('open')){closeMore();return}
   if($('layers').classList.contains('open')){lyClose();return}
   if($('info').classList.contains('open')){$('info').classList.remove('open');return}
@@ -1688,7 +1820,10 @@ function flare(){const f=$("flare"),dm=opt.mode==="night"?1:opt.cap||arcSrc?.42:
 
 function hud(){const h=(view.d-1)*EARTH_KM;$('alt').textContent=h>=100?`${nf(h,0)} km`:`${nf(h,1)} km`;
  const kmpx=2*Math.tan(20*RAD)*(view.d-1)*EARTH_KM/innerHeight;if(h<4000){const target=kmpx*110;const p=10**Math.floor(Math.log10(target));const n=[1,2,5,10].map(x=>x*p).filter(x=>x<=target).pop()||p;$('sct').textContent=n>=1?`${nf(n)} km`:`${nf(n*1000)} m`;$('scb').style.width=(n/kmpx).toFixed(0)+'px';$('scale').style.visibility='visible'}else $('scale').style.visibility='hidden'}
+const dbgFps=location.search.includes('debug=fps');let fpsN=0,fpsT=performance.now();
+if(dbgFps&&$('fps-dbg')){$('fps-dbg').style.display='block';$('fps-dbg').textContent='FPS: --'}
 function loop(now){const dt=Math.min(64,now-lastT);lastT=now;shStep();
+ if(dbgFps){fpsN++;if(now-fpsT>=1000){const v=Math.round(fpsN*1000/(now-fpsT));$('fps-dbg').textContent=`FPS: ${v} (${opt.full?'full':'pro'})`;fpsN=0;fpsT=now}}
  if(fly)stepFly(now);
  else if(!drag&&(Math.abs(vel.lon)>1e-6||Math.abs(vel.lat)>1e-6)){view.lon+=vel.lon*dt;view.lat+=vel.lat*dt;const f=Math.pow(.92,dt/16);vel.lon*=f;vel.lat*=f;if(Math.abs(vel.lon)<1e-6&&Math.abs(vel.lat)<1e-6)vel={lon:0,lat:0};applyView();saveSoon()}
  else if(spin&&!drag&&!reduce){view.lon+=dt*.0013*Math.min(1,(view.d-1));applyView()}
