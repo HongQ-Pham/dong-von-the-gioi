@@ -1,0 +1,1271 @@
+{
+ "phien_ban": "2026-12-22",
+ "ten": "CTCP Chứng khoán BIDV",
+ "ma": "BSI",
+ "san": "HOSE",
+ "luu_y": "Chỉ dùng thông tin đã công bố công khai. Không phải khuyến nghị đầu tư.",
+ "nguon": {
+  "dnse1028": {
+   "ten": "DNSE — Doanh thu tăng mạnh, lợi nhuận Chứng khoán BIDV vẫn giảm sâu",
+   "ngay": "28/10/2026",
+   "url": "https://www.dnse.com.vn/senses/tin-tuc/doanh-thu-tang-manh-loi-nhuan-chung-khoan-bidv-van-giam-sau-35289262",
+   "loai": "Tổng hợp thị trường"
+  },
+  "vnf1022": {
+   "ten": "VietnamFinance — BSC: Chi phí lãi vay tăng vọt đẩy lợi nhuận quý III/2026 giảm sâu",
+   "ngay": "22/10/2026",
+   "url": "https://vietnamfinance.vn/bsc-chi-phi-lai-vay-tang-vot-day-loi-nhuan-quy-iii-2026-giam-sau-d152433.html",
+   "loai": "Báo chí"
+  },
+  "tbtc1022": {
+   "ten": "Thời báo Tài chính Việt Nam — Chứng khoán BIDV (BSC): Doanh thu quý III tăng 19%, mảng IB đóng góp lớn",
+   "ngay": "22/10/2026",
+   "url": "https://thoibaotaichinhvietnam.vn/chung-khoan-bidv-bsc-doanh-thu-quy-iii-tang-19-mang-ib-dong-gop-lon-205739.html",
+   "loai": "Báo chí"
+  },
+  "nqs0721": {
+   "ten": "Người Quan sát — BSC báo lãi quý II/2026 tăng 21%, hé lộ danh mục tự doanh hơn 6.500 tỷ đồng",
+   "ngay": "21/07/2026",
+   "url": "https://nguoiquansat.vn/bsc-bao-lai-quy-ii-2026-tang-21-he-lo-danh-muc-tu-doanh-hon-6-500-ty-dong-hpg-van-so-1-xuat-hien-them-mot-ma-vn30-305328.html",
+   "loai": "Báo chí"
+  },
+  "tbtc0721": {
+   "ten": "Thời báo Tài chính Việt Nam — Chứng khoán BIDV lãi quý II tăng 15%, dư nợ margin lập đỉnh hơn 9.470 tỷ đồng",
+   "ngay": "21/07/2026",
+   "url": "https://thoibaotaichinhvietnam.vn/chung-khoan-bidv-lai-quy-ii-tang-15-du-no-margin-lap-dinh-hon-9-470-ty-dong-200982.html",
+   "loai": "Báo chí"
+  },
+  "24h0522": {
+   "ten": "24HMoney — BSC sắp trả cổ tức bằng cổ phiếu, khởi động kế hoạch tăng vốn lên 11.000 tỷ đồng",
+   "ngay": "22/05/2026",
+   "url": "https://24hmoney.vn/news/bsc-sap-tra-co-tuc-bang-co-phieu-khoi-dong-ke-hoach-tang-von-len-11-000-ty-dong-c1a2786183.html",
+   "loai": "Tổng hợp thị trường"
+  },
+  "sb0522": {
+   "ten": "Stockbiz (theo Mekong ASEAN) — BSI: Chứng khoán BIDV chuẩn bị phát hành hơn 24,5 triệu cổ phiếu trả cổ tức",
+   "ngay": "22/05/2026",
+   "url": "https://stockbiz.vn/tin-tuc/bsi-chung-khoan-bidv-chuan-bi-phat-hanh-hon-245-trieu-co-phieu-tra-co-tuc/40099703",
+   "loai": "Tổng hợp thị trường"
+  },
+  "nqs0422": {
+   "ten": "Người Quan sát — ĐHĐCĐ Chứng khoán BIDV: lãnh đạo bật mí lộ trình tăng gấp đôi vốn chủ, tham gia trung tâm tài chính quốc tế",
+   "ngay": "22/04/2026",
+   "url": "https://nguoiquansat.vn/dhdcd-chung-khoan-bidv-lanh-dao-bat-mi-lo-trinh-tang-gap-doi-von-chu-tham-gia-trung-tam-tai-chinh-quoc-te-287557.html",
+   "loai": "Báo chí"
+  },
+  "bdt0422": {
+   "ten": "Báo Đầu tư — ĐHĐCĐ Chứng khoán BSC: tham vọng tăng quy mô vốn lên 11.000 tỷ đồng",
+   "ngay": "22/04/2026",
+   "url": "https://baodautu.vn/dhdcd-chung-khoan-bsc-tham-vong-tang-quy-mo-von-len-11000-ty-dong-d575707.html",
+   "loai": "Báo chí"
+  },
+  "bpl0331": {
+   "ten": "Báo Pháp luật — Chứng khoán BIDV (BSI) chốt kế hoạch lãi 700 tỷ đồng, thay đổi nhân sự Hội đồng quản trị",
+   "ngay": "31/03/2026",
+   "url": "https://doanhnhan.baophapluat.vn/chung-khoan-bidv-bsi-chot-ke-hoach-lai-700-ty-dong-thay-doi-nhan-su-hoi-dong-quan-tri.html",
+   "loai": "Báo chí"
+  },
+  "nqs0331": {
+   "ten": "Người Quan sát — Chứng khoán BIDV (BSI) đặt mục tiêu lãi kỷ lục 700 tỷ đồng, duy trì tỷ lệ vốn khả dụng trên 260%",
+   "ngay": "31/03/2026",
+   "url": "https://nguoiquansat.vn/chung-khoan-bidv-bsi-dat-muc-tieu-lai-ky-luc-700-ty-dong-duy-tri-ty-le-von-kha-dung-tren-260-282933.html",
+   "loai": "Báo chí"
+  },
+  "bctn25": {
+   "ten": "Chứng khoán BIDV — Báo cáo thường niên 2025 (số liệu đến 31/12/2025; ngày công bố chưa rõ, ghi theo ngày ĐHĐCĐ)",
+   "ngay": "22/04/2026",
+   "url": "https://www.bsc.com.vn/News/NewsAttachedFile/84513",
+   "loai": "Doanh nghiệp tự công bố"
+  },
+  "vs1226": {
+   "ten": "Vietstock — Hồ sơ doanh nghiệp BSI (ban lãnh đạo, cổ đông lớn, vốn điều lệ)",
+   "ngay": "22/12/2026",
+   "url": "https://finance.vietstock.vn/BSI/ho-so-doanh-nghiep.htm",
+   "loai": "Tổng hợp thị trường"
+  },
+  "tbtc0922": {
+   "ten": "Thời báo Tài chính Việt Nam — Hana Securities (Hàn Quốc) đã thanh toán để trở thành cổ đông chiến lược của Chứng khoán BIDV (BSC)",
+   "ngay": "26/09/2022",
+   "url": "https://thoibaotaichinhvietnam.vn/hana-securities-han-quoc-da-thanh-toan-de-tro-thanh-co-dong-chien-luoc-cua-chung-khoan-bidv-bsc-113433.html",
+   "loai": "Báo chí"
+  }
+ },
+ "thuc_the": [
+  {
+   "id": "bsi",
+   "ten": "CTCP Chứng khoán BIDV",
+   "loai": "cong_ty",
+   "ma": "BSI",
+   "san": "HOSE",
+   "nganh": "Chứng khoán",
+   "ngan": "Chứng khoán BIDV (BSC)",
+   "trungtam": true,
+   "mo_ta": "Vốn điều lệ 2.699,02 tỷ đồng, 269,9 triệu cổ phiếu (sau đợt phát hành trả cổ tức 2026). Tổng tài sản 19.905 tỷ đồng (30/09/2026)."
+  },
+  {
+   "id": "bid",
+   "ten": "Ngân hàng TMCP Đầu tư và Phát triển Việt Nam (BIDV)",
+   "loai": "ngan_hang",
+   "ma": "BID",
+   "ngan": "BIDV",
+   "vai": "Công ty mẹ"
+  },
+  {
+   "id": "hana",
+   "ten": "Hana Securities Co., Ltd. (Hàn Quốc)",
+   "loai": "cong_ty",
+   "ngan": "Hana Securities",
+   "nuoc_ngoai": true,
+   "vai": "Cổ đông chiến lược"
+  },
+  {
+   "id": "dung",
+   "ten": "Ngô Văn Dũng",
+   "loai": "ca_nhan",
+   "vai": "Chủ tịch HĐQT"
+  },
+  {
+   "id": "vien",
+   "ten": "Nguyễn Duy Viễn",
+   "loai": "ca_nhan",
+   "vai": "Tổng Giám đốc, thành viên HĐQT"
+  },
+  {
+   "id": "chung",
+   "ten": "Chung Jae Hoon",
+   "loai": "ca_nhan",
+   "vai": "Phó Chủ tịch HĐQT kiêm Phó Tổng Giám đốc"
+  },
+  {
+   "id": "qanh",
+   "ten": "Nguyễn Thị Quỳnh Anh",
+   "loai": "ca_nhan",
+   "vai": "Thành viên HĐQT (từ 2026)",
+   "an_vai": true
+  },
+  {
+   "id": "choi",
+   "ten": "Choi Young Soo",
+   "loai": "ca_nhan",
+   "vai": "Thành viên HĐQT độc lập (từ 2026)",
+   "an_vai": true
+  }
+ ],
+ "quan_he": [
+  {
+   "tu": "bid",
+   "den": "bsi",
+   "loai": "so_huu",
+   "ty_le": 51.97,
+   "ngay": "31/12/2025",
+   "nguon": [
+    "bctn25",
+    "vs1226"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "127.516.286 cổ phần. Đợt cổ tức cổ phiếu 10:1 năm 2026 không làm đổi tỷ lệ nếu nhận đủ."
+  },
+  {
+   "tu": "hana",
+   "den": "bsi",
+   "loai": "so_huu",
+   "ty_le": 35.01,
+   "ngay": "31/12/2025",
+   "nguon": [
+    "bctn25",
+    "vs1226",
+    "tbtc0922"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "85.896.017 cổ phần. Mua 65.730.042 cổ phần phát hành riêng lẻ giá 41.000 đồng (gần 2.700 tỷ) năm 2022."
+  },
+  {
+   "tu": "dung",
+   "den": "bsi",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "22/04/2026",
+   "nguon": [
+    "nqs0422",
+    "vs1226",
+    "bctn25"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Chủ tịch HĐQT (từ 2019; BIDV đề cử nhiệm kỳ 2026–2031)"
+  },
+  {
+   "tu": "vien",
+   "den": "bsi",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "22/04/2026",
+   "nguon": [
+    "vs1226",
+    "bctn25",
+    "bpl0331"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Tổng Giám đốc kiêm thành viên HĐQT (BIDV đề cử)"
+  },
+  {
+   "tu": "chung",
+   "den": "bsi",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "22/04/2026",
+   "nguon": [
+    "vs1226",
+    "bctn25",
+    "bpl0331"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Phó Chủ tịch HĐQT kiêm Phó Tổng Giám đốc (Hana đề cử)"
+  },
+  {
+   "tu": "qanh",
+   "den": "bsi",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "22/04/2026",
+   "nguon": [
+    "bpl0331",
+    "vs1226"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Thành viên HĐQT (BIDV đề cử, thay bà Hoàng Thị Minh Ngọc)"
+  },
+  {
+   "tu": "choi",
+   "den": "bsi",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "22/04/2026",
+   "nguon": [
+    "bpl0331",
+    "vs1226"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Thành viên HĐQT độc lập (Hana đề cử, thay ông Lim Do Kyoon)"
+  }
+ ],
+ "tai_chinh": {
+  "chinh": [
+   {
+    "chi_tieu": "Doanh thu hoạt động",
+    "gia_tri": 2132.7,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "vnf1022",
+     "tbtc1022",
+     "dnse1028"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+39,3%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 469.4,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "vnf1022",
+     "tbtc1022",
+     "dnse1028"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−khoảng 5,4%; đạt 67,1% kế hoạch 700 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 377.1,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "vnf1022",
+     "tbtc1022",
+     "dnse1028"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Giảm hơn 21 tỷ so với cùng kỳ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Dư nợ cho vay ký quỹ",
+    "gia_tri": 10255.8,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "tbtc1022"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+13,2% từ đầu năm",
+    "cach_tinh": ""
+   }
+  ],
+  "quy": [
+   {
+    "ky": "Q1/2026",
+    "gia_tri": 117,
+    "nguon": [
+     "24h0522"
+    ],
+    "ghi": "\"Hơn 117 tỷ\", +17%"
+   },
+   {
+    "ky": "Q2/2026",
+    "gia_tri": 145.8,
+    "nguon": [
+     "tbtc0721",
+     "nqs0721"
+    ],
+    "ghi": "+15%"
+   },
+   {
+    "ky": "Q3/2026",
+    "gia_tri": 206.5,
+    "nguon": [
+     "dnse1028",
+     "vnf1022"
+    ],
+    "ghi": "−23,3% (cùng kỳ 269 tỷ)"
+   }
+  ],
+  "kqkd": [
+   {
+    "chi_tieu": "Doanh thu hoạt động",
+    "gia_tri": 818.7,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "tbtc1022",
+     "dnse1028",
+     "vnf1022"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+19% (cùng kỳ 688 tỷ)",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lãi từ cho vay và phải thu",
+    "gia_tri": 269,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "tbtc1022"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+39,3%, khoảng 33% doanh thu",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lãi từ tài sản FVTPL",
+    "gia_tri": 261.6,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "tbtc1022",
+     "vnf1022"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−19,2%; lỗ FVTPL tăng 23%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lãi thuần FVTPL",
+    "gia_tri": 90.4,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "dnse1028"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Cùng kỳ 130 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu bảo lãnh, đại lý phát hành",
+    "gia_tri": 135,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "tbtc1022",
+     "vnf1022"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Cùng kỳ khoảng 16 triệu đồng",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu tư vấn tài chính",
+    "gia_tri": 49.2,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "tbtc1022"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+khoảng 47,6 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu môi giới",
+    "gia_tri": 59.4,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "tbtc1022",
+     "vnf1022"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−57%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lãi từ đầu tư HTM",
+    "gia_tri": 38.6,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "tbtc1022"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+khoảng 33%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chi phí hoạt động",
+    "gia_tri": 312.3,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "dnse1028",
+     "vnf1022"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+khoảng 48–50 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 206.5,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "dnse1028",
+     "vnf1022"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−23,3%; VietnamFinance làm tròn 207 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 165,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "dnse1028",
+     "vnf1022"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\", −23,5%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chi phí hoạt động",
+    "gia_tri": 863,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "dnse1028"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Cùng kỳ 648 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu hoạt động",
+    "gia_tri": 617,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "nqs0721",
+     "tbtc0721"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\", +22%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lãi từ tài sản FVTPL",
+    "gia_tri": 248.5,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "tbtc0721"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+29%; lãi thuần FVTPL hơn 109 tỷ (Người Quan sát)",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lãi từ cho vay và phải thu",
+    "gia_tri": 242.5,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "tbtc0721",
+     "nqs0721"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+53%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu môi giới",
+    "gia_tri": 78,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "nqs0721"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\", −8%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 145.8,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "tbtc0721",
+     "nqs0721"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+15%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 123.2,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "tbtc0721",
+     "nqs0721"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+21%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu hoạt động",
+    "gia_tri": 1314,
+    "don_vi": "tỷ đồng",
+    "ky": "6T/2026",
+    "nguon": [
+     "tbtc0721",
+     "nqs0721"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Gần\", +56%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 262.9,
+    "don_vi": "tỷ đồng",
+    "ky": "6T/2026",
+    "nguon": [
+     "tbtc0721"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+16%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 212,
+    "don_vi": "tỷ đồng",
+    "ky": "6T/2026",
+    "nguon": [
+     "tbtc0721"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn 212 tỷ\", +gần 16%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu hoạt động",
+    "gia_tri": 697,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1/2026",
+    "nguon": [
+     "24h0522"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn 697 tỷ\", gấp đôi cùng kỳ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 117,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1/2026",
+    "nguon": [
+     "24h0522"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn 117 tỷ\", +17%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 89,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1/2026",
+    "nguon": [
+     "24h0522"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Gần 89 tỷ\", +9%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu hoạt động",
+    "gia_tri": 2097,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "bctn25"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+49%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 616.2,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "bctn25",
+     "nqs0422"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+19%; đạt 110% kế hoạch",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 493.7,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "bctn25"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+20%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Kế hoạch lợi nhuận trước thuế",
+    "gia_tri": 700,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2026",
+    "nguon": [
+     "bpl0331",
+     "nqs0331",
+     "nqs0422"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+14%, mức kỷ lục nếu đạt",
+    "cach_tinh": ""
+   }
+  ],
+  "can_doi": [
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 19905.4,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "tbtc1022",
+     "vnf1022",
+     "dnse1028"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+gần 20% từ đầu năm (16.627 tỷ)",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Nợ phải trả",
+    "gia_tri": 14050,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnf1022"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn 14.050 tỷ\" (đầu năm gần 11.100 tỷ); DNSE ghi nợ ngắn hạn 14.031 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vay ngắn hạn",
+    "gia_tri": 12090,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnf1022"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"; đầu năm khoảng 9.603 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Cho vay (gồm ứng trước tiền bán)",
+    "gia_tri": 10373.7,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "tbtc1022",
+     "vnf1022",
+     "dnse1028"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Đầu năm khoảng 9.338 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tài sản FVTPL",
+    "gia_tri": 5752,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnf1022",
+     "dnse1028"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+khoảng 29% (đầu năm 4.462 tỷ)",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Đầu tư nắm giữ đến ngày đáo hạn (HTM)",
+    "gia_tri": 2305,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "dnse1028",
+     "vnf1022"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Đầu năm khoảng 1.138 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tiền gửi của khách hàng",
+    "gia_tri": 828.3,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "dnse1028"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Đầu năm 1.231 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Nợ phải thu khó đòi",
+    "gia_tri": 8.6,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "dnse1028"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Đầu năm khoảng 4,5 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 19479,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "tbtc0721",
+     "nqs0721"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vốn chủ sở hữu",
+    "gia_tri": 5696,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "tbtc0721"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Gần\", +3%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tài sản FVTPL",
+    "gia_tri": 6535,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "tbtc0721",
+     "nqs0721"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+46% từ đầu năm; trái phiếu niêm yết khoảng 2.023 tỷ, chưa niêm yết khoảng 2.557 tỷ, cổ phiếu niêm yết khoảng 879 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vay và nợ thuê tài chính ngắn hạn",
+    "gia_tri": 11815,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "nqs0721"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\", khoảng 86% tổng nợ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tiền và tương đương tiền",
+    "gia_tri": 2322,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "nqs0721"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 16628,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "bctn25"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+61%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vốn chủ sở hữu",
+    "gia_tri": 5528,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "bctn25"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+9%",
+    "cach_tinh": ""
+   }
+  ],
+  "tinh_ra": [
+   {
+    "chi_tieu": "Vốn chủ sở hữu (suy ra)",
+    "gia_tri": 5855,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnf1022",
+     "tbtc1022"
+    ],
+    "tin_cay": "trung_binh",
+    "cong_thuc": "Tổng tài sản 19.905 − Nợ phải trả hơn 14.050"
+   },
+   {
+    "chi_tieu": "Nợ phải trả / Vốn chủ sở hữu",
+    "gia_tri": 2.4,
+    "don_vi": "lần",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnf1022"
+    ],
+    "tin_cay": "trung_binh",
+    "cong_thuc": "14.050 / 5.855"
+   },
+   {
+    "chi_tieu": "Dư nợ cho vay / Vốn chủ sở hữu",
+    "gia_tri": 1.77,
+    "don_vi": "lần",
+    "ky": "30/09/2026",
+    "nguon": [
+     "tbtc1022",
+     "vnf1022"
+    ],
+    "tin_cay": "trung_binh",
+    "cong_thuc": "10.373,7 / 5.855"
+   },
+   {
+    "chi_tieu": "Tỷ lệ hoàn thành kế hoạch LNTT",
+    "gia_tri": 67.1,
+    "don_vi": "%",
+    "ky": "9T/2026",
+    "nguon": [
+     "vnf1022",
+     "dnse1028"
+    ],
+    "tin_cay": "cao",
+    "cong_thuc": "469,4 / 700"
+   },
+   {
+    "chi_tieu": "LNST Q3/2026 kiểm tra chéo",
+    "gia_tri": 165.1,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "tbtc1022",
+     "tbtc0721"
+    ],
+    "tin_cay": "trung_binh",
+    "cong_thuc": "377,1 − 212 (khớp số 165 tỷ công bố)"
+   },
+   {
+    "chi_tieu": "Doanh thu hoạt động Q2/2026 suy ra",
+    "gia_tri": 617,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "tbtc0721",
+     "24h0522"
+    ],
+    "tin_cay": "trung_binh",
+    "cong_thuc": "1.314 − 697 (khớp số \"khoảng 617 tỷ\")"
+   }
+  ],
+  "ten_quy": "Lợi nhuận trước thuế"
+ },
+ "hoat_dong": [
+  {
+   "chi_tieu": "Dư nợ cho vay ký quỹ",
+   "gia_tri": 10255.8,
+   "don_vi": "tỷ đồng",
+   "ky": "30/09/2026",
+   "nguon": [
+    "tbtc1022"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "+13,2% từ đầu năm",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Dư nợ cho vay ký quỹ",
+   "gia_tri": 9471,
+   "don_vi": "tỷ đồng",
+   "ky": "30/06/2026",
+   "nguon": [
+    "tbtc0721",
+    "nqs0721"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "\"Gần\", mức cao kỷ lục lúc đó",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Cổ phiếu niêm yết lớn nhất trong FVTPL: HPG",
+   "gia_tri": 138,
+   "don_vi": "tỷ đồng",
+   "ky": "30/06/2026",
+   "nguon": [
+    "nqs0721"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "\"Khoảng\"; có thêm TCB hơn 85 tỷ, Đầu tư Phan Vũ (chưa niêm yết) khoảng 81 tỷ",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Tỷ lệ vốn khả dụng tối thiểu mục tiêu",
+   "gia_tri": 260,
+   "don_vi": "%",
+   "ky": "Năm 2026",
+   "nguon": [
+    "nqs0331",
+    "bdt0422"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Mục tiêu vốn chủ sở hữu",
+   "gia_tri": 11000,
+   "don_vi": "tỷ đồng",
+   "ky": "2026–2027",
+   "nguon": [
+    "24h0522",
+    "nqs0422",
+    "bdt0422"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Chào bán cho cổ đông hiện hữu và/hoặc nhà đầu tư tài chính; 15.000 tỷ giai đoạn 2028–2030 nhờ giữ lại lợi nhuận",
+   "cach_tinh": ""
+  }
+ ],
+ "su_kien": [
+  {
+   "ngay": "2022-09",
+   "noi_dung": "Hana Securities mua 65,73 triệu cổ phần phát hành riêng lẻ giá 41.000 đồng, trở thành cổ đông chiến lược",
+   "loai": "co_dong",
+   "nguon": [
+    "tbtc0922"
+   ]
+  },
+  {
+   "ngay": "2025-12-31",
+   "noi_dung": "BIDV nắm 51,97%, Hana Securities 35,01%; LNTT năm 2025 đạt 616,2 tỷ (+19%)",
+   "loai": "ket_qua",
+   "nguon": [
+    "bctn25"
+   ]
+  },
+  {
+   "ngay": "2026-03",
+   "noi_dung": "Bổ nhiệm hai Phó Tổng Giám đốc Trần Thăng Long và Hoàng Trung Kiên",
+   "loai": "quan_tri",
+   "nguon": [
+    "bpl0331"
+   ]
+  },
+  {
+   "ngay": "2026-04-22",
+   "noi_dung": "ĐHĐCĐ 2026: kế hoạch LNTT 700 tỷ; bầu HĐQT nhiệm kỳ 2026–2031; mục tiêu vốn chủ trên 11.000 tỷ",
+   "loai": "quan_tri",
+   "nguon": [
+    "nqs0422",
+    "bdt0422",
+    "bpl0331"
+   ]
+  },
+  {
+   "ngay": "2026-05-21",
+   "noi_dung": "HĐQT duyệt phát hành 24,53 triệu cổ phiếu trả cổ tức 10%, vốn điều lệ lên gần 2.699 tỷ",
+   "loai": "co_tuc",
+   "nguon": [
+    "sb0522",
+    "24h0522"
+   ]
+  },
+  {
+   "ngay": "2026-07",
+   "noi_dung": "Hoàn tất tăng vốn điều lệ lên 2.699,02 tỷ đồng",
+   "loai": "von",
+   "nguon": [
+    "vs1226",
+    "tbtc0721"
+   ]
+  },
+  {
+   "ngay": "2026-07-21",
+   "noi_dung": "KQKD Q2/2026: LNTT 145,8 tỷ (+15%), dư nợ margin gần 9.471 tỷ",
+   "loai": "ket_qua",
+   "nguon": [
+    "tbtc0721",
+    "nqs0721"
+   ]
+  },
+  {
+   "ngay": "2026-10-22",
+   "noi_dung": "KQKD Q3/2026: doanh thu 818,7 tỷ (+19%), LNTT 206,5 tỷ (−23%); 9 tháng đạt 67,1% kế hoạch",
+   "loai": "ket_qua",
+   "nguon": [
+    "vnf1022",
+    "tbtc1022"
+   ]
+  }
+ ],
+ "doi_chieu": [
+  {
+   "chi_tieu": "LNTT Q3/2026",
+   "cac_so": [
+    [
+     "207 tỷ (cùng kỳ 269 tỷ)",
+     "VietnamFinance",
+     "vnf1022"
+    ],
+    [
+     "206,5 tỷ, −23,3%",
+     "DNSE",
+     "dnse1028"
+    ]
+   ],
+   "ket_luan": "Lệch do làm tròn; dùng 206,5 tỷ."
+  },
+  {
+   "chi_tieu": "Nợ phải trả 30/09/2026",
+   "cac_so": [
+    [
+     "hơn 14.050 tỷ (tổng nợ)",
+     "VietnamFinance",
+     "vnf1022"
+    ],
+    [
+     "14.031 tỷ (nợ ngắn hạn)",
+     "DNSE",
+     "dnse1028"
+    ]
+   ],
+   "ket_luan": "Hai chỉ tiêu khác nhau (tổng nợ và nợ ngắn hạn), khớp nhau; nợ dài hạn rất nhỏ."
+  },
+  {
+   "chi_tieu": "Lãi FVTPL Q2/2026",
+   "cac_so": [
+    [
+     "248,5 tỷ (lãi từ tài sản FVTPL)",
+     "Thời báo Tài chính",
+     "tbtc0721"
+    ],
+    [
+     "hơn 109 tỷ (lãi thuần FVTPL)",
+     "Người Quan sát",
+     "nqs0721"
+    ]
+   ],
+   "ket_luan": "Một số là lãi gộp, một số là lãi thuần sau lỗ FVTPL; không mâu thuẫn."
+  }
+ ],
+ "chua_co": [
+  "Vốn chủ sở hữu công bố trực tiếp tại 30/09/2026 (đang suy ra khoảng 5.855 tỷ).",
+  "Tỷ lệ sở hữu BIDV, Hana sau đợt cổ tức cổ phiếu 2026 (đang dùng số 31/12/2025).",
+  "Công ty con, liên kết của BSI (nguồn đã đọc không nêu).",
+  "Trái phiếu do BSI phát hành, cơ cấu vay ngân hàng; tỷ lệ vốn khả dụng thực tế tại 30/09/2026.",
+  "Phương án cụ thể nâng vốn chủ lên 11.000 tỷ (số lượng, giá, đối tượng chào bán).",
+  "Thị phần môi giới 2026."
+ ],
+ "rui_ro": [
+  {
+   "muc": "Chi phí vốn tăng",
+   "noi_dung": "Chi phí tài chính Q3/2026 tăng khoảng 133%, chủ yếu lãi vay, khiến LNTT quý giảm 23% dù doanh thu tăng 19%.",
+   "nguon": [
+    "vnf1022",
+    "dnse1028"
+   ]
+  },
+  {
+   "muc": "Tự doanh và lỗ FVTPL",
+   "noi_dung": "Lãi FVTPL Q3 giảm 19% trong khi lỗ FVTPL tăng 23%; danh mục FVTPL 5.752 tỷ, phần lớn là trái phiếu.",
+   "nguon": [
+    "vnf1022",
+    "tbtc1022",
+    "nqs0721"
+   ]
+  },
+  {
+   "muc": "Mảng môi giới thu hẹp",
+   "noi_dung": "Doanh thu môi giới Q3/2026 giảm 57% còn 59,4 tỷ.",
+   "nguon": [
+    "vnf1022",
+    "tbtc1022"
+   ]
+  },
+  {
+   "muc": "Quy mô vốn nhỏ",
+   "noi_dung": "Ban lãnh đạo nói quy mô vốn hiện tại hạn chế cạnh tranh và việc vào mảng mới như tài sản số; tăng vốn chủ lên 11.000 tỷ là bắt buộc.",
+   "nguon": [
+    "bdt0422"
+   ]
+  },
+  {
+   "muc": "Rủi ro vĩ mô do doanh nghiệp tự nêu",
+   "noi_dung": "BCTN 2025 nêu chính sách thuế quan của Mỹ, tốc độ giảm lãi suất của Fed và áp lực tỷ giá, hút thanh khoản từ IPO lớn, xung đột Trung Đông và mặt bằng lãi suất tăng.",
+   "nguon": [
+    "bctn25"
+   ]
+  }
+ ],
+ "gioi_thieu": "Công ty chứng khoán con của Ngân hàng BIDV (51,97%), với cổ đông chiến lược Hana Securities của Hàn Quốc (35,01%) từ năm 2022. Vốn điều lệ 2.699 tỷ đồng sau đợt trả cổ tức 10% bằng cổ phiếu năm 2026; vốn chủ khoảng 5.500 tỷ, kế hoạch nâng lên trên 11.000 tỷ trong 2026–2027. Nguồn thu chính là cho vay ký quỹ (dư nợ hơn 10.250 tỷ) và lãi tài sản FVTPL; 9 tháng 2026 doanh thu tăng 39% nhưng lợi nhuận giảm nhẹ vì chi phí lãi vay tăng mạnh.",
+ "kiem_soat": {
+  "nhom": [
+   "bid"
+  ],
+  "ten_nhom": "Ngân hàng BIDV",
+  "chu_thich_co_dong": "Cổ đông lớn theo BCTN 2025 (chốt 31/12/2025, 245.365.943 cổ phần).",
+  "nguon_co_dong": [
+   "bctn25",
+   "vs1226"
+  ],
+  "ghi_chu": "BIDV nắm 51,97%, là công ty mẹ và đề cử 3/5 thành viên HĐQT, gồm Chủ tịch và Tổng Giám đốc. Hana Securities nắm 35,01%, đề cử 2 thành viên, đủ quyền phủ quyết các vấn đề cần 65% phiếu. Hai cổ đông nắm khoảng 87%.",
+  "nguon": [
+   "bctn25",
+   "bpl0331"
+  ]
+ },
+ "no_vay": {
+  "tieu_de": "Nợ vay",
+  "chu_thich": "Nợ vay chủ yếu là vay ngắn hạn để cho vay ký quỹ và mua giấy tờ có giá; vay ngắn hạn khoảng 12.090 tỷ (30/09/2026), tăng khoảng 2.490 tỷ từ đầu năm. Chi phí tài chính Q3/2026 tăng khoảng 140 tỷ (+133%), chủ yếu do lãi vay.",
+  "co_cau": {
+   "ky": "30/09/2026",
+   "chu_thich": "Theo BCTC Q3/2026 do báo chí thuật lại.",
+   "nguon": [
+    "vnf1022",
+    "dnse1028",
+    "nqs0721"
+   ],
+   "dong": [
+    [
+     "Vay ngắn hạn 30/09/2026",
+     "khoảng 12.090 tỷ (đầu năm khoảng 9.603 tỷ)",
+     [
+      "vnf1022"
+     ],
+     "trung_binh",
+     false
+    ],
+    [
+     "Nợ ngắn hạn 30/09/2026",
+     "14.031 tỷ (đầu năm 11.080 tỷ)",
+     [
+      "dnse1028"
+     ],
+     "cao",
+     false
+    ],
+    [
+     "Vay và nợ thuê tài chính ngắn hạn 30/06/2026",
+     "khoảng 11.815 tỷ, khoảng 86% tổng nợ",
+     [
+      "nqs0721"
+     ],
+     "trung_binh",
+     false
+    ],
+    [
+     "Chi phí tài chính Q3/2026",
+     "+khoảng 140 tỷ (+133%) so với cùng kỳ",
+     [
+      "vnf1022"
+     ],
+     "trung_binh",
+     true
+    ]
+   ],
+   "ghi": "Chưa có số tách vay ngân hàng, trái phiếu phát hành."
+  },
+  "chu_thich_tp": "Nguồn đã đọc không nêu trái phiếu do BSI phát hành đang lưu hành.",
+  "nguon_tp": [
+   "vnf1022"
+  ],
+  "trai_phieu": []
+ }
+}

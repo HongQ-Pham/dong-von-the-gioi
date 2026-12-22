@@ -615,93 +615,83 @@
   },
   {
    "ma": "CTD",
-   "ten": "Cotec Construction JSC",
-   "nganh": "",
+   "ten": "CTCP Xây dựng Coteccons",
+   "nganh": "Xây dựng",
    "ro": "Top 100 vốn hóa HOSE",
-   "tep": null,
-   "thu_tu": 52,
-   "ten_tam": true
+   "tep": "ctd.json",
+   "thu_tu": 52
   },
   {
    "ma": "CTR",
-   "ten": "Viettel Construction JSC",
-   "nganh": "",
+   "ten": "Tổng Công ty Cổ phần Công trình Viettel",
+   "nganh": "Xây dựng, hạ tầng viễn thông",
    "ro": "Top 100 vốn hóa HOSE",
-   "tep": null,
-   "thu_tu": 53,
-   "ten_tam": true
+   "tep": "ctr.json",
+   "thu_tu": 53
   },
   {
    "ma": "TDM",
-   "ten": "Thu Dau Mot Water JSC",
-   "nganh": "",
+   "ten": "CTCP Nước Thủ Dầu Một",
+   "nganh": "Cấp nước",
    "ro": "Top 100 vốn hóa HOSE",
-   "tep": null,
-   "thu_tu": 54,
-   "ten_tam": true
+   "tep": "tdm.json",
+   "thu_tu": 54
   },
   {
    "ma": "BSI",
-   "ten": "BIDV Securities JSC",
-   "nganh": "",
+   "ten": "CTCP Chứng khoán BIDV",
+   "nganh": "Chứng khoán",
    "ro": "Top 100 vốn hóa HOSE",
-   "tep": null,
-   "thu_tu": 55,
-   "ten_tam": true
+   "tep": "bsi.json",
+   "thu_tu": 55
   },
   {
    "ma": "PNJ",
-   "ten": "Phu Nhuan Jewelry JSC",
-   "nganh": "",
+   "ten": "CTCP Vàng bạc Đá quý Phú Nhuận",
+   "nganh": "Bán lẻ trang sức, vàng bạc đá quý",
    "ro": "Top 100 vốn hóa HOSE",
-   "tep": null,
-   "thu_tu": 56,
-   "ten_tam": true
+   "tep": "pnj.json",
+   "thu_tu": 56
   },
   {
    "ma": "PHR",
-   "ten": "Phuoc Hoa Rubber JSC",
-   "nganh": "",
+   "ten": "CTCP Cao su Phước Hòa",
+   "nganh": "Cao su thiên nhiên, khu công nghiệp",
    "ro": "Top 100 vốn hóa HOSE",
-   "tep": null,
-   "thu_tu": 57,
-   "ten_tam": true
+   "tep": "phr.json",
+   "thu_tu": 57
   },
   {
    "ma": "HDG",
-   "ten": "Ha Do Group JSC",
-   "nganh": "",
+   "ten": "CTCP Tập đoàn Hà Đô",
+   "nganh": "Năng lượng tái tạo, bất động sản",
    "ro": "Top 100 vốn hóa HOSE",
-   "tep": null,
-   "thu_tu": 58,
-   "ten_tam": true
+   "tep": "hdg.json",
+   "thu_tu": 58
   },
   {
    "ma": "DBC",
-   "ten": "Dabaco",
-   "nganh": "",
+   "ten": "CTCP Tập đoàn Dabaco Việt Nam",
+   "nganh": "Chăn nuôi, thức ăn chăn nuôi",
    "ro": "Top 100 vốn hóa HOSE",
-   "tep": null,
-   "thu_tu": 59,
-   "ten_tam": true
+   "tep": "dbc.json",
+   "thu_tu": 59
   },
   {
    "ma": "NT2",
-   "ten": "PetroVietnam Power Nhon Trach 2 JSC",
-   "nganh": "",
+   "ten": "CTCP Điện lực Dầu khí Nhơn Trạch 2",
+   "nganh": "Điện",
    "ro": "Top 100 vốn hóa HOSE",
-   "tep": null,
-   "thu_tu": 60,
-   "ten_tam": true
+   "tep": "nt2.json",
+   "thu_tu": 60
   },
   {
    "ma": "FTS",
-   "ten": "FPT Securities JSC",
-   "nganh": "",
+   "ten": "CTCP Chứng khoán FPT",
+   "nganh": "Chứng khoán",
    "ro": "Top 100 vốn hóa HOSE",
-   "tep": null,
-   "thu_tu": 61,
-   "ten_tam": true
+   "tep": "fts.json",
+   "thu_tu": 61
   },
   {
    "ma": "BHN",

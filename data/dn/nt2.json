@@ -1,0 +1,1407 @@
+{
+ "phien_ban": "2026-12-22",
+ "ten": "CTCP Điện lực Dầu khí Nhơn Trạch 2",
+ "ma": "NT2",
+ "san": "HOSE",
+ "luu_y": "Chỉ dùng thông tin đã công bố công khai. Không phải khuyến nghị đầu tư.",
+ "nguon": {
+  "bpl1021": {
+   "ten": "Báo Pháp luật — Điện lực Dầu khí Nhơn Trạch 2 (NT2) báo lãi 9 tháng tăng mạnh 57%, vượt xa kế hoạch năm",
+   "ngay": "21/10/2026",
+   "url": "https://doanhnhan.baophapluat.vn/dien-luc-dau-khi-nhon-trach-2-nt2-bao-lai-9-thang-tang-manh-57-vuot-xa-ke-hoach-nam.html",
+   "loai": "Báo chí"
+  },
+  "vdsc1021": {
+   "ten": "24HMoney (bài của chuyên viên VDSC) — NT2: Lợi nhuận quý 3 gần gấp đôi, đà tăng còn kéo dài?",
+   "ngay": "21/10/2026",
+   "url": "https://24hmoney.vn/posts/-c55a2847701.html",
+   "loai": "Tổng hợp thị trường"
+  },
+  "sb0822": {
+   "ten": "Stockbiz — Một đại gia ngành điện bốc hơi 119 tỷ đồng lợi nhuận sau soát xét",
+   "ngay": "22/08/2026",
+   "url": "https://stockbiz.vn/tin-tuc/mot-dai-gia-nganh-dien-boc-hoi-119-ty-dong-loi-nhuan-sau-soat-xet/41538060",
+   "loai": "Tổng hợp thị trường"
+  },
+  "dnse0812": {
+   "ten": "DNSE — Sản lượng và lợi nhuận tăng mạnh, NT2 tìm thêm nguồn khí mới",
+   "ngay": "12/08/2026",
+   "url": "https://www.dnse.com.vn/senses/tin-tuc/san-luong-va-loi-nhuan-tang-manh-nt2-tim-them-nguon-khi-moi-35267595",
+   "loai": "Tổng hợp thị trường"
+  },
+  "mas0729": {
+   "ten": "Chứng khoán Mirae Asset — Báo cáo cập nhật NT2 (bản lưu trên trang BSC)",
+   "ngay": "29/07/2026",
+   "url": "https://new.bsc.com.vn/Report/ReportFile/12769423",
+   "loai": "Công ty chứng khoán"
+  },
+  "dnse0720": {
+   "ten": "DNSE — BCTC quý 2/2026 NT2: lợi nhuận sau thuế công ty mẹ Q2/2026 tăng 23,53% so với cùng kỳ, đạt 403 tỷ đồng",
+   "ngay": "20/07/2026",
+   "url": "https://www.dnse.com.vn/senses/tin-tuc/bctc-quy-22026-nt2-loi-nhuan-sau-thue-cong-ty-me-q22026-tang-2353-so-voi-cung-ky-dat-403-ty-dong-35248825",
+   "loai": "Tổng hợp thị trường"
+  },
+  "bpl0709": {
+   "ten": "Báo Pháp luật — Nhơn Trạch 2 (NT2) lấy ý kiến cổ đông về phụ lục hợp đồng mua bán khí, ấn định ngày chốt quyền ngày 21/7",
+   "ngay": "09/07/2026",
+   "url": "https://doanhnhan.baophapluat.vn/nhon-trach-2-nt2-lay-y-kien-co-dong-ve-phu-luc-hop-dong-mua-ban-khi-an-dinh-ngay-chot-quyen-ngay-21-7.html",
+   "loai": "Báo chí"
+  },
+  "bpl0602": {
+   "ten": "Báo Pháp luật — Vượt kế hoạch lợi nhuận hơn 300% năm 2025, Điện lực Dầu khí Nhơn Trạch 2 (NT2) bất ngờ đặt mục tiêu \"đi lùi\"",
+   "ngay": "02/06/2026",
+   "url": "https://doanhnhan.baophapluat.vn/vuot-ke-hoach-loi-nhuan-hon-300-nam-2025-dien-luc-dau-khi-nhon-trach-2-nt2-bat-ngo-dat-muc-tieu-di-lui.html",
+   "loai": "Báo chí"
+  },
+  "bpl0508": {
+   "ten": "Báo Pháp luật — Giá khí tăng, áp lực năng lượng tái tạo bủa vây, Điện lực Dầu khí Nhơn Trạch 2 (NT2) đặt kế hoạch năm 2026 \"đi lùi\"",
+   "ngay": "08/05/2026",
+   "url": "https://doanhnhan.baophapluat.vn/gia-khi-tang-ap-luc-nang-luong-tai-tao-bua-vay-dien-luc-dau-khi-nhon-trach-2-nt2-dat-ke-hoach-nam-2026-di-lui.html",
+   "loai": "Báo chí"
+  },
+  "bpl0302": {
+   "ten": "Báo Pháp luật — Điện lực Dầu khí Nhơn Trạch 2 (NT2) dự kiến tăng tỷ lệ cổ tức lên 30% trên nền tảng lợi nhuận nghìn tỷ",
+   "ngay": "02/03/2026",
+   "url": "https://doanhnhan.baophapluat.vn/dien-luc-dau-khi-nhon-trach-2-nt2-du-kien-tang-ty-le-co-tuc-len-30-tren-nen-tang-loi-nhuan-nghin-ty.html",
+   "loai": "Báo chí"
+  },
+  "qt25": {
+   "ten": "NT2 — Báo cáo tình hình quản trị công ty năm 2025 (công bố thông tin)",
+   "ngay": "26/01/2026",
+   "url": "https://mobiv2.fireant.vn/News/NewsAttachedFile/1856278",
+   "loai": "Doanh nghiệp tự công bố"
+  },
+  "gt0115": {
+   "ten": "NT2 — Văn bản giải trình biến động kết quả kinh doanh quý 4/2025",
+   "ngay": "15/01/2026",
+   "url": "https://static2.vietstock.vn/vietstock/2026/1/19/20260118___nt2___fs_q4_2025___explanation.pdf",
+   "loai": "Doanh nghiệp tự công bố"
+  },
+  "tcct0725": {
+   "ten": "Tạp chí Công Thương — Điện lực Nhơn Trạch 2 (NT2): Vượt xa mục tiêu lãi cả năm, có hơn 3.400 tỷ tiền gửi ngân hàng",
+   "ngay": "21/07/2025",
+   "url": "https://tapchicongthuong.vn/dien-luc-nhon-trach-2--nt2-vuot-xa-muc-tieu-lai-ca-nam--co-hon-3-400-ty-tien-gui-ngan-hang-146026.htm",
+   "loai": "Báo chí"
+  }
+ },
+ "thuc_the": [
+  {
+   "id": "nt2",
+   "ten": "CTCP Điện lực Dầu khí Nhơn Trạch 2",
+   "loai": "cong_ty",
+   "ma": "NT2",
+   "san": "HOSE",
+   "nganh": "Điện",
+   "ngan": "Nhơn Trạch 2 (NT2)",
+   "trungtam": true,
+   "mo_ta": "Vốn điều lệ 2.878,76 tỷ đồng (01/2026). Tổng tài sản 11.107 tỷ đồng, vốn chủ hơn 5.421 tỷ đồng (30/09/2026)."
+  },
+  {
+   "id": "pow",
+   "ten": "Tổng Công ty Điện lực Dầu khí Việt Nam – CTCP",
+   "loai": "cong_ty",
+   "ma": "POW",
+   "san": "HOSE",
+   "ngan": "PV Power",
+   "vai": "Công ty mẹ"
+  },
+  {
+   "id": "pvgas",
+   "ten": "Tổng Công ty Khí Việt Nam – CTCP (PV GAS)",
+   "loai": "cong_ty",
+   "ma": "GAS",
+   "ngan": "PV GAS",
+   "vai": "Nhà cung cấp khí"
+  },
+  {
+   "id": "shb",
+   "ten": "Ngân hàng TMCP Sài Gòn – Hà Nội (SHB)",
+   "loai": "ngan_hang",
+   "ma": "SHB",
+   "ngan": "SHB",
+   "vai": "Nơi gửi phần lớn tiền gửi có kỳ hạn"
+  },
+  {
+   "id": "siemens",
+   "ten": "Liên danh Siemens Energy",
+   "loai": "cong_ty",
+   "ngan": "Siemens Energy",
+   "nuoc_ngoai": true,
+   "vai": "Nhà thầu bảo trì dài hạn thiết bị chính"
+  },
+  {
+   "id": "hai",
+   "ten": "Uông Ngọc Hải",
+   "loai": "ca_nhan",
+   "vai": "Chủ tịch HĐQT; đại diện vốn PV Power"
+  },
+  {
+   "id": "nhan",
+   "ten": "Ngô Đức Nhân",
+   "loai": "ca_nhan",
+   "vai": "Thành viên HĐQT kiêm Giám đốc; đại diện vốn PV Power"
+  },
+  {
+   "id": "lna",
+   "ten": "Lương Ngọc Anh",
+   "loai": "ca_nhan",
+   "vai": "Thành viên HĐQT",
+   "an_vai": true
+  },
+  {
+   "id": "lan",
+   "ten": "Phan Thị Thúy Lan",
+   "loai": "ca_nhan",
+   "vai": "Thành viên HĐQT độc lập",
+   "an_vai": true
+  }
+ ],
+ "quan_he": [
+  {
+   "tu": "pow",
+   "den": "nt2",
+   "loai": "so_huu",
+   "ty_le": 59.37,
+   "ngay": "26/01/2026",
+   "nguon": [
+    "qt25"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Tổng 170.926.080 cổ phiếu, chia hai người đại diện: ông Uông Ngọc Hải 101.835.833 cp (35,37%) và ông Ngô Đức Nhân 69.090.247 cp (24,00%)."
+  },
+  {
+   "tu": "hai",
+   "den": "nt2",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "26/01/2026",
+   "nguon": [
+    "qt25"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Chủ tịch HĐQT; đại diện 35,37% vốn của PV Power"
+  },
+  {
+   "tu": "nhan",
+   "den": "nt2",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "26/01/2026",
+   "nguon": [
+    "qt25"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Thành viên HĐQT kiêm Giám đốc (người điều hành cao nhất); đại diện 24,00% vốn của PV Power"
+  },
+  {
+   "tu": "lna",
+   "den": "nt2",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "26/01/2026",
+   "nguon": [
+    "qt25"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Thành viên HĐQT"
+  },
+  {
+   "tu": "lan",
+   "den": "nt2",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "28/05/2026",
+   "nguon": [
+    "bpl0602",
+    "qt25"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Báo Pháp luật ghi bà được ĐHĐCĐ 28/05/2026 bầu bổ sung; báo cáo quản trị 01/2026 đã có tên bà trong danh sách HĐQT.",
+   "chuc": "Thành viên HĐQT độc lập"
+  },
+  {
+   "tu": "pvgas",
+   "den": "nt2",
+   "loai": "kinh_doanh",
+   "ty_le": null,
+   "ngay": "09/07/2026",
+   "nguon": [
+    "bpl0709",
+    "bpl1021"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Hợp đồng mua bán khí số 44/2010; phụ lục số 13 lấy ý kiến cổ đông 30/07–12/08/2026. Phải trả PV GAS gần 2.618 tỷ (30/09/2026), gấp đôi đầu năm."
+  },
+  {
+   "tu": "nt2",
+   "den": "shb",
+   "loai": "kinh_doanh",
+   "ty_le": null,
+   "ngay": "30/09/2026",
+   "nguon": [
+    "bpl1021"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Đầu tư tài chính ngắn hạn hơn 5.362 tỷ, chủ yếu tiền gửi có kỳ hạn tại SHB."
+  },
+  {
+   "tu": "siemens",
+   "den": "nt2",
+   "loai": "kinh_doanh",
+   "ty_le": null,
+   "ngay": "22/08/2026",
+   "nguon": [
+    "sb0822"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Hợp đồng bảo trì dài hạn thiết bị chính cho 100.000 giờ vận hành tiếp theo của mỗi tổ máy."
+  }
+ ],
+ "tai_chinh": {
+  "chinh": [
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 7803,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1021"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn\"; +44%; 95% kế hoạch năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 906,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1021"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn\"; +57%; gấp 2,1 lần kế hoạch 430 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 11107,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1021"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+gần 20% từ đầu năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Đầu tư tài chính ngắn hạn",
+    "gia_tri": 5362,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1021"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn\"; +gần 40%, chủ yếu tiền gửi có kỳ hạn tại SHB",
+    "cach_tinh": ""
+   }
+  ],
+  "quy": [
+   {
+    "ky": "Q2/2025",
+    "gia_tri": 2081,
+    "nguon": [
+     "tcct0725"
+    ],
+    "ghi": "Khoảng 2.081 tỷ"
+   },
+   {
+    "ky": "Q1/2026",
+    "gia_tri": 2171.6,
+    "nguon": [
+     "bpl0508"
+    ],
+    "ghi": "+52,2%"
+   },
+   {
+    "ky": "Q2/2026",
+    "gia_tri": 2825,
+    "nguon": [
+     "mas0729"
+    ],
+    "ghi": "+36%"
+   },
+   {
+    "ky": "Q3/2026",
+    "gia_tri": 2807,
+    "nguon": [
+     "bpl1021",
+     "vdsc1021"
+    ],
+    "ghi": "+46%"
+   }
+  ],
+  "kqkd": [
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 2807,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1021",
+     "vdsc1021"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+46%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Giá vốn hàng bán",
+    "gia_tri": 2317,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1021"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+34%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận gộp",
+    "gia_tri": 490,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1021"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Gần\"; gấp 2,4 lần; biên gộp từ 10% lên 17% (VDSC)",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận hoạt động tài chính",
+    "gia_tri": 65,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1021"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn\"; gấp đôi cùng kỳ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chi phí quản lý doanh nghiệp",
+    "gia_tri": 29,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1021"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Gần\"",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 419,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1021",
+     "vdsc1021"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Gần\"; +95%; VDSC ghi 418 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 7803,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1021"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn\"; +44%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Giá vốn hàng bán",
+    "gia_tri": 6739,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1021"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Gần\"; +40%; biên gộp từ 11,33% lên 13,65%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chi phí nguyên vật liệu",
+    "gia_tri": 6190,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1021"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+58%; chủ yếu khí",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu tài chính",
+    "gia_tri": 226,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1021",
+     "vdsc1021"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn\"; +92%; lãi tiền gửi gần 224 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chi phí đi vay",
+    "gia_tri": 67,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1021"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn\"; tổng chi phí tài chính hơn 68 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chi phí quản lý doanh nghiệp",
+    "gia_tri": 89,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1021"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Gần\"; gấp 2,2 lần",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 906,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1021"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn\"; +57%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 4996.2,
+    "don_vi": "tỷ đồng",
+    "ky": "6T/2026",
+    "nguon": [
+     "dnse0720",
+     "mas0729"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+42,4%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế (BCTC tự lập)",
+    "gia_tri": 583,
+    "don_vi": "tỷ đồng",
+    "ky": "6T/2026",
+    "nguon": [
+     "dnse0720",
+     "mas0729"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+60,5%; trước soát xét",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế (sau soát xét)",
+    "gia_tri": 488,
+    "don_vi": "tỷ đồng",
+    "ky": "6T/2026",
+    "nguon": [
+     "sb0822"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"; giảm 95,3 tỷ vì giá vốn tăng 119 tỷ chi phí bảo dưỡng định kỳ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 2825,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "mas0729"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+36%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế (BCTC tự lập)",
+    "gia_tri": 403,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "dnse0720",
+     "mas0729"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+23,5%; trước soát xét",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 2171.6,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1/2026",
+    "nguon": [
+     "bpl0508",
+     "bpl0602"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+52,2%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 179.9,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1/2026",
+    "nguon": [
+     "bpl0508",
+     "bpl0602"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+387%; biên gộp từ 3,1% lên 10%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu và thu nhập khác",
+    "gia_tri": 2420.1,
+    "don_vi": "tỷ đồng",
+    "ky": "Q4/2025",
+    "nguon": [
+     "gt0115"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+33%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 475.3,
+    "don_vi": "tỷ đồng",
+    "ky": "Q4/2025",
+    "nguon": [
+     "gt0115"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Cùng kỳ 89,6 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 422.2,
+    "don_vi": "tỷ đồng",
+    "ky": "Q4/2025",
+    "nguon": [
+     "gt0115"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+466%; doanh thu điện tăng 32,7%, giá vốn tăng 11,4%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 7803,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "bpl0302"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "+31%; trùng đúng với số 9T/2026 của bài khác, chưa kiểm được với BCTC",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận gộp",
+    "gia_tri": 1093,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "bpl0302"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 1000,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "bpl0302"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Gần\"; gấp 12 lần 2024. Bài khác ghi hơn 1.130 tỷ, xem đối chiếu",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu kế hoạch",
+    "gia_tri": 8170.1,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2026",
+    "nguon": [
+     "bpl0508",
+     "bpl0602"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Gần như đi ngang 2025",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "LNST kế hoạch",
+    "gia_tri": 430,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2026",
+    "nguon": [
+     "bpl0508",
+     "bpl0602"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−khoảng 62%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 2081,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2025",
+    "nguon": [
+     "tcct0725"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"; −5%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 326.2,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2025",
+    "nguon": [
+     "tcct0725"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   }
+  ],
+  "can_doi": [
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 11107,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1021"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+gần 20%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Đầu tư tài chính ngắn hạn",
+    "gia_tri": 5362,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1021",
+     "vdsc1021"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn\"; chủ yếu tiền gửi tại SHB",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Nợ phải trả",
+    "gia_tri": 5686,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1021"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn\"; +gần 29%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Phải trả PV GAS",
+    "gia_tri": 2618,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1021"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Gần\"; gấp 2 lần đầu năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vốn chủ sở hữu",
+    "gia_tri": 5421,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1021"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn\"; +gần 12%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vay ngắn hạn",
+    "gia_tri": 1661.11,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "dnse0720",
+     "mas0729"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−5,74% từ đầu năm; không có vay dài hạn",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tiền và đầu tư ngắn hạn",
+    "gia_tri": 4727,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "mas0729"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "44% tổng tài sản",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Nguyên giá tài sản cố định",
+    "gia_tri": 11376.78,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "dnse0720"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tiền gửi",
+    "gia_tri": 3737,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "bpl0302"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+1.484 tỷ trong năm; khoảng 41% tổng tài sản",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vay ngắn hạn",
+    "gia_tri": 1762,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "bpl0302"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Không có vay dài hạn",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "LNST chưa phân phối",
+    "gia_tri": 1624,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "bpl0302"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vốn góp chủ sở hữu",
+    "gia_tri": 2878.76,
+    "don_vi": "tỷ đồng",
+    "ky": "01/2026",
+    "nguon": [
+     "qt25",
+     "dnse0720"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 8714,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2025",
+    "nguon": [
+     "tcct0725"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vay ngắn hạn ngân hàng",
+    "gia_tri": 1988,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2025",
+    "nguon": [
+     "tcct0725"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"",
+    "cach_tinh": ""
+   }
+  ],
+  "tinh_ra": [
+   {
+    "chi_tieu": "Nợ phải trả / vốn chủ sở hữu",
+    "cong_thuc": "5.686 / 5.421",
+    "ket_qua": 1.05,
+    "don_vi": "lần",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1021"
+    ],
+    "tin_cay": "trung_binh"
+   },
+   {
+    "chi_tieu": "Vốn chủ sở hữu đầu năm 2026 suy ra",
+    "cong_thuc": "5.421 / 1,12",
+    "ket_qua": 4840,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "bpl1021"
+    ],
+    "tin_cay": "trung_binh"
+   },
+   {
+    "chi_tieu": "Tiền và đầu tư ngắn hạn trừ vay",
+    "cong_thuc": "4.727 − 1.661",
+    "ket_qua": 3066,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "mas0729",
+     "dnse0720"
+    ],
+    "tin_cay": "cao"
+   },
+   {
+    "chi_tieu": "LNST Q2/2026 sau soát xét suy ra",
+    "cong_thuc": "488 − 179,9",
+    "ket_qua": 308,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "sb0822",
+     "bpl0508"
+    ],
+    "tin_cay": "trung_binh"
+   },
+   {
+    "chi_tieu": "LNST 9T/2026 tự cộng",
+    "cong_thuc": "488 (6T soát xét) + 419 (Q3)",
+    "ket_qua": 907,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "sb0822",
+     "bpl1021"
+    ],
+    "tin_cay": "trung_binh"
+   },
+   {
+    "chi_tieu": "Doanh thu 9T/2026 tự cộng",
+    "cong_thuc": "4.996,2 + 2.807",
+    "ket_qua": 7803.2,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "dnse0720",
+     "bpl1021"
+    ],
+    "tin_cay": "cao"
+   },
+   {
+    "chi_tieu": "Tỷ lệ hoàn thành kế hoạch doanh thu",
+    "cong_thuc": "7.803 / 8.170,1",
+    "ket_qua": 95.5,
+    "don_vi": "%",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1021",
+     "bpl0508"
+    ],
+    "tin_cay": "cao"
+   },
+   {
+    "chi_tieu": "Tỷ lệ hoàn thành kế hoạch LNST",
+    "cong_thuc": "906 / 430",
+    "ket_qua": 210.7,
+    "don_vi": "%",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1021",
+     "bpl0508"
+    ],
+    "tin_cay": "cao"
+   }
+  ]
+ },
+ "hoat_dong": [
+  {
+   "chi_tieu": "Sản lượng điện",
+   "gia_tri": 1160,
+   "don_vi": "triệu kWh",
+   "ky": "Q3/2026",
+   "nguon": [
+    "vdsc1021"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "\"Khoảng\" 1,16 tỷ kWh; +47%",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Sản lượng điện",
+   "gia_tri": 1195,
+   "don_vi": "triệu kWh",
+   "ky": "Q2/2026",
+   "nguon": [
+    "dnse0812",
+    "mas0729"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "+54%; Qc quý 973 triệu kWh",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Sản lượng điện",
+   "gia_tri": 2141,
+   "don_vi": "triệu kWh",
+   "ky": "6T/2026",
+   "nguon": [
+    "dnse0812",
+    "mas0729"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "+56,4%",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Sản lượng hợp đồng (Qc)",
+   "gia_tri": 1870,
+   "don_vi": "triệu kWh",
+   "ky": "6T/2026",
+   "nguon": [
+    "dnse0812",
+    "mas0729"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "+17,8%",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Giá bán điện bình quân",
+   "gia_tri": 2334,
+   "don_vi": "đồng/kWh",
+   "ky": "6T/2026",
+   "nguon": [
+    "dnse0812"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "\"Khoảng\"; −8,9%",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Giá khí đầu vào bình quân",
+   "gia_tri": 9.98,
+   "don_vi": "USD/MMBTU",
+   "ky": "6T/2026",
+   "nguon": [
+    "dnse0812",
+    "mas0729"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "\"Khoảng\"; +4,4%; Mirae Asset ghi khoảng 9,9",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Chi phí khấu hao",
+   "gia_tri": 76.5,
+   "don_vi": "tỷ đồng",
+   "ky": "6T/2026",
+   "nguon": [
+    "dnse0812"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "\"Khoảng\"; cùng kỳ 343,5 tỷ. 9T/2026 giảm khoảng 400 tỷ (VDSC)",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Khung giá phát điện tối đa",
+   "gia_tri": 3410.64,
+   "don_vi": "đồng/kWh",
+   "ky": "Năm 2026",
+   "nguon": [
+    "dnse0812"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Sản lượng khí mỏ Hải Thạch – Mộc Tinh dự kiến",
+   "gia_tri": 11.27,
+   "don_vi": "tỷ Sm3",
+   "ky": "2026–2039",
+   "nguon": [
+    "dnse0812"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Gồm 2,39 tỷ hiện hữu và 8,88 tỷ tăng thêm; phân bổ cho nhiều đơn vị, phần riêng của NT2 chưa công bố",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Giá khí tại mỏ phần tăng thêm",
+   "gia_tri": 7.38,
+   "don_vi": "USD/MMBTU",
+   "ky": "Đầu năm 2026",
+   "nguon": [
+    "dnse0812"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Tăng 2%/năm, chưa gồm VAT",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Sản lượng điện",
+   "gia_tri": 3120,
+   "don_vi": "triệu kWh",
+   "ky": "Năm 2025",
+   "nguon": [
+    "bpl0302"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "+14%; khoảng 90% kế hoạch (Báo Pháp luật 06/2026)",
+   "cach_tinh": ""
+  }
+ ],
+ "su_kien": [
+  {
+   "ngay": "2026-01-15",
+   "noi_dung": "Giải trình KQKD Q4/2025: LNST 422,2 tỷ, gấp 5,7 lần cùng kỳ",
+   "loai": "ket_qua",
+   "nguon": [
+    "gt0115"
+   ]
+  },
+  {
+   "ngay": "2026-01-26",
+   "noi_dung": "Công bố báo cáo quản trị năm 2025: PV Power nắm 59,37% qua hai người đại diện",
+   "loai": "co_dong",
+   "nguon": [
+    "qt25"
+   ]
+  },
+  {
+   "ngay": "2026-05-08",
+   "noi_dung": "Công bố tài liệu ĐHĐCĐ: kế hoạch doanh thu 8.170 tỷ, LNST 430 tỷ (−62%), cổ tức 2025 tiền mặt 10%, dự kiến 15% cho 2026",
+   "loai": "quan_tri",
+   "nguon": [
+    "bpl0508"
+   ]
+  },
+  {
+   "ngay": "2026-05-28",
+   "noi_dung": "ĐHĐCĐ 2026 thông qua kế hoạch; bầu bà Phan Thị Thúy Lan làm thành viên HĐQT độc lập, ông Nguyễn Thành Nam vào Ban kiểm soát",
+   "loai": "quan_tri",
+   "nguon": [
+    "bpl0602"
+   ]
+  },
+  {
+   "ngay": "2026-07-09",
+   "noi_dung": "HĐQT lấy ý kiến cổ đông bằng văn bản về Phụ lục 13 hợp đồng mua bán khí với PV GAS; chốt danh sách 21/07, bỏ phiếu 30/07–12/08/2026",
+   "loai": "quan_tri",
+   "nguon": [
+    "bpl0709",
+    "dnse0812"
+   ]
+  },
+  {
+   "ngay": "2026-07-20",
+   "noi_dung": "BCTC tự lập Q2/2026: LNST 403 tỷ, 6 tháng 583 tỷ",
+   "loai": "ket_qua",
+   "nguon": [
+    "dnse0720"
+   ]
+  },
+  {
+   "ngay": "2026-08-22",
+   "noi_dung": "BCTC soát xét 6T/2026: LNST giảm 95,3 tỷ còn khoảng 488 tỷ do ghi thêm chi phí bảo dưỡng",
+   "loai": "ket_qua",
+   "nguon": [
+    "sb0822"
+   ]
+  },
+  {
+   "ngay": "2026-10-21",
+   "noi_dung": "KQKD 9 tháng: doanh thu hơn 7.803 tỷ, LNST hơn 906 tỷ (+57%), gấp 2,1 lần kế hoạch năm",
+   "loai": "ket_qua",
+   "nguon": [
+    "bpl1021"
+   ]
+  }
+ ],
+ "doi_chieu": [
+  {
+   "chi_tieu": "LNST năm 2025",
+   "cac_so": [
+    [
+     "gần 1.000 tỷ",
+     "Báo Pháp luật 02/03/2026",
+     "bpl0302"
+    ],
+    [
+     "hơn 1.130 tỷ",
+     "Báo Pháp luật 08/05 và 02/06/2026",
+     "bpl0508"
+    ]
+   ],
+   "ket_luan": "Q4/2025 (422,2 tỷ) cộng 9T/2025 suy từ mức tăng 57% (khoảng 577 tỷ) ra gần 1.000 tỷ, nghiêng về số này. Chưa rõ cơ sở số 1.130 tỷ; cần BCTC kiểm toán 2025."
+  },
+  {
+   "chi_tieu": "LNST 6T/2026",
+   "cac_so": [
+    [
+     "583 tỷ (tự lập)",
+     "DNSE, Mirae Asset",
+     "dnse0720"
+    ],
+    [
+     "khoảng 488 tỷ (soát xét)",
+     "Stockbiz",
+     "sb0822"
+    ]
+   ],
+   "ket_luan": "Soát xét ghi thêm chi phí bảo dưỡng; dùng 488 tỷ. LNST 9T hơn 906 tỷ khớp với 488 + 419."
+  },
+  {
+   "chi_tieu": "LNST Q3/2026",
+   "cac_so": [
+    [
+     "gần 419 tỷ",
+     "Báo Pháp luật",
+     "bpl1021"
+    ],
+    [
+     "418 tỷ",
+     "VDSC",
+     "vdsc1021"
+    ]
+   ],
+   "ket_luan": "Lệch do làm tròn."
+  },
+  {
+   "chi_tieu": "Giá khí bình quân 6T/2026",
+   "cac_so": [
+    [
+     "khoảng 9,98 USD/MMBTU",
+     "DNSE",
+     "dnse0812"
+    ],
+    [
+     "khoảng 9,9 USD/MMBTU",
+     "Mirae Asset",
+     "mas0729"
+    ]
+   ],
+   "ket_luan": "Lệch do làm tròn."
+  },
+  {
+   "chi_tieu": "Kế hoạch doanh thu 2026",
+   "cac_so": [
+    [
+     "8.170,1 tỷ",
+     "Báo Pháp luật 05/2026",
+     "bpl0508"
+    ],
+    [
+     "8.200 tỷ",
+     "Báo Pháp luật 10/2026",
+     "bpl1021"
+    ]
+   ],
+   "ket_luan": "Làm tròn; dùng 8.170,1 tỷ."
+  }
+ ],
+ "chua_co": [
+  "BCTC kiểm toán 2025: doanh thu, LNTT, LNST, tổng tài sản đầu năm 2026 công bố trực tiếp (doanh thu 2025 7.803 tỷ trùng số 9T/2026, cần kiểm).",
+  "LNTT Q1, Q2, Q3/2026 và 9T/2026.",
+  "Vay, tiền và tương đương tiền tại 30/09/2026; dòng tiền 9T/2026.",
+  "Sản lượng Qc quý 3 và 9 tháng 2026; giá khí quý 3/2026.",
+  "Cổ đông lớn ngoài PV Power; tỷ lệ sở hữu của thành viên HĐQT.",
+  "Ngày chi trả cổ tức 2025 (10%, khoảng 287,9 tỷ).",
+  "Công suất nhà máy theo nguồn riêng của NT2."
+ ],
+ "rui_ro": [
+  {
+   "muc": "Nguồn khí suy giảm",
+   "noi_dung": "Nguồn khí Đông Nam Bộ đang giảm, nguồn hiện hữu dự kiến cạn khoảng năm 2030; lượng khí tăng thêm từ Hải Thạch – Mộc Tinh dành riêng cho NT2 chưa công bố.",
+   "nguon": [
+    "dnse0812",
+    "bpl0508"
+   ]
+  },
+  {
+   "muc": "Giá khí đầu vào",
+   "noi_dung": "Giá khí tăng mạnh tháng 3–5/2026 do căng thẳng Trung Đông; nếu giá khí cao kéo dài, EVN có thể giảm huy động Qc từ NT2. Giá ưu đãi của khí tăng thêm sẽ thu hẹp dần.",
+   "nguon": [
+    "mas0729",
+    "dnse0812",
+    "bpl0508"
+   ]
+  },
+  {
+   "muc": "Phân bổ Qc và năng lượng tái tạo",
+   "noi_dung": "Công ty nêu phân bổ sản lượng hợp đồng và sức ép từ năng lượng tái tạo là lý do đặt kế hoạch lợi nhuận 2026 giảm 62%.",
+   "nguon": [
+    "bpl0508",
+    "bpl0602"
+   ]
+  },
+  {
+   "muc": "Giá bán điện giảm",
+   "noi_dung": "Giá bán bình quân 6T/2026 giảm 8,9% còn khoảng 2.334 đồng/kWh.",
+   "nguon": [
+    "dnse0812"
+   ]
+  },
+  {
+   "muc": "Chi phí bảo dưỡng lớn",
+   "noi_dung": "Soát xét 6T/2026 ghi thêm 119 tỷ chi phí sửa chữa, bảo dưỡng định kỳ theo hợp đồng dài hạn với liên danh Siemens Energy, LNST giảm 95,3 tỷ.",
+   "nguon": [
+    "sb0822"
+   ]
+  }
+ ],
+ "gioi_thieu": "Công ty vận hành Nhà máy điện khí Nhơn Trạch 2 tại Đồng Nai, là công ty con của PV Power (nắm 59,37%), mua khí từ PV GAS và bán điện theo sản lượng hợp đồng (Qc) cùng thị trường điện. Vốn điều lệ 2.878,76 tỷ đồng. Năm 2026 công ty đặt kế hoạch LNST chỉ 430 tỷ đồng, nhưng 9 tháng đã lãi hơn 906 tỷ (+57%) nhờ sản lượng tăng mạnh và khấu hao giảm; không có vay dài hạn, tiền gửi ngắn hạn hơn 5.300 tỷ đồng. Thách thức chính là nguồn khí hiện hữu suy giảm và giá khí đầu vào.",
+ "kiem_soat": {
+  "nhom": [
+   "pow"
+  ],
+  "ten_nhom": "PV Power (Tổng Công ty Điện lực Dầu khí Việt Nam)",
+  "chu_thich_co_dong": "Theo báo cáo tình hình quản trị năm 2025 (công bố 26/01/2026), qua hai người đại diện vốn.",
+  "nguon_co_dong": [
+   "qt25"
+  ],
+  "ghi_chu": "PV Power nắm 59,37%, chi phối quá bán. Chủ tịch HĐQT và Giám đốc NT2 đều là người đại diện vốn PV Power. Nguồn đã đọc không nêu cổ đông lớn khác.",
+  "nguon": [
+   "qt25"
+  ]
+ },
+ "no_vay": {
+  "tieu_de": "Nợ vay",
+  "chu_thich": "Chỉ có vay ngắn hạn ngân hàng, không có vay dài hạn. Vay 1.661 tỷ (30/06/2026) thấp hơn nhiều tiền và đầu tư ngắn hạn 4.727 tỷ, nên công ty ở vị thế tiền ròng. Khoản phải trả lớn nhất là tiền khí cho PV GAS.",
+  "co_cau": {
+   "ky": "30/06/2026",
+   "chu_thich": "Theo BCTC quý do báo chí và công ty chứng khoán thuật lại.",
+   "nguon": [
+    "dnse0720",
+    "mas0729",
+    "bpl0302",
+    "bpl1021"
+   ],
+   "dong": [
+    [
+     "Vay ngắn hạn 30/06/2026",
+     "1.661,11 tỷ, −5,74% từ đầu năm",
+     [
+      "dnse0720",
+      "mas0729"
+     ],
+     "cao",
+     false
+    ],
+    [
+     "Vay ngắn hạn 31/12/2025",
+     "1.762 tỷ",
+     [
+      "bpl0302"
+     ],
+     "cao",
+     false
+    ],
+    [
+     "Vay dài hạn",
+     "Không có",
+     [
+      "mas0729",
+      "bpl0302"
+     ],
+     "cao",
+     false
+    ],
+    [
+     "Chi phí đi vay 9T/2026",
+     "hơn 67 tỷ",
+     [
+      "bpl1021"
+     ],
+     "trung_binh",
+     false
+    ],
+    [
+     "Phải trả PV GAS 30/09/2026",
+     "gần 2.618 tỷ, gấp đôi đầu năm",
+     [
+      "bpl1021"
+     ],
+     "trung_binh",
+     true
+    ]
+   ],
+   "ghi": "Chưa có số vay tại 30/09/2026."
+  }
+ }
+}

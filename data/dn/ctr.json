@@ -1,0 +1,1480 @@
+{
+ "phien_ban": "2026-12-22",
+ "ten": "Tổng Công ty Cổ phần Công trình Viettel",
+ "ma": "CTR",
+ "san": "HOSE",
+ "luu_y": "Chỉ dùng thông tin đã công bố công khai. Không phải khuyến nghị đầu tư.",
+ "nguon": {
+  "bpl1226": {
+   "ten": "Báo Pháp luật — Viettel Construction (CTR) hoàn thành kế hoạch lợi nhuận năm 2026 chỉ sau 11 tháng",
+   "ngay": "17/12/2026",
+   "url": "https://doanhnhan.baophapluat.vn/viettel-construction-ctr-hoan-thanh-ke-hoach-loi-nhuan-nam-2026-chi-sau-11-thang.html",
+   "loai": "Báo chí"
+  },
+  "vb1026": {
+   "ten": "Việt Báo — Viettel Construction nắm hơn 4.200 tỷ đồng tiền và tiền gửi, công nợ tăng mạnh",
+   "ngay": "27/10/2026",
+   "url": "https://vietbao.vn/viettel-construction-nam-hon-4200-ty-dong-tien-va-tien-gui-cong-no-tang-manh-613277.html",
+   "loai": "Báo chí"
+  },
+  "bpl1026": {
+   "ten": "Báo Pháp luật — Viettel Construction (CTR) đạt 617 tỷ đồng lợi nhuận trước thuế trong 9 tháng",
+   "ngay": "16/10/2026",
+   "url": "https://doanhnhan.baophapluat.vn/viettel-construction-ctr-dat-617-ty-dong-loi-nhuan-truoc-thue-trong-9-thang.html",
+   "loai": "Báo chí"
+  },
+  "mka1026": {
+   "ten": "Mekong ASEAN — Chủ tịch Viettel Construction: không đặt cược tương lai vào một ngành kinh doanh duy nhất",
+   "ngay": "13/10/2026",
+   "url": "https://mekongasean.vn/chu-tich-viettel-construction-khong-dat-cuoc-tuong-lai-vao-mot-nganh-kinh-doanh-duy-nhat-60563.html",
+   "loai": "Báo chí"
+  },
+  "tcct0826": {
+   "ten": "Tạp chí Công Thương — Viettel Construction: Chuyển giao vị trí Tổng Giám đốc, tiếp nối hành trình phát triển mới",
+   "ngay": "01/08/2026",
+   "url": "https://tapchicongthuong.vn/viettel-construction--chuyen-giao-vi-tri-tong-giam-doc--tiep-noi-hanh-trinh-phat-trien-moi-538190.htm",
+   "loai": "Báo chí"
+  },
+  "cafef0726": {
+   "ten": "CafeF — Viettel Construction có Tổng giám đốc mới",
+   "ngay": "31/07/2026",
+   "url": "https://cafef.vn/viettel-construction-co-tong-giam-doc-moi-188260731144429388.chn",
+   "loai": "Báo chí"
+  },
+  "dnse0726a": {
+   "ten": "DNSE — Viettel Construction báo lãi quý cao kỷ lục, tài sản gần 10.000 tỷ đồng",
+   "ngay": "30/07/2026",
+   "url": "https://www.dnse.com.vn/senses/tin-tuc/viettel-construction-bao-lai-quy-cao-ky-luc-tai-san-gan-10000-ty-dong-35253798",
+   "loai": "Tổng hợp thị trường"
+  },
+  "dnse0726b": {
+   "ten": "DNSE — BCTC quý 2/2026 CTR: LNST công ty mẹ Q2/2026 tăng 18,34% so với cùng kỳ, đạt 171,85 tỷ đồng",
+   "ngay": "29/07/2026",
+   "url": "https://www.dnse.com.vn/senses/tin-tuc/bctc-quy-22026-ctr-loi-nhuan-sau-thue-cong-ty-me-q22026-tang-1834-so-voi-cung-ky-dat-17185-ty-dong-35252605",
+   "loai": "Tổng hợp thị trường"
+  },
+  "dnse0726c": {
+   "ten": "DNSE — Viettel Construction hoàn tất phát hành gần 14 triệu cổ phiếu trả cổ tức",
+   "ngay": "22/07/2026",
+   "url": "https://www.dnse.com.vn/senses/tin-tuc/viettel-construction-hoan-tat-phat-hanh-gan-14-trieu-co-phieu-tra-co-tuc-35249537",
+   "loai": "Tổng hợp thị trường"
+  },
+  "tcct0726": {
+   "ten": "Tạp chí Công Thương — Loạt lĩnh vực chủ chốt tăng trưởng mạnh, Viettel Construction (CTR) báo lãi nửa đầu năm tăng 20%",
+   "ngay": "21/07/2026",
+   "url": "https://tapchicongthuong.vn/loat-linh-vuc-chu-chot-tang-truong-manh--viettel-construction--ctr--bao-lai-nua-dau-nam-tang-20-535549.htm",
+   "loai": "Báo chí"
+  },
+  "bpl0526": {
+   "ten": "Báo Pháp luật — Lãi quý I/2026 tăng trưởng mạnh, Viettel Construction (CTR) dự kiến phát hành hơn 13,7 triệu cổ phiếu để trả cổ tức",
+   "ngay": "27/05/2026",
+   "url": "https://doanhnhan.baophapluat.vn/lai-quy-i-2026-tang-truong-manh-viettel-construction-ctr-du-kien-phat-hanh-hon-13-7-trieu-co-phieu-de-tra-co-tuc.html",
+   "loai": "Báo chí"
+  },
+  "tcct0426": {
+   "ten": "Tạp chí Công Thương — Viettel Construction: Đặt mục tiêu lợi nhuận 2026 cao kỷ lục",
+   "ngay": "24/04/2026",
+   "url": "https://tapchicongthuong.vn/viettel-construction--dat-muc-tieu-loi-nhuan-2026-cao-ky-luc-512657.htm",
+   "loai": "Báo chí"
+  },
+  "tttc0426b": {
+   "ten": "Thị trường Tài chính Tiền tệ — Viettel Construction đặt mục tiêu kinh doanh cao kỷ lục, tự tin tham gia mảng bất động sản với thương hiệu Viettel Home",
+   "ngay": "22/04/2026",
+   "url": "https://thitruongtaichinhtiente.vn/viettel-construction-dat-muc-tieu-kinh-doanh-cao-ky-luc-tu-tin-tham-gia-mang-bat-dong-san-voi-thuong-hieu-viettel-home-82355.html",
+   "loai": "Báo chí"
+  },
+  "tttc0426": {
+   "ten": "Thị trường Tài chính Tiền tệ — Viettel Construction đặt mục tiêu doanh thu hơn 15.600 tỷ đồng, cổ tức lên đến 27%",
+   "ngay": "09/04/2026",
+   "url": "https://thitruongtaichinhtiente.vn/viettel-construction-dat-muc-tieu-doanh-thu-hon-15-600-ty-dong-co-tuc-len-den-27-81986.html",
+   "loai": "Báo chí"
+  },
+  "vnn0126": {
+   "ten": "VietNamNet — Viettel Construction hoàn thành toàn diện kế hoạch 2025",
+   "ngay": "27/01/2026",
+   "url": "https://vietnamnet.vn/viettel-construction-hoan-thanh-toan-dien-ke-hoach-2025-2485432.html",
+   "loai": "Báo chí"
+  },
+  "mas0825": {
+   "ten": "Chứng khoán Mirae Asset — CTR: Duy trì tăng trưởng dù các mảng phân hóa",
+   "ngay": "13/08/2025",
+   "url": "https://new.bsc.com.vn/Report/ReportFile/12765235",
+   "loai": "Công ty chứng khoán"
+  },
+  "shs0225": {
+   "ten": "Chứng khoán SHS — CTR: Nền móng cho giai đoạn siêu kết nối",
+   "ngay": "26/02/2025",
+   "url": "https://new.bsc.com.vn/Report/ReportFile/12763648",
+   "loai": "Công ty chứng khoán"
+  },
+  "smp": {
+   "ten": "Simplize — Hồ sơ doanh nghiệp CTR (truy cập 22/12/2026)",
+   "ngay": "22/12/2026",
+   "url": "https://simplize.vn/company/CTR/tong-quan",
+   "loai": "Tổng hợp thị trường"
+  },
+  "vne0923": {
+   "ten": "VnEconomy — Chủ tịch Digiworld chi trên 100 tỷ, sở hữu hơn 5% vốn tại Viettel Construction",
+   "ngay": "28/09/2023",
+   "url": "https://vneconomy.vn/chu-tich-digiworld-chi-tren-100-ty-so-huu-hon-5-von-tai-viettel-construction.htm",
+   "loai": "Báo chí"
+  }
+ },
+ "thuc_the": [
+  {
+   "id": "ctr",
+   "ten": "Tổng Công ty Cổ phần Công trình Viettel",
+   "loai": "cong_ty",
+   "ma": "CTR",
+   "san": "HOSE",
+   "nganh": "Xây dựng, hạ tầng viễn thông",
+   "ngan": "Viettel Construction (CTR)",
+   "trungtam": true,
+   "mo_ta": "128.109.536 cổ phiếu lưu hành; vốn điều lệ hơn 1.281 tỷ đồng (07/2026). Tổng tài sản 9.731 tỷ đồng, vốn chủ 2.255 tỷ đồng (30/09/2026)."
+  },
+  {
+   "id": "viettel",
+   "ten": "Tập đoàn Công nghiệp – Viễn thông Quân đội (Viettel)",
+   "loai": "holding",
+   "ngan": "Tập đoàn Viettel",
+   "vai": "Công ty mẹ, cổ đông nhà nước"
+  },
+  {
+   "id": "viet",
+   "ten": "Đoàn Hồng Việt",
+   "loai": "ca_nhan",
+   "vai": "Chủ tịch HĐQT Thế giới số (DGW); cổ đông (2023)",
+   "an_vai": true
+  },
+  {
+   "id": "cf",
+   "ten": "Công ty TNHH Created Future",
+   "loai": "holding",
+   "ngan": "Created Future",
+   "vai": "Liên quan ông Đoàn Hồng Việt",
+   "an_vai": true
+  },
+  {
+   "id": "hung",
+   "ten": "Đỗ Mạnh Hùng",
+   "loai": "ca_nhan",
+   "vai": "Chủ tịch HĐQT"
+  },
+  {
+   "id": "truong",
+   "ten": "Phạm Đình Trường",
+   "loai": "ca_nhan",
+   "vai": "Phó Chủ tịch HĐQT"
+  },
+  {
+   "id": "tthung",
+   "ten": "Trần Trung Hưng",
+   "loai": "ca_nhan",
+   "vai": "Tổng Giám đốc (từ 30/07/2026)"
+  },
+  {
+   "id": "mm",
+   "ten": "Viettel Construction Myanmar Co., Ltd",
+   "loai": "cong_ty",
+   "ngan": "VCC Myanmar",
+   "nuoc_ngoai": true
+  },
+  {
+   "id": "lao",
+   "ten": "Viettel Construction Lao Co., Ltd",
+   "loai": "cong_ty",
+   "ngan": "VCC Lào",
+   "nuoc_ngoai": true
+  },
+  {
+   "id": "moz",
+   "ten": "Viettel Construction Mozambique, Lda",
+   "loai": "cong_ty",
+   "ngan": "VCC Mozambique",
+   "nuoc_ngoai": true
+  },
+  {
+   "id": "cam",
+   "ten": "Viettel Construction Cambodia Co., Ltd",
+   "loai": "cong_ty",
+   "ngan": "VCC Campuchia",
+   "nuoc_ngoai": true
+  },
+  {
+   "id": "peru",
+   "ten": "Viettel Construction Peru S.A.C",
+   "loai": "cong_ty",
+   "ngan": "VCC Peru",
+   "nuoc_ngoai": true
+  }
+ ],
+ "quan_he": [
+  {
+   "tu": "viettel",
+   "den": "ctr",
+   "loai": "so_huu",
+   "ty_le": 65.66,
+   "ngay": "26/02/2025",
+   "nguon": [
+    "shs0225"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "SHS ghi sở hữu nhà nước 65,66% trên 114.385.879 cổ phiếu; chưa có số công bố năm 2026 sau đợt cổ tức cổ phiếu 12%."
+  },
+  {
+   "tu": "viet",
+   "den": "ctr",
+   "loai": "so_huu",
+   "ty_le": 2.46,
+   "ngay": "22/09/2023",
+   "nguon": [
+    "vne0923"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Số cũ 09/2023: gần 2,82 triệu cổ phiếu; chưa có nguồn mới hơn."
+  },
+  {
+   "tu": "cf",
+   "den": "ctr",
+   "loai": "so_huu",
+   "ty_le": 2.62,
+   "ngay": "22/09/2023",
+   "nguon": [
+    "vne0923"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Số cũ 09/2023: 3 triệu cổ phiếu; cả nhóm 5,08%."
+  },
+  {
+   "tu": "viet",
+   "den": "cf",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "",
+   "nguon": [
+    "vne0923"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Chủ tịch Hội đồng thành viên"
+  },
+  {
+   "tu": "hung",
+   "den": "ctr",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "13/10/2026",
+   "nguon": [
+    "mka1026",
+    "tttc0426b"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Chủ tịch HĐQT"
+  },
+  {
+   "tu": "truong",
+   "den": "ctr",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "30/07/2026",
+   "nguon": [
+    "cafef0726",
+    "tcct0826"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Phó Chủ tịch HĐQT; Tổng Giám đốc 2019–07/2026"
+  },
+  {
+   "tu": "tthung",
+   "den": "ctr",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "30/07/2026",
+   "nguon": [
+    "cafef0726",
+    "tcct0826"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Tổng Giám đốc"
+  },
+  {
+   "tu": "ctr",
+   "den": "mm",
+   "loai": "so_huu",
+   "ty_le": 100,
+   "ngay": "12/2026",
+   "nguon": [
+    "smp"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "ctr",
+   "den": "lao",
+   "loai": "so_huu",
+   "ty_le": 100,
+   "ngay": "12/2026",
+   "nguon": [
+    "smp"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "ctr",
+   "den": "moz",
+   "loai": "so_huu",
+   "ty_le": 98.98,
+   "ngay": "12/2026",
+   "nguon": [
+    "smp"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "ctr",
+   "den": "cam",
+   "loai": "so_huu",
+   "ty_le": 99,
+   "ngay": "12/2026",
+   "nguon": [
+    "smp"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "ctr",
+   "den": "peru",
+   "loai": "so_huu",
+   "ty_le": 99.93,
+   "ngay": "12/2026",
+   "nguon": [
+    "smp"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  }
+ ],
+ "tai_chinh": {
+  "chinh": [
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 12186,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "vb1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+22%; số sơ bộ của công ty 12.343 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 505,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "vb1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+16%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 778,
+    "don_vi": "tỷ đồng",
+    "ky": "11T/2026",
+    "nguon": [
+     "bpl1226"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+16%; đạt 100% kế hoạch năm (số sơ bộ)",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 9731,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vb1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   }
+  ],
+  "quy": [
+   {
+    "ky": "Q2/2025",
+    "gia_tri": 3236,
+    "nguon": [
+     "mas0825"
+    ]
+   },
+   {
+    "ky": "Q1/2026",
+    "gia_tri": 3804,
+    "nguon": [
+     "bpl0526"
+    ],
+    "ghi": "\"Hơn\"; +38,9%"
+   },
+   {
+    "ky": "Q2/2026",
+    "gia_tri": 4154,
+    "nguon": [
+     "dnse0726a"
+    ],
+    "ghi": "+28,4%"
+   },
+   {
+    "ky": "Q3/2026",
+    "gia_tri": 4227,
+    "nguon": [
+     "vb1026"
+    ],
+    "ghi": "+6,6%"
+   }
+  ],
+  "kqkd": [
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 4227,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "vb1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+6,6%; số sơ bộ của công ty khoảng 4.293 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 183,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "vb1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+8,6%; biên gộp 6,35%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế (sơ bộ)",
+    "gia_tri": 215,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"; tăng nhẹ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 12186,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "vb1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+22%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 630,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "vb1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+15,6%; số sơ bộ khoảng 617 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 505,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "vb1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+16%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần (sơ bộ)",
+    "gia_tri": 15180,
+    "don_vi": "tỷ đồng",
+    "ky": "11T/2026",
+    "nguon": [
+     "bpl1226"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+20%; 97% kế hoạch",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế (sơ bộ)",
+    "gia_tri": 778,
+    "don_vi": "tỷ đồng",
+    "ky": "11T/2026",
+    "nguon": [
+     "bpl1226"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+16%; 100% kế hoạch",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 4154,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "dnse0726a",
+     "dnse0726b"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+28,4%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 213.3,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "dnse0726a"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+17,6%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "LNST thuộc cổ đông công ty mẹ",
+    "gia_tri": 171.85,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "dnse0726b"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+18,34%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 7958.84,
+    "don_vi": "tỷ đồng",
+    "ky": "6T/2026",
+    "nguon": [
+     "dnse0726b",
+     "tcct0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "LNST thuộc cổ đông công ty mẹ",
+    "gia_tri": 321.74,
+    "don_vi": "tỷ đồng",
+    "ky": "6T/2026",
+    "nguon": [
+     "dnse0726b"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+20,64%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế (sơ bộ)",
+    "gia_tri": 402,
+    "don_vi": "tỷ đồng",
+    "ky": "6T/2026",
+    "nguon": [
+     "tcct0726"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Gần\"; +20%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 3804,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1/2026",
+    "nguon": [
+     "bpl0526"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn\"; +38,9%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 189.1,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1/2026",
+    "nguon": [
+     "bpl0526"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn\"; +22,6%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu kế hoạch",
+    "gia_tri": 15653,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2026",
+    "nguon": [
+     "tttc0426",
+     "tcct0426"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+11%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "LNTT kế hoạch",
+    "gia_tri": 778,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2026",
+    "nguon": [
+     "bpl1026",
+     "bpl1226"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "LNST kế hoạch",
+    "gia_tri": 622.4,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2026",
+    "nguon": [
+     "tttc0426",
+     "tcct0426"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+3,8%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 14058,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "tttc0426",
+     "tcct0426"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+11%; 101% kế hoạch; báo cáo tổng hợp tháng 01/2026 ghi 14.050 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 745.1,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "vnn0126",
+     "tcct0826"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "103% kế hoạch",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 599.7,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "tttc0426",
+     "tcct0426"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+11,4%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 3236,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2025",
+    "nguon": [
+     "mas0825"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+8%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 145,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2025",
+    "nguon": [
+     "mas0825"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+16%",
+    "cach_tinh": ""
+   }
+  ],
+  "can_doi": [
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 9731,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vb1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tiền và tương đương tiền",
+    "gia_tri": 1964,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vb1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tiền gửi có kỳ hạn",
+    "gia_tri": 2320,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vb1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Phải thu ngắn hạn",
+    "gia_tri": 3232,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vb1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+20% từ đầu năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Hàng tồn kho",
+    "gia_tri": 623,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vb1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+46,6%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Nợ phải trả",
+    "gia_tri": 7476,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vb1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+22%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vay và nợ thuê tài chính ngắn hạn",
+    "gia_tri": 2282,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vb1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Gồm nợ dài hạn đến hạn trả",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vay và nợ thuê tài chính dài hạn",
+    "gia_tri": 367,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vb1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vốn chủ sở hữu",
+    "gia_tri": 2255,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vb1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 9787.6,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "dnse0726a"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Nợ phải trả",
+    "gia_tri": 7543.6,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "dnse0726a"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tiền và tương đương tiền",
+    "gia_tri": 1525.8,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "dnse0726a"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Dư nợ vay",
+    "gia_tri": 2946.89,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "dnse0726b"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+30,23% từ đầu năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vốn điều lệ",
+    "gia_tri": 1143.86,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "dnse0726b",
+     "dnse0726c"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Lên hơn 1.281 tỷ sau đợt cổ tức cổ phiếu kết thúc 10/07/2026",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 7106,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2024",
+    "nguon": [
+     "mas0825"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "SHS ghi 7.067 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vốn chủ sở hữu",
+    "gia_tri": 1865,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2024",
+    "nguon": [
+     "mas0825"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "SHS ghi 1.862 tỷ",
+    "cach_tinh": ""
+   }
+  ],
+  "tinh_ra": [
+   {
+    "chi_tieu": "Tổng vay và nợ thuê tài chính",
+    "cong_thuc": "2.282 + 367",
+    "ket_qua": 2649,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vb1026"
+    ],
+    "tin_cay": "cao"
+   },
+   {
+    "chi_tieu": "Tiền và tiền gửi trừ nợ vay",
+    "cong_thuc": "1.964 + 2.320 − 2.649",
+    "ket_qua": 1635,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vb1026"
+    ],
+    "tin_cay": "cao"
+   },
+   {
+    "chi_tieu": "Nợ phải trả / vốn chủ sở hữu",
+    "cong_thuc": "7.476 / 2.255",
+    "ket_qua": 3.32,
+    "don_vi": "lần",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vb1026"
+    ],
+    "tin_cay": "cao"
+   },
+   {
+    "chi_tieu": "Nợ vay / vốn chủ sở hữu",
+    "cong_thuc": "2.649 / 2.255",
+    "ket_qua": 1.17,
+    "don_vi": "lần",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vb1026"
+    ],
+    "tin_cay": "cao"
+   },
+   {
+    "chi_tieu": "LNST cổ đông mẹ Q1/2026 suy ra",
+    "cong_thuc": "321,74 − 171,85",
+    "ket_qua": 149.89,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1/2026",
+    "nguon": [
+     "dnse0726b"
+    ],
+    "tin_cay": "trung_binh"
+   },
+   {
+    "chi_tieu": "LNTT Q3/2026 suy ra từ BCTC",
+    "cong_thuc": "630 − 213,3 − 189,1",
+    "ket_qua": 227.6,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "vb1026",
+     "dnse0726a",
+     "bpl0526"
+    ],
+    "tin_cay": "trung_binh"
+   },
+   {
+    "chi_tieu": "Tỷ lệ hoàn thành kế hoạch LNST",
+    "cong_thuc": "505 / 622,4",
+    "ket_qua": 81.1,
+    "don_vi": "%",
+    "ky": "9T/2026",
+    "nguon": [
+     "vb1026",
+     "tttc0426"
+    ],
+    "tin_cay": "cao"
+   },
+   {
+    "chi_tieu": "Tỷ lệ hoàn thành kế hoạch doanh thu",
+    "cong_thuc": "12.186 / 15.653",
+    "ket_qua": 77.9,
+    "don_vi": "%",
+    "ky": "9T/2026",
+    "nguon": [
+     "vb1026",
+     "tttc0426"
+    ],
+    "tin_cay": "cao"
+   }
+  ]
+ },
+ "hoat_dong": [
+  {
+   "chi_tieu": "Doanh thu vận hành khai thác",
+   "gia_tri": 5842,
+   "don_vi": "tỷ đồng",
+   "ky": "11T/2026",
+   "nguon": [
+    "bpl1226"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "\"Hơn\"; +1%; 39% doanh thu (cùng kỳ 46%)",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Doanh thu xây dựng",
+   "gia_tri": 5620,
+   "don_vi": "tỷ đồng",
+   "ky": "11T/2026",
+   "nguon": [
+    "bpl1226"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "\"Hơn\"; +33%; 37% doanh thu",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Doanh thu giải pháp và dịch vụ kỹ thuật",
+   "gia_tri": 2617,
+   "don_vi": "tỷ đồng",
+   "ky": "11T/2026",
+   "nguon": [
+    "bpl1226"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "\"Hơn\"; +53%; khoảng 17%",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Doanh thu hạ tầng cho thuê",
+   "gia_tri": 883,
+   "don_vi": "tỷ đồng",
+   "ky": "11T/2026",
+   "nguon": [
+    "bpl1226"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "\"Khoảng\"; +13%; khoảng 6%",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Hợp đồng xây dựng ký mới",
+   "gia_tri": 5625,
+   "don_vi": "tỷ đồng",
+   "ky": "11T/2026",
+   "nguon": [
+    "bpl1226"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "+14,3%",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Hợp đồng điện mặt trời ký mới",
+   "gia_tri": 2012,
+   "don_vi": "tỷ đồng",
+   "ky": "11T/2026",
+   "nguon": [
+    "bpl1226"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "\"Gần\"; +76%",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Hợp đồng ME&ICT ký mới",
+   "gia_tri": 540.5,
+   "don_vi": "tỷ đồng",
+   "ky": "11T/2026",
+   "nguon": [
+    "bpl1226"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "+66%",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Trạm BTS sở hữu",
+   "gia_tri": 12000,
+   "don_vi": "trạm",
+   "ky": "Năm 2025",
+   "nguon": [
+    "vnn0126"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "\"Khoảng\"; thêm 2,45 triệu m² DAS, 2.716 km truyền dẫn",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Trạm 5G lắp đặt",
+   "gia_tri": 6452,
+   "don_vi": "trạm",
+   "ky": "Năm 2025",
+   "nguon": [
+    "vnn0126"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "100% kế hoạch",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Công suất điện mặt trời áp mái lũy kế",
+   "gia_tri": 339,
+   "don_vi": "MWp",
+   "ky": "Năm 2025",
+   "nguon": [
+    "vnn0126"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "\"Khoảng\"; 5.423 hệ thống năm 2025",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Mục tiêu nhà ở xã hội và nhà ở lực lượng vũ trang (Viettel Home)",
+   "gia_tri": 50000,
+   "don_vi": "căn",
+   "ky": "Dài hạn",
+   "nguon": [
+    "tttc0426b"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "\"Khoảng\"; mục tiêu, không phải kết quả",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Doanh thu mục tiêu",
+   "gia_tri": 28790,
+   "don_vi": "tỷ đồng",
+   "ky": "Năm 2030",
+   "nguon": [
+    "mka1026",
+    "tttc0426"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "LNTT mục tiêu 1.315 tỷ; mục tiêu, không phải kết quả",
+   "cach_tinh": ""
+  }
+ ],
+ "su_kien": [
+  {
+   "ngay": "2023-09-22",
+   "noi_dung": "Ông Đoàn Hồng Việt (Chủ tịch DGW) mua khoảng 1,43 triệu cổ phiếu, cùng Created Future nắm 5,08%",
+   "loai": "co_dong",
+   "nguon": [
+    "vne0923"
+   ]
+  },
+  {
+   "ngay": "2026-01-27",
+   "noi_dung": "Công bố kết quả 2025: doanh thu 14.050 tỷ, LNTT 745,1 tỷ, đạt 101% và 103% kế hoạch",
+   "loai": "ket_qua",
+   "nguon": [
+    "vnn0126"
+   ]
+  },
+  {
+   "ngay": "2026-04-22",
+   "noi_dung": "ĐHĐCĐ 2026: kế hoạch doanh thu 15.653 tỷ, LNST 622 tỷ; cổ tức 2025 tổng 27% (15% tiền, 12% cổ phiếu); ra mắt hướng Viettel Home",
+   "loai": "quan_tri",
+   "nguon": [
+    "tcct0426",
+    "tttc0426b"
+   ]
+  },
+  {
+   "ngay": "2026-05-27",
+   "noi_dung": "Kết quả quý I/2026: doanh thu hơn 3.804 tỷ (+38,9%), LNTT hơn 189,1 tỷ (+22,6%)",
+   "loai": "ket_qua",
+   "nguon": [
+    "bpl0526"
+   ]
+  },
+  {
+   "ngay": "2026-07-10",
+   "noi_dung": "Kết thúc phát hành hơn 13,7 triệu cổ phiếu trả cổ tức tỷ lệ 100:12; vốn điều lệ lên hơn 1.281 tỷ",
+   "loai": "co_tuc",
+   "nguon": [
+    "dnse0726c"
+   ]
+  },
+  {
+   "ngay": "2026-07-29",
+   "noi_dung": "BCTC quý II/2026: doanh thu 4.154 tỷ, LNTT 213,3 tỷ, LNST cổ đông mẹ 171,85 tỷ",
+   "loai": "ket_qua",
+   "nguon": [
+    "dnse0726a",
+    "dnse0726b"
+   ]
+  },
+  {
+   "ngay": "2026-07-30",
+   "noi_dung": "Ông Trần Trung Hưng làm Tổng Giám đốc; ông Phạm Đình Trường chuyển sang Phó Chủ tịch HĐQT",
+   "loai": "quan_tri",
+   "nguon": [
+    "cafef0726",
+    "tcct0826"
+   ]
+  },
+  {
+   "ngay": "2026-10-27",
+   "noi_dung": "BCTC quý III/2026: doanh thu 4.227 tỷ, LNST 183 tỷ; 9 tháng LNST 505 tỷ (+16%)",
+   "loai": "ket_qua",
+   "nguon": [
+    "vb1026"
+   ]
+  },
+  {
+   "ngay": "2026-12-17",
+   "noi_dung": "Số sơ bộ 11 tháng: LNTT 778 tỷ, đạt 100% kế hoạch năm; doanh thu 15.180 tỷ",
+   "loai": "ket_qua",
+   "nguon": [
+    "bpl1226"
+   ]
+  }
+ ],
+ "doi_chieu": [
+  {
+   "chi_tieu": "Doanh thu 9T/2026",
+   "cac_so": [
+    [
+     "12.186 tỷ (BCTC hợp nhất)",
+     "Việt Báo",
+     "vb1026"
+    ],
+    [
+     "gần 12.343 tỷ (báo cáo sơ bộ của công ty)",
+     "Báo Pháp luật",
+     "bpl1026"
+    ]
+   ],
+   "ket_luan": "Số sơ bộ hằng tháng cao hơn BCTC; dùng 12.186 tỷ theo BCTC."
+  },
+  {
+   "chi_tieu": "LNTT 9T/2026",
+   "cac_so": [
+    [
+     "630 tỷ (BCTC hợp nhất)",
+     "Việt Báo",
+     "vb1026"
+    ],
+    [
+     "khoảng 617 tỷ (sơ bộ)",
+     "Báo Pháp luật",
+     "bpl1026"
+    ]
+   ],
+   "ket_luan": "Dùng 630 tỷ theo BCTC. Vì vậy mốc 778 tỷ sau 11 tháng (số sơ bộ) có thể lệch khi có BCTC."
+  },
+  {
+   "chi_tieu": "Doanh thu Q3/2026",
+   "cac_so": [
+    [
+     "4.227 tỷ",
+     "Việt Báo",
+     "vb1026"
+    ],
+    [
+     "khoảng 4.293 tỷ",
+     "Báo Pháp luật",
+     "bpl1026"
+    ]
+   ],
+   "ket_luan": "Dùng 4.227 tỷ theo BCTC."
+  },
+  {
+   "chi_tieu": "Doanh thu năm 2025",
+   "cac_so": [
+    [
+     "14.058 tỷ",
+     "Thị trường Tài chính Tiền tệ",
+     "tttc0426"
+    ],
+    [
+     "14.050 tỷ",
+     "VietNamNet",
+     "vnn0126"
+    ]
+   ],
+   "ket_luan": "Số 14.050 tỷ là báo cáo tổng hợp đầu năm; dùng 14.058 tỷ theo tài liệu ĐHĐCĐ."
+  },
+  {
+   "chi_tieu": "Tổng tài sản 31/12/2024",
+   "cac_so": [
+    [
+     "7.106 tỷ",
+     "Mirae Asset",
+     "mas0825"
+    ],
+    [
+     "7.067 tỷ",
+     "SHS",
+     "shs0225"
+    ]
+   ],
+   "ket_luan": "Có thể do số trước và sau kiểm toán; chênh nhỏ."
+  }
+ ],
+ "chua_co": [
+  "Tỷ lệ sở hữu của Tập đoàn Viettel năm 2026 (sau đợt cổ tức cổ phiếu 07/2026); danh sách cổ đông lớn có ngày chốt trong BCTN 2025.",
+  "Tỷ lệ hiện tại của ông Đoàn Hồng Việt và Created Future (số mới nhất là 09/2023).",
+  "LNST Q1/2026 hợp nhất công bố trực tiếp; LNTT Q3/2026 theo BCTC; LNST 11T/2026.",
+  "Danh sách thành viên HĐQT nhiệm kỳ hiện tại.",
+  "Công ty con trong nước (nếu có) và vốn góp vào các dự án năng lượng tái tạo, Viettel Home.",
+  "Chi phí lãi vay và dòng tiền đầu tư năm 2026."
+ ],
+ "rui_ro": [
+  {
+   "muc": "Phụ thuộc Tập đoàn Viettel",
+   "noi_dung": "Khoảng 57% doanh thu 6T/2025 đến từ các công ty liên quan Viettel; ĐHĐCĐ 2026 có nội dung các giao dịch lớn với Tập đoàn.",
+   "nguon": [
+    "mas0825",
+    "tcct0426"
+   ]
+  },
+  {
+   "muc": "Mảng vận hành khai thác chững lại",
+   "noi_dung": "Doanh thu vận hành khai thác 11T/2026 chỉ tăng 1%, tỷ trọng giảm từ 46% xuống 39%; Chủ tịch nêu dư địa tăng tự nhiên khoảng 3–5% mỗi năm.",
+   "nguon": [
+    "bpl1226",
+    "mka1026",
+    "mas0825"
+   ]
+  },
+  {
+   "muc": "Công nợ và dòng tiền",
+   "noi_dung": "Phải thu ngắn hạn tăng 20%, nợ phải trả tăng 22% từ đầu năm; dòng tiền kinh doanh 9 tháng giảm khoảng 42%. Chủ đầu tư thường giữ lại 15–20% giá trị đến khi quyết toán.",
+   "nguon": [
+    "vb1026",
+    "tttc0426b"
+   ]
+  },
+  {
+   "muc": "Biên lợi nhuận thấp ở mảng xây dựng",
+   "noi_dung": "Biên gộp quý III/2026 6,35%; công ty cho biết biên lợi nhuận bình quân hiện khoảng 4–5%.",
+   "nguon": [
+    "vb1026",
+    "tttc0426b"
+   ]
+  },
+  {
+   "muc": "Hạ tầng viễn thông và chi phí đầu vào",
+   "noi_dung": "SHS nêu rủi ro tỷ lệ thuê chung thấp, xây trạm BTS và thương mại hóa 5G chậm, lạm phát chi phí vật liệu, nhân công và nợ xấu khách hàng B2B.",
+   "nguon": [
+    "shs0225"
+   ]
+  },
+  {
+   "muc": "Mở rộng sang bất động sản",
+   "noi_dung": "Mảng nhà ở xã hội Viettel Home mới bắt đầu; thị trường bất động sản và thay đổi Luật Đất đai đã làm một số khoản phải thu từ chủ đầu tư bị chậm.",
+   "nguon": [
+    "tttc0426b"
+   ]
+  }
+ ],
+ "gioi_thieu": "Công ty con của Tập đoàn Công nghiệp – Viễn thông Quân đội (Viettel), hoạt động ở bốn mảng: vận hành khai thác hạ tầng viễn thông, xây dựng (B2B và nhà ở trọn gói B2C), giải pháp và dịch vụ kỹ thuật (điện mặt trời áp mái, ME&ICT) và cho thuê hạ tầng (TowerCo). Vốn điều lệ hơn 1.281 tỷ đồng sau đợt cổ tức cổ phiếu 07/2026. Năm 2026 doanh thu 9 tháng tăng 22%, LNTT 11 tháng đã đạt kế hoạch năm 778 tỷ; mảng xây dựng và giải pháp tăng nhanh trong khi vận hành khai thác gần như đi ngang.",
+ "kiem_soat": {
+  "nhom": [
+   "viettel"
+  ],
+  "ten_nhom": "Tập đoàn Công nghiệp – Viễn thông Quân đội (Viettel)",
+  "chu_thich_co_dong": "Sở hữu nhà nước theo báo cáo SHS 02/2025; nhóm ông Đoàn Hồng Việt theo giao dịch 09/2023 (số cũ).",
+  "nguon_co_dong": [
+   "shs0225",
+   "vne0923"
+  ],
+  "ghi_chu": "Viettel là công ty mẹ, nắm khoảng 65,66% (02/2025). Sở hữu nước ngoài 7,5% và tỷ lệ tự do chuyển nhượng 29,2% (Mirae Asset, 08/2025). Khoảng 57% doanh thu đến từ các công ty liên quan Viettel (6T/2025).",
+  "nguon": [
+   "shs0225",
+   "mas0825",
+   "dnse0726c"
+  ]
+ },
+ "no_vay": {
+  "tieu_de": "Nợ vay",
+  "chu_thich": "Vay và nợ thuê tài chính khoảng 2.649 tỷ đồng (30/09/2026, tự cộng), chủ yếu ngắn hạn; thấp hơn tiền và tiền gửi khoảng 4.284 tỷ. Nợ phải trả lớn (7.476 tỷ) chủ yếu là khoản phải trả hoạt động.",
+  "co_cau": {
+   "ky": "30/09/2026",
+   "chu_thich": "Theo BCTC hợp nhất quý III/2026 do báo chí thuật lại.",
+   "nguon": [
+    "vb1026",
+    "dnse0726b"
+   ],
+   "dong": [
+    [
+     "Vay ngắn hạn (gồm nợ dài hạn đến hạn)",
+     "2.282 tỷ",
+     [
+      "vb1026"
+     ],
+     "cao",
+     false
+    ],
+    [
+     "Vay dài hạn",
+     "367 tỷ",
+     [
+      "vb1026"
+     ],
+     "cao",
+     false
+    ],
+    [
+     "Dư nợ vay 30/06/2026",
+     "2.946,89 tỷ, +30,23% từ đầu năm",
+     [
+      "dnse0726b"
+     ],
+     "cao",
+     false
+    ],
+    [
+     "Nợ phải trả",
+     "7.476 tỷ, +22% từ đầu năm",
+     [
+      "vb1026"
+     ],
+     "cao",
+     true
+    ],
+    [
+     "Dòng tiền kinh doanh 9T/2026",
+     "660 tỷ, giảm khoảng 42%",
+     [
+      "vb1026"
+     ],
+     "cao",
+     true
+    ]
+   ],
+   "ghi": "Chưa có số chi phí lãi vay năm 2026."
+  },
+  "chu_thich_tp": "Chưa thấy nguồn nêu trái phiếu doanh nghiệp đang lưu hành.",
+  "nguon_tp": [],
+  "trai_phieu": []
+ }
+}
