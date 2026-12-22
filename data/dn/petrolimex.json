@@ -1,0 +1,887 @@
+{
+ "phien_ban": "2026-12-22",
+ "ten": "Tập đoàn Xăng dầu Việt Nam",
+ "ma": "PLX",
+ "san": "HOSE",
+ "luu_y": "Chỉ dùng thông tin đã công bố công khai. Không phải khuyến nghị đầu tư.",
+ "nguon": {
+  "vnb1126": {
+   "ten": "VnBusiness — Doanh thu Petrolimex cao nhất sàn, lợi nhuận 9 tháng tăng gần 60%",
+   "ngay": "03/11/2026",
+   "url": "https://vnbusiness.vn/doanh-thu-petrolimex-cao-nhat-san-loi-nhuan-9-thang-tang-gan-60.html",
+   "loai": "Báo chí"
+  },
+  "nqs1126": {
+   "ten": "Người Quan sát — Petrolimex báo lãi quý III/2026 tăng hơn 100%, xuất hiện gần 6.400 tỷ đồng \"các khoản đầu tư khác\"",
+   "ngay": "03/11/2026",
+   "url": "https://nguoiquansat.vn/vietcombank-vuot-bidv-thanh-chu-no-lon-nhat-cua-petrolimex-325838.html",
+   "loai": "Báo chí"
+  },
+  "bpl1126": {
+   "ten": "Báo Pháp luật — Petrolimex lãi ròng quý 3 gấp đôi cùng kỳ, dòng tiền kinh doanh âm nặng vì ôm hàng tồn kho",
+   "ngay": "04/11/2026",
+   "url": "https://doanhnhan.baophapluat.vn/petrolimex-plx-lai-rong-quy-3-gap-doi-cung-ky-dong-tien-kinh-doanh-am-nang-vi-om-hang-ton-kho.html",
+   "loai": "Báo chí"
+  },
+  "vne1126": {
+   "ten": "VnEconomy — PLX báo lãi quý 3/2026 tăng 93%",
+   "ngay": "04/11/2026",
+   "url": "https://vneconomy.vn/plx-bao-lai-quy-32026-tang-93.htm",
+   "loai": "Báo chí"
+  },
+  "bpl0626": {
+   "ten": "Báo Pháp luật — Petrolimex bán sạch cổ phiếu quỹ để duy trì tư cách đại chúng, công ty mẹ báo lỗ quý I",
+   "ngay": "04/06/2026",
+   "url": "https://doanhnhan.baophapluat.vn/petrolimex-plx-ban-sach-co-phieu-quy-duy-tri-tu-cach-dai-chung-cong-ty-me-bao-lo-quy-i.html",
+   "loai": "Báo chí"
+  },
+  "bpl0926": {
+   "ten": "Báo Pháp luật — Petrolimex bán hết gần 23,3 triệu cổ phiếu quỹ, thu về khoảng 844 tỷ đồng",
+   "ngay": "18/09/2026",
+   "url": "https://doanhnhan.baophapluat.vn/petrolimex-plx-ban-het-gan-23-3-trieu-co-phieu-quy-thu-ve-khoang-844-ty-dong.html",
+   "loai": "Báo chí"
+  },
+  "vs0426": {
+   "ten": "Vietstock — Petrolimex (PLX) falls short of public company criteria",
+   "ngay": "21/04/2026",
+   "url": "https://en.vietstock.vn/2026/04/petrolimex-plx-falls-short-of-public-company-criteria-52011-630588.htm",
+   "loai": "Báo chí"
+  },
+  "acbs0426": {
+   "ten": "ACBS — PLX: Cập nhật nhanh",
+   "ngay": "29/04/2026",
+   "url": "https://acbs.com.vn/acbsmedia/2026/04/PLX_Cap-nhat-nhanh-29.04.2026.pdf",
+   "loai": "Công ty chứng khoán"
+  },
+  "tcct0426": {
+   "ten": "Tạp chí Công Thương — Petrolimex tổ chức thành công phiên họp ĐHĐCĐ thường niên 2026",
+   "ngay": "25/04/2026",
+   "url": "https://tapchicongthuong.vn/petrolimex-to-chuc-thanh-cong-phien-hop-dai-hoi-dong-co-dong-thuong-nien-2026-512945.htm",
+   "loai": "Báo chí"
+  },
+  "tcct0726": {
+   "ten": "Tạp chí Công Thương — Petrolimex quyết tâm hoàn thành kế hoạch năm 2026",
+   "ngay": "16/07/2026",
+   "url": "https://tapchicongthuong.vn/petrolimex-quyet-tam-hoan-thanh-ke-hoach-nam-2026--gop-phan-thuc-hien-muc-tieu-tang-truong-hai-con-so-535030.htm",
+   "loai": "Báo chí"
+  },
+  "dnse0725": {
+   "ten": "DNSE — Petrolimex bổ nhiệm Tổng Giám đốc mới sau khi ông Đào Nam Hải bị khởi tố",
+   "ngay": "19/07/2025",
+   "url": "https://www.dnse.com.vn/senses/tin-tuc/petrolimex-plx-bo-nhiem-tong-giam-doc-moi-sau-khi-ong-dao-nam-hai-bi-khoi-to-35095827",
+   "loai": "Báo chí"
+  },
+  "bdt0426": {
+   "ten": "Báo Đầu tư — Petrolimex có kế hoạch giảm sở hữu tại Hóa dầu Petrolimex khi phát hành cổ phiếu riêng lẻ",
+   "ngay": "20/04/2026",
+   "url": "https://baodautu.vn/petrolimex-co-ke-hoach-giam-so-huu-tai-hoa-dau-petrolimex-khi-phat-hanh-co-phieu-rieng-le-d573868.html",
+   "loai": "Báo chí"
+  },
+  "sb0526": {
+   "ten": "Stockbiz (Asean Times) — PJICO chốt quyền nhận cổ tức 12%, Petrolimex nhận hơn 54 tỷ đồng",
+   "ngay": "13/05/2026",
+   "url": "https://stockbiz.vn/tin-tuc/pgi-pjico-chot-quyen-nhan-co-tuc-12-petrolimex-nhan-hon-54-ty-dong-tien-mat/39932581",
+   "loai": "Tổng hợp thị trường"
+  },
+  "cafef0423": {
+   "ten": "CafeF — Petrolimex bán thành công 40% vốn cổ phần PG Bank, thu về 2.568 tỷ đồng",
+   "ngay": "07/04/2023",
+   "url": "https://cafef.vn/petrolimex-ban-thanh-cong-40-von-co-phan-pg-bank-cho-4-nha-dau-tu-thu-ve-2568-ty-dong-188230407103359687.chn",
+   "loai": "Báo chí"
+  },
+  "ddk0722": {
+   "ten": "Đại Đoàn Kết — Chấp thuận cho Petrolimex thoái toàn bộ vốn khỏi PG Bank",
+   "ngay": "20/07/2022",
+   "url": "https://daidoanket.vn/chap-thuan-cho-petrolimex-thoai-toan-bo-von-khoi-pg-bank-10227232.html",
+   "loai": "Báo chí"
+  },
+  "vs_hs": {
+   "ten": "Vietstock — Hồ sơ doanh nghiệp PLX",
+   "ngay": "12/2026",
+   "url": "https://finance.vietstock.vn/PLX/ho-so-doanh-nghiep.htm",
+   "loai": "Tổng hợp thị trường"
+  }
+ },
+ "thuc_the": [
+  {
+   "id": "plx",
+   "ten": "Tập đoàn Xăng dầu Việt Nam",
+   "loai": "holding",
+   "ma": "PLX",
+   "san": "HOSE",
+   "nganh": "Xăng dầu",
+   "ngan": "Petrolimex",
+   "trungtam": true,
+   "mo_ta": "1.293.878.081 cổ phiếu niêm yết."
+  },
+  {
+   "id": "btc",
+   "ten": "Bộ Tài chính (đại diện vốn Nhà nước)",
+   "loai": "nha_nuoc",
+   "ngan": "Nhà nước"
+  },
+  {
+   "id": "eneos",
+   "ten": "Công ty TNHH ENEOS Việt Nam (Tập đoàn ENEOS)",
+   "loai": "holding",
+   "ngan": "ENEOS",
+   "nuoc_ngoai": true
+  },
+  {
+   "id": "pvt",
+   "ten": "Phạm Văn Thanh",
+   "loai": "ca_nhan",
+   "vai": "Chủ tịch HĐQT"
+  },
+  {
+   "id": "lvt",
+   "ten": "Lưu Văn Tuyển",
+   "loai": "ca_nhan",
+   "vai": "Thành viên HĐQT, Tổng Giám đốc (từ 18/07/2025)"
+  },
+  {
+   "id": "tnn",
+   "ten": "Trần Ngọc Năm",
+   "loai": "ca_nhan",
+   "vai": "Thành viên HĐQT, Phó Tổng Giám đốc",
+   "an_vai": true
+  },
+  {
+   "id": "plc",
+   "ten": "Tổng Công ty Hóa dầu Petrolimex – CTCP",
+   "loai": "cong_ty",
+   "ma": "PLC",
+   "ngan": "Hóa dầu Petrolimex"
+  },
+  {
+   "id": "pgi",
+   "ten": "Tổng Công ty Cổ phần Bảo hiểm Petrolimex (PJICO)",
+   "loai": "cong_ty",
+   "ma": "PGI",
+   "ngan": "PJICO"
+  },
+  {
+   "id": "samsung",
+   "ten": "Samsung Fire & Marine Insurance",
+   "loai": "holding",
+   "ngan": "Samsung Fire",
+   "nuoc_ngoai": true,
+   "an_vai": true
+  },
+  {
+   "id": "pgt",
+   "ten": "Tổng Công ty Vận tải thủy Petrolimex",
+   "loai": "cong_ty",
+   "ngan": "PG Tanker"
+  },
+  {
+   "id": "pgc",
+   "ten": "Tổng Công ty Gas Petrolimex – CTCP",
+   "loai": "cong_ty",
+   "ma": "PGC",
+   "ngan": "Gas Petrolimex"
+  },
+  {
+   "id": "pgb",
+   "ten": "Ngân hàng TMCP Thịnh vượng và Phát triển (PGBank)",
+   "loai": "ngan_hang",
+   "ma": "PGB",
+   "ngan": "PGBank",
+   "mo_ta": "Petrolimex đã thoái vốn năm 2023."
+  }
+ ],
+ "quan_he": [
+  {
+   "tu": "btc",
+   "den": "plx",
+   "loai": "so_huu",
+   "ty_le": 75.87,
+   "ngay": "09/2026",
+   "nguon": [
+    "bpl0926",
+    "vs0426",
+    "acbs0426"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "981.686.626 cổ phiếu. Tên cơ quan đại diện khác nhau giữa các nguồn, xem đối chiếu."
+  },
+  {
+   "tu": "eneos",
+   "den": "plx",
+   "loai": "so_huu",
+   "ty_le": 13.08,
+   "ngay": "09/2026",
+   "nguon": [
+    "bpl0926",
+    "vs0426"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "169.228.476 cổ phiếu."
+  },
+  {
+   "tu": "plx",
+   "den": "plc",
+   "loai": "so_huu",
+   "ty_le": 79,
+   "ngay": "04/2026",
+   "nguon": [
+    "bdt0426"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "\"Khoảng 79%\"; dự kiến giảm còn 51–60% qua phát hành riêng lẻ."
+  },
+  {
+   "tu": "plx",
+   "den": "pgi",
+   "loai": "so_huu",
+   "ty_le": 40.95,
+   "ngay": "cuối 2025",
+   "nguon": [
+    "sb0526",
+    "cafef0423"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "samsung",
+   "den": "pgi",
+   "loai": "so_huu",
+   "ty_le": 20,
+   "ngay": "cuối 2025",
+   "nguon": [
+    "sb0526"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "plx",
+   "den": "pgt",
+   "loai": "so_huu",
+   "ty_le": null,
+   "ngay": "12/2026",
+   "nguon": [
+    "vs_hs"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Công ty con; tỷ lệ chưa có từ nguồn công khai đã đọc."
+  },
+  {
+   "tu": "plx",
+   "den": "pgc",
+   "loai": "so_huu",
+   "ty_le": null,
+   "ngay": "12/2026",
+   "nguon": [
+    "vs_hs"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Công ty liên quan niêm yết; tỷ lệ chưa có."
+  },
+  {
+   "tu": "plx",
+   "den": "pgb",
+   "loai": "so_huu",
+   "ty_le": 0,
+   "ngay": "04/2023",
+   "nguon": [
+    "cafef0423",
+    "ddk0722"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Bán đấu giá 120 triệu cổ phiếu (40% vốn PGBank), thu 2.568 tỷ đồng. Cuối 2021 nắm 40,57%."
+  },
+  {
+   "tu": "pvt",
+   "den": "plx",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "16/07/2026",
+   "nguon": [
+    "tcct0426",
+    "tcct0726"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Chủ tịch HĐQT"
+  },
+  {
+   "tu": "lvt",
+   "den": "plx",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "18/07/2025",
+   "nguon": [
+    "dnse0725",
+    "tcct0726"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Thành viên HĐQT, Tổng Giám đốc"
+  },
+  {
+   "tu": "tnn",
+   "den": "plx",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "24/04/2026",
+   "nguon": [
+    "tcct0426"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Thành viên HĐQT, Phó Tổng Giám đốc"
+  }
+ ],
+ "tai_chinh": {
+  "chinh": [
+   {
+    "chi_tieu": "Doanh thu thuần hợp nhất",
+    "gia_tri": 373226,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "nqs1126",
+     "vnb1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+63,7%; vượt kế hoạch năm 315.000 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế hợp nhất",
+    "gia_tri": 4688,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "nqs1126",
+     "vnb1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+66,7%; kế hoạch năm 3.380 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế hợp nhất",
+    "gia_tri": 3753,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "vnb1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+≈60%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Nợ vay và nợ thuê tài chính",
+    "gia_tri": 27206,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnb1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   }
+  ],
+  "quy": [
+   {
+    "ky": "Q1/2026",
+    "gia_tri": 98700,
+    "nguon": [
+     "bpl0626"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi": "\"Khoảng\"; +45%"
+   },
+   {
+    "ky": "Q2/2026",
+    "gia_tri": 136044,
+    "nguon": [
+     "nqs1126",
+     "bpl0626"
+    ],
+    "cach_tinh": "= 9T (373.226) − Q3 (138.482) − Q1 (≈98.700)",
+    "tin_cay": "trung_binh"
+   },
+   {
+    "ky": "Q3/2026",
+    "gia_tri": 138482,
+    "nguon": [
+     "nqs1126"
+    ],
+    "ghi": "+65,6%"
+   }
+  ],
+  "kqkd": [
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 138482,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "nqs1126",
+     "vnb1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+65,6%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận gộp",
+    "gia_tri": 7303,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "nqs1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+62,3%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 1790,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "nqs1126",
+     "vnb1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+121,8%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế hợp nhất",
+    "gia_tri": 1363,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "vnb1126",
+     "vne1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+93%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "LNST cổ đông công ty mẹ",
+    "gia_tri": 1241,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "nqs1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+103,2%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chi phí lãi vay",
+    "gia_tri": 257,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 373226,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "nqs1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 4688,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "nqs1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "LNST cổ đông công ty mẹ",
+    "gia_tri": 3278,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "nqs1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+55,3%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lưu chuyển tiền từ hoạt động kinh doanh",
+    "gia_tri": -2500,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1126"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Âm gần 2.500 tỷ\"",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu kế hoạch",
+    "gia_tri": 315000,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2026",
+    "nguon": [
+     "vnb1126",
+     "acbs0426"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "LNTT kế hoạch",
+    "gia_tri": 3380,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2026",
+    "nguon": [
+     "vnb1126",
+     "acbs0426"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   }
+  ],
+  "can_doi": [
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 109009,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnb1126",
+     "bpl1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+27% so với đầu năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Nợ phải trả",
+    "gia_tri": 77650,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnb1126",
+     "bpl1126"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn 77.650 tỷ\"; +38%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Hàng tồn kho",
+    "gia_tri": 29300,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1126"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Gần 29.300 tỷ\"; gấp 2,1 lần đầu năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tiền và tiền gửi",
+    "gia_tri": 28400,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1126"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn 28.400 tỷ\"",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Đầu tư nắm giữ đến đáo hạn",
+    "gia_tri": 22285,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "nqs1126"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"; gồm 6.388 tỷ \"khoản đầu tư khác\" mới phát sinh",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Phải trả người bán ngắn hạn",
+    "gia_tri": 41700,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+74%",
+    "cach_tinh": ""
+   }
+  ],
+  "tinh_ra": [
+   {
+    "chi_tieu": "Biên lãi gộp Q3",
+    "cong_thuc": "7.303 / 138.482",
+    "ket_qua": 5.3,
+    "don_vi": "%",
+    "ky": "Q3/2026"
+   },
+   {
+    "chi_tieu": "LNTT 9 tháng / kế hoạch năm",
+    "cong_thuc": "4.688 / 3.380",
+    "ket_qua": 138.7,
+    "don_vi": "%",
+    "ky": "9T/2026"
+   }
+  ],
+  "chu_thich_quy": "Q2 tự tính từ lũy kế; Q1 là số \"khoảng\"."
+ },
+ "hoat_dong": [
+  {
+   "chi_tieu": "Sản lượng xuất bán kế hoạch",
+   "gia_tri": 19.4,
+   "don_vi": "triệu m³/tấn",
+   "ky": "Năm 2026",
+   "nguon": [
+    "acbs0426"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "\"Khoảng\"; +10%",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Tăng sản lượng xăng dầu xuất bán toàn Tập đoàn",
+   "gia_tri": 18,
+   "don_vi": "% so với cùng kỳ",
+   "ky": "Q3/2026",
+   "nguon": [
+    "vne1126",
+    "bpl1126"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Tăng sản lượng bán trong nước",
+   "gia_tri": 15.5,
+   "don_vi": "% so với cùng kỳ",
+   "ky": "9T/2026",
+   "nguon": [
+    "vne1126"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Theo VCSC",
+   "cach_tinh": ""
+  }
+ ],
+ "su_kien": [
+  {
+   "ngay": "2023-04-07",
+   "noi_dung": "Bán đấu giá 40% vốn PGBank, thu 2.568 tỷ đồng",
+   "loai": "thoai_von",
+   "nguon": [
+    "cafef0423"
+   ]
+  },
+  {
+   "ngay": "2025-07-18",
+   "noi_dung": "Ông Lưu Văn Tuyển làm Tổng Giám đốc sau khi ông Đào Nam Hải bị khởi tố",
+   "loai": "quan_tri",
+   "nguon": [
+    "dnse0725"
+   ]
+  },
+  {
+   "ngay": "2026-04-24",
+   "noi_dung": "ĐHĐCĐ thường niên 2026; kế hoạch doanh thu 315.000 tỷ, LNTT 3.380 tỷ",
+   "loai": "quan_tri",
+   "nguon": [
+    "tcct0426",
+    "acbs0426"
+   ]
+  },
+  {
+   "ngay": "2026-09-16",
+   "noi_dung": "Bán xong gần 23,3 triệu cổ phiếu quỹ, giá bình quân 36.252 đồng",
+   "loai": "von",
+   "nguon": [
+    "bpl0926"
+   ]
+  },
+  {
+   "ngay": "2026-11-03",
+   "noi_dung": "KQKD 9 tháng: LNTT 4.688 tỷ, vượt kế hoạch năm",
+   "loai": "ket_qua",
+   "nguon": [
+    "nqs1126",
+    "vnb1126"
+   ]
+  }
+ ],
+ "doi_chieu": [
+  {
+   "chi_tieu": "Cơ quan đại diện 75,87% vốn Nhà nước",
+   "cac_so": [
+    [
+     "Ủy ban Quản lý vốn Nhà nước",
+     "Vietstock 04/2026",
+     "vs0426"
+    ],
+    [
+     "SCIC",
+     "ACBS 04/2026",
+     "acbs0426"
+    ],
+    [
+     "Bộ Tài chính",
+     "Báo Pháp luật 09/2026",
+     "bpl0926"
+    ]
+   ],
+   "ket_luan": "Cùng tỷ lệ, khác tên cơ quan. Dùng Bộ Tài chính theo nguồn mới nhất; cần đối chiếu báo cáo quản trị 2026."
+  },
+  {
+   "chi_tieu": "Lợi nhuận sau thuế Q3/2026",
+   "cac_so": [
+    [
+     "1.363 tỷ (hợp nhất)",
+     "VnBusiness",
+     "vnb1126"
+    ],
+    [
+     "1.241 tỷ (cổ đông mẹ)",
+     "Người Quan sát",
+     "nqs1126"
+    ],
+    [
+     "1.315 tỷ (công ty mẹ, BCTC riêng)",
+     "VnEconomy",
+     "vne1126"
+    ]
+   ],
+   "ket_luan": "Ba phạm vi khác nhau, không mâu thuẫn."
+  }
+ ],
+ "chua_co": [
+  "Tỷ lệ sở hữu tại PG Tanker, Gas Petrolimex và các công ty xăng dầu thành viên.",
+  "Sản lượng xuất bán tuyệt đối 9T/2026.",
+  "Dư nợ theo ngân hàng (Vietcombank, BIDV).",
+  "Vốn chủ sở hữu 30/09/2026."
+ ],
+ "rui_ro": [
+  {
+   "muc": "Dòng tiền và tồn kho",
+   "noi_dung": "Tồn kho gấp 2,1 lần đầu năm; dòng tiền kinh doanh 9 tháng âm gần 2.500 tỷ.",
+   "nguon": [
+    "bpl1126"
+   ]
+  },
+  {
+   "muc": "Chi phí lãi vay tăng",
+   "noi_dung": "Chi phí lãi vay tăng 61% trong quý III và 48% trong 9 tháng.",
+   "nguon": [
+    "vne1126"
+   ]
+  },
+  {
+   "muc": "Khoản đầu tư chưa thuyết minh",
+   "noi_dung": "6.388 tỷ \"khoản đầu tư khác\" mới phát sinh, BCTC chưa nêu bản chất.",
+   "nguon": [
+    "nqs1126"
+   ]
+  },
+  {
+   "muc": "Quản trị",
+   "noi_dung": "Cựu Tổng Giám đốc Đào Nam Hải bị khởi tố 07/2025 về tội \"Nhận hối lộ\" liên quan thời gian ở PJICO.",
+   "nguon": [
+    "dnse0725"
+   ]
+  }
+ ],
+ "gioi_thieu": "Doanh nghiệp phân phối xăng dầu lớn nhất Việt Nam, có thêm vận tải thủy, hóa dầu, gas và bảo hiểm. Nhà nước nắm khoảng 75,9%, ENEOS (Nhật Bản) 13,1%. Năm 2026 doanh thu tăng mạnh theo giá dầu; tồn kho và vay ngắn hạn cũng tăng.",
+ "kiem_soat": {
+  "nhom": [
+   "btc"
+  ],
+  "ten_nhom": "Nhà nước",
+  "chu_thich_co_dong": "Sau khi bán hết cổ phiếu quỹ, 09/2026.",
+  "nguon_co_dong": [
+   "bpl0926"
+  ],
+  "ghi_chu": "Cổ đông nhỏ nắm 11,05% sau khi bán gần 23,3 triệu cổ phiếu quỹ (26/08–16/09/2026), vượt ngưỡng 10% để giữ tư cách công ty đại chúng. Trước đó 9,419% (03/2026).",
+  "nguon": [
+   "bpl0926",
+   "bpl0626"
+  ]
+ },
+ "no_vay": {
+  "chu_thich": "Vay chủ yếu ngắn hạn để tài trợ hàng tồn kho xăng dầu.",
+  "co_cau": {
+   "ky": "30/09/2026",
+   "chu_thich": "Theo báo chí dẫn BCTC hợp nhất Q3/2026.",
+   "nguon": [
+    "vnb1126",
+    "bpl1126"
+   ],
+   "dong": [
+    [
+     "Nợ vay và nợ thuê tài chính",
+     "27.206 tỷ",
+     [
+      "vnb1126"
+     ]
+    ],
+    [
+     "Vay ngắn hạn",
+     "26.600 tỷ (+47%)",
+     [
+      "bpl1126"
+     ]
+    ],
+    [
+     "Vay dài hạn (tự tính)",
+     "≈606 tỷ = 27.206 − 26.600",
+     [
+      "vnb1126",
+      "bpl1126"
+     ],
+     "trung_binh"
+    ],
+    [
+     "Nợ ròng / EBITDA",
+     "2,9 lần (2025)",
+     [
+      "acbs0426"
+     ]
+    ]
+   ]
+  },
+  "trai_phieu": []
+ }
+}

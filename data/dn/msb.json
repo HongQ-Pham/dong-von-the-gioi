@@ -1,0 +1,721 @@
+{
+ "phien_ban": "2026-12-22",
+ "ten": "Ngân hàng TMCP Hàng Hải Việt Nam",
+ "ma": "MSB",
+ "san": "HOSE",
+ "luu_y": "Chỉ dùng thông tin đã công bố công khai. Không phải khuyến nghị đầu tư.",
+ "nguon": {
+  "cafef_q3": {
+   "ten": "CafeF — MSB tăng trưởng lợi nhuận trước thuế hơn 27% trong quý III",
+   "ngay": "30/10/2026",
+   "url": "https://cafef.vn/msb-tang-truong-loi-nhuan-truoc-thue-hon-27-trong-quy-iii-188261030155423323.chn",
+   "loai": "Báo chí"
+  },
+  "bpl_q3": {
+   "ten": "Báo Pháp luật — MSB lợi nhuận 9 tháng vượt 5.400 tỷ đồng, cổ phiếu lập đỉnh lịch sử",
+   "ngay": "30/10/2026",
+   "url": "https://doanhnhan.baophapluat.vn/ngan-hang-thuong-mai-co-phan-hang-hai-viet-nam-msb-loi-nhuan-9-thang-vuot-5-400-ty-dong-co-phieu-lap-dinh-lich-su.html",
+   "loai": "Báo chí"
+  },
+  "vdsc": {
+   "ten": "VDSC (đăng trên 24HMoney) — MSB lợi nhuận tăng mạnh nhưng bộ đệm nợ xấu đang mỏng đi",
+   "ngay": "03/11/2026",
+   "url": "https://24hmoney.vn/posts/-c55a2853694.html",
+   "loai": "Công ty chứng khoán"
+  },
+  "h24_von": {
+   "ten": "24HMoney — MSB được Ngân hàng Nhà nước chấp thuận tăng vốn điều lệ",
+   "ngay": "03/11/2026",
+   "url": "https://24hmoney.vn/news/msb-duoc-ngan-hang-nha-nuoc-chap-thuan-tang-von-dieu-le-c30a2853653.html",
+   "loai": "Báo chí"
+  },
+  "msb_cd": {
+   "ten": "MSB — Thông tin cổ đông sở hữu từ 1% vốn điều lệ trở lên",
+   "ngay": "10/06/2026",
+   "url": "https://www.msb.com.vn/msb-website/2026/06/20260610-MSB-Thong-tin-Co-dong-so-huu-tu-1-phan-tram-Von-dieu-le-tro-len-cua-MSB.pdf",
+   "loai": "Doanh nghiệp tự công bố"
+  },
+  "msb_ld": {
+   "ten": "MSB — Đội ngũ lãnh đạo (website)",
+   "ngay": "05/2026",
+   "url": "https://www.msb.com.vn/doi-ngu-lanh-dao",
+   "loai": "Doanh nghiệp tự công bố"
+  },
+  "msb_ptbv": {
+   "ten": "MSB — Báo cáo phát triển bền vững 2025",
+   "ngay": "31/07/2026",
+   "url": "https://www.msb.com.vn/msb-website/20260731-BC-PTBV-2025_E-V2.pdf",
+   "loai": "Doanh nghiệp tự công bố"
+  },
+  "ttt_dh": {
+   "ten": "Thị trường Tài chính Tiền tệ — ĐHĐCĐ MSB: mục tiêu lãi 8.000 tỷ đồng, kỳ vọng định giá TNEX Finance 1–2 tỷ USD",
+   "ngay": "24/04/2026",
+   "url": "https://thitruongtaichinhtiente.vn/dhdcd-msb-muc-tieu-lai-8-000-ty-dong-ky-vong-dinh-gia-tnex-finance-1-2-ty-usd-trong-5-7-nam-toi-82417.html",
+   "loai": "Báo chí"
+  },
+  "bdt_dh": {
+   "ten": "Báo Đầu tư — ĐHĐCĐ MSB: chưa thoái vốn khỏi công ty tài chính tiêu dùng, tham gia mảng quản lý quỹ",
+   "ngay": "24/04/2026",
+   "url": "https://baodautu.vn/dhdcd-msb-chua-thoai-von-khoi-cong-ty-tai-chinh-tieu-dung-tham-gia-mang-quan-ly-quy-d576627.html",
+   "loai": "Báo chí"
+  },
+  "bpl_2025": {
+   "ten": "Báo Pháp luật — MSB lãi trước thuế hơn 7.000 tỷ đồng, tỷ lệ tiền gửi không kỳ hạn tăng lên gần 29%",
+   "ngay": "30/01/2026",
+   "url": "https://doanhnhan.baophapluat.vn/msb-lai-truoc-thue-hon-7-000-ty-dong-ty-le-tien-gui-khong-ky-han-tang-vot-len-gan-29.html",
+   "loai": "Báo chí"
+  },
+  "vnba_tgd": {
+   "ten": "Hiệp hội Ngân hàng — Tái bổ nhiệm ông Nguyễn Hoàng Linh làm Tổng Giám đốc MSB",
+   "ngay": "13/03/2025",
+   "url": "https://vnba.org.vn/vi/tai-bo-nhiem-ong-nguyen-hoang-linh-lam-tong-giam-doc-msb-17000.htm",
+   "loai": "Báo chí"
+  }
+ },
+ "thuc_the": [
+  {
+   "id": "msb",
+   "ten": "Ngân hàng TMCP Hàng Hải Việt Nam",
+   "loai": "ngan_hang",
+   "ma": "MSB",
+   "san": "HOSE",
+   "ngan": "MSB",
+   "trungtam": true,
+   "mo_ta": "Vốn điều lệ 37.440 tỷ đồng trước đợt tăng vốn được NHNN chấp thuận ngày 28/10/2026 (lên tối đa 46.800 tỷ)."
+  },
+  {
+   "id": "vnpt",
+   "ten": "Tập đoàn Bưu chính Viễn thông Việt Nam (VNPT)",
+   "loai": "nha_nuoc",
+   "ngan": "VNPT"
+  },
+  {
+   "id": "rico",
+   "ten": "CTCP Đầu tư Ricohomes",
+   "loai": "holding",
+   "ngan": "Ricohomes"
+  },
+  {
+   "id": "baidai",
+   "ten": "Công ty TNHH Khu nghỉ dưỡng Bãi Dài",
+   "loai": "cong_ty",
+   "ngan": "KND Bãi Dài"
+  },
+  {
+   "id": "jasper",
+   "ten": "CTCP Jasper Investment",
+   "loai": "holding",
+   "ngan": "Jasper"
+  },
+  {
+   "id": "truonglong",
+   "ten": "Công ty TNHH Thương mại Đầu tư Trường Long",
+   "loai": "holding",
+   "ngan": "Trường Long"
+  },
+  {
+   "id": "thuannam",
+   "ten": "Công ty TNHH Đầu tư Thuận Nam 1",
+   "loai": "holding",
+   "ngan": "Thuận Nam 1"
+  },
+  {
+   "id": "cnxanh",
+   "ten": "Công ty TNHH Thành phố Công nghệ Xanh Hà Nội",
+   "loai": "cong_ty",
+   "ngan": "TP Công nghệ Xanh HN"
+  },
+  {
+   "id": "sapphire",
+   "ten": "CTCP Sapphire Invest",
+   "loai": "holding",
+   "ngan": "Sapphire"
+  },
+  {
+   "id": "buenavista",
+   "ten": "Buenavista Holdings Limited",
+   "loai": "holding",
+   "ngan": "Buenavista",
+   "nuoc_ngoai": true
+  },
+  {
+   "id": "roxliving",
+   "ten": "CTCP ROX Living",
+   "loai": "holding",
+   "ngan": "ROX Living"
+  },
+  {
+   "id": "roxkey",
+   "ten": "CTCP ROX Key Holdings",
+   "loai": "holding",
+   "ngan": "ROX Key"
+  },
+  {
+   "id": "veil",
+   "ten": "Vietnam Enterprise Investments Limited",
+   "loai": "holding",
+   "ngan": "VEIL",
+   "nuoc_ngoai": true
+  },
+  {
+   "id": "tnex",
+   "ten": "Công ty Tài chính TNHH MTV TNEX (TNEX Finance)",
+   "loai": "cong_ty",
+   "ngan": "TNEX Finance",
+   "mo_ta": "Tên cũ FCCOM. Vốn điều lệ được chấp thuận tăng từ 500 lên 1.500 tỷ đồng năm 2025."
+  },
+  {
+   "id": "tat",
+   "ten": "Trần Anh Tuấn",
+   "loai": "ca_nhan",
+   "vai": "Chủ tịch HĐQT"
+  },
+  {
+   "id": "nhl",
+   "ten": "Nguyễn Hoàng Linh",
+   "loai": "ca_nhan",
+   "vai": "Tổng Giám đốc"
+  }
+ ],
+ "quan_he": [
+  {
+   "tu": "vnpt",
+   "den": "msb",
+   "loai": "so_huu",
+   "ty_le": 6.05,
+   "ngay": "31/03/2026",
+   "nguon": [
+    "msb_cd"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "188.705.972 cổ phiếu."
+  },
+  {
+   "tu": "rico",
+   "den": "msb",
+   "loai": "so_huu",
+   "ty_le": 4.98,
+   "ngay": "31/03/2026",
+   "nguon": [
+    "msb_cd"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "155.376.000 cổ phiếu."
+  },
+  {
+   "tu": "baidai",
+   "den": "msb",
+   "loai": "so_huu",
+   "ty_le": 4.96,
+   "ngay": "31/03/2026",
+   "nguon": [
+    "msb_cd"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "154.612.068 cổ phiếu."
+  },
+  {
+   "tu": "jasper",
+   "den": "msb",
+   "loai": "so_huu",
+   "ty_le": 4.87,
+   "ngay": "31/03/2026",
+   "nguon": [
+    "msb_cd"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "151.876.000 cổ phiếu."
+  },
+  {
+   "tu": "truonglong",
+   "den": "msb",
+   "loai": "so_huu",
+   "ty_le": 4.8,
+   "ngay": "31/03/2026",
+   "nguon": [
+    "msb_cd"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "149.803.692 cổ phiếu."
+  },
+  {
+   "tu": "thuannam",
+   "den": "msb",
+   "loai": "so_huu",
+   "ty_le": 4.01,
+   "ngay": "31/03/2026",
+   "nguon": [
+    "msb_cd"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "125.023.000 cổ phiếu."
+  },
+  {
+   "tu": "cnxanh",
+   "den": "msb",
+   "loai": "so_huu",
+   "ty_le": 3.91,
+   "ngay": "31/03/2026",
+   "nguon": [
+    "msb_cd"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "121.976.624 cổ phiếu."
+  },
+  {
+   "tu": "sapphire",
+   "den": "msb",
+   "loai": "so_huu",
+   "ty_le": 3.17,
+   "ngay": "31/03/2026",
+   "nguon": [
+    "msb_cd"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "98.976.000 cổ phiếu; người có liên quan thêm 0,48%."
+  },
+  {
+   "tu": "buenavista",
+   "den": "msb",
+   "loai": "so_huu",
+   "ty_le": 2.37,
+   "ngay": "31/03/2026",
+   "nguon": [
+    "msb_cd"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "74.096.568 cổ phiếu."
+  },
+  {
+   "tu": "roxliving",
+   "den": "msb",
+   "loai": "so_huu",
+   "ty_le": 1.58,
+   "ngay": "31/03/2026",
+   "nguon": [
+    "msb_cd"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "49.419.418 cổ phiếu; người có liên quan thêm 0,08%."
+  },
+  {
+   "tu": "roxkey",
+   "den": "msb",
+   "loai": "so_huu",
+   "ty_le": 1.5,
+   "ngay": "31/03/2026",
+   "nguon": [
+    "msb_cd"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "46.800.000 cổ phiếu; người có liên quan 1,76%."
+  },
+  {
+   "tu": "veil",
+   "den": "msb",
+   "loai": "so_huu",
+   "ty_le": 1.06,
+   "ngay": "31/03/2026",
+   "nguon": [
+    "msb_cd"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "33.200.000 cổ phiếu; người có liên quan thêm 0,66%."
+  },
+  {
+   "tu": "msb",
+   "den": "tnex",
+   "loai": "so_huu",
+   "ty_le": 100,
+   "ngay": "2025",
+   "nguon": [
+    "msb_ptbv",
+    "ttt_dh"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "MSB cho biết trong trung hạn chưa thoái vốn (ĐHĐCĐ 24/04/2026)."
+  },
+  {
+   "tu": "tat",
+   "den": "msb",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "05/2026",
+   "nguon": [
+    "msb_ld",
+    "msb_ptbv"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Chủ tịch HĐQT"
+  },
+  {
+   "tu": "nhl",
+   "den": "msb",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "23/03/2025",
+   "nguon": [
+    "msb_ld",
+    "vnba_tgd",
+    "ttt_dh"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Tái bổ nhiệm nhiệm kỳ 5 năm từ 23/03/2025.",
+   "chuc": "Thành viên HĐQT kiêm Tổng Giám đốc"
+  }
+ ],
+ "tai_chinh": {
+  "chinh": [
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 5440,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "cafef_q3",
+     "vdsc"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "Nguồn ghi \"gần 5.440 tỷ\"; VDSC: +14%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 440000,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "cafef_q3"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "Nguồn ghi \"gần 440.000 tỷ\"; hợp nhất",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Dư nợ cho vay khách hàng",
+    "gia_tri": 233000,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "cafef_q3"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "Nguồn ghi \"gần 233.000 tỷ\"; +13,5% từ đầu năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tỷ lệ nợ xấu",
+    "gia_tri": 2.7,
+    "don_vi": "%",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vdsc"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "Hợp nhất, theo VDSC; cuối 2025 là 1,82%",
+    "cach_tinh": ""
+   }
+  ],
+  "quy": [
+   {
+    "ky": "Q3/2026",
+    "gia_tri": 2017,
+    "nguon": [
+     "cafef_q3",
+     "bpl_q3"
+    ],
+    "ghi": "+27,1% so với cùng kỳ"
+   }
+  ],
+  "kqkd": [
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 2017,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "cafef_q3",
+     "bpl_q3"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+27,1%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 5440,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "cafef_q3",
+     "vdsc"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "Nguồn ghi \"gần 5.440 tỷ\"; +14% (VDSC)",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "NIM hợp nhất",
+    "gia_tri": 3.2,
+    "don_vi": "%",
+    "ky": "9T/2026",
+    "nguon": [
+     "cafef_q3"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "NIM hợp nhất",
+    "gia_tri": 3.37,
+    "don_vi": "%",
+    "ky": "Q3/2026",
+    "nguon": [
+     "vdsc"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+0,35 điểm % so với quý trước",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 7058,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "bpl_2025"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Hợp nhất",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Kế hoạch lợi nhuận trước thuế",
+    "gia_tri": 8000,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2026",
+    "nguon": [
+     "ttt_dh",
+     "bdt_dh"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+13% so với 2025",
+    "cach_tinh": ""
+   }
+  ],
+  "can_doi": [
+   {
+    "chi_tieu": "Tiền gửi khách hàng",
+    "gia_tri": 217400,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "cafef_q3"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "Nguồn ghi \"gần 217.400 tỷ\"; +10,5%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tiền gửi cá nhân và SME",
+    "gia_tri": 134000,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "cafef_q3"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "61,6% tổng tiền gửi; +12,7%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tỷ trọng tiền gửi không kỳ hạn",
+    "gia_tri": 21.7,
+    "don_vi": "%",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vdsc"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "Theo VDSC; \"đã giảm xuống\"",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tỷ lệ bao phủ nợ xấu",
+    "gia_tri": 47.2,
+    "don_vi": "%",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vdsc"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "Theo VDSC",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tỷ lệ CASA",
+    "gia_tri": 28.9,
+    "don_vi": "%",
+    "ky": "31/12/2025",
+    "nguon": [
+     "bpl_2025"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Từ 26,4% cuối 2024",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tỷ lệ an toàn vốn (CAR) hợp nhất",
+    "gia_tri": 12.5,
+    "don_vi": "%",
+    "ky": "31/12/2025",
+    "nguon": [
+     "bpl_2025"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tỷ lệ nợ xấu hợp nhất",
+    "gia_tri": 1.82,
+    "don_vi": "%",
+    "ky": "31/12/2025",
+    "nguon": [
+     "bpl_2025",
+     "msb_ptbv"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vốn điều lệ",
+    "gia_tri": 37440,
+    "don_vi": "tỷ đồng",
+    "ky": "28/10/2026",
+    "nguon": [
+     "h24_von",
+     "ttt_dh"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "Mức trước đợt tăng vốn NHNN chấp thuận 28/10/2026; sau trả cổ tức 20% bằng cổ phiếu (từ 31.200 tỷ).",
+    "cach_tinh": ""
+   }
+  ],
+  "tinh_ra": [
+   {
+    "chi_tieu": "LNTT 9T so với kế hoạch năm",
+    "gia_tri": 68,
+    "don_vi": "%",
+    "ky": "9T/2026",
+    "nguon": [
+     "cafef_q3",
+     "ttt_dh"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "",
+    "cach_tinh": "= 5.440 / 8.000"
+   }
+  ],
+  "ten_quy": "Lợi nhuận trước thuế"
+ },
+ "hoat_dong": [],
+ "su_kien": [
+  {
+   "ngay": "2026-01-30",
+   "noi_dung": "KQKD 2025: LNTT hợp nhất 7.058 tỷ đồng, CASA 28,9%",
+   "loai": "ket_qua",
+   "nguon": [
+    "bpl_2025"
+   ]
+  },
+  {
+   "ngay": "2026-04-24",
+   "noi_dung": "ĐHĐCĐ thường niên: kế hoạch LNTT 8.000 tỷ, cổ tức 20% bằng cổ phiếu, chưa thoái vốn TNEX Finance",
+   "loai": "von",
+   "nguon": [
+    "ttt_dh",
+    "bdt_dh"
+   ]
+  },
+  {
+   "ngay": "2026-10-28",
+   "noi_dung": "NHNN chấp thuận tăng vốn điều lệ từ 37.440 lên tối đa 46.800 tỷ đồng",
+   "loai": "von",
+   "nguon": [
+    "h24_von"
+   ]
+  },
+  {
+   "ngay": "2026-10-30",
+   "noi_dung": "KQKD quý III: LNTT 2.017 tỷ, +27,1%; 9 tháng gần 5.440 tỷ",
+   "loai": "ket_qua",
+   "nguon": [
+    "cafef_q3",
+    "bpl_q3"
+   ]
+  }
+ ],
+ "doi_chieu": [
+  {
+   "chi_tieu": "Tăng trưởng tổng tài sản 9T/2026",
+   "cac_so": [
+    [
+     "+7,9%",
+     "CafeF",
+     "cafef_q3"
+    ],
+    [
+     "+7,3%",
+     "24HMoney",
+     "h24_von"
+    ]
+   ],
+   "ket_luan": "Hai bài lệch nhau; dùng +7,9% theo bài công bố KQKD, chờ BCTC quý III để xác nhận."
+  },
+  {
+   "chi_tieu": "Tiền gửi không kỳ hạn / CASA",
+   "cac_so": [
+    [
+     "28,9% (CASA, 31/12/2025)",
+     "Báo Pháp luật",
+     "bpl_2025"
+    ],
+    [
+     "21,7% (tiền gửi không kỳ hạn, 30/09/2026)",
+     "VDSC",
+     "vdsc"
+    ]
+   ],
+   "ket_luan": "Khác kỳ và có thể khác cách tính; không gộp làm một chỉ tiêu."
+  }
+ ],
+ "chua_co": [
+  "CAR, CASA và tỷ lệ nợ xấu tại 30/09/2026 do chính MSB công bố.",
+  "Danh sách cổ đông sau đợt phát hành cổ phiếu trả cổ tức 2026 và đợt tăng vốn lên 46.800 tỷ.",
+  "Công ty quản lý quỹ MSB dự kiến mua làm công ty con (chưa công bố tên).",
+  "Lợi nhuận từng quý Q1, Q2/2026."
+ ],
+ "rui_ro": [
+  {
+   "muc": "Nợ xấu tăng, bộ đệm mỏng đi",
+   "noi_dung": "Tỷ lệ nợ xấu hợp nhất lên 2,7% (cuối 2025: 1,82%); tỷ lệ bao phủ nợ xấu giảm còn 47,2%.",
+   "nguon": [
+    "vdsc",
+    "bpl_2025"
+   ]
+  },
+  {
+   "muc": "Tiền gửi không kỳ hạn giảm",
+   "noi_dung": "Tỷ trọng tiền gửi không kỳ hạn giảm xuống 21,7% (VDSC, Q3/2026).",
+   "nguon": [
+    "vdsc"
+   ]
+  }
+ ],
+ "gioi_thieu": "Ngân hàng tư nhân, không có cổ đông chi phối; cổ đông lớn nhất là VNPT (6,05%), còn lại phần lớn là các công ty đầu tư trong nước nắm dưới 5%. Công ty con duy nhất là TNEX Finance (100%). Lợi nhuận 9 tháng 2026 tăng nhưng tỷ lệ nợ xấu cũng tăng.",
+ "no_vay": null
+}
