@@ -18,20 +18,12 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Cài poppler và tesseract tiếng Việt
-        run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils tesseract-ocr tesseract-ocr-vie >/dev/null
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils tesseract-ocr tesseract-ocr-vie imagemagick >/dev/null
       - name: Đọc và kiểm tra
         run: python3 scripts/bctc.py --van-ban /tmp/chu | tee /tmp/ket-qua.txt
       - name: In chữ OCR các trang báo cáo chính (để đối chiếu)
         if: always()
-        run: |
-          python3 - <<'PY'
-          import glob
-          for f in glob.glob('/tmp/chu/*.txt'):
-              tr = open(f).read().split('\n\f\n')
-              for i in range(5, min(16, len(tr))):
-                  print(f'===== {f} trang {i} =====')
-                  print(tr[i])
-          PY
+        run: for f in /tmp/chu/*-trang*-ban*.txt; do echo "===== $f"; cat "$f"; done
       - uses: actions/upload-artifact@v4
         if: always()
         with:
