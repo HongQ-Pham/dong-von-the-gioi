@@ -1,0 +1,1697 @@
+{
+ "phien_ban": "2026-12-22",
+ "ten": "CTCP Tập đoàn Hoa Sen",
+ "ma": "HSG",
+ "san": "HOSE",
+ "luu_y": "Chỉ dùng thông tin đã công bố công khai. Không phải khuyến nghị đầu tư.",
+ "nguon": {
+  "vt1226": {
+   "ten": "VietTimes — Hoa Sen của ông Lê Phước Vũ tính chi hàng nghìn tỷ đồng mua lại cổ phiếu HSG",
+   "ngay": "10/12/2026",
+   "url": "https://viettimes.vn/hoa-sen-cua-ong-le-phuoc-vu-tinh-chi-hang-nghin-ty-dong-mua-lai-co-phieu-hsg-post209436.html",
+   "loai": "Báo chí"
+  },
+  "bpl1126h": {
+   "ten": "Báo Pháp luật — Hoa Sen Group (HSG) dự chi 1.980 tỷ đồng mua cổ phần Hoa Sen Home",
+   "ngay": "11/11/2026",
+   "url": "https://doanhnhan.baophapluat.vn/hoa-sen-group-hsg-du-chi-1-980-ty-dong-mua-co-phan-hoa-sen-home.html",
+   "loai": "Báo chí"
+  },
+  "vnb1126": {
+   "ten": "VnBusiness — Doanh thu tăng, lợi nhuận của Hoa Sen ra sao?",
+   "ngay": "02/11/2026",
+   "url": "https://vnbusiness.vn/doanh-thu-tang-loi-nhuan-cua-hoa-sen-ra-sao.html",
+   "loai": "Báo chí"
+  },
+  "dbnd1126": {
+   "ten": "Đại biểu Nhân dân — Tập đoàn Hoa Sen đạt 623 tỷ đồng LNST trong NĐTC 2025-2026",
+   "ngay": "02/11/2026",
+   "url": "https://daibieunhandan.vn/tap-doan-hoa-sen-dat-623-ty-dong-loi-nhuan-sau-thuetrong-ndtc-2025-2026-hoan-thanh-104-ke-hoach-o-phuong-an-cao-10441465.html",
+   "loai": "Báo chí"
+  },
+  "bpl1126": {
+   "ten": "Báo Pháp luật — Tập đoàn Hoa Sen (HSG) doanh thu vượt 37.700 tỷ đồng, vượt phương án lợi nhuận cao nhất",
+   "ngay": "01/11/2026",
+   "url": "https://doanhnhan.baophapluat.vn/tap-doan-hoa-sen-hsg-doanh-thu-vuot-37-700-ty-dong-hoan-thanh-vuot-muc-phuong-an-loi-nhuan-cao-nhat.html",
+   "loai": "Báo chí"
+  },
+  "bpl0826": {
+   "ten": "Báo Pháp luật — Tập đoàn Hoa Sen (HSG) góp thêm 300 tỷ đồng vào Hoa Sen Sài Gòn",
+   "ngay": "24/08/2026",
+   "url": "https://doanhnhan.baophapluat.vn/tap-doan-hoa-sen-hsg-gop-them-300-ty-dong-vao-hoa-sen-sai-gon-nang-von-dieu-le-doanh-nghiep-len-4-lan.html",
+   "loai": "Báo chí"
+  },
+  "tcbs0826": {
+   "ten": "TCBS — HSG: Báo cáo cập nhật KQKD Q2/2026",
+   "ngay": "14/08/2026",
+   "url": "https://www.tcbs.com.vn/wp-content/uploads/2026/08/20260814_HSG_Bao_cao_cap_nhat_KQKD_Q2_2026.pdf",
+   "loai": "Công ty chứng khoán"
+  },
+  "dnse0726": {
+   "ten": "DNSE — Hoa Sen báo lãi hơn 568 tỷ đồng sau 9 tháng, tổng tài sản vượt 22.200 tỷ đồng",
+   "ngay": "30/07/2026",
+   "url": "https://www.dnse.com.vn/senses/tin-tuc/hoa-sen-bao-lai-hon-568-ty-dong-sau-9-thang-tong-tai-san-vuot-22200-ty-dong-35253730",
+   "loai": "Tổng hợp thị trường"
+  },
+  "nqs0726": {
+   "ten": "Người Quan sát — Hoa Sen Group (HSG) báo lãi quý III tăng 40% dù chi phí lãi vay tăng gấp 2,8 lần",
+   "ngay": "29/07/2026",
+   "url": "https://nguoiquansat.vn/hoa-sen-group-hsg-bao-lai-quy-iii-tang-40-du-chi-phi-lai-vay-tang-gap-2-8-lan-307150.html",
+   "loai": "Báo chí"
+  },
+  "tp0726": {
+   "ten": "Tiền Phong — Tập đoàn Hoa Sen ước lợi nhuận 568 tỷ đồng, vượt kế hoạch năm chỉ sau 3 quý",
+   "ngay": "13/07/2026",
+   "url": "https://tienphong.vn/tap-doan-hoa-sen-uoc-loi-nhuan-568-ty-dong-vuot-ke-hoach-nam-chi-sau-3-quy-post1859186.tpo",
+   "loai": "Báo chí"
+  },
+  "bpl0426": {
+   "ten": "Báo Pháp luật — Tập đoàn Hoa Sen (HSG) phát hành 186 triệu cổ phiếu trả cổ tức",
+   "ngay": "04/04/2026",
+   "url": "https://doanhnhan.baophapluat.vn/tap-doan-hoa-sen-hsg-phat-hanh-186-trieu-co-phieu-tra-co-tuc-len-kich-ban-lai-600-ty-dong.html",
+   "loai": "Báo chí"
+  },
+  "shs0326": {
+   "ten": "Shinhan Securities — Báo cáo HSG Q1/NĐTC 2026",
+   "ngay": "20/03/2026",
+   "url": "https://shinhansec.com.vn/uploads/report/HSG_Q12026_(VI)1.pdf",
+   "loai": "Công ty chứng khoán"
+  },
+  "inv0326": {
+   "ten": "The Investor — Hoa Sen plans future IPOs of subsidiaries as 2026 profit outlook weakens",
+   "ngay": "09/03/2026",
+   "url": "https://theinvestor.vn/vietnams-steel-giant-hoa-sen-plans-future-ipos-of-subsidiaries-as-2026-profit-outlook-weakens-d18558.html",
+   "loai": "Báo chí"
+  },
+  "dbnd0326": {
+   "ten": "Đại biểu Nhân dân — ĐHĐCĐ thường niên NĐTC 2025-2026 CTCP Tập đoàn Hoa Sen",
+   "ngay": "07/03/2026",
+   "url": "https://daibieunhandan.vn/dai-hoi-dong-co-dong-thuong-nien-nien-do-tai-chinh-2025-2026-cong-ty-co-phan-tap-doan-hoa-sen-10408920.html",
+   "loai": "Báo chí"
+  },
+  "mka0226": {
+   "ten": "Mekong ASEAN — Hoa Sen thoái gần hết vốn tại một công ty liên kết",
+   "ngay": "09/02/2026",
+   "url": "https://mekongasean.vn/hoa-sen-thoai-gan-het-von-tai-mot-cong-ty-lien-ket-51770.html",
+   "loai": "Báo chí"
+  },
+  "fpts0126": {
+   "ten": "FPTS — Báo cáo định giá lần đầu HSG",
+   "ngay": "16/01/2026",
+   "url": "https://file.fpts.com.vn/FileStore2/File/2026/01/16/HSGInitialValuationReportJan2026_856764fb.pdf",
+   "loai": "Công ty chứng khoán"
+  },
+  "sbz1226": {
+   "ten": "Stockbiz — Hồ sơ cá nhân Vũ Văn Thanh",
+   "ngay": "12/2026",
+   "url": "https://stockbiz.vn/ca-nhan/vu-van-thanh/9818",
+   "loai": "Tổng hợp thị trường"
+  }
+ },
+ "thuc_the": [
+  {
+   "id": "hsg",
+   "ten": "CTCP Tập đoàn Hoa Sen",
+   "loai": "holding",
+   "ma": "HSG",
+   "san": "HOSE",
+   "nganh": "Thép, tôn mạ",
+   "ngan": "Hoa Sen (HSG)",
+   "trungtam": true,
+   "mo_ta": "Vốn điều lệ 8.072,7 tỷ đồng (807,3 triệu cổ phiếu) từ 27/05/2026 sau đợt trả cổ tức 30% bằng cổ phiếu. Tổng tài sản 22.796,8 tỷ (30/09/2026)."
+  },
+  {
+   "id": "lpv",
+   "ten": "Lê Phước Vũ",
+   "loai": "ca_nhan",
+   "vai": "Nhà sáng lập, Chủ tịch HĐQT"
+  },
+  {
+   "id": "vvt",
+   "ten": "Vũ Văn Thanh",
+   "loai": "ca_nhan",
+   "vai": "Tổng Giám đốc (từ 12/04/2024)"
+  },
+  {
+   "id": "quy",
+   "ten": "Các quỹ đầu tư (gộp)",
+   "loai": "holding",
+   "ngan": "Quỹ đầu tư",
+   "an_vai": true
+  },
+  {
+   "id": "hsh",
+   "ten": "CTCP Hoa Sen Home",
+   "loai": "cong_ty",
+   "ngan": "Hoa Sen Home",
+   "nganh": "Bán lẻ vật liệu xây dựng, nội thất",
+   "vai": "Thành lập 05/01/2026"
+  },
+  {
+   "id": "nhua",
+   "ten": "CTCP Nhựa Hoa Sen",
+   "loai": "cong_ty",
+   "ngan": "Nhựa Hoa Sen",
+   "nganh": "Ống nhựa"
+  },
+  {
+   "id": "ton",
+   "ten": "Công ty Tôn Hoa Sen",
+   "loai": "cong_ty",
+   "ngan": "Tôn Hoa Sen",
+   "an_vai": true
+  },
+  {
+   "id": "nghean",
+   "ten": "Công ty Hoa Sen Nghệ An",
+   "loai": "cong_ty",
+   "ngan": "Hoa Sen Nghệ An",
+   "an_vai": true
+  },
+  {
+   "id": "nhonhoi",
+   "ten": "Công ty Hoa Sen Nhơn Hội – Bình Định",
+   "loai": "cong_ty",
+   "ngan": "Hoa Sen Nhơn Hội",
+   "an_vai": true
+  },
+  {
+   "id": "phumy",
+   "ten": "Công ty Hoa Sen Phú Mỹ",
+   "loai": "cong_ty",
+   "ngan": "Hoa Sen Phú Mỹ",
+   "an_vai": true
+  },
+  {
+   "id": "yenbai",
+   "ten": "CTCP Hoa Sen Yên Bái",
+   "loai": "cong_ty",
+   "ngan": "Hoa Sen Yên Bái",
+   "an_vai": true
+  },
+  {
+   "id": "hanam",
+   "ten": "Công ty Hoa Sen Hà Nam",
+   "loai": "cong_ty",
+   "ngan": "Hoa Sen Hà Nam",
+   "an_vai": true
+  },
+  {
+   "id": "cang",
+   "ten": "Cảng Quốc tế Hoa Sen",
+   "loai": "cong_ty",
+   "ngan": "Cảng Quốc tế Hoa Sen",
+   "vai": "Công ty liên kết",
+   "an_vai": true
+  },
+  {
+   "id": "hssg",
+   "ten": "CTCP Hoa Sen Sài Gòn",
+   "loai": "cong_ty",
+   "ngan": "Hoa Sen Sài Gòn",
+   "nganh": "Bất động sản",
+   "vai": "Lập 02/2024"
+  },
+  {
+   "id": "hsig",
+   "ten": "Công ty TNHH Tập đoàn Đầu tư Hoa Sen (Hoa Sen Investment Group)",
+   "loai": "holding",
+   "ngan": "Đầu tư Hoa Sen",
+   "an_vai": true
+  }
+ ],
+ "quan_he": [
+  {
+   "tu": "lpv",
+   "den": "hsg",
+   "loai": "so_huu",
+   "ty_le": 17.0,
+   "ngay": "15/01/2026",
+   "nguon": [
+    "fpts0126",
+    "shs0326"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "FPTS ghi 17,0% (15/01/2026), Shinhan ghi 16,96% (03/2026). Tỷ lệ không đổi khi chia cổ tức cổ phiếu đồng loạt; chưa có số sau 05/2026."
+  },
+  {
+   "tu": "quy",
+   "den": "hsg",
+   "loai": "so_huu",
+   "ty_le": 5.1,
+   "ngay": "15/01/2026",
+   "nguon": [
+    "fpts0126"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Tổng các quỹ đầu tư theo FPTS; không rõ tên từng quỹ. Sở hữu nước ngoài 3,2% theo TCBS 08/2026."
+  },
+  {
+   "tu": "vvt",
+   "den": "hsg",
+   "loai": "so_huu",
+   "ty_le": 0.03,
+   "ngay": "12/2026",
+   "nguon": [
+    "sbz1226"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Khoảng 203.062 cổ phiếu theo trang tổng hợp; không rõ ngày chốt."
+  },
+  {
+   "tu": "lpv",
+   "den": "hsg",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "08/2026",
+   "nguon": [
+    "fpts0126",
+    "bpl0826"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Chủ tịch HĐQT"
+  },
+  {
+   "tu": "vvt",
+   "den": "hsg",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "12/04/2024",
+   "nguon": [
+    "sbz1226"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "",
+   "chuc": "Tổng Giám đốc; Phó TGĐ từ 16/01/2018 đến 12/04/2024"
+  },
+  {
+   "tu": "hsg",
+   "den": "hsh",
+   "loai": "so_huu",
+   "ty_le": 99,
+   "ngay": "05/01/2026",
+   "nguon": [
+    "dbnd0326",
+    "inv0326",
+    "bpl1126h"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Vốn 1.000 tỷ; kế hoạch tăng lên 3.000 tỷ qua chào bán 200 triệu cp giá 10.000 đồng. HSG đăng ký mua 198 triệu cp (1.980 tỷ) và vẫn giữ 99%."
+  },
+  {
+   "tu": "hsg",
+   "den": "nhua",
+   "loai": "so_huu",
+   "ty_le": 99.95,
+   "ngay": "01/2026",
+   "nguon": [
+    "fpts0126"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Vốn điều lệ 300 tỷ. ĐHĐCĐ 03/2026 bổ sung phương án phát hành trái phiếu chuyển đổi tại Nhựa Hoa Sen."
+  },
+  {
+   "tu": "hsg",
+   "den": "ton",
+   "loai": "so_huu",
+   "ty_le": 100,
+   "ngay": "01/2026",
+   "nguon": [
+    "fpts0126"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Vốn điều lệ 280 tỷ."
+  },
+  {
+   "tu": "hsg",
+   "den": "nghean",
+   "loai": "so_huu",
+   "ty_le": 100,
+   "ngay": "01/2026",
+   "nguon": [
+    "fpts0126"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Vốn điều lệ 1.100 tỷ."
+  },
+  {
+   "tu": "hsg",
+   "den": "nhonhoi",
+   "loai": "so_huu",
+   "ty_le": 100,
+   "ngay": "01/2026",
+   "nguon": [
+    "fpts0126"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Vốn điều lệ 770 tỷ."
+  },
+  {
+   "tu": "hsg",
+   "den": "phumy",
+   "loai": "so_huu",
+   "ty_le": 100,
+   "ngay": "01/2026",
+   "nguon": [
+    "fpts0126"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Vốn điều lệ 700 tỷ."
+  },
+  {
+   "tu": "hsg",
+   "den": "yenbai",
+   "loai": "so_huu",
+   "ty_le": 97.26,
+   "ngay": "01/2026",
+   "nguon": [
+    "fpts0126"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Vốn điều lệ 621 tỷ."
+  },
+  {
+   "tu": "hsg",
+   "den": "hanam",
+   "loai": "so_huu",
+   "ty_le": 100,
+   "ngay": "01/2026",
+   "nguon": [
+    "fpts0126"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Vốn điều lệ 200 tỷ."
+  },
+  {
+   "tu": "hsg",
+   "den": "cang",
+   "loai": "so_huu",
+   "ty_le": 49,
+   "ngay": "01/2026",
+   "nguon": [
+    "fpts0126"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Công ty liên kết, vốn 100 tỷ."
+  },
+  {
+   "tu": "hsg",
+   "den": "hssg",
+   "loai": "so_huu",
+   "ty_le": 10,
+   "ngay": "06/02/2026",
+   "nguon": [
+    "mka0226",
+    "bpl0826"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Giảm từ 40% xuống 10% ngày 06/02/2026. Theo kế hoạch 08/2026, HSG góp thêm 300 tỷ để nâng vốn lên 400 tỷ và nắm 77,5%; chưa có nguồn xác nhận hoàn tất."
+  },
+  {
+   "tu": "hsig",
+   "den": "hssg",
+   "loai": "so_huu",
+   "ty_le": 50,
+   "ngay": "02/2024",
+   "nguon": [
+    "bpl0826"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Tỷ lệ lúc thành lập; tỷ lệ hiện tại chưa có số."
+  },
+  {
+   "tu": "lpv",
+   "den": "hssg",
+   "loai": "so_huu",
+   "ty_le": 10,
+   "ngay": "02/2024",
+   "nguon": [
+    "bpl0826"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Tỷ lệ lúc thành lập; tỷ lệ hiện tại chưa có số."
+  }
+ ],
+ "tai_chinh": {
+  "chinh": [
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 37735.8,
+    "don_vi": "tỷ đồng",
+    "ky": "NĐTC 2025–2026 (01/10/2025–30/09/2026)",
+    "nguon": [
+     "vnb1126",
+     "bpl1126",
+     "dbnd1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+3,3%; 102% kế hoạch phương án cao 37.000 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "LNST thuộc cổ đông công ty mẹ",
+    "gia_tri": 623.3,
+    "don_vi": "tỷ đồng",
+    "ky": "NĐTC 2025–2026 (01/10/2025–30/09/2026)",
+    "nguon": [
+     "vnb1126",
+     "bpl1126",
+     "dbnd1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−15,2%; 104% kế hoạch phương án cao 600 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 22796.8,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnb1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng dư nợ vay",
+    "gia_tri": 7332.7,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnb1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+66,5%; toàn bộ là vay ngắn hạn ngân hàng",
+    "cach_tinh": ""
+   }
+  ],
+  "quy": [
+   {
+    "ky": "Q3 NĐTC 24-25",
+    "gia_tri": 9509,
+    "nguon": [
+     "tcbs0826"
+    ],
+    "ghi": "Tháng 04–06/2025"
+   },
+   {
+    "ky": "Q4 NĐTC 24-25",
+    "gia_tri": 8357,
+    "nguon": [
+     "tcbs0826"
+    ],
+    "ghi": "Tháng 07–09/2025"
+   },
+   {
+    "ky": "Q1 NĐTC 25-26",
+    "gia_tri": 8383,
+    "nguon": [
+     "tcbs0826",
+     "shs0326",
+     "mka0226"
+    ],
+    "ghi": "Tháng 10–12/2025; −18%"
+   },
+   {
+    "ky": "Q2 NĐTC 25-26",
+    "gia_tri": 8975,
+    "nguon": [
+     "tcbs0826"
+    ],
+    "ghi": "Tháng 01–03/2026"
+   },
+   {
+    "ky": "Q3 NĐTC 25-26",
+    "gia_tri": 9993,
+    "nguon": [
+     "tcbs0826",
+     "dnse0726",
+     "nqs0726"
+    ],
+    "ghi": "Tháng 04–06/2026; +5,1%"
+   },
+   {
+    "ky": "Q4 NĐTC 25-26",
+    "gia_tri": 10384.4,
+    "nguon": [
+     "vnb1126"
+    ],
+    "ghi": "Tháng 07–09/2026; +24,3%"
+   }
+  ],
+  "kqkd": [
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 10384.4,
+    "don_vi": "tỷ đồng",
+    "ky": "Q4 NĐTC 2025–2026 (07–09/2026)",
+    "nguon": [
+     "vnb1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+24,3%; Báo Pháp luật ghi 10.543 tỷ — xem đối chiếu",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận gộp",
+    "gia_tri": 1249.9,
+    "don_vi": "tỷ đồng",
+    "ky": "Q4 NĐTC 2025–2026 (07–09/2026)",
+    "nguon": [
+     "vnb1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+22,4%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chi phí lãi vay",
+    "gia_tri": 139.2,
+    "don_vi": "tỷ đồng",
+    "ky": "Q4 NĐTC 2025–2026 (07–09/2026)",
+    "nguon": [
+     "vnb1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Gần gấp ba cùng kỳ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chi phí bán hàng và quản lý",
+    "gia_tri": 1012.2,
+    "don_vi": "tỷ đồng",
+    "ky": "Q4 NĐTC 2025–2026 (07–09/2026)",
+    "nguon": [
+     "vnb1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+10,3%; riêng chi phí xuất khẩu 243,9 tỷ (+49%)",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "LNST thuộc cổ đông công ty mẹ",
+    "gia_tri": 55.2,
+    "don_vi": "tỷ đồng",
+    "ky": "Q4 NĐTC 2025–2026 (07–09/2026)",
+    "nguon": [
+     "vnb1126",
+     "bpl1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−34,8%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 37735.8,
+    "don_vi": "tỷ đồng",
+    "ky": "NĐTC 2025–2026 (01/10/2025–30/09/2026)",
+    "nguon": [
+     "vnb1126",
+     "bpl1126",
+     "dbnd1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+3,3%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận gộp",
+    "gia_tri": 4766,
+    "don_vi": "tỷ đồng",
+    "ky": "NĐTC 2025–2026 (01/10/2025–30/09/2026)",
+    "nguon": [
+     "vnb1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+5,4%; biên gộp khoảng 12,6% (cùng kỳ 12,4%)",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chi phí bán hàng và quản lý",
+    "gia_tri": 3649.1,
+    "don_vi": "tỷ đồng",
+    "ky": "NĐTC 2025–2026 (01/10/2025–30/09/2026)",
+    "nguon": [
+     "vnb1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−3,3%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu tài chính",
+    "gia_tri": 81.7,
+    "don_vi": "tỷ đồng",
+    "ky": "NĐTC 2025–2026 (01/10/2025–30/09/2026)",
+    "nguon": [
+     "vnb1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Cùng kỳ 280,8 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chi phí tài chính",
+    "gia_tri": 464.7,
+    "don_vi": "tỷ đồng",
+    "ky": "NĐTC 2025–2026 (01/10/2025–30/09/2026)",
+    "nguon": [
+     "vnb1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Cùng kỳ 272,3 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chi phí lãi vay",
+    "gia_tri": 420.4,
+    "don_vi": "tỷ đồng",
+    "ky": "NĐTC 2025–2026 (01/10/2025–30/09/2026)",
+    "nguon": [
+     "vnb1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+127,1%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 784.9,
+    "don_vi": "tỷ đồng",
+    "ky": "NĐTC 2025–2026 (01/10/2025–30/09/2026)",
+    "nguon": [
+     "vnb1126"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "Giảm \"khoảng\" 4,9%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chi phí thuế TNDN",
+    "gia_tri": 161.3,
+    "don_vi": "tỷ đồng",
+    "ky": "NĐTC 2025–2026 (01/10/2025–30/09/2026)",
+    "nguon": [
+     "vnb1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Cùng kỳ 90,3 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "LNST thuộc cổ đông công ty mẹ",
+    "gia_tri": 623.3,
+    "don_vi": "tỷ đồng",
+    "ky": "NĐTC 2025–2026 (01/10/2025–30/09/2026)",
+    "nguon": [
+     "vnb1126",
+     "bpl1126",
+     "dbnd1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−15,2%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 9993,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3 NĐTC 2025–2026 (04–06/2026)",
+    "nguon": [
+     "dnse0726",
+     "nqs0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+5,1%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận gộp",
+    "gia_tri": 1526,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3 NĐTC 2025–2026 (04–06/2026)",
+    "nguon": [
+     "dnse0726",
+     "nqs0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+25,8%; biên gộp 15,3% (cùng kỳ 12,8%)",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chi phí lãi vay",
+    "gia_tri": 120.8,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3 NĐTC 2025–2026 (04–06/2026)",
+    "nguon": [
+     "nqs0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Gấp 2,8 lần (cùng kỳ 42,6 tỷ)",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 446,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3 NĐTC 2025–2026 (04–06/2026)",
+    "nguon": [
+     "dnse0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+53,6%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 382,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3 NĐTC 2025–2026 (04–06/2026)",
+    "nguon": [
+     "dnse0726",
+     "nqs0726",
+     "tp0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+39,6%; toàn bộ thuộc cổ đông mẹ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 27351,
+    "don_vi": "tỷ đồng",
+    "ky": "9T NĐTC 2025–2026 (10/2025–06/2026)",
+    "nguon": [
+     "dnse0726",
+     "nqs0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−2,9%; số ước 13/07/2026 là 27.358 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 693,
+    "don_vi": "tỷ đồng",
+    "ky": "9T NĐTC 2025–2026 (10/2025–06/2026)",
+    "nguon": [
+     "dnse0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−2,3%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 568,
+    "don_vi": "tỷ đồng",
+    "ky": "9T NĐTC 2025–2026 (10/2025–06/2026)",
+    "nguon": [
+     "dnse0726",
+     "nqs0726",
+     "tp0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−12,2%; 114% kế hoạch phương án 1",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 8975,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2 NĐTC 2025–2026 (01–03/2026)",
+    "nguon": [
+     "tcbs0826"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận gộp",
+    "gia_tri": 1051,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2 NĐTC 2025–2026 (01–03/2026)",
+    "nguon": [
+     "tcbs0826"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Biên gộp 11,7%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 123,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2 NĐTC 2025–2026 (01–03/2026)",
+    "nguon": [
+     "tcbs0826"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 8383,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1 NĐTC 2025–2026 (10–12/2025)",
+    "nguon": [
+     "shs0326",
+     "mka0226",
+     "tcbs0826"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−18%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận gộp",
+    "gia_tri": 939,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1 NĐTC 2025–2026 (10–12/2025)",
+    "nguon": [
+     "tcbs0826"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Biên gộp 11,2%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 62,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1 NĐTC 2025–2026 (10–12/2025)",
+    "nguon": [
+     "shs0326",
+     "mka0226",
+     "tcbs0826"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Giảm khoảng 62–63%; LNST cốt lõi 39 tỷ theo Shinhan",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần kế hoạch (phương án cao)",
+    "gia_tri": 37000,
+    "don_vi": "tỷ đồng",
+    "ky": "NĐTC 2025–2026 (01/10/2025–30/09/2026)",
+    "nguon": [
+     "dbnd0326",
+     "bpl0426",
+     "inv0326"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Phương án cơ sở 35.000 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "LNST kế hoạch (phương án cao)",
+    "gia_tri": 600,
+    "don_vi": "tỷ đồng",
+    "ky": "NĐTC 2025–2026 (01/10/2025–30/09/2026)",
+    "nguon": [
+     "dbnd0326",
+     "bpl0426",
+     "inv0326"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Phương án cơ sở 500 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 36538,
+    "don_vi": "tỷ đồng",
+    "ky": "NĐTC 2024–2025 (01/10/2024–30/09/2025)",
+    "nguon": [
+     "dbnd0326",
+     "inv0326"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "96% kế hoạch; giảm khoảng 7%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 735,
+    "don_vi": "tỷ đồng",
+    "ky": "NĐTC 2024–2025 (01/10/2024–30/09/2025)",
+    "nguon": [
+     "dbnd0326"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "147% kế hoạch phương án cao 500 tỷ; The Investor ghi 732 tỷ — xem đối chiếu",
+    "cach_tinh": ""
+   }
+  ],
+  "can_doi": [
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 22796.8,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnb1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vốn chủ sở hữu",
+    "gia_tri": 12012.1,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnb1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng dư nợ vay",
+    "gia_tri": 7332.7,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnb1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+66,5% so với đầu niên độ; toàn bộ vay ngắn hạn ngân hàng",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tiền và tương đương tiền",
+    "gia_tri": 854.1,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnb1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Gần gấp đôi đầu niên độ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Hàng tồn kho (sau dự phòng)",
+    "gia_tri": 8721.8,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnb1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+6,3%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Phải thu ngắn hạn khách hàng",
+    "gia_tri": 2471.3,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnb1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+54,1%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chi phí xây dựng cơ bản dở dang",
+    "gia_tri": 1655.8,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnb1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Tăng khoảng 891 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Giá trị sổ sách mỗi cổ phiếu (đồng)",
+    "gia_tri": 14735,
+    "don_vi": "",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1126",
+     "dbnd1126"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 22215,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "dnse0726",
+     "nqs0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+18,4% theo DNSE, +17% theo Người Quan sát",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Nợ phải trả",
+    "gia_tri": 10343,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "dnse0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+36,1%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vốn chủ sở hữu",
+    "gia_tri": 11872,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "dnse0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+4,7%; vốn góp 8.072 tỷ, LNST chưa phân phối 3.584 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vay ngắn hạn",
+    "gia_tri": 7252,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "dnse0726",
+     "nqs0726",
+     "tcbs0826"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+64,7% (đầu niên độ 4.404 tỷ)",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Hàng tồn kho",
+    "gia_tri": 8268,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "dnse0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Gần như đi ngang",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tiền và tương đương tiền",
+    "gia_tri": 558,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "dnse0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+30,6%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vay ngắn hạn",
+    "gia_tri": 8267,
+    "don_vi": "tỷ đồng",
+    "ky": "31/03/2026",
+    "nguon": [
+     "tcbs0826"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vay ngắn hạn",
+    "gia_tri": 6143,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "tcbs0826"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vay ngắn hạn",
+    "gia_tri": 4404,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2025",
+    "nguon": [
+     "tcbs0826",
+     "dnse0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Đầu niên độ 2025–2026",
+    "cach_tinh": ""
+   }
+  ],
+  "tinh_ra": [
+   {
+    "chi_tieu": "Nợ phải trả suy ra",
+    "cong_thuc": "22.796,8 − 12.012,1",
+    "ket_qua": 10784.7,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnb1126"
+    ],
+    "tin_cay": "trung_binh"
+   },
+   {
+    "chi_tieu": "Vay / vốn chủ sở hữu",
+    "cong_thuc": "7.332,7 / 12.012,1",
+    "ket_qua": 0.61,
+    "don_vi": "lần",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnb1126"
+    ],
+    "tin_cay": "cao"
+   },
+   {
+    "chi_tieu": "Vay ròng (vay − tiền)",
+    "cong_thuc": "7.332,7 − 854,1",
+    "ket_qua": 6478.6,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnb1126"
+    ],
+    "tin_cay": "cao"
+   },
+   {
+    "chi_tieu": "LNTT Q4 NĐTC 2025–2026 suy ra",
+    "cong_thuc": "784,9 − 693",
+    "ket_qua": 91.9,
+    "don_vi": "tỷ đồng",
+    "ky": "Q4 NĐTC 2025–2026 (07–09/2026)",
+    "nguon": [
+     "vnb1126",
+     "dnse0726"
+    ],
+    "tin_cay": "trung_binh"
+   },
+   {
+    "chi_tieu": "Biên lợi nhuận gộp Q4 NĐTC 2025–2026",
+    "cong_thuc": "1.249,9 / 10.384,4",
+    "ket_qua": 12.0,
+    "don_vi": "%",
+    "ky": "Q4 NĐTC 2025–2026 (07–09/2026)",
+    "nguon": [
+     "vnb1126"
+    ],
+    "tin_cay": "cao"
+   },
+   {
+    "chi_tieu": "Sản lượng Q4 NĐTC 2025–2026 suy ra (tấn)",
+    "cong_thuc": "1.794.500 − 1.319.545",
+    "ket_qua": 474955,
+    "don_vi": "",
+    "ky": "Q4 NĐTC 2025–2026 (07–09/2026)",
+    "nguon": [
+     "bpl1126",
+     "tp0726"
+    ],
+    "tin_cay": "trung_binh"
+   }
+  ],
+  "ten_quy": "Doanh thu thuần",
+  "chu_thich_quy": "Theo quý niên độ (niên độ bắt đầu 01/10). Q1 NĐTC 25-26 = 10–12/2025; Q4 NĐTC 25-26 = 07–09/2026."
+ },
+ "hoat_dong": [
+  {
+   "chi_tieu": "Sản lượng hợp nhất",
+   "gia_tri": 1794500,
+   "don_vi": "tấn",
+   "ky": "NĐTC 2025–2026 (01/10/2025–30/09/2026)",
+   "nguon": [
+    "bpl1126",
+    "dbnd1126"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "97% kế hoạch 1.850.000 tấn; VnBusiness ghi tiêu thụ khoảng 1,709 triệu tấn — xem đối chiếu",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Sản lượng hợp nhất",
+   "gia_tri": 1319545,
+   "don_vi": "tấn",
+   "ky": "9T NĐTC 2025–2026 (10/2025–06/2026)",
+   "nguon": [
+    "tp0726"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Số ước; 75% kế hoạch",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Sản lượng tiêu thụ",
+   "gia_tri": 461739,
+   "don_vi": "tấn",
+   "ky": "Q3 NĐTC 2025–2026 (04–06/2026)",
+   "nguon": [
+    "tp0726",
+    "tcbs0826"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Sản lượng tiêu thụ",
+   "gia_tri": 444944,
+   "don_vi": "tấn",
+   "ky": "Q2 NĐTC 2025–2026 (01–03/2026)",
+   "nguon": [
+    "tcbs0826"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Sản lượng tiêu thụ",
+   "gia_tri": 412862,
+   "don_vi": "tấn",
+   "ky": "Q1 NĐTC 2025–2026 (10–12/2025)",
+   "nguon": [
+    "tcbs0826"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Shinhan ghi 399.394 tấn — xem đối chiếu",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Sản lượng hợp nhất",
+   "gia_tri": 1845466,
+   "don_vi": "tấn",
+   "ky": "NĐTC 2024–2025",
+   "nguon": [
+    "dbnd0326"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "95% kế hoạch",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Nhà máy sản xuất",
+   "gia_tri": 9,
+   "don_vi": "nhà máy",
+   "ky": "11/2026",
+   "nguon": [
+    "bpl1126",
+    "dbnd1126"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Chi nhánh, cửa hàng trong nước",
+   "gia_tri": 400,
+   "don_vi": "điểm",
+   "ky": "11/2026",
+   "nguon": [
+    "bpl1126",
+    "dbnd1126"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "\"Hơn\"",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Thị phần tôn mạ nội địa",
+   "gia_tri": 23.1,
+   "don_vi": "%",
+   "ky": "9T/2025",
+   "nguon": [
+    "fpts0126"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Lớn nhất; Shinhan ghi thị phần giảm từ 29% xuống 27% năm 2025 (cách tính khác)",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Công suất tôn mạ / cả nước",
+   "gia_tri": 33.7,
+   "don_vi": "%",
+   "ky": "01/2026",
+   "nguon": [
+    "fpts0126"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Khoảng 2,53 triệu tấn/năm",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Dòng tiền thuần từ hoạt động kinh doanh",
+   "gia_tri": 225.1,
+   "don_vi": "tỷ đồng",
+   "ky": "NĐTC 2025–2026 (01/10/2025–30/09/2026)",
+   "nguon": [
+    "vnb1126"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Giảm gần 94% (cùng kỳ 3.685,2 tỷ)",
+   "cach_tinh": ""
+  }
+ ],
+ "su_kien": [
+  {
+   "ngay": "2026-01-05",
+   "noi_dung": "Thành lập CTCP Hoa Sen Home, vốn 1.000 tỷ đồng, HSG nắm 99%",
+   "loai": "tai_cau_truc",
+   "nguon": [
+    "dbnd0326",
+    "inv0326"
+   ]
+  },
+  {
+   "ngay": "2026-01-16",
+   "noi_dung": "Ký hợp tác với Liên đoàn Lao động TP.HCM phát triển tối thiểu 20.000 căn nhà ở xã hội giai đoạn 2026–2030",
+   "loai": "mo_rong",
+   "nguon": [
+    "dbnd0326"
+   ]
+  },
+  {
+   "ngay": "2026-02-06",
+   "noi_dung": "Giảm sở hữu tại Hoa Sen Sài Gòn từ 40% xuống 10%",
+   "loai": "thoai_von",
+   "nguon": [
+    "mka0226",
+    "bpl0826"
+   ]
+  },
+  {
+   "ngay": "2026-03-07",
+   "noi_dung": "ĐHĐCĐ NĐTC 2025–2026: kế hoạch LNST 500–600 tỷ; cổ tức 30% bằng cổ phiếu; hủy kế hoạch mua lại 50–100 triệu cổ phiếu",
+   "loai": "quan_tri",
+   "nguon": [
+    "dbnd0326",
+    "inv0326"
+   ]
+  },
+  {
+   "ngay": "2026-05-05",
+   "noi_dung": "Chốt quyền nhận cổ tức cổ phiếu tỷ lệ 100:30, gần 186,3 triệu cổ phiếu mới",
+   "loai": "co_tuc",
+   "nguon": [
+    "bpl0426"
+   ]
+  },
+  {
+   "ngay": "2026-05-27",
+   "noi_dung": "Vốn điều lệ tăng từ 6.209,8 tỷ lên 8.072,7 tỷ đồng (807,3 triệu cổ phiếu)",
+   "loai": "von",
+   "nguon": [
+    "tcbs0826",
+    "bpl0426"
+   ]
+  },
+  {
+   "ngay": "2026-07-13",
+   "noi_dung": "Công bố ước KQKD 9 tháng niên độ: LNST 568 tỷ, vượt phương án 1",
+   "loai": "ket_qua",
+   "nguon": [
+    "tp0726"
+   ]
+  },
+  {
+   "ngay": "2026-08-24",
+   "noi_dung": "HĐQT duyệt góp thêm 300 tỷ vào Hoa Sen Sài Gòn, dự kiến nắm 77,5%",
+   "loai": "dau_tu",
+   "nguon": [
+    "bpl0826"
+   ]
+  },
+  {
+   "ngay": "2026-11-01",
+   "noi_dung": "KQKD niên độ 2025–2026: doanh thu 37.736 tỷ, LNST 623 tỷ, vượt phương án cao",
+   "loai": "ket_qua",
+   "nguon": [
+    "bpl1126",
+    "vnb1126"
+   ]
+  },
+  {
+   "ngay": "2026-11-11",
+   "noi_dung": "Dự kiến mua 198 triệu cổ phần Hoa Sen Home (1.980 tỷ) trong đợt tăng vốn lên 3.000 tỷ",
+   "loai": "dau_tu",
+   "nguon": [
+    "bpl1126h"
+   ]
+  },
+  {
+   "ngay": "2026-12-10",
+   "noi_dung": "HĐQT lấy ý kiến cổ đông về mua lại tối đa 100 triệu cổ phiếu quỹ; chốt danh sách dự kiến 22/12/2026",
+   "loai": "von",
+   "nguon": [
+    "vt1226"
+   ]
+  }
+ ],
+ "doi_chieu": [
+  {
+   "chi_tieu": "Doanh thu thuần Q4 NĐTC 2025–2026",
+   "cac_so": [
+    [
+     "10.543 tỷ",
+     "Báo Pháp luật",
+     "bpl1126"
+    ],
+    [
+     "10.384,4 tỷ",
+     "VnBusiness",
+     "vnb1126"
+    ]
+   ],
+   "ket_luan": "Dùng 10.384,4 tỷ vì khớp phép trừ 37.735,8 − 27.351 (9 tháng). Số 10.543 có thể là tổng doanh thu trước giảm trừ."
+  },
+  {
+   "chi_tieu": "Sản lượng NĐTC 2025–2026",
+   "cac_so": [
+    [
+     "1.794.500 tấn \"sản lượng\"",
+     "Báo Pháp luật, Đại biểu Nhân dân",
+     "bpl1126"
+    ],
+    [
+     "khoảng 1,709 triệu tấn tiêu thụ, −5%",
+     "VnBusiness",
+     "vnb1126"
+    ]
+   ],
+   "ket_luan": "Có thể khác chỉ tiêu (sản lượng hợp nhất công bố và sản lượng tiêu thụ trong BCTC); giữ cả hai."
+  },
+  {
+   "chi_tieu": "Sản lượng tiêu thụ Q1 NĐTC 2025–2026",
+   "cac_so": [
+    [
+     "412.862 tấn",
+     "TCBS",
+     "tcbs0826"
+    ],
+    [
+     "399.394 tấn",
+     "Shinhan",
+     "shs0326"
+    ]
+   ],
+   "ket_luan": "Số TCBS cộng ba quý khớp 1.319.545 tấn 9 tháng mà công ty công bố; dùng số TCBS."
+  },
+  {
+   "chi_tieu": "LNST NĐTC 2024–2025",
+   "cac_so": [
+    [
+     "735 tỷ",
+     "Đại biểu Nhân dân",
+     "dbnd0326"
+    ],
+    [
+     "732 tỷ",
+     "The Investor",
+     "inv0326"
+    ]
+   ],
+   "ket_luan": "Lệch nhỏ, có thể do LNST hợp nhất và LNST cổ đông mẹ; dùng 735 tỷ."
+  },
+  {
+   "chi_tieu": "Tăng tổng tài sản 30/06/2026 so với đầu niên độ",
+   "cac_so": [
+    [
+     "+18,4%",
+     "DNSE",
+     "dnse0726"
+    ],
+    [
+     "+17%",
+     "Người Quan sát",
+     "nqs0726"
+    ]
+   ],
+   "ket_luan": "Cùng mức 22.215 tỷ; lệch ở cách làm tròn tỷ lệ."
+  }
+ ],
+ "chua_co": [
+  "Danh sách cổ đông lớn đầy đủ năm 2026 và tỷ lệ ông Lê Phước Vũ sau đợt chia cổ phiếu 05/2026.",
+  "Danh sách HĐQT đầy đủ; xác nhận chức danh Tổng Giám đốc từ công bố chính thức năm 2026 (đang dùng trang tổng hợp).",
+  "LNTT và lợi nhuận gộp lũy kế 9 tháng; LNTT Q1, Q2 niên độ công bố trực tiếp.",
+  "Tỷ lệ sở hữu các công ty con năm 2026 (đang dùng số FPTS 01/2026); kết quả đợt tăng vốn Hoa Sen Sài Gòn và Hoa Sen Home.",
+  "Kế hoạch kinh doanh NĐTC 2026–2027 (ĐHĐCĐ dự kiến 16/03/2027).",
+  "Kim ngạch và sản lượng xuất khẩu theo quý."
+ ],
+ "rui_ro": [
+  {
+   "muc": "Nợ vay ngắn hạn và chi phí lãi tăng mạnh",
+   "noi_dung": "Vay ngắn hạn tăng khoảng 66% lên 7.333 tỷ; chi phí lãi vay niên độ tăng hơn gấp đôi lên 420 tỷ. Dòng tiền kinh doanh chỉ còn 225 tỷ.",
+   "nguon": [
+    "vnb1126",
+    "tcbs0826"
+   ]
+  },
+  {
+   "muc": "Biên lợi nhuận phụ thuộc giá HRC",
+   "noi_dung": "Thép cán nóng chiếm khoảng 68% giá vốn; TCBS dự báo lợi thế tồn kho giá thấp giảm dần, biên gộp lùi về 13–13,5%. Biên gộp Q4 niên độ khoảng 12%.",
+   "nguon": [
+    "fpts0126",
+    "tcbs0826",
+    "vnb1126"
+   ]
+  },
+  {
+   "muc": "Phòng vệ thương mại tại thị trường xuất khẩu",
+   "noi_dung": "EU áp hạn ngạch và CBAM, Mỹ siết điều tra chống lẩn tránh thuế; xuất khẩu sang Mỹ dừng từ 09/2024. Chi phí xuất khẩu Q4 niên độ tăng 49%.",
+   "nguon": [
+    "fpts0126",
+    "shs0326",
+    "vnb1126"
+   ]
+  },
+  {
+   "muc": "Cạnh tranh và thị phần nội địa",
+   "noi_dung": "Nguồn nêu thị phần tôn mạ nội địa giảm, dư cung trong nước và cạnh tranh hàng nhập khẩu; bất động sản chiếm hơn 35% tiêu thụ thép nội địa.",
+   "nguon": [
+    "shs0326",
+    "fpts0126"
+   ]
+  },
+  {
+   "muc": "Mở rộng sang bán lẻ và bất động sản",
+   "noi_dung": "Hoa Sen Home cần thêm khoảng 2.000 tỷ vốn từ HSG; FPTS cảnh báo hiệu quả chuỗi bán lẻ thấp. HSG cũng nghiên cứu hạ tầng, nhà ở và góp thêm vốn vào Hoa Sen Sài Gòn.",
+   "nguon": [
+    "bpl1126h",
+    "fpts0126",
+    "dbnd0326",
+    "bpl0826"
+   ]
+  }
+ ],
+ "gioi_thieu": "Doanh nghiệp tôn mạ, ống thép và ống nhựa lớn, do ông Lê Phước Vũ sáng lập; niên độ tài chính chạy từ 01/10 đến 30/09 năm sau. Năm 2026 có 9 nhà máy, hơn 400 chi nhánh và cửa hàng, mạng lưới kinh doanh tại 100 quốc gia và vùng lãnh thổ. Niên độ 2025–2026 (01/10/2025–30/09/2026): doanh thu thuần 37.736 tỷ đồng (+3,3%), LNST 623 tỷ đồng (−15%), vượt phương án lợi nhuận cao. Vay ngân hàng ngắn hạn tăng khoảng 66% lên 7.333 tỷ, chi phí lãi vay tăng hơn gấp đôi. Tháng 01/2026 lập Hoa Sen Home (99%) để tách mảng bán lẻ vật liệu xây dựng.",
+ "kiem_soat": {
+  "nhom": [
+   "lpv"
+  ],
+  "ten_nhom": "Nhà sáng lập Lê Phước Vũ",
+  "chu_thich_co_dong": "Ông Lê Phước Vũ nắm khoảng 17% (FPTS 15/01/2026; Shinhan 03/2026 ghi 16,96%). Danh sách cổ đông lớn đầy đủ năm 2026 chưa có số.",
+  "nguon_co_dong": [
+   "fpts0126",
+   "shs0326"
+  ],
+  "ghi_chu": "Ông Lê Phước Vũ là cổ đông cá nhân lớn nhất và Chủ tịch HĐQT; ban lãnh đạo nắm tổng cộng khoảng 17,8% (gồm phần của ông Vũ). Sở hữu nước ngoài thấp, khoảng 3,2%.",
+  "nguon": [
+   "fpts0126",
+   "tcbs0826"
+  ]
+ },
+ "no_vay": {
+  "tieu_de": "Nợ vay",
+  "chu_thich": "Toàn bộ vay là vay ngắn hạn ngân hàng: 7.332,7 tỷ đồng (30/09/2026), tăng 66,5% trong niên độ, khoảng 0,61 lần vốn chủ. Chi phí lãi vay cả niên độ 420,4 tỷ (+127%).",
+  "co_cau": {
+   "ky": "30/09/2026",
+   "chu_thich": "Theo BCTC hợp nhất niên độ 2025–2026 do VnBusiness thuật lại; số cuối quý theo TCBS.",
+   "nguon": [
+    "vnb1126",
+    "tcbs0826"
+   ],
+   "dong": [
+    [
+     "Tổng dư nợ vay (30/09/2026)",
+     "7.332,7 tỷ, toàn bộ ngắn hạn",
+     [
+      "vnb1126"
+     ],
+     "cao",
+     false
+    ],
+    [
+     "Vay ngắn hạn 30/06/2026",
+     "7.252 tỷ",
+     [
+      "tcbs0826",
+      "dnse0726"
+     ],
+     "cao",
+     false
+    ],
+    [
+     "Vay ngắn hạn 31/03/2026",
+     "8.267 tỷ",
+     [
+      "tcbs0826"
+     ],
+     "cao",
+     false
+    ],
+    [
+     "Vay ngắn hạn 30/09/2025",
+     "4.404 tỷ",
+     [
+      "tcbs0826"
+     ],
+     "cao",
+     false
+    ],
+    [
+     "Chi phí lãi vay NĐTC 2025–2026",
+     "420,4 tỷ (+127,1%)",
+     [
+      "vnb1126"
+     ],
+     "cao",
+     true
+    ],
+    [
+     "Dòng tiền kinh doanh NĐTC 2025–2026",
+     "225,1 tỷ (cùng kỳ 3.685,2 tỷ)",
+     [
+      "vnb1126"
+     ],
+     "cao",
+     true
+    ]
+   ],
+   "ghi": "FPTS (01/2026) ghi vay dài hạn bằng 0 tại cuối NĐTC 2024–2025."
+  },
+  "chu_thich_tp": "Chưa thấy nguồn nêu trái phiếu HSG đang lưu hành năm 2026. ĐHĐCĐ 03/2026 chỉ bổ sung phương án trái phiếu chuyển đổi tại công ty con Nhựa Hoa Sen.",
+  "nguon_tp": [
+   "dbnd0326"
+  ],
+  "trai_phieu": []
+ }
+}

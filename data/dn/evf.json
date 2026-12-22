@@ -1,0 +1,1012 @@
+{
+ "phien_ban": "2026-12-22",
+ "ten": "Công ty Tài chính Tổng hợp Cổ phần Điện lực",
+ "ma": "EVF",
+ "san": "HOSE",
+ "luu_y": "Chỉ dùng thông tin đã công bố công khai. Không phải khuyến nghị đầu tư.",
+ "nguon": {
+  "vt1021": {
+   "ten": "VietTimes — EVF công bố báo cáo tài chính quý III/2026, lợi nhuận 9 tháng vượt 1.000 tỷ đồng",
+   "ngay": "21/10/2026",
+   "url": "https://viettimes.vn/evf-cong-bo-bao-cao-tai-chinh-quy-iii2026-loi-nhuan-9-thang-vuot-1000-ty-dong-post207292.html",
+   "loai": "Báo chí"
+  },
+  "vnf1021": {
+   "ten": "VietnamFinance — EVF báo lãi hơn 1.000 tỷ đồng sau 9 tháng năm 2026",
+   "ngay": "21/10/2026",
+   "url": "https://vietnamfinance.vn/evf-bao-lai-hon-1000-ty-dong-sau-9-thang-nam-2026-d152393.html",
+   "loai": "Báo chí"
+  },
+  "bpl1022": {
+   "ten": "Báo Pháp luật — Tài chính Điện lực (EVF) báo lãi 9 tháng vượt 1.035 tỷ đồng, tổng tài sản vượt kế hoạch năm",
+   "ngay": "22/10/2026",
+   "url": "https://doanhnhan.baophapluat.vn/tai-chinh-dien-luc-evf-bao-lai-9-thang-vuot-1-035-ty-dong-tong-tai-san-vuot-ke-hoach-nam.html",
+   "loai": "Báo chí"
+  },
+  "nqs0720": {
+   "ten": "Người Quan sát — EVF tiến sát mốc 92.000 tỷ đồng tài sản, lợi nhuận 6 tháng tăng 15% lên 556 tỷ đồng",
+   "ngay": "20/07/2026",
+   "url": "https://nguoiquansat.vn/evf-tien-sat-moc-92-000-ty-dong-tai-san-loi-nhuan-6-thang-dau-nam-tang-15-len-556-ty-dong-305197.html",
+   "loai": "Báo chí"
+  },
+  "antd0728": {
+   "ten": "An ninh Thủ đô — EVN Finance: Lớn nhanh nhờ vốn vay, lợi nhuận phụ thuộc chênh lệch lãi suất",
+   "ngay": "28/07/2026",
+   "url": "https://anninhthudo.vn/evn-finance-lon-nhanh-nho-von-vay-loi-nhuan-phu-thuoc-chenh-lech-lai-suat-post661114.antd",
+   "loai": "Báo chí"
+  },
+  "ndt0421": {
+   "ten": "Nhà đầu tư — EVF duy trì đà tăng trưởng, lợi nhuận quý I/2026 tăng 8,1%",
+   "ngay": "21/04/2026",
+   "url": "https://nhadautu.vn/evf-duy-tri-da-tang-truong-loi-nhuan-quy-i-2026-tang-81-d104463.html",
+   "loai": "Báo chí"
+  },
+  "bpl0404": {
+   "ten": "Báo Pháp luật — ĐHĐCĐ EVNFinance (EVF) 2026: kế hoạch lợi nhuận 1.325 tỷ đồng, định hướng tìm kiếm đối tác ngoại",
+   "ngay": "04/04/2026",
+   "url": "https://doanhnhan.baophapluat.vn/dhdcd-evnfinance-evf-2026-ke-hoach-loi-nhuan-1-325-ty-dong-dinh-huong-tim-kiem-doi-tac-ngoai.html",
+   "loai": "Báo chí"
+  },
+  "ndt0821": {
+   "ten": "Nhà đầu tư — EVF muốn hút gần 1.100 tỷ đồng, đang đàm phán với hơn 5 nhà đầu tư ngoại",
+   "ngay": "21/08/2026",
+   "url": "https://nhadautu.vn/evf-muon-hut-gan-1100-ty-dong-dang-dam-phan-voi-hon-5-nha-dau-tu-ngoai-d107121.html",
+   "loai": "Báo chí"
+  },
+  "dnse0821": {
+   "ten": "DNSE — EVF dự kiến tăng vốn lên 8.456 tỷ đồng, đề cử cựu Chủ tịch Eximbank vào HĐQT",
+   "ngay": "21/08/2026",
+   "url": "https://www.dnse.com.vn/senses/tin-tuc/evf-du-kien-tang-von-len-8456-ty-dong-de-cu-cuu-chu-tich-eximbank-vao-hdqt-35274076",
+   "loai": "Tổng hợp thị trường"
+  },
+  "sb0821": {
+   "ten": "Stockbiz — EVF mở room ngoại, tăng vốn và củng cố quản trị cho giai đoạn phát triển mới",
+   "ngay": "21/08/2026",
+   "url": "https://stockbiz.vn/tin-tuc/evf-mo-room-ngoai-tang-von-va-cung-co-quan-tri-cho-giai-doan-phat-trien-moi/41523257",
+   "loai": "Tổng hợp thị trường"
+  },
+  "tl1030": {
+   "ten": "The Leader — Rủi ro tập trung phía sau tỷ lệ nợ xấu 1% của EVF (thuật lại báo cáo xếp hạng của FiinRatings)",
+   "ngay": "30/10/2026",
+   "url": "https://theleader.vn/rui-ro-tap-trung-phia-sau-ty-le-no-xau-1-cua-evf-d48333.html",
+   "loai": "Báo chí"
+  },
+  "vt0213": {
+   "ten": "VietTimes — EVF ghi nhận lợi nhuận nghìn tỷ sau kiểm toán năm 2025",
+   "ngay": "13/02/2026",
+   "url": "https://viettimes.vn/evf-ghi-nhan-loi-nhuan-nghin-ty-sau-kiem-toan-nam-2025-post194733.html",
+   "loai": "Báo chí"
+  },
+  "dnse0121": {
+   "ten": "DNSE — EVF về đích ấn tượng năm 2025, lợi nhuận vượt kế hoạch",
+   "ngay": "21/01/2026",
+   "url": "https://www.dnse.com.vn/senses/tin-tuc/evf-ve-dich-an-tuong-nam-2025-loi-nhuan-vuot-ke-hoach-35183958",
+   "loai": "Tổng hợp thị trường"
+  },
+  "mk0106": {
+   "ten": "Mekong ASEAN — Nhóm Amber Capital trở thành cổ đông lớn của EVF",
+   "ngay": "06/01/2026",
+   "url": "https://mekongasean.vn/nhom-amber-capital-tro-tha-nh-co-dong-lon-cu-a-evf-50475.html",
+   "loai": "Báo chí"
+  },
+  "bpl0106": {
+   "ten": "Báo Pháp luật — Nhóm Amber Capital chính thức ngồi ghế cổ đông lớn tại EVNFinance (EVF), tăng sở hữu lên 6%",
+   "ngay": "06/01/2026",
+   "url": "https://doanhnhan.baophapluat.vn/nhom-amber-capital-chinh-thuc-ngoi-ghe-co-dong-lon-tai-evnfinance-evf-tang-so-huu-len-6-giua-luc-doanh-nghiep-hut-hoi-voi-chi-tieu-tong-tai-san-90495.html",
+   "loai": "Báo chí"
+  },
+  "ndt0128": {
+   "ten": "Nhà đầu tư — Ông Lê Mạnh Linh làm Tổng Giám đốc EVNFinance",
+   "ngay": "28/01/2026",
+   "url": "https://nhadautu.vn/ong-le-manh-linh-lam-tong-giam-doc-evnfinance-d102640.html",
+   "loai": "Báo chí"
+  },
+  "bdt2017": {
+   "ten": "Báo Đầu tư — EVN thoái hết vốn tại Công ty Tài chính Cổ phần Điện lực",
+   "ngay": "21/07/2017",
+   "url": "https://baodautu.vn/evn-thoai-het-von-tai-cong-ty-tai-chinh-co-phan-dien-luc-d66891.html",
+   "loai": "Báo chí"
+  }
+ },
+ "thuc_the": [
+  {
+   "id": "evf",
+   "ten": "Công ty Tài chính Tổng hợp Cổ phần Điện lực",
+   "loai": "ngan_hang",
+   "ma": "EVF",
+   "san": "HOSE",
+   "nganh": "Công ty tài chính",
+   "ngan": "EVNFinance",
+   "trungtam": true,
+   "mo_ta": "Vốn điều lệ khoảng 7.605,7 tỷ đồng (08/2026); ĐHĐCĐ bất thường 21/08/2026 duyệt phát hành riêng lẻ tối đa 85 triệu cổ phiếu, nâng vốn lên khoảng 8.455,7 tỷ."
+  },
+  {
+   "id": "hoaan",
+   "ten": "CTCP Đầu tư Tài chính Hòa An",
+   "loai": "cong_ty",
+   "ngan": "Hòa An",
+   "vai": "Cổ đông, nhóm Amber"
+  },
+  {
+   "id": "amber",
+   "ten": "CTCP Quản lý quỹ Amber (Amber Capital)",
+   "loai": "cong_ty",
+   "ngan": "Amber Capital",
+   "vai": "Cổ đông, nhóm Amber"
+  },
+  {
+   "id": "nvc",
+   "ten": "Nguyễn Văn Cảnh",
+   "loai": "ca_nhan",
+   "vai": "Cổ đông cá nhân thuộc nhóm Amber"
+  },
+  {
+   "id": "npn",
+   "ten": "Nghiêm Phương Nhi",
+   "loai": "ca_nhan",
+   "vai": "Chủ tịch Amber Capital"
+  },
+  {
+   "id": "evn",
+   "ten": "Tập đoàn Điện lực Việt Nam (EVN)",
+   "loai": "nha_nuoc",
+   "ngan": "EVN",
+   "vai": "Cổ đông sáng lập, đã thoái vốn 2017"
+  },
+  {
+   "id": "ptk",
+   "ten": "Phạm Trung Kiên",
+   "loai": "ca_nhan",
+   "vai": "Chủ tịch HĐQT"
+  },
+  {
+   "id": "lml",
+   "ten": "Lê Mạnh Linh",
+   "loai": "ca_nhan",
+   "vai": "Tổng Giám đốc"
+  },
+  {
+   "id": "nca",
+   "ten": "Nguyễn Cảnh Anh",
+   "loai": "ca_nhan",
+   "vai": "Thành viên độc lập HĐQT"
+  },
+  {
+   "id": "oeeb",
+   "ten": "Ngân hàng Phát triển Áo (OeEB)",
+   "loai": "ngan_hang",
+   "ngan": "OeEB",
+   "nuoc_ngoai": true,
+   "vai": "Bên cấp vốn"
+  },
+  {
+   "id": "opec",
+   "ten": "Quỹ OPEC vì Phát triển Quốc tế (OPEC Fund)",
+   "loai": "holding",
+   "ngan": "OPEC Fund",
+   "nuoc_ngoai": true,
+   "vai": "Bên cấp vốn"
+  }
+ ],
+ "quan_he": [
+  {
+   "tu": "hoaan",
+   "den": "evf",
+   "loai": "so_huu",
+   "ty_le": 4.6,
+   "ngay": "29/12/2025",
+   "nguon": [
+    "mk0106",
+    "bpl0106"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "31,6 triệu cổ phiếu (4,16%) sau giao dịch 25/12/2025, mua thêm 3,4 triệu ngày 29/12/2025. Tỷ lệ tự tính = 35,0 / 760,6 triệu cổ phiếu."
+  },
+  {
+   "tu": "amber",
+   "den": "evf",
+   "loai": "so_huu",
+   "ty_le": 0.4,
+   "ngay": "25/12/2025",
+   "nguon": [
+    "mk0106"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "3 triệu cổ phiếu."
+  },
+  {
+   "tu": "nvc",
+   "den": "evf",
+   "loai": "so_huu",
+   "ty_le": 0.99,
+   "ngay": "25/12/2025",
+   "nguon": [
+    "mk0106",
+    "bpl0106"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "7,54 triệu cổ phiếu; người có liên quan của Chủ tịch HĐQT Amber theo báo chí."
+  },
+  {
+   "tu": "npn",
+   "den": "amber",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "01/2026",
+   "nguon": [
+    "bpl0106"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "",
+   "chuc": "Chủ tịch HĐQT"
+  },
+  {
+   "tu": "npn",
+   "den": "amber",
+   "loai": "so_huu",
+   "ty_le": null,
+   "ngay": "06/01/2026",
+   "nguon": [
+    "bpl0106"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Báo chí ghi nắm quyền chi phối trên 50% vốn; không có tỷ lệ cụ thể."
+  },
+  {
+   "tu": "npn",
+   "den": "hoaan",
+   "loai": "kinh_doanh",
+   "ty_le": null,
+   "ngay": "06/01/2026",
+   "nguon": [
+    "bpl0106"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Hòa An được báo chí xếp là người có liên quan qua bà Nghiêm Phương Nhi; nguồn không nêu tỷ lệ sở hữu."
+  },
+  {
+   "tu": "evn",
+   "den": "evf",
+   "loai": "so_huu",
+   "ty_le": 0,
+   "ngay": "18/08/2017",
+   "nguon": [
+    "bdt2017"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Đấu giá toàn bộ 37,5 triệu cổ phần (15% vốn khi đó 2.500 tỷ) tại HNX ngày 18/08/2017; giữ để ghi lịch sử."
+  },
+  {
+   "tu": "ptk",
+   "den": "evf",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "21/08/2026",
+   "nguon": [
+    "ndt0821",
+    "ndt0128"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Tên được nêu tại ĐHĐCĐ bất thường 21/08/2026; chưa đối chiếu BCTN.",
+   "chuc": "Chủ tịch HĐQT"
+  },
+  {
+   "tu": "lml",
+   "den": "evf",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "28/01/2026",
+   "nguon": [
+    "ndt0128",
+    "bpl0404"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Nhiệm kỳ 5 năm từ 28/01/2026.",
+   "chuc": "Tổng Giám đốc, người đại diện theo pháp luật"
+  },
+  {
+   "tu": "nca",
+   "den": "evf",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "21/08/2026",
+   "nguon": [
+    "sb0821",
+    "ndt0821"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Cựu Chủ tịch HĐQT Eximbank (04/2024–12/2025).",
+   "chuc": "Thành viên HĐQT độc lập"
+  },
+  {
+   "tu": "oeeb",
+   "den": "evf",
+   "loai": "kinh_doanh",
+   "ty_le": null,
+   "ngay": "21/08/2026",
+   "nguon": [
+    "sb0821"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "EVF cho biết đã nhận vốn từ OeEB; nguồn không nêu quy mô."
+  },
+  {
+   "tu": "opec",
+   "den": "evf",
+   "loai": "kinh_doanh",
+   "ty_le": null,
+   "ngay": "21/08/2026",
+   "nguon": [
+    "sb0821"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "EVF cho biết đã nhận vốn từ OPEC Fund; nguồn không nêu quy mô."
+  }
+ ],
+ "tai_chinh": {
+  "chinh": [
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 1035.8,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1022",
+     "vnf1021",
+     "vt1021"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+14,5%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 96197.4,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1022",
+     "vnf1021",
+     "vt1021"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+15,8% từ đầu năm; vượt kế hoạch 93.000 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Dư nợ cho vay khách hàng",
+    "gia_tri": 69735.5,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vt1021",
+     "bpl1022"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+12,9% từ đầu năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tỷ lệ nợ xấu",
+    "gia_tri": 0.93,
+    "don_vi": "%",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vt1021"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Nợ xấu 646,4 tỷ",
+    "cach_tinh": ""
+   }
+  ],
+  "quy": [
+   {
+    "ky": "Q1/2026",
+    "gia_tri": 330,
+    "nguon": [
+     "nqs0720",
+     "antd0728"
+    ],
+    "cach_tinh": "= 6T (699) − Q2 (369)",
+    "tin_cay": "trung_binh",
+    "ghi": "+8,1% theo công ty"
+   },
+   {
+    "ky": "Q2/2026",
+    "gia_tri": 369,
+    "nguon": [
+     "nqs0720",
+     "antd0728"
+    ],
+    "ghi": "+26%"
+   },
+   {
+    "ky": "Q3/2026",
+    "gia_tri": 336.5,
+    "nguon": [
+     "vt1021",
+     "bpl1022"
+    ],
+    "ghi": "+9,8%"
+   }
+  ],
+  "kqkd": [
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 336.5,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "vt1021",
+     "bpl1022",
+     "vnf1021"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+9,8%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 279.1,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1022",
+     "vnf1021"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 835.3,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "vt1021",
+     "bpl1022"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+13,5%; EPS 1.076 đồng",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Thu nhập lãi thuần",
+    "gia_tri": 1712.5,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "vt1021",
+     "bpl1022"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+19,5% (cùng kỳ 1.433,4 tỷ)",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lãi thuần mua bán chứng khoán kinh doanh",
+    "gia_tri": 97.8,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1022",
+     "vnf1021"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chi phí dự phòng rủi ro tín dụng",
+    "gia_tri": 433.8,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1022",
+     "vnf1021"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Thấp hơn cùng kỳ 208 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 290,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "nqs0720"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"; +gần 20%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Thu nhập lãi thuần",
+    "gia_tri": 650,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "nqs0720"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "+gần 70%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 699,
+    "don_vi": "tỷ đồng",
+    "ky": "6T/2026",
+    "nguon": [
+     "nqs0720",
+     "antd0728"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+16,9%; đạt 52,8% kế hoạch",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 556,
+    "don_vi": "tỷ đồng",
+    "ky": "6T/2026",
+    "nguon": [
+     "nqs0720",
+     "antd0728"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+khoảng 15%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "CIR (chi phí / thu nhập)",
+    "gia_tri": 11.01,
+    "don_vi": "%",
+    "ky": "Q1/2026",
+    "nguon": [
+     "ndt0421"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 1104.2,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "vt0213",
+     "dnse0121",
+     "bpl0404"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+56,9%; vượt kế hoạch 15%; sau kiểm toán",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 894.33,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "dnse0121"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "EPS 1.123 đồng",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Thu nhập lãi thuần",
+    "gia_tri": 1891.7,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "vt0213"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+gần 31%; NIM 3,06%, CIR 12,67%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Kế hoạch lợi nhuận trước thuế",
+    "gia_tri": 1325,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2026",
+    "nguon": [
+     "bpl0404",
+     "sb0821"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+khoảng 20%; kế hoạch tổng tài sản 93.000 tỷ, nợ xấu dưới 2%",
+    "cach_tinh": ""
+   }
+  ],
+  "can_doi": [
+   {
+    "chi_tieu": "Vốn chủ sở hữu",
+    "gia_tri": 10693.7,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vt1021"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+8,3% từ đầu năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Giấy tờ có giá phát hành",
+    "gia_tri": 37848.5,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1022",
+     "vnf1021",
+     "vt1021"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+22,7% từ đầu năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Nợ xấu",
+    "gia_tri": 646.4,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vt1021"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Quỹ dự phòng 831,9 tỷ; bao phủ nợ xấu 128,7%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 91756,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "nqs0720",
+     "antd0728"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Dư nợ cho vay khách hàng",
+    "gia_tri": 67201,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "antd0728",
+     "tl1030"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+8,8% từ đầu năm; trung dài hạn 58%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tiền gửi khách hàng",
+    "gia_tri": 8630,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "antd0728"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−40,7% (cuối 2025: 14.552 tỷ)",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vay các tổ chức tín dụng",
+    "gia_tri": 22078,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "antd0728",
+     "nqs0720"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Gấp hơn 2 lần đầu năm (10.480 tỷ)",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vốn ủy thác, tài trợ đầu tư",
+    "gia_tri": 9175,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "antd0728"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+538 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vốn chủ sở hữu",
+    "gia_tri": 10415,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "nqs0720",
+     "antd0728"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+5,4%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tỷ lệ nợ xấu",
+    "gia_tri": 0.83,
+    "don_vi": "%",
+    "ky": "31/03/2026",
+    "nguon": [
+     "ndt0421"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tỷ lệ an toàn vốn (CAR)",
+    "gia_tri": 11.76,
+    "don_vi": "%",
+    "ky": "04/2026",
+    "nguon": [
+     "bpl0404"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Tối thiểu 9%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Dư nợ cho vay khách hàng",
+    "gia_tri": 61745,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "vt0213",
+     "dnse0121"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   }
+  ],
+  "tinh_ra": [
+   {
+    "chi_tieu": "Tỷ lệ hoàn thành kế hoạch LNTT 9T/2026",
+    "gia_tri": 78.2,
+    "don_vi": "%",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1022",
+     "bpl0404"
+    ],
+    "tin_cay": "cao",
+    "cong_thuc": "1.035,8 / 1.325"
+   },
+   {
+    "chi_tieu": "Tổng tài sản / Vốn chủ sở hữu",
+    "gia_tri": 9.0,
+    "don_vi": "lần",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vt1021"
+    ],
+    "tin_cay": "cao",
+    "cong_thuc": "96.197,4 / 10.693,7 (30/06/2026: 8,81 lần theo An ninh Thủ đô)"
+   },
+   {
+    "chi_tieu": "Giấy tờ có giá / Tổng tài sản",
+    "gia_tri": 39.3,
+    "don_vi": "%",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vt1021"
+    ],
+    "tin_cay": "cao",
+    "cong_thuc": "37.848,5 / 96.197,4"
+   }
+  ],
+  "ten_quy": "Lợi nhuận trước thuế",
+  "chu_thich_quy": "Lợi nhuận trước thuế từng quý 2026, tỷ đồng. Q1 tự tính từ lũy kế."
+ },
+ "hoat_dong": [],
+ "su_kien": [
+  {
+   "ngay": "2017-08-18",
+   "noi_dung": "EVN đấu giá toàn bộ 37,5 triệu cổ phần (15% vốn) tại HNX",
+   "loai": "thoai_von",
+   "nguon": [
+    "bdt2017"
+   ]
+  },
+  {
+   "ngay": "2025-12-25",
+   "noi_dung": "Hòa An mua 16,32 triệu cổ phiếu; nhóm Amber Capital thành cổ đông lớn (5,56%), lên khoảng 6% sau giao dịch 29/12",
+   "loai": "co_dong",
+   "nguon": [
+    "mk0106",
+    "bpl0106"
+   ]
+  },
+  {
+   "ngay": "2026-01-21",
+   "noi_dung": "Công bố KQKD 2025: LNTT 1.104,2 tỷ, +56,9%",
+   "loai": "ket_qua",
+   "nguon": [
+    "dnse0121"
+   ]
+  },
+  {
+   "ngay": "2026-01-28",
+   "noi_dung": "Ông Lê Mạnh Linh làm Tổng Giám đốc, người đại diện theo pháp luật",
+   "loai": "quan_tri",
+   "nguon": [
+    "ndt0128"
+   ]
+  },
+  {
+   "ngay": "2026-04-03",
+   "noi_dung": "ĐHĐCĐ thường niên: kế hoạch LNTT 1.325 tỷ, tổng tài sản 93.000 tỷ; không chia cổ tức",
+   "loai": "quan_tri",
+   "nguon": [
+    "bpl0404"
+   ]
+  },
+  {
+   "ngay": "2026-04-21",
+   "noi_dung": "KQKD Q1/2026: lợi nhuận +8,1%, nợ xấu 0,83%",
+   "loai": "ket_qua",
+   "nguon": [
+    "ndt0421"
+   ]
+  },
+  {
+   "ngay": "2026-07-20",
+   "noi_dung": "KQKD 6 tháng: LNTT 699 tỷ, LNST 556 tỷ",
+   "loai": "ket_qua",
+   "nguon": [
+    "nqs0720"
+   ]
+  },
+  {
+   "ngay": "2026-08-21",
+   "noi_dung": "ĐHĐCĐ bất thường: phát hành riêng lẻ tối đa 85 triệu cổ phiếu, nâng room ngoại lên tối đa 50%, bầu ông Nguyễn Cảnh Anh vào HĐQT, ông Mai Danh Hiền rời HĐQT",
+   "loai": "von",
+   "nguon": [
+    "sb0821",
+    "ndt0821",
+    "dnse0821"
+   ]
+  },
+  {
+   "ngay": "2026-10-21",
+   "noi_dung": "KQKD 9 tháng: LNTT 1.035,8 tỷ, +14,5%; tổng tài sản 96.197 tỷ",
+   "loai": "ket_qua",
+   "nguon": [
+    "vt1021",
+    "vnf1021"
+   ]
+  }
+ ],
+ "doi_chieu": [
+  {
+   "chi_tieu": "LNTT 9T/2026",
+   "cac_so": [
+    [
+     "1.035,8 tỷ",
+     "Báo Pháp luật, VietnamFinance",
+     "bpl1022"
+    ],
+    [
+     "1.035,7 tỷ",
+     "VietTimes",
+     "vt1021"
+    ]
+   ],
+   "ket_luan": "Lệch làm tròn; dùng 1.035,8 tỷ."
+  },
+  {
+   "chi_tieu": "Số cổ phiếu nhóm Amber sau 25/12/2025",
+   "cac_so": [
+    [
+     "42,25 triệu (5,56%)",
+     "Mekong ASEAN",
+     "mk0106"
+    ],
+    [
+     "42,14 triệu (cộng 31,6 + 3 + 7,54)",
+     "Tự cộng từ cùng bài",
+     "mk0106"
+    ]
+   ],
+   "ket_luan": "Chênh khoảng 0,1 triệu cổ phiếu, nguồn không giải thích; tổng nhóm làm tròn 6% sau 29/12."
+  },
+  {
+   "chi_tieu": "Tăng trưởng thu nhập lãi thuần Q2/2026",
+   "cac_so": [
+    [
+     "+gần 70%",
+     "Người Quan sát",
+     "nqs0720"
+    ],
+    [
+     "6T: +35,8%",
+     "An ninh Thủ đô",
+     "antd0728"
+    ]
+   ],
+   "ket_luan": "Hai kỳ khác nhau, không mâu thuẫn; cần BCTC gốc để xác nhận Q2."
+  }
+ ],
+ "chua_co": [
+  "Danh sách cổ đông lớn đầy đủ năm 2026 (ngoài nhóm Amber) và tỷ lệ sở hữu nước ngoài hiện tại.",
+  "Tiền gửi khách hàng, vay TCTD tại 30/09/2026; CIR, NIM, CAR quý III/2026.",
+  "LNTT và LNST Q1/2026 công bố trực tiếp (Q1 đang tự tính 330 tỷ).",
+  "Tiến độ đợt phát hành riêng lẻ 85 triệu cổ phiếu và danh tính nhà đầu tư nước ngoài.",
+  "Quy mô khoản vốn nhận từ OeEB, OPEC Fund.",
+  "Danh sách HĐQT đầy đủ sau 21/08/2026; ai thay ông Mai Danh Hiền làm Phó Chủ tịch.",
+  "Kết quả xếp hạng tín nhiệm của FiinRatings (bậc xếp hạng)."
+ ],
+ "rui_ro": [
+  {
+   "muc": "Phụ thuộc vốn bán buôn",
+   "noi_dung": "Tiền gửi khách hàng giảm hơn 40% trong 6 tháng, được thay bằng vay liên ngân hàng (gấp đôi) và giấy tờ có giá; chênh lệch kỳ hạn âm khoảng 6.058 tỷ (1–3 tháng) và 5.029 tỷ (3–12 tháng) tại 30/06/2026.",
+   "nguon": [
+    "antd0728"
+   ]
+  },
+  {
+   "muc": "Tập trung tín dụng",
+   "noi_dung": "20 khách hàng lớn nhất chiếm khoảng 22–23% dư nợ; bất động sản, năng lượng, sản xuất ô tô – xe máy chiếm khoảng 57,8% dư nợ (30/06/2026). FiinRatings ước nợ có rủi ro dự án khoảng 15–16% dư nợ.",
+   "nguon": [
+    "tl1030"
+   ]
+  },
+  {
+   "muc": "Nợ cần chú ý tăng",
+   "noi_dung": "Tỷ lệ nợ nhóm 2 tăng từ 1,7% (2025) lên 2% (6T/2026); tỷ lệ nợ xấu tăng từ 0,83% (31/03) lên 0,93% (30/09/2026).",
+   "nguon": [
+    "tl1030",
+    "ndt0421",
+    "vt1021"
+   ]
+  },
+  {
+   "muc": "Tài sản tăng nhanh hơn vốn",
+   "noi_dung": "Đòn bẩy tổng tài sản / vốn chủ tăng từ khoảng 8,4 lần (cuối 2025) lên khoảng 9 lần (30/09/2026); tăng vốn riêng lẻ tối đa 85 triệu cổ phiếu chưa thực hiện.",
+   "nguon": [
+    "antd0728",
+    "vt1021",
+    "ndt0821"
+   ]
+  }
+ ],
+ "gioi_thieu": "Công ty tài chính tổng hợp (tổ chức tín dụng phi ngân hàng) duy nhất niêm yết trên HOSE, vốn điều lệ khoảng 7.606 tỷ đồng. Tập đoàn Điện lực Việt Nam (EVN) đã thoái hết 15% vốn từ năm 2017; hiện nhóm Amber Capital là cổ đông lớn được công bố (khoảng 6%). Lợi nhuận đến chủ yếu từ chênh lệch lãi suất cho vay doanh nghiệp, cho vay dự án (năng lượng, bất động sản, xây dựng); nguồn vốn dựa nhiều vào giấy tờ có giá và vay liên ngân hàng thay vì tiền gửi khách hàng.",
+ "kiem_soat": {
+  "nhom": [
+   "hoaan",
+   "amber",
+   "nvc"
+  ],
+  "ten_nhom": "Nhóm Amber Capital",
+  "chu_thich_co_dong": "Theo báo cáo giao dịch cổ đông lớn cuối 12/2025, báo chí đăng 06/01/2026.",
+  "nguon_co_dong": [
+   "mk0106",
+   "bpl0106"
+  ],
+  "ghi_chu": "Cơ cấu cổ đông phân tán: không có cổ đông nhà nước sau khi EVN thoái vốn năm 2017. Nhóm Amber nắm khoảng 6%. Room ngoại đang được nâng từ 15% lên tối đa 50% để đón nhà đầu tư chiến lược nước ngoài (chưa công bố danh tính).",
+  "nguon": [
+   "bpl0106",
+   "bdt2017",
+   "ndt0821"
+  ]
+ },
+ "no_vay": null
+}

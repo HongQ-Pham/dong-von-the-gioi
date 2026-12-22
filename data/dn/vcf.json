@@ -1,0 +1,1180 @@
+{
+ "phien_ban": "2026-12-22",
+ "ten": "CTCP Vinacafé Biên Hòa",
+ "ma": "VCF",
+ "san": "HOSE",
+ "luu_y": "Chỉ dùng thông tin đã công bố công khai. Không phải khuyến nghị đầu tư.",
+ "nguon": {
+  "vnb1026": {
+   "ten": "VnBusiness — Vinacafé Biên Hòa hụt hơi lợi nhuận vì nguồn thu tài chính suy giảm",
+   "ngay": "22/10/2026",
+   "url": "https://vnbusiness.vn/vinacafe-bien-hoa-hut-hoi-loi-nhuan-vi-nguon-thu-tai-chinh-suy-giam.html",
+   "loai": "Báo chí"
+  },
+  "bpl1026": {
+   "ten": "Báo Pháp luật — Vinacafé Biên Hòa (VCF) bứt phá doanh thu quý 3, nối dài chuỗi 9 quý liên tiếp lãi trên 100 tỷ đồng",
+   "ngay": "21/10/2026",
+   "url": "https://doanhnhan.baophapluat.vn/vinacafe-bien-hoa-vcf-but-pha-doanh-thu-quy-3-noi-dai-chuoi-9-quy-lien-tiep-lai-tren-100-ty-dong.html",
+   "loai": "Báo chí"
+  },
+  "dnse0826": {
+   "ten": "DNSE — Doanh thu trái chiều, lợi nhuận ngành cà phê quý II/2026 phân hóa",
+   "ngay": "14/08/2026",
+   "url": "https://www.dnse.com.vn/senses/tin-tuc/doanh-thu-trai-chieu-loi-nhuan-nganh-ca-phe-quy-ii2026-phan-hoa-35269336",
+   "loai": "Tổng hợp thị trường"
+  },
+  "bpl0726": {
+   "ten": "Báo Pháp luật — Vinacafé Biên Hòa (VCF) báo lãi 215 tỷ đồng sau nửa năm, vay ngắn hạn tăng gấp 2,6 lần",
+   "ngay": "23/07/2026",
+   "url": "https://doanhnhan.baophapluat.vn/vinacafe-bien-hoa-vcf-bao-lai-215-ty-dong-sau-nua-nam-vay-ngan-han-tang-gap-2-6-lan.html",
+   "loai": "Báo chí"
+  },
+  "mka0326": {
+   "ten": "Mekong ASEAN — Vinacafé Biên Hoà sẽ không chia cổ tức năm 2025",
+   "ngay": "31/03/2026",
+   "url": "https://mekongasean.vn/vinacafe-bien-hoa-se-khong-chia-co-tuc-nam-2025-53375.html",
+   "loai": "Báo chí"
+  },
+  "bctn0326": {
+   "ten": "Vinacafé Biên Hòa — Báo cáo thường niên 2025",
+   "ngay": "20/03/2026",
+   "url": "https://vinacafebienhoa.com/wp-content/uploads/2026/03/20260320-VCF-Annual-Report-Year-2025.pdf",
+   "loai": "Doanh nghiệp tự công bố"
+  },
+  "bpl0226": {
+   "ten": "Báo Pháp luật — Vinacafé Biên Hòa (VCF) thay Tổng Giám đốc, thị giá cổ phiếu vượt 300.000 đồng",
+   "ngay": "12/02/2026",
+   "url": "https://doanhnhan.baophapluat.vn/vinacafe-bien-hoa-vcf-thay-tong-giam-doc-thi-gia-co-phieu-vuot-300-000-dong.html",
+   "loai": "Báo chí"
+  },
+  "mka0126": {
+   "ten": "Mekong ASEAN — Mỗi ngày Vinacafé Biên Hòa lãi hơn 1,4 tỷ đồng trong năm 2025",
+   "ngay": "29/01/2026",
+   "url": "https://mekongasean.vn/moi-ngay-vinacafe-bien-hoa-lai-hon-14-ty-dong-trong-nam-2025-51401.html",
+   "loai": "Báo chí"
+  },
+  "dnhn0925": {
+   "ten": "Doanh nghiệp Hội nhập — Gần 1.300 tỷ đồng cổ tức từ Vinacafé Biên Hòa sắp chảy về Masan",
+   "ngay": "20/09/2025",
+   "url": "https://doanhnghiephoinhap.vn/gan-1300-ty-dong-co-tuc-tu-vinacafe-bien-hoa-sap-chay-ve-masan-116316.html",
+   "loai": "Báo chí"
+  },
+  "vne0925": {
+   "ten": "VnEconomy — VCF trả cổ tức 480% bằng tiền, công ty mẹ sắp nhận hơn 1.260 tỷ đồng",
+   "ngay": "19/09/2025",
+   "url": "https://vneconomy.vn/vcf-tra-co-tuc-480-bang-tien-cong-ty-me-sap-nhan-hon-1260-ty-dong.htm",
+   "loai": "Báo chí"
+  }
+ },
+ "thuc_the": [
+  {
+   "id": "vcf",
+   "ten": "CTCP Vinacafé Biên Hòa",
+   "loai": "cong_ty",
+   "ma": "VCF",
+   "san": "HOSE",
+   "nganh": "Thực phẩm, đồ uống (cà phê)",
+   "ngan": "Vinacafé Biên Hòa (VCF)",
+   "trungtam": true,
+   "mo_ta": "Vốn điều lệ 265,8 tỷ đồng (26.579.135 cổ phiếu); không có công ty con, liên kết. Tổng tài sản 2.131,3 tỷ (30/09/2026)."
+  },
+  {
+   "id": "mbev",
+   "ten": "Công ty TNHH MTV Masan Beverage",
+   "loai": "holding",
+   "ngan": "Masan Beverage",
+   "vai": "Công ty mẹ (98,79%)"
+  },
+  {
+   "id": "mch",
+   "ten": "CTCP Hàng tiêu dùng Masan (Masan Consumer)",
+   "loai": "holding",
+   "ma": "MCH",
+   "san": "UPCoM",
+   "ngan": "Masan Consumer (MCH)",
+   "vai": "Nắm 100% Masan Beverage; khách hàng chính của VCF"
+  },
+  {
+   "id": "nho_le",
+   "ten": "Các cổ đông còn lại (638 cổ đông)",
+   "loai": "holding",
+   "ngan": "Cổ đông nhỏ lẻ",
+   "an_vai": true
+  },
+  {
+   "id": "son",
+   "ten": "Phạm Hồng Sơn",
+   "loai": "ca_nhan",
+   "vai": "Chủ tịch HĐQT"
+  },
+  {
+   "id": "hau",
+   "ten": "Nguyễn Phúc Hậu",
+   "loai": "ca_nhan",
+   "vai": "Tổng Giám đốc (từ 10/02/2026)"
+  },
+  {
+   "id": "ky",
+   "ten": "Nguyễn Tân Kỳ",
+   "loai": "ca_nhan",
+   "vai": "Tổng Giám đốc đến 10/02/2026",
+   "an_vai": true
+  },
+  {
+   "id": "hanh",
+   "ten": "Hồ Thúy Hạnh",
+   "loai": "ca_nhan",
+   "vai": "Thành viên HĐQT, Chủ tịch Ủy ban Kiểm toán",
+   "an_vai": true
+  },
+  {
+   "id": "hoan",
+   "ten": "Huỳnh Công Hoan",
+   "loai": "ca_nhan",
+   "vai": "Thành viên HĐQT",
+   "an_vai": true
+  }
+ ],
+ "quan_he": [
+  {
+   "tu": "mbev",
+   "den": "vcf",
+   "loai": "so_huu",
+   "ty_le": 98.79,
+   "ngay": "12/02/2026",
+   "nguon": [
+    "bpl0226",
+    "bctn0326",
+    "vne0925"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "26.257.975 cổ phiếu. Báo Pháp luật 12/02/2026 nêu tỷ lệ này; danh sách chốt gần nhất trong báo cáo thường niên là 29/10/2025."
+  },
+  {
+   "tu": "nho_le",
+   "den": "vcf",
+   "loai": "so_huu",
+   "ty_le": 1.21,
+   "ngay": "29/10/2025",
+   "nguon": [
+    "bctn0326"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "638 cổ đông còn lại, gồm 71 cổ đông nước ngoài nắm 0,5%. Tỷ lệ tự tính: 100 − 98,79."
+  },
+  {
+   "tu": "mch",
+   "den": "mbev",
+   "loai": "so_huu",
+   "ty_le": 100,
+   "ngay": "20/09/2025",
+   "nguon": [
+    "dnhn0925"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Theo Doanh nghiệp Hội nhập; chưa có nguồn năm 2026."
+  },
+  {
+   "tu": "mch",
+   "den": "vcf",
+   "loai": "kinh_doanh",
+   "ty_le": null,
+   "ngay": "31/12/2025",
+   "nguon": [
+    "bctn0326",
+    "vnb1026",
+    "bpl1026"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Năm 2025 VCF bán cho Masan Consumer khoảng 2.305 tỷ đồng (khoảng 83% doanh thu). Phải thu từ Masan Consumer 538,1 tỷ (93,6% phải thu khách hàng) tại 30/09/2026."
+  },
+  {
+   "tu": "son",
+   "den": "vcf",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "12/02/2026",
+   "nguon": [
+    "bctn0326",
+    "bpl0226"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Chủ tịch HĐQT (không điều hành), nhiệm kỳ 2025–2030"
+  },
+  {
+   "tu": "hau",
+   "den": "vcf",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "10/02/2026",
+   "nguon": [
+    "bpl0226",
+    "bctn0326"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Tổng Giám đốc"
+  },
+  {
+   "tu": "ky",
+   "den": "vcf",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "10/02/2026",
+   "nguon": [
+    "bpl0226",
+    "bctn0326"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Không còn giữ chức.",
+   "chuc": "Tổng Giám đốc, miễn nhiệm từ 10/02/2026 sau khi từ nhiệm"
+  },
+  {
+   "tu": "hanh",
+   "den": "vcf",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "20/03/2026",
+   "nguon": [
+    "bctn0326"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Thành viên HĐQT, Chủ tịch Ủy ban Kiểm toán"
+  },
+  {
+   "tu": "hoan",
+   "den": "vcf",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "20/03/2026",
+   "nguon": [
+    "bctn0326"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Thành viên HĐQT, thành viên Ủy ban Kiểm toán"
+  }
+ ],
+ "tai_chinh": {
+  "chinh": [
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 1994.3,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "vnb1026",
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+7,5%; 64,3% kế hoạch phương án cao 3.100 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 344.9,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "vnb1026",
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−4,6%; 66,3% kế hoạch phương án cao 520 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 2131.3,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+31,4% so với đầu năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tiền và đầu tư tài chính ngắn hạn",
+    "gia_tri": 685.6,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnb1026",
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Khoảng 32% tổng tài sản",
+    "cach_tinh": ""
+   }
+  ],
+  "quy": [
+   {
+    "ky": "Q4/2025",
+    "gia_tri": 906.6,
+    "nguon": [
+     "mka0126"
+    ],
+    "ghi": "+2%"
+   },
+   {
+    "ky": "Q1/2026",
+    "gia_tri": 661.2,
+    "nguon": [
+     "bpl0726"
+    ],
+    "ghi": "Tự tính"
+   },
+   {
+    "ky": "Q2/2026",
+    "gia_tri": 613.1,
+    "nguon": [
+     "bpl0726",
+     "dnse0826"
+    ],
+    "ghi": "−3,6%"
+   },
+   {
+    "ky": "Q3/2026",
+    "gia_tri": 720,
+    "nguon": [
+     "bpl1026",
+     "vnb1026"
+    ],
+    "ghi": "+32%"
+   }
+  ],
+  "kqkd": [
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 720,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "vnb1026",
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+32%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận gộp",
+    "gia_tri": 159.8,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+27,6%; biên gộp 22,2%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 129.6,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "vnb1026",
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+15,3%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 1994.3,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "vnb1026",
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+7,5%; cà phê và đồ uống không cồn 1.685,2 tỷ (+7%), sản phẩm khác 309 tỷ (+10,6%)",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Giá vốn hàng bán",
+    "gia_tri": 1565.1,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "vnb1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+7,8%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận gộp",
+    "gia_tri": 429.1,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "vnb1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+6,5%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu tài chính",
+    "gia_tri": 31,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "vnb1026"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"; cùng kỳ khoảng 76,6 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 344.9,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "vnb1026",
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−4,6%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 613.1,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "bpl0726",
+     "dnse0826"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−3,6%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận gộp",
+    "gia_tri": 128.3,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "bpl0726",
+     "dnse0826"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−4,5%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu tài chính",
+    "gia_tri": 9.4,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "dnse0826"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−63,5% (cùng kỳ 25,8 tỷ)",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 103.1,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "bpl0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−14,8%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 1274.3,
+    "don_vi": "tỷ đồng",
+    "ky": "6T/2026",
+    "nguon": [
+     "bpl0726",
+     "dnse0826"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−2,7%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 215.3,
+    "don_vi": "tỷ đồng",
+    "ky": "6T/2026",
+    "nguon": [
+     "bpl0726",
+     "dnse0826"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−13,6% (cùng kỳ 249 tỷ)",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu kế hoạch (phương án cao)",
+    "gia_tri": 3100,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2026",
+    "nguon": [
+     "mka0326",
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Phương án thấp 2.900 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "LNST kế hoạch (phương án cao)",
+    "gia_tri": 520,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2026",
+    "nguon": [
+     "mka0326",
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Phương án thấp 490 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 906.6,
+    "don_vi": "tỷ đồng",
+    "ky": "Q4/2025",
+    "nguon": [
+     "mka0126"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn\"; +2%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận gộp",
+    "gia_tri": 187.5,
+    "don_vi": "tỷ đồng",
+    "ky": "Q4/2025",
+    "nguon": [
+     "mka0126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−2,2%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 156.2,
+    "don_vi": "tỷ đồng",
+    "ky": "Q4/2025",
+    "nguon": [
+     "mka0126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−1,8%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 2761.5,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "mka0126",
+     "bctn0326"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+8%; cà phê và đồ uống không cồn 2.391,5 tỷ (+10,4%)",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 647,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "bctn0326"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 517.8,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "mka0126",
+     "bctn0326"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+16%; khoảng 100% kế hoạch phương án cao 516 tỷ",
+    "cach_tinh": ""
+   }
+  ],
+  "can_doi": [
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 2131.3,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+31,4%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tài sản ngắn hạn",
+    "gia_tri": 1699,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+31,5%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tiền và tương đương tiền",
+    "gia_tri": 175.9,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnb1026",
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Gấp 2,2 lần đầu năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Đầu tư tài chính ngắn hạn",
+    "gia_tri": 509.7,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnb1026",
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+19,7%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Phải thu khách hàng",
+    "gia_tri": 575.2,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnb1026",
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+47,9%; trong đó Masan Consumer 538,1 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Hàng tồn kho",
+    "gia_tri": 422,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnb1026"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"; +13%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng nợ phải trả",
+    "gia_tri": 649.5,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnb1026",
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+33,8%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vay ngắn hạn",
+    "gia_tri": 204.2,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnb1026",
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Đầu năm 51,2 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 1793.2,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "bpl0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+10,5%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tiền và tương đương tiền",
+    "gia_tri": 123.7,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "bpl0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+58,8%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vay ngắn hạn",
+    "gia_tri": 134.2,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "bpl0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Gấp 2,6 lần đầu năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng nợ phải trả",
+    "gia_tri": 441,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "bpl0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−9,1%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 1622.2,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "mka0126",
+     "bctn0326"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−34,8% trong năm, sau đợt chi cổ tức 480%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vốn chủ sở hữu",
+    "gia_tri": 1137,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "bctn0326"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−40%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng nợ phải trả",
+    "gia_tri": 485.4,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "mka0126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−18,2%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vay ngắn hạn",
+    "gia_tri": 51.2,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "mka0126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Đầu năm 2025: 206,8 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Hàng tồn kho",
+    "gia_tri": 373,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "mka0126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tiền và tương đương tiền",
+    "gia_tri": 77.8,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "mka0126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   }
+  ],
+  "tinh_ra": [
+   {
+    "chi_tieu": "Vốn chủ sở hữu suy ra",
+    "cong_thuc": "2.131,3 − 649,5",
+    "ket_qua": 1481.8,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "trung_binh"
+   },
+   {
+    "chi_tieu": "Nợ phải trả / tổng tài sản",
+    "cong_thuc": "649,5 / 2.131,3",
+    "ket_qua": 30.5,
+    "don_vi": "%",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "cao"
+   },
+   {
+    "chi_tieu": "Tiền và đầu tư ngắn hạn trừ vay",
+    "cong_thuc": "685,6 − 204,2",
+    "ket_qua": 481.4,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1026",
+     "vnb1026"
+    ],
+    "tin_cay": "cao"
+   },
+   {
+    "chi_tieu": "Doanh thu thuần Q1/2026 suy ra",
+    "cong_thuc": "1.274,3 − 613,1",
+    "ket_qua": 661.2,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1/2026",
+    "nguon": [
+     "bpl0726"
+    ],
+    "tin_cay": "trung_binh"
+   },
+   {
+    "chi_tieu": "LNST Q1/2026 suy ra",
+    "cong_thuc": "215,3 − 103,1",
+    "ket_qua": 112.2,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1/2026",
+    "nguon": [
+     "bpl0726"
+    ],
+    "tin_cay": "trung_binh"
+   },
+   {
+    "chi_tieu": "Tỷ trọng doanh thu bán cho Masan Consumer",
+    "cong_thuc": "2.305 / 2.761,5",
+    "ket_qua": 83.5,
+    "don_vi": "%",
+    "ky": "Năm 2025",
+    "nguon": [
+     "bctn0326",
+     "mka0126"
+    ],
+    "tin_cay": "trung_binh"
+   }
+  ],
+  "ten_quy": "Doanh thu thuần",
+  "chu_thich_quy": "Q1/2026 là số tự tính: 6T/2026 (1.274,3) trừ Q2/2026 (613,1)."
+ },
+ "hoat_dong": [
+  {
+   "chi_tieu": "Công suất thiết kế nhà máy Long Thành",
+   "gia_tri": 3200,
+   "don_vi": "tấn cà phê hòa tan/năm",
+   "ky": "03/2026",
+   "nguon": [
+    "bctn0326"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Doanh thu bán cho Masan Consumer",
+   "gia_tri": 2305,
+   "don_vi": "tỷ đồng",
+   "ky": "Năm 2025",
+   "nguon": [
+    "bctn0326"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Mua từ Masan Consumer khoảng 76 tỷ",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Dòng tiền thuần từ hoạt động kinh doanh",
+   "gia_tri": 151.8,
+   "don_vi": "tỷ đồng",
+   "ky": "9T/2026",
+   "nguon": [
+    "vnb1026"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "\"Khoảng\"; −31,2%; khoảng 44% LNST",
+   "cach_tinh": ""
+  }
+ ],
+ "su_kien": [
+  {
+   "ngay": "2026-01-29",
+   "noi_dung": "KQKD năm 2025: doanh thu 2.761,5 tỷ (+8%), LNST 517,8 tỷ (+16%)",
+   "loai": "ket_qua",
+   "nguon": [
+    "mka0126"
+   ]
+  },
+  {
+   "ngay": "2026-02-10",
+   "noi_dung": "Ông Nguyễn Phúc Hậu làm Tổng Giám đốc thay ông Nguyễn Tân Kỳ từ nhiệm",
+   "loai": "quan_tri",
+   "nguon": [
+    "bpl0226",
+    "bctn0326"
+   ]
+  },
+  {
+   "ngay": "2026-03-31",
+   "noi_dung": "Tài liệu ĐHĐCĐ: không chia cổ tức năm 2025; kế hoạch 2026 doanh thu 2.900–3.100 tỷ, LNST 490–520 tỷ",
+   "loai": "co_tuc",
+   "nguon": [
+    "mka0326"
+   ]
+  },
+  {
+   "ngay": "2026-04-15",
+   "noi_dung": "Họp ĐHĐCĐ thường niên 2026 tại KCN Long Thành (theo lịch dự kiến)",
+   "loai": "quan_tri",
+   "nguon": [
+    "mka0326"
+   ]
+  },
+  {
+   "ngay": "2026-07-23",
+   "noi_dung": "KQKD 6 tháng: doanh thu 1.274,3 tỷ (−2,7%), LNST 215,3 tỷ (−13,6%); vay ngắn hạn gấp 2,6 lần",
+   "loai": "ket_qua",
+   "nguon": [
+    "bpl0726"
+   ]
+  },
+  {
+   "ngay": "2026-10-21",
+   "noi_dung": "KQKD 9 tháng: doanh thu 1.994,3 tỷ (+7,5%), LNST 344,9 tỷ; quý III doanh thu +32%",
+   "loai": "ket_qua",
+   "nguon": [
+    "bpl1026",
+    "vnb1026"
+   ]
+  }
+ ],
+ "doi_chieu": [
+  {
+   "chi_tieu": "Mức hoàn thành kế hoạch 9T/2026",
+   "cac_so": [
+    [
+     "69% doanh thu, 70% LNST",
+     "Báo Pháp luật",
+     "bpl1026"
+    ],
+    [
+     "64,3% / 66,3% (phương án cao); 68,8% / 70,4% (phương án thấp)",
+     "VnBusiness",
+     "vnb1026"
+    ]
+   ],
+   "ket_luan": "Báo Pháp luật có thể tính theo phương án thấp; trang chính dùng phương án cao."
+  },
+  {
+   "chi_tieu": "Cổ tức 480%",
+   "cac_so": [
+    [
+     "480% là cổ tức năm 2024, trả 10/2025; năm 2020–2023 là 250%",
+     "VnEconomy, Mekong ASEAN",
+     "vne0925"
+    ],
+    [
+     "tỷ lệ chi trả 480% (năm trước 250%)",
+     "Báo cáo thường niên 2025",
+     "bctn0326"
+    ]
+   ],
+   "ket_luan": "Báo cáo thường niên ghi theo năm chi trả (2025); cổ tức thuộc năm tài chính 2024. Năm 2025 không chia cổ tức."
+  },
+  {
+   "chi_tieu": "Tên Tổng Giám đốc cũ",
+   "cac_so": [
+    [
+     "Nguyễn Tân Kỳ",
+     "Báo Pháp luật",
+     "bpl0226"
+    ],
+    [
+     "Nguyễn Tấn Kỳ",
+     "Báo cáo thường niên 2025",
+     "bctn0326"
+    ]
+   ],
+   "ket_luan": "Khác dấu; chưa xác minh được cách viết đúng."
+  }
+ ],
+ "chua_co": [
+  "LNTT các quý 2026 và 9T/2026; chi phí bán hàng, quản lý quý III/2026.",
+  "Vốn chủ sở hữu công bố trực tiếp tại 30/06 và 30/09/2026 (đang dùng số tự tính).",
+  "Nghị quyết ĐHĐCĐ 2026 chi tiết (ngày họp thực tế, bầu bổ sung HĐQT sau khi bà Nguyễn Hoàng Yến thôi chức 10/11/2025).",
+  "Danh sách cổ đông năm 2026 (đang dùng danh sách chốt 29/10/2025).",
+  "Tỷ lệ Masan Consumer nắm Masan Beverage năm 2026 và chuỗi sở hữu lên Masan Group.",
+  "Sản lượng tiêu thụ, thị phần cà phê hòa tan."
+ ],
+ "rui_ro": [
+  {
+   "muc": "Phụ thuộc bên liên quan",
+   "noi_dung": "Năm 2025 khoảng 2.305 tỷ doanh thu đến từ Masan Consumer; phải thu từ Masan Consumer chiếm 93,6% phải thu khách hàng (30/09/2026).",
+   "nguon": [
+    "bctn0326",
+    "vnb1026"
+   ]
+  },
+  {
+   "muc": "Thu nhập tài chính giảm",
+   "noi_dung": "Sau đợt chi cổ tức khoảng 1.276 tỷ năm 2025, doanh thu tài chính 9 tháng 2026 giảm từ khoảng 76,6 tỷ xuống 31 tỷ, kéo LNST giảm 4,6%.",
+   "nguon": [
+    "vnb1026",
+    "mka0326"
+   ]
+  },
+  {
+   "muc": "Giá cà phê nguyên liệu",
+   "noi_dung": "Báo cáo thường niên nêu rủi ro biến động giá cà phê nguyên liệu, cạnh tranh trên thị trường cà phê hòa tan và thay đổi thói quen tiêu dùng.",
+   "nguon": [
+    "bctn0326"
+   ]
+  },
+  {
+   "muc": "Thanh khoản cổ phiếu thấp",
+   "noi_dung": "Masan Beverage nắm 98,79%, cổ đông còn lại khoảng 1,21% nên lượng cổ phiếu tự do rất ít.",
+   "nguon": [
+    "bctn0326"
+   ]
+  }
+ ],
+ "gioi_thieu": "Nhà sản xuất cà phê hòa tan và đồ uống, chủ thương hiệu Vinacafé, nhà máy chính tại KCN Long Thành (Đồng Nai), công suất thiết kế 3.200 tấn cà phê hòa tan/năm. Công ty thuộc hệ sinh thái Masan: Masan Beverage (con của Masan Consumer) nắm 98,79%; gần như toàn bộ hàng bán qua Masan Consumer. Năm 2026 doanh thu 9 tháng 1.994 tỷ đồng (+7,5%), LNST 345 tỷ (−4,6%) do thu nhập tài chính giảm sau đợt chi cổ tức lớn năm 2025; công ty không chia cổ tức năm 2025.",
+ "kiem_soat": {
+  "nhom": [
+   "mbev"
+  ],
+  "ten_nhom": "Masan Beverage (Masan Consumer)",
+  "chu_thich_co_dong": "Danh sách chốt 29/10/2025 theo báo cáo thường niên 2025; Báo Pháp luật 12/02/2026 nêu cùng tỷ lệ 98,79%.",
+  "nguon_co_dong": [
+   "bctn0326",
+   "bpl0226"
+  ],
+  "ghi_chu": "Masan Beverage nắm 98,79%, cổ đông nhỏ lẻ chỉ khoảng 1,21%. VCF bán phần lớn sản phẩm qua Masan Consumer, nên doanh thu và phải thu phụ thuộc vào một bên liên quan.",
+  "nguon": [
+   "bctn0326",
+   "vnb1026",
+   "dnhn0925"
+  ]
+ },
+ "no_vay": {
+  "tieu_de": "Nợ vay",
+  "chu_thich": "Nợ vay nhỏ, chỉ có vay ngắn hạn 204,2 tỷ đồng (30/09/2026), thấp hơn tiền và đầu tư ngắn hạn 685,6 tỷ.",
+  "co_cau": {
+   "ky": "30/09/2026",
+   "chu_thich": "Theo BCTC quý III/2026 do báo chí thuật lại.",
+   "nguon": [
+    "bpl1026",
+    "vnb1026"
+   ],
+   "dong": [
+    [
+     "Vay ngắn hạn 30/09/2026",
+     "204,2 tỷ",
+     [
+      "bpl1026",
+      "vnb1026"
+     ],
+     "cao",
+     false
+    ],
+    [
+     "Vay ngắn hạn 30/06/2026",
+     "134,2 tỷ",
+     [
+      "bpl0726"
+     ],
+     "cao",
+     false
+    ],
+    [
+     "Vay ngắn hạn 31/12/2025",
+     "51,2 tỷ",
+     [
+      "mka0126"
+     ],
+     "cao",
+     false
+    ],
+    [
+     "Tiền và đầu tư tài chính ngắn hạn 30/09/2026",
+     "685,6 tỷ",
+     [
+      "bpl1026"
+     ],
+     "cao",
+     false
+    ]
+   ],
+   "ghi": "Chưa thấy vay dài hạn trong các nguồn đã đọc."
+  },
+  "chu_thich_tp": "Chưa thấy nguồn nêu VCF phát hành trái phiếu.",
+  "nguon_tp": [
+   "bctn0326"
+  ],
+  "trai_phieu": []
+ }
+}
