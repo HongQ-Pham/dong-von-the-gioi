@@ -104,6 +104,24 @@ def kiem_tra(path):
     moi_nhat_tc = max(ky_tc) if ky_tc else None
     if moi_nhat_tc and (HOM_NAY - moi_nhat_tc).days > 240:
         cb.append(f'kỳ tài chính mới nhất {moi_nhat_tc:%m/%Y} đã quá 8 tháng')
+    # 3b. Dòng tiền và thác nước lợi nhuận (Issue #59): phải có nguồn đã khai báo và cộng khớp (±2 tỷ do làm tròn)
+    lc = d.get('luu_chuyen_tien')
+    if lc:
+        if not lc.get('nguon') or any(n not in S for n in lc['nguon']):
+            loi.append('luu_chuyen_tien: thiếu nguồn hoặc nguồn chưa khai báo')
+        tong = sum(lc.get(k) or 0 for k in ('tien_dau_ky', 'kinh_doanh', 'dau_tu', 'tai_chinh', 'chenh_lech_ty_gia'))
+        if abs(tong - (lc.get('tien_cuoi_ky') or 0)) > 2:
+            loi.append(f'luu_chuyen_tien: đầu kỳ + kinh doanh + đầu tư + tài chính + tỷ giá = {tong}, khác cuối kỳ {lc.get("tien_cuoi_ky")}')
+        for nhom, dong in (lc.get('chi_tiet') or {}).items():
+            if abs(sum(v for _, v in dong) - (lc.get(nhom) or 0)) > 2:
+                loi.append(f'luu_chuyen_tien: chi tiết {nhom} cộng lại khác dòng tổng {lc.get(nhom)}')
+    tn = d.get('thac_nuoc')
+    if tn:
+        if not tn.get('nguon') or any(n not in S for n in tn['nguon']):
+            loi.append('thac_nuoc: thiếu nguồn hoặc nguồn chưa khai báo')
+        b = tn.get('buoc') or []
+        if len(b) >= 2 and abs(sum(v for _, v in b[:-1]) - b[-1][1]) > 2:
+            loi.append(f'thac_nuoc: các bước cộng lại {sum(v for _, v in b[:-1])}, khác bước cuối {b[-1][1]}')
     # 4. Độ tin cậy
     tb = sum(1 for r in d.get('quan_he', []) if r.get('tin_cay') != 'cao')
     if tb:

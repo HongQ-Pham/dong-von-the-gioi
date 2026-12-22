@@ -1,0 +1,525 @@
+{
+ "ma": "VIC",
+ "ky": "9T/2026",
+ "loai": "hop_nhat",
+ "don_vi": "triệu đồng",
+ "nguon": {
+  "url": "https://ircdn.vingroup.net/storage/Uploads/0_Baocaotaichinh/Nam%202026/Q3/Bao%20cao%20tai%20chinh%20hop%20nhat%20giua%20nien%20do_Q3.2026.pdf",
+  "trang_ir": "https://vingroup.net/quan-he-co-dong/bao-cao-tai-chinh",
+  "ngay_cong_bo": "2026-10-30"
+ },
+ "cach_doc": "ocr",
+ "so_lan_doc": 3,
+ "trang_lct": [
+  11,
+  12
+ ],
+ "trang_kqkd": [
+  9
+ ],
+ "luu_chuyen_tien": {
+  "ban_tscd": {
+   "ky_nay": 2985174,
+   "ky_truoc": 988869,
+   "xac_nhan": true
+  },
+  "chenh_lech_tg_chua_th": {
+   "ky_nay": 151121,
+   "ky_truoc": 1919098,
+   "xac_nhan": true
+  },
+  "chenh_lech_ty_gia": {
+   "ky_nay": 0,
+   "ky_truoc": 0,
+   "xac_nhan": true
+  },
+  "chi_phi_lai_vay": {
+   "ky_nay": 28830387,
+   "ky_truoc": 22743718,
+   "xac_nhan": true
+  },
+  "chi_phi_tra_truoc": {
+   "ky_nay": -6326282,
+   "ky_truoc": -905441,
+   "xac_nhan": true
+  },
+  "cho_vay_mua_ccn": {
+   "ky_nay": -27241987,
+   "ky_truoc": -30113480,
+   "xac_nhan": true
+  },
+  "chung_khoan_kd": {
+   "ky_nay": 782659,
+   "ky_truoc": 3628250,
+   "xac_nhan": true
+  },
+  "co_tuc_da_tra": {
+   "ky_nay": -7005129,
+   "ky_truoc": -893326,
+   "xac_nhan": true
+  },
+  "dau_tu": {
+   "ky_nay": -325829749,
+   "ky_truoc": -144535708,
+   "xac_nhan": true
+  },
+  "dau_tu_gop_von": {
+   "ky_nay": -271820499,
+   "ky_truoc": -104437073,
+   "xac_nhan": true
+  },
+  "du_phong": {
+   "ky_nay": 4583870,
+   "ky_truoc": 6854747,
+   "xac_nhan": true
+  },
+  "hang_ton_kho": {
+   "ky_nay": -95561601,
+   "ky_truoc": -65751585,
+   "xac_nhan": true
+  },
+  "khau_hao": {
+   "ky_nay": 19372483,
+   "ky_truoc": 22001953,
+   "xac_nhan": true
+  },
+  "kinh_doanh": {
+   "ky_nay": 156529357,
+   "ky_truoc": 78689311,
+   "xac_nhan": true
+  },
+  "lai_co_tuc_nhan": {
+   "ky_nay": 5671651,
+   "ky_truoc": 1973266,
+   "xac_nhan": true
+  },
+  "lai_lo_dau_tu": {
+   "ky_nay": -31080485,
+   "ky_truoc": -36955833,
+   "xac_nhan": true
+  },
+  "lai_vay_da_tra": {
+   "ky_nay": -26228111,
+   "ky_truoc": -19186511,
+   "xac_nhan": true
+  },
+  "ln_truoc_thue": {
+   "ky_nay": 64336110,
+   "ky_truoc": 15183300,
+   "xac_nhan": true
+  },
+  "ln_truoc_von_luu_dong": {
+   "ky_nay": 86193486,
+   "ky_truoc": 31746979,
+   "xac_nhan": true
+  },
+  "mua_lai_cp": {
+   "ky_nay": -753561,
+   "ky_truoc": 0,
+   "xac_nhan": true
+  },
+  "mua_tscd": {
+   "ky_nay": -95925109,
+   "ky_truoc": -68826707,
+   "xac_nhan": true
+  },
+  "phai_thu": {
+   "ky_nay": -205695488,
+   "ky_truoc": 21080311,
+   "xac_nhan": true
+  },
+  "phai_tra": {
+   "ky_nay": 415085640,
+   "ky_truoc": 125022707,
+   "xac_nhan": true
+  },
+  "phat_hanh_cp": {
+   "ky_nay": 28006930,
+   "ky_truoc": 1949028,
+   "xac_nhan": true
+  },
+  "tai_chinh": {
+   "ky_nay": 149677030,
+   "ky_truoc": 95414750,
+   "xac_nhan": true
+  },
+  "thay_doi_tien": {
+   "ky_nay": -19623362,
+   "ky_truoc": 29568353,
+   "xac_nhan": true
+  },
+  "thu_hoi_cho_vay": {
+   "ky_nay": 12471556,
+   "ky_truoc": 16696813,
+   "xac_nhan": true
+  },
+  "thu_hoi_dau_tu": {
+   "ky_nay": 48029465,
+   "ky_truoc": 39182604,
+   "xac_nhan": true
+  },
+  "thue_da_nop": {
+   "ky_nay": -11720946,
+   "ky_truoc": -16945399,
+   "xac_nhan": true
+  },
+  "tien_cuoi_ky": {
+   "ky_nay": 52603199,
+   "ky_truoc": 72150719,
+   "xac_nhan": true
+  },
+  "tien_dau_ky": {
+   "ky_nay": 72226561,
+   "ky_truoc": 42582366,
+   "xac_nhan": true
+  },
+  "tra_no_goc": {
+   "ky_nay": -122589278,
+   "ky_truoc": -126127881,
+   "xac_nhan": true
+  },
+  "vay_moi": {
+   "ky_nay": 252018068,
+   "ky_truoc": 220486929,
+   "xac_nhan": true
+  }
+ },
+ "kqkd": {
+  "chi_phi_ban_hang": {
+   "ky_nay": 26164414,
+   "ky_truoc": 15410845,
+   "xac_nhan": true
+  },
+  "chi_phi_khac": {
+   "ky_nay": 4220193,
+   "ky_truoc": 5340845,
+   "xac_nhan": true
+  },
+  "chi_phi_lai_vay": {
+   "ky_nay": 28830387,
+   "ky_truoc": 22743716,
+   "xac_nhan": false
+  },
+  "chi_phi_quan_ly": {
+   "ky_nay": 16836257,
+   "ky_truoc": 12995394,
+   "xac_nhan": true
+  },
+  "chi_phi_tai_chinh": {
+   "ky_nay": 47508726,
+   "ky_truoc": 37513472,
+   "xac_nhan": true
+  },
+  "doanh_thu_ban_hang": {
+   "ky_nay": 372563984,
+   "ky_truoc": 467930018,
+   "xac_nhan": true
+  },
+  "doanh_thu_tai_chinh": {
+   "ky_nay": 31196888,
+   "ky_truoc": 39906774,
+   "xac_nhan": true
+  },
+  "doanh_thu_thuan": {
+   "ky_nay": 372499371,
+   "ky_truoc": 467904850,
+   "xac_nhan": true
+  },
+  "gia_von": {
+   "ky_nay": 267618311,
+   "ky_truoc": 446267577,
+   "xac_nhan": true
+  },
+  "giam_tru": {
+   "ky_nay": 64613,
+   "ky_truoc": 25168,
+   "xac_nhan": true
+  },
+  "lai_bds_dau_tu": {
+   "ky_nay": 0,
+   "ky_truoc": 384250,
+   "xac_nhan": true
+  },
+  "lai_gop": {
+   "ky_nay": 104881060,
+   "ky_truoc": 21637273,
+   "xac_nhan": true
+  },
+  "lai_lo_lien_ket": {
+   "ky_nay": 786742,
+   "ky_truoc": 528609,
+   "xac_nhan": true
+  },
+  "lai_thuan_hdkd": {
+   "ky_nay": 46355293,
+   "ky_truoc": -3462805,
+   "xac_nhan": true
+  },
+  "ln_co_dong_me": {
+   "ky_nay": 38342083,
+   "ky_truoc": 6678038,
+   "xac_nhan": true
+  },
+  "ln_khong_kiem_soat": {
+   "ky_nay": 5322685,
+   "ky_truoc": 887102,
+   "xac_nhan": true
+  },
+  "ln_sau_thue": {
+   "ky_nay": 43664768,
+   "ky_truoc": 7565140,
+   "xac_nhan": true
+  },
+  "ln_truoc_thue": {
+   "ky_nay": 64336110,
+   "ky_truoc": 15183300,
+   "xac_nhan": true
+  },
+  "loi_nhuan_khac": {
+   "ky_nay": 17980817,
+   "ky_truoc": 18646105,
+   "xac_nhan": true
+  },
+  "thu_nhap_khac": {
+   "ky_nay": 22201010,
+   "ky_truoc": 23986950,
+   "xac_nhan": true
+  },
+  "thue_hien_hanh": {
+   "ky_nay": 21393019,
+   "ky_truoc": 7280291,
+   "xac_nhan": true
+  },
+  "thue_hoan_lai": {
+   "ky_nay": -721677,
+   "ky_truoc": 337869,
+   "xac_nhan": true
+  }
+ },
+ "kiem_tra": [
+  {
+   "bang": "luu_chuyen_tien",
+   "cot": "ky_nay",
+   "quy_tac": "Lợi nhuận trước thuế + các khoản điều chỉnh = lợi nhuận trước thay đổi vốn lưu động",
+   "dat": true,
+   "chenh": 0
+  },
+  {
+   "bang": "luu_chuyen_tien",
+   "cot": "ky_nay",
+   "quy_tac": "Các dòng hoạt động kinh doanh cộng lại = dòng tiền kinh doanh",
+   "dat": true,
+   "chenh": 0
+  },
+  {
+   "bang": "luu_chuyen_tien",
+   "cot": "ky_nay",
+   "quy_tac": "Các dòng hoạt động đầu tư cộng lại = dòng tiền đầu tư",
+   "dat": true,
+   "chenh": 0
+  },
+  {
+   "bang": "luu_chuyen_tien",
+   "cot": "ky_nay",
+   "quy_tac": "Các dòng hoạt động tài chính cộng lại = dòng tiền tài chính",
+   "dat": true,
+   "chenh": 0
+  },
+  {
+   "bang": "luu_chuyen_tien",
+   "cot": "ky_nay",
+   "quy_tac": "Kinh doanh + đầu tư + tài chính = lưu chuyển tiền trong kỳ",
+   "dat": true,
+   "chenh": 0
+  },
+  {
+   "bang": "luu_chuyen_tien",
+   "cot": "ky_nay",
+   "quy_tac": "Tiền đầu kỳ + lưu chuyển trong kỳ + tỷ giá = tiền cuối kỳ",
+   "dat": true,
+   "chenh": 0
+  },
+  {
+   "bang": "luu_chuyen_tien",
+   "cot": "ky_truoc",
+   "quy_tac": "Lợi nhuận trước thuế + các khoản điều chỉnh = lợi nhuận trước thay đổi vốn lưu động",
+   "dat": true,
+   "chenh": 4
+  },
+  {
+   "bang": "luu_chuyen_tien",
+   "cot": "ky_truoc",
+   "quy_tac": "Các dòng hoạt động kinh doanh cộng lại = dòng tiền kinh doanh",
+   "dat": true,
+   "chenh": 0
+  },
+  {
+   "bang": "luu_chuyen_tien",
+   "cot": "ky_truoc",
+   "quy_tac": "Các dòng hoạt động đầu tư cộng lại = dòng tiền đầu tư",
+   "dat": true,
+   "chenh": 0
+  },
+  {
+   "bang": "luu_chuyen_tien",
+   "cot": "ky_truoc",
+   "quy_tac": "Các dòng hoạt động tài chính cộng lại = dòng tiền tài chính",
+   "dat": true,
+   "chenh": 0
+  },
+  {
+   "bang": "luu_chuyen_tien",
+   "cot": "ky_truoc",
+   "quy_tac": "Kinh doanh + đầu tư + tài chính = lưu chuyển tiền trong kỳ",
+   "dat": true,
+   "chenh": 0
+  },
+  {
+   "bang": "luu_chuyen_tien",
+   "cot": "ky_truoc",
+   "quy_tac": "Tiền đầu kỳ + lưu chuyển trong kỳ + tỷ giá = tiền cuối kỳ",
+   "dat": true,
+   "chenh": 0
+  },
+  {
+   "bang": "kqkd",
+   "cot": "ky_nay",
+   "quy_tac": "Doanh thu − giảm trừ = doanh thu thuần",
+   "dat": true,
+   "chenh": 0
+  },
+  {
+   "bang": "kqkd",
+   "cot": "ky_nay",
+   "quy_tac": "Doanh thu thuần − giá vốn = lợi nhuận gộp",
+   "dat": true,
+   "chenh": 0
+  },
+  {
+   "bang": "kqkd",
+   "cot": "ky_nay",
+   "quy_tac": "Lợi nhuận gộp + tài chính − bán hàng − quản lý + liên kết = lợi nhuận thuần kinh doanh",
+   "dat": true,
+   "chenh": 0
+  },
+  {
+   "bang": "kqkd",
+   "cot": "ky_nay",
+   "quy_tac": "Thu nhập khác − chi phí khác = lợi nhuận khác",
+   "dat": true,
+   "chenh": 0
+  },
+  {
+   "bang": "kqkd",
+   "cot": "ky_nay",
+   "quy_tac": "Lợi nhuận thuần kinh doanh + lợi nhuận khác = lợi nhuận trước thuế",
+   "dat": true,
+   "chenh": 0
+  },
+  {
+   "bang": "kqkd",
+   "cot": "ky_nay",
+   "quy_tac": "Lợi nhuận trước thuế − thuế = lợi nhuận sau thuế",
+   "dat": true,
+   "chenh": 0
+  },
+  {
+   "bang": "kqkd",
+   "cot": "ky_nay",
+   "quy_tac": "Cổ đông công ty mẹ + cổ đông không kiểm soát = lợi nhuận sau thuế",
+   "dat": true,
+   "chenh": 0
+  },
+  {
+   "bang": "kqkd",
+   "cot": "ky_truoc",
+   "quy_tac": "Doanh thu − giảm trừ = doanh thu thuần",
+   "dat": true,
+   "chenh": 0
+  },
+  {
+   "bang": "kqkd",
+   "cot": "ky_truoc",
+   "quy_tac": "Doanh thu thuần − giá vốn = lợi nhuận gộp",
+   "dat": true,
+   "chenh": 0
+  },
+  {
+   "bang": "kqkd",
+   "cot": "ky_truoc",
+   "quy_tac": "Lợi nhuận gộp + tài chính − bán hàng − quản lý + liên kết = lợi nhuận thuần kinh doanh",
+   "dat": true,
+   "chenh": 0
+  },
+  {
+   "bang": "kqkd",
+   "cot": "ky_truoc",
+   "quy_tac": "Thu nhập khác − chi phí khác = lợi nhuận khác",
+   "dat": true,
+   "chenh": 0
+  },
+  {
+   "bang": "kqkd",
+   "cot": "ky_truoc",
+   "quy_tac": "Lợi nhuận thuần kinh doanh + lợi nhuận khác = lợi nhuận trước thuế",
+   "dat": true,
+   "chenh": 0
+  },
+  {
+   "bang": "kqkd",
+   "cot": "ky_truoc",
+   "quy_tac": "Lợi nhuận trước thuế − thuế = lợi nhuận sau thuế",
+   "dat": true,
+   "chenh": 0
+  },
+  {
+   "bang": "kqkd",
+   "cot": "ky_truoc",
+   "quy_tac": "Cổ đông công ty mẹ + cổ đông không kiểm soát = lợi nhuận sau thuế",
+   "dat": true,
+   "chenh": 0
+  },
+  {
+   "bang": "cheo",
+   "cot": "ky_nay",
+   "quy_tac": "LNTT ở lưu chuyển tiền = LNTT ở kết quả kinh doanh",
+   "dat": true,
+   "chenh": 0
+  }
+ ],
+ "sua_ocr": [
+  {
+   "bang": "luu_chuyen_tien",
+   "cot": "ky_nay",
+   "khoa": "kinh_doanh",
+   "doc_duoc": 456529357,
+   "sua_thanh": 156529357
+  },
+  {
+   "bang": "luu_chuyen_tien",
+   "cot": "ky_nay",
+   "khoa": "dau_tu",
+   "doc_duoc": -328829749,
+   "sua_thanh": -325829749
+  },
+  {
+   "bang": "luu_chuyen_tien",
+   "cot": "ky_truoc",
+   "khoa": "thu_hoi_dau_tu",
+   "doc_duoc": 38182604,
+   "sua_thanh": 39182604
+  },
+  {
+   "bang": "luu_chuyen_tien",
+   "cot": "ky_truoc",
+   "khoa": "phat_hanh_cp",
+   "doc_duoc": 1849028,
+   "sua_thanh": 1949028
+  }
+ ],
+ "trang_thai": {
+  "luu_chuyen_tien": "khop",
+  "kqkd": "khop"
+ },
+ "ghi_chu": "ky_nay/ky_truoc: hai cột lũy kế của báo cáo. xac_nhan = dòng nằm trong phương trình cân đối đúng ở cả hai cột. sua_ocr = chữ số đã sửa vì OCR đọc nhầm, mỗi chỗ đều làm một phương trình cân đối đúng. Bảng có trang_thai \"lech\" thì chưa được hiện lên trang."
+}
