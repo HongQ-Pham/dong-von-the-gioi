@@ -228,7 +228,6 @@ Kiều hối, chuyển trong năm 2024, cộng từ các cặp nước. 20 nơi 
 Kiểm định mô hình 2 riêng cho nhóm nước mới nổi châu Á.	Model 2 validated separately for emerging Asia.
 Kiểm định:	Validation:
 Kiểu ánh sáng	Lighting style
-Kết quả	Results
 Kết quả kinh doanh	Business results
 Kết quả tìm kiếm	Search results
 Kết quả:	Result:
@@ -243,7 +242,6 @@ Lãnh đạo	Leadership
 Lãnh đạo, gia đình, kinh doanh	Leadership, family, business
 Lũy kế	Cumulative
 Lạm phát	Inflation
-Lịch sử	History
 Lọc loại sự kiện	Filter event types
 Lọc theo ngành	Filter by sector
 Lỗ	Loss
@@ -289,7 +287,6 @@ Mỹ (Denver)	US (Denver)
 Mỹ (Chicago)	US (Chicago)
 Lào	Laos
 Hồng Kông	Hong Kong
-Hàn Quốc	South Korea
 Hà Lan	Netherlands
 Anh	United Kingdom
 Nga	Russia
@@ -570,9 +567,6 @@ dưới 0,1 TWh	below 0.1 TWh
 dự báo	forecast
 Thời báo Tài chính	Thoi bao Tai chinh
 Tổng tài sản	Total assets
-Thoát chế độ trình chiếu	Exit presentation mode
-Thoái vốn	Divestment
-Tiếng Việt	Vietnamese
 dự trữ ngoại hối, nợ nước ngoài, FDI, kiều hối, từ 2006 đến 2025.	FX reserves, external debt, FDI, remittances, 2006 to 2025.
 giá bán ra	selling price
 giá trị mua bán ròng của khối ngoại theo tuần (nhánh	weekly net foreign buying and selling (branch
@@ -614,7 +608,6 @@ với mỗi nước vay	for each borrowing country
 xuất khẩu dịch vụ	services exports
 xuất siêu 4,2 tỷ USD	trade surplus of USD 4.2 billion
 · Ước tính dòng tiền:	· Flow estimate:
-Úc ASX 200	Australia ASX 200
 áp lực	pressure
 Đang theo giờ thực.	Following real time.
 Đang tải biểu đồ…	Loading chart…
@@ -670,7 +663,6 @@ xuất siêu 4,2 tỷ USD	trade surplus of USD 4.2 billion
 −17,1% trong 3 tháng. Cùng rổ với Việt Nam trong mắt quỹ ngoại.	−17.1% in 3 months. In the same basket as Vietnam for foreign funds.
 hỗ trợ	support
 trung tính	neutral
-áp lực	pressure
 Thả nổi	Floating
 Cố định	Fixed
 đcb	bp
@@ -687,22 +679,17 @@ Không phải khuyến nghị đầu tư.	Not investment advice.
 Bản xem trước.	Preview.
 Chấm vàng: độ tin cậy trung bình, cần đối chiếu văn bản gốc.	Amber dot: medium confidence, check against the original document.
 Dữ liệu	Data
-cấu trúc dữ liệu	data structure
 Hồ sơ khác	Other profiles
-Cổ đông khác	Other shareholders
 Niêm yết HOSE	Listed on HOSE
 Ngân hàng niêm yết HOSE	Bank listed on HOSE
 Báo Mới	Bao Moi
 Báo Pháp luật	Phap Luat
-Người Quan sát	Nguoi Quan Sat
-Người Đưa tin	Nguoi Dua Tin
 Người Đưa Tin	Nguoi Dua Tin
 Nhà Đầu tư	Nha Dau tu
 Hiệp hội Ngân hàng	Vietnam Banks Association
 Tạp chí Công thương	Tap chi Cong thuong
 Việt Nam News	Viet Nam News
 Đại biểu Nhân dân	Dai bieu Nhan dan
-Thời báo Tài chính	Thoi bao Tai chinh
 Kinh tế Tiêu dùng	Kinh te Tieu dung
 Phụ nữ Việt Nam	Phu nu Viet Nam
 Thương gia	Thuong gia
@@ -714,8 +701,6 @@ Tuổi Trẻ	Tuoi Tre
 Stockbiz (Nhịp sống thị trường)	Stockbiz (Nhip song thi truong)
 Vợ ông Trần Đình Long	Wife of Mr Trần Đình Long
 cổ đông lớn	major shareholder
-Cơ quan lưu ký	Depository
-Doanh nghiệp tự công bố	Company disclosure
 Pháp lý	Legal
 Chủ tịch	Chair
 Chủ tịch Vingroup	Chair of Vingroup
@@ -776,6 +761,54 @@ BCTC	Financials
 Em trai	Younger brother
 Hồ sơ doanh nghiệp này đang được thu thập từ báo cáo công bố công khai.	This company profile is currently being collected from public filings.
 ← Quay lại Danh mục toàn HOSE	← Back to HOSE Directory
+
+# Báo cáo trong 60 giây (Issue #59)
+60 giây	60s Brief
+▶ Báo cáo trong 60 giây	▶ 60-Second Report
+Báo cáo trong 60 giây	60-Second Report
+Ba con số	Three Numbers
+Tiền đến & đi	Cash Flow
+Thác nước lợi nhuận	Profit Waterfall
+Ai sở hữu	Who Owns It
+Điều cần để ý	What to Watch
+← Trước	← Prev
+Sau →	Next →
+⏸ Tạm dừng	⏸ Pause
+▶ Tự chạy	▶ Auto-play
+Xem tĩnh	Static view
+Chế độ tĩnh	Static mode
+Ba con số cốt lõi	Three core numbers
+Mọi con số đều gắn nguồn công bố bấm được.	Every figure links to its primary public filing.
+Xem chi tiết tài chính ↓	See full financials ↓
+Dòng tiền kinh doanh	Operating cash flow
+Dương	Positive
+Âm	Negative
+NGUỒN TIỀN VÀO	CASH INFLOWS
+TIỀN ĐI ĐÂU & CUỐI KỲ	USES & ENDING CASH
+Tiền đầu kỳ	Beginning cash
+Tiền cuối kỳ	Ending cash
+Kinh doanh	Operating
+Đầu tư	Investing
+Chênh lệch tỷ giá	FX impact
+Cân đối: đầu kỳ + 3 dòng = cuối kỳ	Balanced: opening + 3 flows = closing
+Biên lợi nhuận ròng:	Net profit margin:
+Cổ đông công ty mẹ:	Parent shareholders:
+Chuỗi sở hữu theo lớp:	Layered ownership chain:
+Lớp 1 · Tính xuyên cuối cùng	Layer 1 · Ultimate Look-Through
+Lớp 2 · Cổ đông trực tiếp	Layer 2 · Direct Shareholders
+Lớp 3 · Công ty con & liên kết	Layer 3 · Key Subsidiaries & Associates
+Mở bản đồ quan hệ tương tác ↓	Open interactive ownership map ↓
+Điều cần để ý trước khi ra quyết định:	Key points to watch before deciding:
+Rủi ro nêu trong nguồn	Disclosed risks
+Nợ vay & đáo hạn	Debt & maturities
+Cơ cấu nợ vay và trái phiếu	Debt & bond structure
+Đối chiếu nguồn lệch	Source discrepancy
+Không phải khuyến nghị đầu tư · Đối chiếu văn bản gốc qua chấm nguồn.	Not investment advice · Verify original filings via source chips.
+Xem đầy đủ rủi ro & đối chiếu ↓	See all risks & reconciliations ↓
+Chưa có cá nhân/nhà nước đủ lớn để tính xuyên.	No individual or state entity large enough for look-through.
+Chưa có danh sách cổ đông lớn.	No major shareholder list available.
+Chưa có công ty con trọng yếu công bố tỷ lệ.	No key subsidiaries with disclosed stakes.
+Chưa ghi nhận cảnh báo rủi ro hoặc số liệu lệch nguồn.	No risk flags or source discrepancies recorded.
 Bên trong mọi dòng vốn	Inside every flow
 Capveyn — Bên trong mọi dòng vốn	Capveyn — Inside every flow
 Chưa có nguồn đáng tin nào có số kinh tế của nước này trong năm này. Chương trình để trống, không ước đoán.	No reliable source has economic data for this country in this year. Left blank, not estimated.
@@ -849,7 +882,6 @@ sở giao dịch, tính đến nay	exchange, year to date
 Đã xảy ra	What happened
 Đầu tư so với GDP	Investment (% of GDP)
 Đồng	Copper
-Đầu tư	Investment
 Chưa có sự kiện nào được kiểm chứng cho năm này. Các số bên dưới vẫn là số của đúng năm đó.	No verified events for this year. The figures below are still for that exact year.
 Lịch sử cho vay của IMF	IMF lending history
 Ngân hàng Nhà nước	State Bank of Vietnam

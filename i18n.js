@@ -339,7 +339,7 @@
 
  /* Gói dịch đi kèm dữ liệu: khi trang tải data/X.json (trong danh sách dưới), ở chế độ EN tự tải data/X.en.json
     (do script dựng dữ liệu ghi ra, dạng {"dict":{vi:en}}). Người dùng tiếng Việt không tải thêm gì. */
- const SIB_RE=/(?:^|\/)(?:data|live)\/(?:ket-luan|phuong-phap|von-ngoai|tim-kiem|countries|dn\/[\w-]+|von-ngoai\/[\w-]+)\.json(?:\?|$)/;
+ const SIB_RE=/(?:^|\/)(?:data|live)\/(?:ket-luan|phuong-phap|von-ngoai|countries|dn\/[\w-]+|von-ngoai\/[\w-]+)\.json(?:\?|$)/;
  const sibSeen=new Set(), sibDone=new Set();
  const ofetch=window.fetch?window.fetch.bind(window):null;
  function sibUrl(b){const m=b.match(/^(.*?)(?:data|live)\/dn\/([\w-]+\.json)$/);return m?m[1]+'i18n/dn/'+m[2]:b.replace(/\.json$/,'.en.json')}
