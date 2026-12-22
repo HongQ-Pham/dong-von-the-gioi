@@ -1,5 +1,5 @@
 {
- "cap_nhat": "2026-12-21",
+ "cap_nhat": "2026-12-22",
  "ro": "VN30 hiệu lực từ 03/08/2026 (kỳ rà soát 7/2026: thêm MCH, TCX; bỏ PLX, TPB)",
  "nguon_ro": "https://tapchikinhtetaichinh.vn/hose-cong-bo-danh-muc-vn30-ky-thang-7-2026-bo-sung-mch-va-tcx-161885.html",
  "cong_ty": [
@@ -212,6 +212,647 @@
    "nganh": "Bất động sản bán lẻ",
    "ro": "VN30",
    "tep": "vincom-retail.json"
+  },
+  {
+   "ma": "HVN",
+   "ten": "Vietnam Airlines JSC",
+   "nganh": "",
+   "ro": "Top 100 vốn hóa HOSE",
+   "tep": null,
+   "thu_tu": 2,
+   "ten_tam": true
+  },
+  {
+   "ma": "MSB",
+   "ten": "Vietnam Maritime Commercial JS Bank",
+   "nganh": "",
+   "ro": "Top 100 vốn hóa HOSE",
+   "tep": null,
+   "thu_tu": 3,
+   "ten_tam": true
+  },
+  {
+   "ma": "VCK",
+   "ten": "VPS Securities JSC",
+   "nganh": "",
+   "ro": "Top 100 vốn hóa HOSE",
+   "tep": null,
+   "thu_tu": 4,
+   "ten_tam": true
+  },
+  {
+   "ma": "POW",
+   "ten": "Petrovietnam Power Corp",
+   "nganh": "",
+   "ro": "Top 100 vốn hóa HOSE",
+   "tep": null,
+   "thu_tu": 5,
+   "ten_tam": true
+  },
+  {
+   "ma": "BVH",
+   "ten": "BaoViet Holdings",
+   "nganh": "",
+   "ro": "Top 100 vốn hóa HOSE",
+   "tep": null,
+   "thu_tu": 6,
+   "ten_tam": true
+  },
+  {
+   "ma": "TPB",
+   "ten": "Tien Phong Commercial Joint Stock Bank",
+   "nganh": "",
+   "ro": "Top 100 vốn hóa HOSE",
+   "tep": null,
+   "thu_tu": 7,
+   "ten_tam": true
+  },
+  {
+   "ma": "PLX",
+   "ten": "Vietnam National Petroleum Group",
+   "nganh": "",
+   "ro": "Top 100 vốn hóa HOSE",
+   "tep": null,
+   "thu_tu": 8,
+   "ten_tam": true
+  },
+  {
+   "ma": "OCB",
+   "ten": "Orient Commercial JS Bank",
+   "nganh": "",
+   "ro": "Top 100 vốn hóa HOSE",
+   "tep": null,
+   "thu_tu": 9,
+   "ten_tam": true
+  },
+  {
+   "ma": "BCM",
+   "ten": "Investment and Industrial Development Joint Stock Corp",
+   "nganh": "",
+   "ro": "Top 100 vốn hóa HOSE",
+   "tep": null,
+   "thu_tu": 10,
+   "ten_tam": true
+  },
+  {
+   "ma": "GMD",
+   "ten": "Gemadept Corp",
+   "nganh": "",
+   "ro": "Top 100 vốn hóa HOSE",
+   "tep": null,
+   "thu_tu": 11,
+   "ten_tam": true
+  },
+  {
+   "ma": "VIX",
+   "ten": "VIX Securities JSC",
+   "nganh": "",
+   "ro": "Top 100 vốn hóa HOSE",
+   "tep": null,
+   "thu_tu": 12,
+   "ten_tam": true
+  },
+  {
+   "ma": "REE",
+   "ten": "Refrigeration Electrical Engineering Corp",
+   "nganh": "",
+   "ro": "Top 100 vốn hóa HOSE",
+   "tep": null,
+   "thu_tu": 13,
+   "ten_tam": true
+  },
+  {
+   "ma": "EIB",
+   "ten": "Vietnam Export Import Commercial Joint Stock Bank",
+   "nganh": "",
+   "ro": "Top 100 vốn hóa HOSE",
+   "tep": null,
+   "thu_tu": 14,
+   "ten_tam": true
+  },
+  {
+   "ma": "FRT",
+   "ten": "FPT Digital Retail JSC",
+   "nganh": "",
+   "ro": "Top 100 vốn hóa HOSE",
+   "tep": null,
+   "thu_tu": 15,
+   "ten_tam": true
+  },
+  {
+   "ma": "NAB",
+   "ten": "Nam A Commercial Joint Stock Bank",
+   "nganh": "",
+   "ro": "Top 100 vốn hóa HOSE",
+   "tep": null,
+   "thu_tu": 16,
+   "ten_tam": true
+  },
+  {
+   "ma": "KBC",
+   "ten": "Kinh Bac City Development Share Holding Corp",
+   "nganh": "",
+   "ro": "Top 100 vốn hóa HOSE",
+   "tep": null,
+   "thu_tu": 17,
+   "ten_tam": true
+  },
+  {
+   "ma": "GEX",
+   "ten": "Gelex Group JSC",
+   "nganh": "",
+   "ro": "Top 100 vốn hóa HOSE",
+   "tep": null,
+   "thu_tu": 18,
+   "ten_tam": true
+  },
+  {
+   "ma": "HCM",
+   "ten": "Ho Chi Minh City Securities Corp",
+   "nganh": "",
+   "ro": "Top 100 vốn hóa HOSE",
+   "tep": null,
+   "thu_tu": 19,
+   "ten_tam": true
+  },
+  {
+   "ma": "NVL",
+   "ten": "No Va Land Investment Group Corp",
+   "nganh": "",
+   "ro": "Top 100 vốn hóa HOSE",
+   "tep": null,
+   "thu_tu": 20,
+   "ten_tam": true
+  },
+  {
+   "ma": "SBT",
+   "ten": "Thanh Thanh Cong Tay Ninh JSC",
+   "nganh": "",
+   "ro": "Top 100 vốn hóa HOSE",
+   "tep": null,
+   "thu_tu": 21,
+   "ten_tam": true
+  },
+  {
+   "ma": "VND",
+   "ten": "VNDIRECT Securities Corp",
+   "nganh": "",
+   "ro": "Top 100 vốn hóa HOSE",
+   "tep": null,
+   "thu_tu": 22,
+   "ten_tam": true
+  },
+  {
+   "ma": "VCI",
+   "ten": "Viet Capital Securities JSC",
+   "nganh": "",
+   "ro": "Top 100 vốn hóa HOSE",
+   "tep": null,
+   "thu_tu": 23,
+   "ten_tam": true
+  },
+  {
+   "ma": "HAG",
+   "ten": "Hoang Anh Gia Lai JSC",
+   "nganh": "",
+   "ro": "Top 100 vốn hóa HOSE",
+   "tep": null,
+   "thu_tu": 24,
+   "ten_tam": true
+  },
+  {
+   "ma": "VGC",
+   "ten": "Viglacera Corp JSC",
+   "nganh": "",
+   "ro": "Top 100 vốn hóa HOSE",
+   "tep": null,
+   "thu_tu": 25,
+   "ten_tam": true
+  },
+  {
+   "ma": "KDH",
+   "ten": "Khang Dien House Trading and Investment JSC",
+   "nganh": "",
+   "ro": "Top 100 vốn hóa HOSE",
+   "tep": null,
+   "thu_tu": 26,
+   "ten_tam": true
+  },
+  {
+   "ma": "PVD",
+   "ten": "PetroVietnam Drilling & Well Service Corp",
+   "nganh": "",
+   "ro": "Top 100 vốn hóa HOSE",
+   "tep": null,
+   "thu_tu": 27,
+   "ten_tam": true
+  },
+  {
+   "ma": "DCM",
+   "ten": "Petrovietnam Camau Fertilizer",
+   "nganh": "",
+   "ro": "Top 100 vốn hóa HOSE",
+   "tep": null,
+   "thu_tu": 28,
+   "ten_tam": true
+  },
+  {
+   "ma": "KDC",
+   "ten": "Kido Group Corp",
+   "nganh": "",
+   "ro": "Top 100 vốn hóa HOSE",
+   "tep": null,
+   "thu_tu": 29,
+   "ten_tam": true
+  },
+  {
+   "ma": "DPM",
+   "ten": "PetroVietnam Fertilizer and Chemicals Corp",
+   "nganh": "",
+   "ro": "Top 100 vốn hóa HOSE",
+   "tep": null,
+   "thu_tu": 30,
+   "ten_tam": true
+  },
+  {
+   "ma": "BAF",
+   "ten": "BAF Viet Nam Agriculture JSC",
+   "nganh": "",
+   "ro": "Top 100 vốn hóa HOSE",
+   "tep": null,
+   "thu_tu": 31,
+   "ten_tam": true
+  },
+  {
+   "ma": "DXG",
+   "ten": "Dat Xanh Real Estate Service Contructions Corp",
+   "nganh": "",
+   "ro": "Top 100 vốn hóa HOSE",
+   "tep": null,
+   "thu_tu": 32,
+   "ten_tam": true
+  },
+  {
+   "ma": "DHG",
+   "ten": "DHG Pharmaceutical JSC",
+   "nganh": "",
+   "ro": "Top 100 vốn hóa HOSE",
+   "tep": null,
+   "thu_tu": 33,
+   "ten_tam": true
+  },
+  {
+   "ma": "TCH",
+   "ten": "Hoang Huy Investment Financial",
+   "nganh": "",
+   "ro": "Top 100 vốn hóa HOSE",
+   "tep": null,
+   "thu_tu": 34,
+   "ten_tam": true
+  },
+  {
+   "ma": "BMP",
+   "ten": "Binh Minh Plastics JSC",
+   "nganh": "",
+   "ro": "Top 100 vốn hóa HOSE",
+   "tep": null,
+   "thu_tu": 35,
+   "ten_tam": true
+  },
+  {
+   "ma": "SJS",
+   "ten": "Song Da Urban & Industrial Zone Investment and Development JSC",
+   "nganh": "",
+   "ro": "Top 100 vốn hóa HOSE",
+   "tep": null,
+   "thu_tu": 36,
+   "ten_tam": true
+  },
+  {
+   "ma": "BWE",
+   "ten": "Binh Duong Water Environment JSC",
+   "nganh": "",
+   "ro": "Top 100 vốn hóa HOSE",
+   "tep": null,
+   "thu_tu": 37,
+   "ten_tam": true
+  },
+  {
+   "ma": "PVT",
+   "ten": "PetroVietnam Transportation Corp",
+   "nganh": "",
+   "ro": "Top 100 vốn hóa HOSE",
+   "tep": null,
+   "thu_tu": 38,
+   "ten_tam": true
+  },
+  {
+   "ma": "VCG",
+   "ten": "Vietnam Construction and Import Export JSC",
+   "nganh": "",
+   "ro": "Top 100 vốn hóa HOSE",
+   "tep": null,
+   "thu_tu": 39,
+   "ten_tam": true
+  },
+  {
+   "ma": "VHC",
+   "ten": "Vinh Hoan Corp",
+   "nganh": "",
+   "ro": "Top 100 vốn hóa HOSE",
+   "tep": null,
+   "thu_tu": 40,
+   "ten_tam": true
+  },
+  {
+   "ma": "HAH",
+   "ten": "Hai An Transport and Stevedoring JSC",
+   "nganh": "",
+   "ro": "Top 100 vốn hóa HOSE",
+   "tep": null,
+   "thu_tu": 41,
+   "ten_tam": true
+  },
+  {
+   "ma": "NLG",
+   "ten": "Nam Long Investment Corp",
+   "nganh": "",
+   "ro": "Top 100 vốn hóa HOSE",
+   "tep": null,
+   "thu_tu": 42,
+   "ten_tam": true
+  },
+  {
+   "ma": "DGW",
+   "ten": "Digiworld Corp",
+   "nganh": "",
+   "ro": "Top 100 vốn hóa HOSE",
+   "tep": null,
+   "thu_tu": 43,
+   "ten_tam": true
+  },
+  {
+   "ma": "EVF",
+   "ten": "EVN Finance JSC",
+   "nganh": "",
+   "ro": "Top 100 vốn hóa HOSE",
+   "tep": null,
+   "thu_tu": 44,
+   "ten_tam": true
+  },
+  {
+   "ma": "ORS",
+   "ten": "Tien Phong Securities Corp",
+   "nganh": "",
+   "ro": "Top 100 vốn hóa HOSE",
+   "tep": null,
+   "thu_tu": 45,
+   "ten_tam": true
+  },
+  {
+   "ma": "PC1",
+   "ten": "PC1 Group JSC",
+   "nganh": "",
+   "ro": "Top 100 vốn hóa HOSE",
+   "tep": null,
+   "thu_tu": 46,
+   "ten_tam": true
+  },
+  {
+   "ma": "HSG",
+   "ten": "Hoasen Group",
+   "nganh": "",
+   "ro": "Top 100 vốn hóa HOSE",
+   "tep": null,
+   "thu_tu": 47,
+   "ten_tam": true
+  },
+  {
+   "ma": "PET",
+   "ten": "PetroVietnam General Services Corp",
+   "nganh": "",
+   "ro": "Top 100 vốn hóa HOSE",
+   "tep": null,
+   "thu_tu": 48,
+   "ten_tam": true
+  },
+  {
+   "ma": "VCF",
+   "ten": "Vinacafe Bien Hoa JSC",
+   "nganh": "",
+   "ro": "Top 100 vốn hóa HOSE",
+   "tep": null,
+   "thu_tu": 49,
+   "ten_tam": true
+  },
+  {
+   "ma": "DIG",
+   "ten": "Development Investment Construction JSC",
+   "nganh": "",
+   "ro": "Top 100 vốn hóa HOSE",
+   "tep": null,
+   "thu_tu": 50,
+   "ten_tam": true
+  },
+  {
+   "ma": "CII",
+   "ten": "Ho Chi Minh City Infrastructure Investment JSC",
+   "nganh": "",
+   "ro": "Top 100 vốn hóa HOSE",
+   "tep": null,
+   "thu_tu": 51,
+   "ten_tam": true
+  },
+  {
+   "ma": "CTD",
+   "ten": "Cotec Construction JSC",
+   "nganh": "",
+   "ro": "Top 100 vốn hóa HOSE",
+   "tep": null,
+   "thu_tu": 52,
+   "ten_tam": true
+  },
+  {
+   "ma": "CTR",
+   "ten": "Viettel Construction JSC",
+   "nganh": "",
+   "ro": "Top 100 vốn hóa HOSE",
+   "tep": null,
+   "thu_tu": 53,
+   "ten_tam": true
+  },
+  {
+   "ma": "TDM",
+   "ten": "Thu Dau Mot Water JSC",
+   "nganh": "",
+   "ro": "Top 100 vốn hóa HOSE",
+   "tep": null,
+   "thu_tu": 54,
+   "ten_tam": true
+  },
+  {
+   "ma": "BSI",
+   "ten": "BIDV Securities JSC",
+   "nganh": "",
+   "ro": "Top 100 vốn hóa HOSE",
+   "tep": null,
+   "thu_tu": 55,
+   "ten_tam": true
+  },
+  {
+   "ma": "PNJ",
+   "ten": "Phu Nhuan Jewelry JSC",
+   "nganh": "",
+   "ro": "Top 100 vốn hóa HOSE",
+   "tep": null,
+   "thu_tu": 56,
+   "ten_tam": true
+  },
+  {
+   "ma": "PHR",
+   "ten": "Phuoc Hoa Rubber JSC",
+   "nganh": "",
+   "ro": "Top 100 vốn hóa HOSE",
+   "tep": null,
+   "thu_tu": 57,
+   "ten_tam": true
+  },
+  {
+   "ma": "HDG",
+   "ten": "Ha Do Group JSC",
+   "nganh": "",
+   "ro": "Top 100 vốn hóa HOSE",
+   "tep": null,
+   "thu_tu": 58,
+   "ten_tam": true
+  },
+  {
+   "ma": "DBC",
+   "ten": "Dabaco",
+   "nganh": "",
+   "ro": "Top 100 vốn hóa HOSE",
+   "tep": null,
+   "thu_tu": 59,
+   "ten_tam": true
+  },
+  {
+   "ma": "NT2",
+   "ten": "PetroVietnam Power Nhon Trach 2 JSC",
+   "nganh": "",
+   "ro": "Top 100 vốn hóa HOSE",
+   "tep": null,
+   "thu_tu": 60,
+   "ten_tam": true
+  },
+  {
+   "ma": "FTS",
+   "ten": "FPT Securities JSC",
+   "nganh": "",
+   "ro": "Top 100 vốn hóa HOSE",
+   "tep": null,
+   "thu_tu": 61,
+   "ten_tam": true
+  },
+  {
+   "ma": "BHN",
+   "ten": "Hanoi Beer Alcohol and Beverage JSC",
+   "nganh": "",
+   "ro": "Top 100 vốn hóa HOSE",
+   "tep": null,
+   "thu_tu": 62,
+   "ten_tam": true
+  },
+  {
+   "ma": "TMS",
+   "ten": "Transimex Saigon Corp",
+   "nganh": "",
+   "ro": "Top 100 vốn hóa HOSE",
+   "tep": null,
+   "thu_tu": 63,
+   "ten_tam": true
+  },
+  {
+   "ma": "CTS",
+   "ten": "VietinBank Securities JSC",
+   "nganh": "",
+   "ro": "Top 100 vốn hóa HOSE",
+   "tep": null,
+   "thu_tu": 64,
+   "ten_tam": true
+  },
+  {
+   "ma": "HNG",
+   "ten": "Hoang Anh Gia Lai Agricultural JSC",
+   "nganh": "",
+   "ro": "Top 100 vốn hóa HOSE",
+   "tep": null,
+   "thu_tu": 65,
+   "ten_tam": true
+  },
+  {
+   "ma": "TLG",
+   "ten": "Thien Long Group Corp",
+   "nganh": "",
+   "ro": "Top 100 vốn hóa HOSE",
+   "tep": null,
+   "thu_tu": 66,
+   "ten_tam": true
+  },
+  {
+   "ma": "CMG",
+   "ten": "CMC Corp",
+   "nganh": "",
+   "ro": "Top 100 vốn hóa HOSE",
+   "tep": null,
+   "thu_tu": 67,
+   "ten_tam": true
+  },
+  {
+   "ma": "HHV",
+   "ten": "Deo Ca Traffic Infrastructure Investment JSC",
+   "nganh": "",
+   "ro": "Top 100 vốn hóa HOSE",
+   "tep": null,
+   "thu_tu": 68,
+   "ten_tam": true
+  },
+  {
+   "ma": "HNA",
+   "ten": "Hua Na Hydropower JSC",
+   "nganh": "",
+   "ro": "Top 100 vốn hóa HOSE",
+   "tep": null,
+   "thu_tu": 69,
+   "ten_tam": true
+  },
+  {
+   "ma": "NKG",
+   "ten": "Nam Kim Steel JSC",
+   "nganh": "",
+   "ro": "Top 100 vốn hóa HOSE",
+   "tep": null,
+   "thu_tu": 70,
+   "ten_tam": true
+  },
+  {
+   "ma": "ANV",
+   "ten": "Nam Viet Corp",
+   "nganh": "",
+   "ro": "Top 100 vốn hóa HOSE",
+   "tep": null,
+   "thu_tu": 71,
+   "ten_tam": true
+  },
+  {
+   "ma": "VSC",
+   "ten": "Vietnam Container Shipping JSC",
+   "nganh": "",
+   "ro": "Top 100 vốn hóa HOSE",
+   "tep": null,
+   "thu_tu": 72,
+   "ten_tam": true
   }
- ]
+ ],
+ "ro_mo_rong": "Mở rộng ngoài VN30: 100 mã vốn hóa lớn nhất HOSE (Snowball Analytics, 12/2026; sàn có 483 mã). Tên tạm bằng tiếng Anh (ten_tam), sẽ thay bằng tên chính thức khi dựng hồ sơ.",
+ "nguon_mo_rong": "https://snowball-analytics.com/stocks/vn/hose"
 }
