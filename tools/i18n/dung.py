@@ -6,7 +6,8 @@ Nguồn (sửa ở đây, không sửa i18n/*.json bằng tay):
   tools/i18n/du-lieu.tsv     nội dung dữ liệu (hồ sơ DN, tin, nguồn...)          -> i18n/en-du-lieu.json
   tools/i18n/dia-danh.tsv    địa danh, nước, thành phố                           -> i18n/en-dia-danh.json
   tools/i18n/dong-von.tsv    bảng Dòng vốn trên index (+ mau_dong_von.py)        -> i18n/en-dong-von.json
-  tools/i18n/dn.tsv          hồ sơ doanh nghiệp data/dn/<tệp>                     -> i18n/dn/<tệp> (một gói mỗi hồ sơ,
+  tools/i18n/dn/<tệp>.tsv    hồ sơ doanh nghiệp data/dn/<tệp>.json, mỗi hồ sơ một tệp -> i18n/dn/<tệp>.json (một gói mỗi hồ sơ,
+  tools/i18n/dn.tsv          chuỗi hồ sơ dùng chung nhiều hồ sơ, danh-sach.json   -> các gói trên + i18n/dn/_chung.json
                              i18n.js tự tải khi trang đọc data/dn/<tệp> ở chế độ EN)
 Mỗi dòng TSV: <tiếng Việt>\t<tiếng Anh>. Dòng bắt đầu bằng # là ghi chú.
 Chạy: python3 tools/i18n/dung.py
@@ -42,11 +43,20 @@ def ghi(ten, obj):
     print(ten, len(obj.get('dict', {})), 'câu,', len(obj.get('pat', [])), 'mẫu,', os.path.getsize(p) // 1024, 'KB')
 
 
+def ghi_goi(p, d):
+    """Mỗi chuỗi một dòng, xếp theo khóa: hai PR thêm chuỗi khác nhau thì git tự gộp được, không xung đột."""
+    with open(p, 'w', encoding='utf-8') as f:
+        f.write('{"dict":{\n')
+        f.write(',\n'.join(json.dumps(k, ensure_ascii=False) + ':' + json.dumps(v, ensure_ascii=False) for k, v in sorted(d.items())))
+        f.write('\n}}\n')
+
+
 def ghi_dn():
-    from trich_dn import chuoi, ten_ca_nhan
-    m = doc('dn.tsv'); os.makedirs(os.path.join(ROOT, 'i18n', 'dn'), exist_ok=True)
+    from trich_dn import chuoi, ten_ca_nhan, doc_tsv, doc_chung
+    os.makedirs(os.path.join(ROOT, 'i18n', 'dn'), exist_ok=True)
     teps = [c['tep'] for c in json.load(open(os.path.join(ROOT, 'data/dn/danh-sach.json')))['cong_ty'] if c.get('tep')]
     thieu = 0
+    m = doc_tsv()   # tra trong mọi tệp: hồ sơ mới dùng lại chuỗi đã dịch ở hồ sơ khác vẫn có bản dịch
     for t in ['danh-sach.json'] + teps:
         d = json.load(open(os.path.join(ROOT, 'data/dn', t)))
         giu = ten_ca_nhan(d) if t != 'danh-sach.json' else set()
@@ -56,11 +66,11 @@ def ghi_dn():
                 out[s] = m[s]
             else:
                 thieu += 1
-        json.dump(dict(dict=out), open(os.path.join(ROOT, 'i18n', 'dn', t), 'w', encoding='utf-8'),
-                  ensure_ascii=False, separators=(',', ':'))
-    chung = {k: v for k, v in m.items() if len(k) <= 40}   # nhãn ngắn dùng chung mọi hồ sơ
-    json.dump(dict(dict=chung), open(os.path.join(ROOT, 'i18n', 'dn', '_chung.json'), 'w', encoding='utf-8'),
-              ensure_ascii=False, separators=(',', ':'))
+        ghi_goi(os.path.join(ROOT, 'i18n', 'dn', t), out)
+    # Chỉ lấy từ dn.tsv (chuỗi dùng chung), không lấy từ tệp riêng của hồ sơ: thêm hồ sơ mới không làm đổi tệp này,
+    # nên hai PR hồ sơ không xung đột ở đây. Mỗi gói hồ sơ đã có đủ chuỗi riêng của nó.
+    chung = {k: v for k, v in doc_chung().items() if len(k) <= 40}
+    ghi_goi(os.path.join(ROOT, 'i18n', 'dn', '_chung.json'), chung)
     print('i18n/dn/:', len(teps) + 1, 'gói,', thieu, 'chuỗi chưa dịch (chạy tools/i18n/trich_dn.py để xem)')
     return thieu
 
