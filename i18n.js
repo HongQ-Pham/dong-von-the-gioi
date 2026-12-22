@@ -3,7 +3,7 @@
  const KEY='dv_lang';
  const DICT={
   vi:{
-   'brand.html':'CAPVEYN',
+   'brand.html':'Capveyn',
    'brand.sub':'Dòng vốn thế giới',
    'nav.flows':'Dòng vốn',
    'nav.companies':'Doanh nghiệp',
@@ -12,8 +12,8 @@
    'nav.news':'Tin tức',
    'nav.methods':'Phương pháp',
    'nav.settings':'Cài đặt',
-   'theme.toIvory':'☀ Giấy ngà',
-   'theme.toObsidian':'☾ Đá núi lửa',
+   'theme.toIvory':'☀ Sáng',
+   'theme.toObsidian':'☾ Tối',
    'search.index':'Tìm doanh nghiệp, mã giá, quốc gia, thành phố…',
    'search.markets':'Tìm mã giá, doanh nghiệp, quốc gia, thành phố…',
    'search.company':'Tìm doanh nghiệp, mã giá, quốc gia…',
@@ -106,7 +106,7 @@
    'pp.viewMd':'Xem bản Markdown gốc'
   },
   en:{
-   'brand.html':'CAPVEYN',
+   'brand.html':'Capveyn',
    'brand.sub':'Global Capital Flows',
    'nav.flows':'Capital Flows',
    'nav.companies':'Companies',
@@ -115,8 +115,8 @@
    'nav.news':'News',
    'nav.methods':'Methodology',
    'nav.settings':'Settings',
-   'theme.toIvory':'☀ Ivory',
-   'theme.toObsidian':'☾ Obsidian',
+   'theme.toIvory':'☀ Light',
+   'theme.toObsidian':'☾ Dark',
    'search.index':'Search companies, tickers, countries, cities…',
    'search.markets':'Search tickers, companies, countries, cities…',
    'search.company':'Search companies, tickers, countries…',

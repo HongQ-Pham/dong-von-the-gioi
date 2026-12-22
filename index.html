@@ -6,7 +6,7 @@
 <title>Capveyn — Dòng vốn thế giới</title>
 <link rel="icon" type="image/svg+xml" href="assets/logo-capveyn-mark.svg">
 <link rel="alternate icon" href="favicon.ico">
-<meta name="theme-color" content="#090b0f">
+<meta name="theme-color" content="#070b12">
 <meta name="description" content="Capveyn — Địa cầu 3D về dòng vốn quốc tế, bản đồ sở hữu doanh nghiệp, kinh tế vĩ mô và bảng giá thị trường trực tiếp.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="vi_VN">
@@ -775,19 +775,54 @@ body{background:radial-gradient(ellipse 84% 80% at 56% 48%,#161b24 0%,#090b0f 58
  #nav .nav-items button,#nav .nav-items a.nlink{flex:0 0 auto;min-width:66px;width:auto!important;padding:4px 7px;scroll-snap-align:start}
  #lang-btn{height:38px;min-height:38px;padding:0 8px;margin-left:2px;font-size:10.5px}
 }
-#nav .brand h1{letter-spacing:.1em;font-size:15px}
-#load .ld-title{letter-spacing:.14em}
+#nav .brand h1{letter-spacing:-.02em;font-family:"Be Vietnam Pro",system-ui,sans-serif;font-size:16.5px;font-weight:700}
+#load .ld-title{letter-spacing:-.02em;font-family:"Be Vietnam Pro",system-ui,sans-serif;font-weight:700}
+/* ===== Capveyn Quant Blue Design System (Issue #56 — Jane Street Aesthetic) ===== */
+:root{--bg:#070b12;--panel:rgba(13,20,32,.92);--panel-solid:#0d1420;--raise:#131d2e;--line:rgba(148,184,232,.14);--line-hi:rgba(148,184,232,.26);--ink:#f1f5f9;--mute:#93a4ba;--gold:#38bdf8;--acc:#38bdf8;--sea:#60a5fa;--up:#2dd4bf;--dn:#f87171}
+body{background:#070b12}
+#load{background:radial-gradient(ellipse 68% 48% at 50% 42%,#101c30 0%,#070b12 72%)}
+#nav{background:rgba(7,11,18,.92);box-shadow:0 6px 24px rgba(0,0,0,.44)}
+#nav .bmark{filter:drop-shadow(0 2px 6px rgba(56,189,248,.22))}
+#nav .nav-items button:hover,#nav .nav-items a.nlink:hover{background:rgba(148,184,232,.09)}
+#nav .nav-items a.nlink.primary{background:rgba(56,189,248,.12);border-color:rgba(56,189,248,.38);color:#bae6fd}
+#nav .nav-items a.nlink.primary:hover{background:rgba(56,189,248,.22);border-color:rgba(56,189,248,.65);color:#fff}
+#nav .nav-items button[aria-pressed=true],#nav .nav-items button[aria-expanded=true]{color:#fff;background:rgba(56,189,248,.18)}
+.gsearch input{background:rgba(13,20,32,.92)}
+.gsearch input:hover{border-color:rgba(56,189,248,.48)}
+.gsearch input:focus{border-color:rgba(56,189,248,.78);box-shadow:0 0 0 3px rgba(56,189,248,.16)}
+#res{background:rgba(10,16,28,.98)}
+#res li.on,#res li:hover{background:rgba(56,189,248,.16)}
+#cap-hero{background:linear-gradient(165deg,rgba(13,22,36,.92) 0%,rgba(7,12,22,.88) 100%);border-color:rgba(56,189,248,.28)}
+#cap-hero .ch-dir button[aria-pressed=true]{background:rgba(56,189,248,.22);color:#fff}
+#cap-hero .ch-types button[aria-pressed=true]{background:var(--gold);border-color:var(--gold);color:#06111e}
+#cap-hero .ch-open{border-color:rgba(56,189,248,.42);background:rgba(56,189,248,.13);color:#bae6fd}
+#cap-hero .ch-open:hover{background:rgba(56,189,248,.24);border-color:rgba(56,189,248,.72);color:#fff}
+#vn-strip{background:linear-gradient(165deg,rgba(13,22,36,.94) 0%,rgba(7,12,22,.9) 100%);border-color:rgba(56,189,248,.26)}
+#vn-strip .vn-badge{background:rgba(56,189,248,.12);border-color:rgba(56,189,248,.34);color:#bae6fd}
+#vn-strip .vn-btn:hover{border-color:rgba(56,189,248,.52);color:#fff}
+#fbar #flow-btn{background:rgba(11,18,30,.9);border-color:rgba(56,189,248,.38);color:var(--ink)}
+#fbar #flow-btn:hover{background:rgba(56,189,248,.18);border-color:rgba(56,189,248,.7);color:#fff}
+#fbar .fb-chip[aria-pressed=true],#fbar .fb-chip[aria-expanded=true]{background:rgba(56,189,248,.18);border-color:rgba(56,189,248,.52);color:#fff}
+#ana-menu{background:rgba(10,16,28,.98)}
+#ana-menu button:hover,#ana-menu button[aria-pressed=true]{background:rgba(56,189,248,.16);color:#fff}
+#live,#flow,#mod,#layers,#info,#time,#lgd,#dh{background:rgba(11,17,28,.94)}
+#mod .hero-card{background:linear-gradient(180deg,rgba(19,29,46,.82) 0%,rgba(11,17,28,.68) 100%)}
+#mod .chips button[aria-pressed=true]{background:var(--gold);border-color:var(--gold);color:#06111e;font-weight:600}
+.bgl{background:var(--gold);color:#06111e!important;font-weight:600}
+.kl-box{background:rgba(56,189,248,.07);border-left-color:var(--gold);color:#dce7f5}
+.kl-box p{color:#dce7f5}
+@media(max-width:760px){#nav{background:rgba(7,11,18,.97)}}
 </style>
 </head>
 <body>
 <canvas id="gl" tabindex="0" aria-label="Quả địa cầu 3D: kéo để xoay, cuộn để phóng to"></canvas>
 <div id="labels"></div>
-<div id="pin"><svg width="18" height="18" viewBox="0 0 18 18"><path d="M9 17 3.5 8.5A6 6 0 1 1 14.5 8.5Z" fill="#d9b061" stroke="#fff" stroke-width="1.5"/><circle cx="9" cy="6.5" r="2.2" fill="#fff"/></svg></div>
+<div id="pin"><svg width="18" height="18" viewBox="0 0 18 18"><path d="M9 17 3.5 8.5A6 6 0 1 1 14.5 8.5Z" fill="#38bdf8" stroke="#fff" stroke-width="1.5"/><circle cx="9" cy="6.5" r="2.2" fill="#fff"/></svg></div>
 <div id="target-ring" aria-hidden="true"><i></i><i></i></div>
 <div id="flare"></div>
 <div id="load" role="status" aria-live="polite">
-  <svg class="ld-mark" viewBox="0 0 64 64" aria-hidden="true"><path d="M25 18.5C17 20 13.5 25 13.5 32s3.5 12 11.5 13.5" fill="none" stroke="#f2ede4" stroke-width="3.8"/><path d="M33.5 13.5c6.5 1.2 12 4.4 16 9l-5.2 4.8c-3.1-3.3-7.1-5.4-12.1-6.1" fill="none" stroke="#f2ede4" stroke-width="3.5"/><path d="M33.5 50.5c6.5-1.2 12-4.4 16-9l-5.2-4.8c-3.1 3.3-7.1 5.4-12.1 6.1" fill="none" stroke="#f2ede4" stroke-width="3.5"/><path d="M38.5 7.5C21 15 21 49 38.5 56.5" fill="none" stroke="#d9b061" stroke-width="4.8"/></svg>
-  <p class="ld-title" data-i18n-html="brand.html">CAPVEYN</p>
+  <svg class="ld-mark" viewBox="0 0 64 64" aria-hidden="true"><rect x="10" y="10" width="9" height="44" fill="#f1f5f9"/><rect x="25" y="10" width="29" height="9" fill="#f1f5f9"/><rect x="25" y="45" width="29" height="9" fill="#f1f5f9"/><polygon points="25,26 33.5,26 39,34.5 47.5,22 55.5,22 42,41.5 36,41.5" fill="#38bdf8"/></svg>
+  <p class="ld-title" data-i18n-html="brand.html">Capveyn</p>
   <p class="ld-sub" data-i18n="brand.sub">Dòng vốn thế giới</p>
   <div class="ld-bar"><i></i></div>
 </div>
@@ -796,7 +831,7 @@ body{background:radial-gradient(ellipse 84% 80% at 56% 48%,#161b24 0%,#090b0f 58
 <aside id="cap-hero" aria-label="Tóm tắt dòng vốn"></aside>
 <section id="vn-strip" aria-label="Vốn ngoại hôm nay"></section>
 <nav id="nav" aria-label="Điều hướng chính">
-  <a class="brand" href="./" title="Capveyn — Dòng vốn thế giới"><svg class="bmark" viewBox="0 0 64 64" aria-hidden="true"><path d="M25 18.5C17 20 13.5 25 13.5 32s3.5 12 11.5 13.5" fill="none" stroke="currentColor" stroke-width="4.2"/><path d="M33.5 13.5c6.5 1.2 12 4.4 16 9l-5.2 4.8c-3.1-3.3-7.1-5.4-12.1-6.1" fill="none" stroke="currentColor" stroke-width="3.8"/><path d="M33.5 50.5c6.5-1.2 12-4.4 16-9l-5.2-4.8c-3.1 3.3-7.1 5.4-12.1 6.1" fill="none" stroke="currentColor" stroke-width="3.8"/><path d="M38.5 7.5C21 15 21 49 38.5 56.5" fill="none" stroke="var(--gold,#d9b061)" stroke-width="5.2"/></svg><h1 data-i18n-html="brand.html">CAPVEYN</h1></a>
+  <a class="brand" href="./" title="Capveyn — Dòng vốn thế giới"><svg class="bmark" viewBox="0 0 64 64" aria-hidden="true"><rect x="10" y="10" width="9" height="44" fill="currentColor"/><rect x="25" y="10" width="29" height="9" fill="currentColor"/><rect x="25" y="45" width="29" height="9" fill="currentColor"/><polygon points="25,26 33.5,26 39,34.5 47.5,22 55.5,22 42,41.5 36,41.5" fill="var(--gold,#38bdf8)"/></svg><h1 data-i18n-html="brand.html">Capveyn</h1></a>
   <div class="nav-items">
     <button id="capb" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8h15l-4-4M21 16H6l4 4"/></svg><span data-i18n="nav.flows">Dòng vốn</span></button>
     <a class="nlink primary" href="doanh-nghiep.html" title="Bản đồ sở hữu và tài chính doanh nghiệp"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="6" r="2.5"/><circle cx="6" cy="18" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="M10.8 8.2 7.2 15.8M13.2 8.2l3.6 7.6"/></svg><span data-i18n="nav.companies">Doanh nghiệp</span></a>
