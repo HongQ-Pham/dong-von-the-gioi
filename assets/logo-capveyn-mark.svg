@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Capveyn">
-  <rect width="64" height="64" rx="14" fill="#022d19"/>
-  <rect x="1" y="1" width="62" height="62" rx="13" fill="none" stroke="#ffffff" stroke-opacity=".18" stroke-width="1.2"/>
-  <!-- The Capital Labyrinth (Monochrome White on #022d19) -->
-  <path d="M57.43 26.59A26 26 0 1 1 51.32 14.6 M24.18 48.77L21.01 55.56 M14.41 26.28A18.5 18.5 0 1 1 14.41 37.72 M35.76 21.66L38.33 14.62 M34.66 42.67A11 11 0 1 1 41.71 37.16" fill="none" stroke="#ffffff" stroke-width="4.4" stroke-linecap="butt" stroke-linejoin="miter" transform="translate(32,32) scale(0.84) translate(-32,-32)"/>
+  <rect width="64" height="64" rx="14" fill="#121110"/>
+  <rect x="1" y="1" width="62" height="62" rx="13" fill="none" stroke="#ffffff" stroke-opacity=".16" stroke-width="1.2"/>
+  <!-- The Capital Labyrinth (Pure White on #121110) -->
+  <path d="M57.43 26.59A26 26 0 1 1 51.32 14.6 M24.18 48.77L21.01 55.56 M14.41 26.28A18.5 18.5 0 1 1 14.41 37.72 M35.76 21.66L38.33 14.62 M34.66 42.67A11 11 0 1 1 41.71 37.16" fill="none" stroke="#ffffff" stroke-width="5.2" stroke-linecap="butt" stroke-linejoin="miter" transform="translate(32,32) scale(0.84) translate(-32,-32)"/>
 </svg>

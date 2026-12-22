@@ -3,24 +3,26 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Capveyn — Dòng vốn thế giới</title>
-<link rel="icon" type="image/svg+xml" href="assets/logo-capveyn-mark.svg">
-<link rel="alternate icon" href="favicon.ico">
-<meta name="theme-color" content="#022d19">
-<script>try{if(localStorage.getItem('dv_theme')==='ivory'){document.documentElement.dataset.theme='ivory';document.querySelector('meta[name=theme-color]').content='#f6f9f7'}}catch(e){}</script>
-<meta name="description" content="Capveyn — Địa cầu 3D về dòng vốn quốc tế, bản đồ sở hữu doanh nghiệp, kinh tế vĩ mô và bảng giá thị trường trực tiếp.">
+<title>Capveyn — Đọc vị dòng vốn toàn cầu</title>
+<link rel="icon" type="image/svg+xml" href="assets/logo-capveyn-mark.svg?v=3">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png?v=3">
+<link rel="shortcut icon" href="favicon.ico?v=3">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/favicon-180.png?v=3">
+<meta name="theme-color" content="#121110">
+<script>try{if(localStorage.getItem('dv_theme')==='ivory'){document.documentElement.dataset.theme='ivory';document.querySelector('meta[name=theme-color]').content='#f6f1e7'}}catch(e){}</script>
+<meta name="description" content="Capveyn — Đọc vị dòng vốn toàn cầu: bản đồ 3D luồng vốn quốc tế, sở hữu doanh nghiệp niêm yết Việt Nam và bảng giá thị trường thời gian thực.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="vi_VN">
-<meta property="og:title" content="Capveyn — Dòng vốn thế giới | Địa cầu 3D & Bản đồ tài chính">
-<meta property="og:description" content="Theo dõi dòng vốn xuyên biên giới, bản đồ sở hữu doanh nghiệp, vĩ mô quốc tế và bảng giá trực tiếp trên địa cầu 3D.">
+<meta property="og:title" content="Capveyn — Đọc vị dòng vốn toàn cầu">
+<meta property="og:description" content="Đọc vị dòng vốn toàn cầu: từ chuyển động vĩ mô quốc tế, khối ngoại đến từng doanh nghiệp niêm yết Việt Nam.">
 <meta property="og:url" content="https://hongq-pham.github.io/dong-von-the-gioi/">
 <meta property="og:image" content="https://hongq-pham.github.io/dong-von-the-gioi/assets/og-dong-von.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Capveyn — Địa cầu 3D dòng vốn xuyên biên giới và bản đồ tài chính">
+<meta property="og:image:alt" content="Capveyn — Đọc vị dòng vốn toàn cầu">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Capveyn — Dòng vốn thế giới">
-<meta name="twitter:description" content="Địa cầu 3D dòng vốn xuyên biên giới, bản đồ sở hữu doanh nghiệp & bảng giá sống.">
+<meta name="twitter:title" content="Capveyn — Đọc vị dòng vốn toàn cầu">
+<meta name="twitter:description" content="Đọc vị dòng vốn toàn cầu: bản đồ 3D luồng vốn quốc tế, sở hữu doanh nghiệp & bảng giá sống.">
 <meta name="twitter:image" content="https://hongq-pham.github.io/dong-von-the-gioi/assets/og-dong-von.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -778,74 +780,78 @@ body{background:radial-gradient(ellipse 84% 80% at 56% 48%,#161b24 0%,#090b0f 58
 }
 #nav .brand h1{letter-spacing:-.02em;font-family:"Be Vietnam Pro",system-ui,sans-serif;font-size:16.5px;font-weight:700}
 #load .ld-title{letter-spacing:-.02em;font-family:"Be Vietnam Pro",system-ui,sans-serif;font-weight:700}
-/* ===== Capveyn Heritage Forest (#022d19) Design System (Issue #63) ===== */
-:root{--bg:#021f11;--panel:rgba(2,45,25,.93);--panel-solid:#022d19;--raise:#063b22;--line:rgba(210,236,222,.14);--line-hi:rgba(210,236,222,.28);--ink:#f4f8f6;--mute:#9ab8a9;--gold:#2ec282;--acc:#2ec282;--sea:#6ce0ad;--up:#34d399;--dn:#f47b6a}
-body{background:#021f11}
-#load{background:radial-gradient(ellipse 68% 48% at 50% 42%,#054225 0%,#022d19 46%,#021f11 100%)}
-#nav{background:rgba(2,45,25,.94);box-shadow:0 6px 24px rgba(0,0,0,.42)}
-#nav .bmark{filter:none}
-#nav .nav-items button:hover,#nav .nav-items a.nlink:hover{background:rgba(210,236,222,.1)}
-#nav .nav-items a.nlink.primary{background:rgba(46,194,130,.14);border-color:rgba(46,194,130,.46);color:#d4f7e7}
-#nav .nav-items a.nlink.primary:hover{background:rgba(46,194,130,.24);border-color:rgba(46,194,130,.75);color:#fff}
-#nav .nav-items button[aria-pressed=true],#nav .nav-items button[aria-expanded=true]{color:#fff;background:rgba(46,194,130,.2)}
+/* ===== Capveyn Warm Stone & Editorial Design System (Issue #65 — Option 3) ===== */
+:root{--bg:#121110;--panel:rgba(27,25,23,.94);--panel-solid:#1b1917;--raise:#24211e;--line:rgba(245,242,235,.11);--line-hi:rgba(245,242,235,.22);--ink:#f5f2eb;--mute:#a39b8f;--gold:#d97742;--acc:#d97742;--sea:#ea9364;--up:#34d399;--dn:#ef6461}
+body{background:#121110}
+#load{background:radial-gradient(ellipse 68% 48% at 50% 42%,#28231f 0%,#1b1917 48%,#121110 100%)}
+#nav{background:rgba(27,25,23,.94);box-shadow:0 6px 24px rgba(0,0,0,.42)}
+#nav .brand,#nav .brand:link,#nav .brand:visited,#nav .brand:hover,#nav .brand:active{color:#ffffff!important}
+#nav .brand .bmark{color:#ffffff!important;filter:none}
+#nav .brand h1{color:#ffffff!important}
+#nav .nav-items button:hover,#nav .nav-items a.nlink:hover{background:rgba(245,242,235,.08)}
+#nav .nav-items a.nlink.primary{background:rgba(217,119,66,.15);border-color:rgba(217,119,66,.46);color:#f8d4be}
+#nav .nav-items a.nlink.primary:hover{background:rgba(217,119,66,.26);border-color:rgba(217,119,66,.75);color:#fff}
+#nav .nav-items button[aria-pressed=true],#nav .nav-items button[aria-expanded=true]{color:#fff;background:rgba(217,119,66,.22)}
+#lang-btn{white-space:nowrap;flex:0 0 auto}
 #theme-btn{display:inline-flex;align-items:center;gap:5px;height:30px;min-height:30px;padding:0 10px;border-radius:999px;border:1px solid var(--line-hi);background:rgba(255,255,255,.04);color:var(--mute);font-size:11.5px;font-weight:600;white-space:nowrap;flex:0 0 auto;margin-left:4px}
 #theme-btn:hover{border-color:var(--gold);color:var(--ink)}
-.gsearch input{background:rgba(2,45,25,.92)}
-.gsearch input:hover{border-color:rgba(46,194,130,.52)}
-.gsearch input:focus{border-color:rgba(46,194,130,.8);box-shadow:0 0 0 3px rgba(46,194,130,.18)}
-#res{background:rgba(2,41,23,.98)}
-#res li.on,#res li:hover{background:rgba(46,194,130,.2)}
-#cap-hero{background:linear-gradient(165deg,rgba(2,45,25,.94) 0%,rgba(2,31,17,.9) 100%);border-color:rgba(46,194,130,.3)}
-#cap-hero .ch-dir button[aria-pressed=true]{background:rgba(46,194,130,.24);color:#fff}
-#cap-hero .ch-types button[aria-pressed=true]{background:#0a4f30;border-color:#2ec282;color:#ffffff}
-#cap-hero .ch-open{border-color:rgba(46,194,130,.48);background:rgba(46,194,130,.15);color:#d4f7e7}
-#cap-hero .ch-open:hover{background:rgba(46,194,130,.28);border-color:rgba(46,194,130,.75);color:#fff}
-#vn-strip{background:linear-gradient(165deg,rgba(2,45,25,.95) 0%,rgba(2,31,17,.92) 100%);border-color:rgba(46,194,130,.28)}
-#vn-strip .vn-badge{background:rgba(46,194,130,.14);border-color:rgba(46,194,130,.42);color:#d4f7e7}
-#vn-strip .vn-btn:hover{border-color:rgba(46,194,130,.56);color:#fff}
-#fbar #flow-btn{background:rgba(2,45,25,.92);border-color:rgba(46,194,130,.42);color:var(--ink)}
-#fbar #flow-btn:hover{background:rgba(46,194,130,.2);border-color:rgba(46,194,130,.72);color:#fff}
-#fbar .fb-chip[aria-pressed=true],#fbar .fb-chip[aria-expanded=true]{background:rgba(46,194,130,.2);border-color:rgba(46,194,130,.55);color:#fff}
-#ana-menu{background:rgba(2,41,23,.98)}
-#ana-menu button:hover,#ana-menu button[aria-pressed=true]{background:rgba(46,194,130,.2);color:#fff}
-#live,#flow,#mod,#layers,#info,#time,#lgd,#dh{background:rgba(2,45,25,.94)}
-#mod .hero-card{background:linear-gradient(180deg,rgba(6,59,34,.84) 0%,rgba(2,45,25,.72) 100%)}
-#mod .chips button[aria-pressed=true]{background:#0a4f30;border-color:#2ec282;color:#ffffff;font-weight:600}
-.bgl{background:#0a4f30;color:#ffffff!important;font-weight:600}
-.kl-box{background:rgba(46,194,130,.12);border-left-color:var(--gold);color:#dff5ea}
-.kl-box p{color:#dff5ea}
-@media(max-width:760px){#nav{background:rgba(2,45,25,.97)}#theme-btn{height:38px;min-height:38px;padding:0 8px;margin-left:0;font-size:11px}}
-/* Chế độ Sáng trên trang chủ (Nền trắng + Logo Mê cung đen + Nhấn #022d19) */
-html[data-theme=ivory]{color-scheme:light;--panel:rgba(255,255,255,.95);--panel-solid:#ffffff;--raise:#e7f0eb;--line:rgba(2,45,25,.12);--line-hi:rgba(2,45,25,.24);--ink:#0b0f0d;--mute:#3e574a;--gold:#022d19;--acc:#022d19;--sea:#022d19;--up:#0b6b43;--dn:#c4322b}
-html[data-theme=ivory] #nav{background:rgba(255,255,255,.95);box-shadow:0 4px 18px rgba(2,45,25,.08)}
-html[data-theme=ivory] #nav .nav-items button:hover,html[data-theme=ivory] #nav .nav-items a.nlink:hover{background:rgba(2,45,25,.06);color:#0b0f0d}
-html[data-theme=ivory] #nav .nav-items a.nlink.primary{background:rgba(2,45,25,.08);border-color:rgba(2,45,25,.32);color:#022d19}
-html[data-theme=ivory] #nav .nav-items button[aria-pressed=true],html[data-theme=ivory] #nav .nav-items button[aria-expanded=true]{background:rgba(2,45,25,.11);color:#022d19}
-html[data-theme=ivory] #lang-btn,html[data-theme=ivory] #theme-btn{background:#ffffff;color:#0b0f0d}
-html[data-theme=ivory] .gsearch input,html[data-theme=ivory] #res,html[data-theme=ivory] #ana-menu,html[data-theme=ivory] #live,html[data-theme=ivory] #flow,html[data-theme=ivory] #mod,html[data-theme=ivory] #layers,html[data-theme=ivory] #info,html[data-theme=ivory] #time,html[data-theme=ivory] #lgd,html[data-theme=ivory] #dh{background:rgba(255,255,255,.96);color:#0b0f0d}
-html[data-theme=ivory] #cap-hero,html[data-theme=ivory] #vn-strip{background:rgba(255,255,255,.95);border-color:rgba(2,45,25,.22);color:#0b0f0d;box-shadow:0 14px 36px rgba(2,45,25,.14)}
-html[data-theme=ivory] #cap-hero .ch-num,html[data-theme=ivory] #cap-hero .ch-mini b,html[data-theme=ivory] #vn-strip b{color:#0b0f0d}
-html[data-theme=ivory] #cap-hero .ch-take{color:#2c4237}
-html[data-theme=ivory] #cap-hero .ch-types button[aria-pressed=true],html[data-theme=ivory] #mod .chips button[aria-pressed=true],html[data-theme=ivory] .bgl{background:#022d19;border-color:#022d19;color:#ffffff!important}
-html[data-theme=ivory] #cap-hero .ch-open,html[data-theme=ivory] #vn-strip .vn-badge{background:rgba(2,45,25,.08);border-color:rgba(2,45,25,.3);color:#022d19}
-html[data-theme=ivory] #fbar #flow-btn,html[data-theme=ivory] #fbar .fb-chip,html[data-theme=ivory] #fbar #more-btn{background:rgba(255,255,255,.94);color:#0b0f0d;border-color:rgba(2,45,25,.22)}
-html[data-theme=ivory] #vn-strip .vn-cell,html[data-theme=ivory] #vn-strip .vn-btn{background:#f3f7f5;color:#0b0f0d;border-color:rgba(2,45,25,.16)}
-html[data-theme=ivory] #fbar .fb-chip[aria-pressed=true],html[data-theme=ivory] #fbar .fb-chip[aria-expanded=true]{background:#022d19;border-color:#022d19;color:#ffffff}
-html[data-theme=ivory] .kl-box{background:rgba(2,45,25,.06);color:#1b2c23}
-html[data-theme=ivory] .kl-box p{color:#1b2c23}
-@media(max-width:760px){html[data-theme=ivory] #nav{background:rgba(255,255,255,.97);box-shadow:0 -8px 20px rgba(2,45,25,.08)}#lang-btn{white-space:nowrap;flex:0 0 auto}}
+.gsearch input{background:rgba(27,25,23,.94)}
+.gsearch input:hover{border-color:rgba(217,119,66,.52)}
+.gsearch input:focus{border-color:rgba(217,119,66,.82);box-shadow:0 0 0 3px rgba(217,119,66,.18)}
+#res{background:rgba(27,25,23,.98)}
+#res li.on,#res li:hover{background:rgba(217,119,66,.2)}
+#cap-hero{background:linear-gradient(165deg,rgba(27,25,23,.95) 0%,rgba(18,17,16,.92) 100%);border-color:rgba(217,119,66,.32)}
+#cap-hero .ch-dir button[aria-pressed=true]{background:rgba(217,119,66,.24);color:#fff}
+#cap-hero .ch-types button[aria-pressed=true]{background:#9f3a1e;border-color:#d97742;color:#ffffff}
+#cap-hero .ch-open{border-color:rgba(217,119,66,.48);background:rgba(217,119,66,.15);color:#f8d4be}
+#cap-hero .ch-open:hover{background:rgba(217,119,66,.28);border-color:rgba(217,119,66,.78);color:#fff}
+#vn-strip{background:linear-gradient(165deg,rgba(27,25,23,.95) 0%,rgba(18,17,16,.92) 100%);border-color:rgba(217,119,66,.28)}
+#vn-strip .vn-badge{background:rgba(217,119,66,.15);border-color:rgba(217,119,66,.42);color:#f8d4be}
+#vn-strip .vn-btn:hover{border-color:rgba(217,119,66,.58);color:#fff}
+#fbar #flow-btn{background:rgba(27,25,23,.94);border-color:rgba(217,119,66,.44);color:var(--ink)}
+#fbar #flow-btn:hover{background:rgba(217,119,66,.22);border-color:rgba(217,119,66,.74);color:#fff}
+#fbar .fb-chip[aria-pressed=true],#fbar .fb-chip[aria-expanded=true]{background:rgba(217,119,66,.22);border-color:rgba(217,119,66,.58);color:#fff}
+#ana-menu{background:rgba(27,25,23,.98)}
+#ana-menu button:hover,#ana-menu button[aria-pressed=true]{background:rgba(217,119,66,.2);color:#fff}
+#live,#flow,#mod,#layers,#info,#time,#lgd,#dh{background:rgba(27,25,23,.95)}
+#mod .hero-card{background:linear-gradient(180deg,rgba(36,33,30,.88) 0%,rgba(27,25,23,.78) 100%)}
+#mod .chips button[aria-pressed=true]{background:#9f3a1e;border-color:#d97742;color:#ffffff;font-weight:600}
+.bgl{background:#9f3a1e;color:#ffffff!important;font-weight:600}
+.kl-box{background:rgba(217,119,66,.12);border-left-color:var(--gold);color:#f5e6dc}
+.kl-box p{color:#f5e6dc}
+@media(max-width:760px){#nav{background:rgba(27,25,23,.97)}#theme-btn{height:38px;min-height:38px;padding:0 8px;margin-left:0;font-size:11px}}
+/* Chế độ Sáng (Giấy báo tài chính FT #f6f1e7 + Logo Mê cung đen + Nhấn đỏ gạch #9f3a1e) */
+html[data-theme=ivory]{color-scheme:light;--bg:#f6f1e7;--panel:rgba(255,253,249,.96);--panel-solid:#fffdf9;--raise:#ede5d6;--line:rgba(24,22,21,.11);--line-hi:rgba(24,22,21,.22);--ink:#181615;--mute:#665d53;--gold:#9f3a1e;--acc:#9f3a1e;--sea:#9f3a1e;--up:#0f7651;--dn:#c4322b}
+html[data-theme=ivory] #nav{background:rgba(255,253,249,.96);box-shadow:0 4px 18px rgba(24,22,21,.08)}
+html[data-theme=ivory] #nav .brand,html[data-theme=ivory] #nav .brand:link,html[data-theme=ivory] #nav .brand:visited,html[data-theme=ivory] #nav .brand:hover,html[data-theme=ivory] #nav .brand:active,html[data-theme=ivory] #nav .brand .bmark,html[data-theme=ivory] #nav .brand h1{color:#09090b!important}
+html[data-theme=ivory] #nav .nav-items button:hover,html[data-theme=ivory] #nav .nav-items a.nlink:hover{background:rgba(24,22,21,.06);color:#181615}
+html[data-theme=ivory] #nav .nav-items a.nlink.primary{background:rgba(159,58,30,.09);border-color:rgba(159,58,30,.34);color:#9f3a1e}
+html[data-theme=ivory] #nav .nav-items button[aria-pressed=true],html[data-theme=ivory] #nav .nav-items button[aria-expanded=true]{background:rgba(159,58,30,.12);color:#9f3a1e}
+html[data-theme=ivory] #lang-btn,html[data-theme=ivory] #theme-btn{background:#fffdf9;color:#181615}
+html[data-theme=ivory] .gsearch input,html[data-theme=ivory] #res,html[data-theme=ivory] #ana-menu,html[data-theme=ivory] #live,html[data-theme=ivory] #flow,html[data-theme=ivory] #mod,html[data-theme=ivory] #layers,html[data-theme=ivory] #info,html[data-theme=ivory] #time,html[data-theme=ivory] #lgd,html[data-theme=ivory] #dh{background:rgba(255,253,249,.97);color:#181615}
+html[data-theme=ivory] #cap-hero,html[data-theme=ivory] #vn-strip{background:rgba(255,253,249,.96);border-color:rgba(159,58,30,.24);color:#181615;box-shadow:0 14px 36px rgba(24,22,21,.12)}
+html[data-theme=ivory] #cap-hero .ch-num,html[data-theme=ivory] #cap-hero .ch-mini b,html[data-theme=ivory] #vn-strip b{color:#181615}
+html[data-theme=ivory] #cap-hero .ch-take{color:#4a423a}
+html[data-theme=ivory] #cap-hero .ch-types button[aria-pressed=true],html[data-theme=ivory] #mod .chips button[aria-pressed=true],html[data-theme=ivory] .bgl{background:#9f3a1e;border-color:#9f3a1e;color:#ffffff!important}
+html[data-theme=ivory] #cap-hero .ch-open,html[data-theme=ivory] #vn-strip .vn-badge{background:rgba(159,58,30,.09);border-color:rgba(159,58,30,.32);color:#9f3a1e}
+html[data-theme=ivory] #fbar #flow-btn,html[data-theme=ivory] #fbar .fb-chip,html[data-theme=ivory] #fbar #more-btn{background:rgba(255,253,249,.95);color:#181615;border-color:rgba(24,22,21,.18)}
+html[data-theme=ivory] #vn-strip .vn-cell,html[data-theme=ivory] #vn-strip .vn-btn{background:#f6f1e7;color:#181615;border-color:rgba(24,22,21,.14)}
+html[data-theme=ivory] #fbar .fb-chip[aria-pressed=true],html[data-theme=ivory] #fbar .fb-chip[aria-expanded=true]{background:#9f3a1e;border-color:#9f3a1e;color:#ffffff}
+html[data-theme=ivory] .kl-box{background:rgba(159,58,30,.07);color:#3a2b25}
+html[data-theme=ivory] .kl-box p{color:#3a2b25}
+@media(max-width:760px){html[data-theme=ivory] #nav{background:rgba(255,253,249,.98);box-shadow:0 -8px 20px rgba(24,22,21,.08)}#lang-btn{white-space:nowrap;flex:0 0 auto}}
 </style>
 </head>
 <body>
 <canvas id="gl" tabindex="0" aria-label="Quả địa cầu 3D: kéo để xoay, cuộn để phóng to"></canvas>
 <div id="labels"></div>
-<div id="pin"><svg width="18" height="18" viewBox="0 0 18 18"><path d="M9 17 3.5 8.5A6 6 0 1 1 14.5 8.5Z" fill="#022d19" stroke="#fff" stroke-width="1.5"/><circle cx="9" cy="6.5" r="2.2" fill="#fff"/></svg></div>
+<div id="pin"><svg width="18" height="18" viewBox="0 0 18 18"><path d="M9 17 3.5 8.5A6 6 0 1 1 14.5 8.5Z" fill="#d97742" stroke="#fff" stroke-width="1.5"/><circle cx="9" cy="6.5" r="2.2" fill="#fff"/></svg></div>
 <div id="target-ring" aria-hidden="true"><i></i><i></i></div>
 <div id="flare"></div>
 <div id="load" role="status" aria-live="polite">
   <svg class="ld-mark" viewBox="0 0 64 64" aria-hidden="true"><path d="M57.43 26.59A26 26 0 1 1 51.32 14.6 M24.18 48.77L21.01 55.56 M14.41 26.28A18.5 18.5 0 1 1 14.41 37.72 M35.76 21.66L38.33 14.62 M34.66 42.67A11 11 0 1 1 41.71 37.16" fill="none" stroke="#ffffff" stroke-width="4.4" stroke-linecap="butt" stroke-linejoin="miter"/></svg>
   <p class="ld-title" data-i18n-html="brand.html">Capveyn</p>
-  <p class="ld-sub" data-i18n="brand.sub">Dòng vốn thế giới</p>
+  <p class="ld-sub" data-i18n="brand.sub">Đọc vị dòng vốn toàn cầu</p>
   <div class="ld-bar"><i></i></div>
 </div>
 <div id="fps-dbg" aria-hidden="true"></div>
@@ -853,7 +859,7 @@ html[data-theme=ivory] .kl-box p{color:#1b2c23}
 <aside id="cap-hero" aria-label="Tóm tắt dòng vốn"></aside>
 <section id="vn-strip" aria-label="Vốn ngoại hôm nay"></section>
 <nav id="nav" aria-label="Điều hướng chính">
-  <a class="brand" href="./" title="Capveyn — Dòng vốn thế giới"><svg class="bmark" viewBox="0 0 64 64" aria-hidden="true"><path d="M57.43 26.59A26 26 0 1 1 51.32 14.6 M24.18 48.77L21.01 55.56 M14.41 26.28A18.5 18.5 0 1 1 14.41 37.72 M35.76 21.66L38.33 14.62 M34.66 42.67A11 11 0 1 1 41.71 37.16" fill="none" stroke="currentColor" stroke-width="4.6" stroke-linecap="butt" stroke-linejoin="miter"/></svg><h1 data-i18n-html="brand.html">Capveyn</h1></a>
+  <a class="brand" href="./" title="Capveyn — Đọc vị dòng vốn toàn cầu"><svg class="bmark" viewBox="0 0 64 64" aria-hidden="true"><path d="M57.43 26.59A26 26 0 1 1 51.32 14.6 M24.18 48.77L21.01 55.56 M14.41 26.28A18.5 18.5 0 1 1 14.41 37.72 M35.76 21.66L38.33 14.62 M34.66 42.67A11 11 0 1 1 41.71 37.16" fill="none" stroke="currentColor" stroke-width="4.6" stroke-linecap="butt" stroke-linejoin="miter"/></svg><h1 data-i18n-html="brand.html">Capveyn</h1></a>
   <div class="nav-items">
     <button id="capb" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8h15l-4-4M21 16H6l4 4"/></svg><span data-i18n="nav.flows">Dòng vốn</span></button>
     <a class="nlink primary" href="doanh-nghiep.html" title="Bản đồ sở hữu và tài chính doanh nghiệp"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="6" r="2.5"/><circle cx="6" cy="18" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="M10.8 8.2 7.2 15.8M13.2 8.2l3.6 7.6"/></svg><span data-i18n="nav.companies">Doanh nghiệp</span></a>
@@ -2559,7 +2565,7 @@ function loop(now){const dt=Math.min(64,now-lastT);lastT=now;shStep();
 requestAnimationFrame(loop);
 loadData().catch(e=>{$('status').textContent='Không tải được dữ liệu bản đồ: '+e.message});
 addEventListener('claude:export',e=>e.detail?.setRows?.('#info',[...document.querySelectorAll('#id dt')].map(dt=>({'Mục':dt.textContent,'Giá trị':dt.nextElementSibling.textContent}))));
-(function(){const isIv=()=>document.documentElement.dataset.theme==='ivory';const setT=iv=>{if(iv)document.documentElement.dataset.theme='ivory';else delete document.documentElement.dataset.theme;try{localStorage.setItem('dv_theme',iv?'ivory':'obsidian')}catch(e){}const mc=document.querySelector('meta[name=theme-color]');if(mc)mc.content=iv?'#f6f9f7':'#022d19';const b=$('theme-btn');if(b){b.setAttribute('aria-pressed',iv);b.textContent=window.DVLang?DVLang.t(iv?'theme.toObsidian':'theme.toIvory'):(iv?'☾ Tối':'☀ Sáng')}};if($('theme-btn'))$('theme-btn').onclick=()=>setT(!isIv());setT(isIv());addEventListener('dv:lang',()=>setT(isIv()))})();
+(function(){const isIv=()=>document.documentElement.dataset.theme==='ivory';const setT=iv=>{if(iv)document.documentElement.dataset.theme='ivory';else delete document.documentElement.dataset.theme;try{localStorage.setItem('dv_theme',iv?'ivory':'obsidian')}catch(e){}const mc=document.querySelector('meta[name=theme-color]');if(mc)mc.content=iv?'#f6f1e7':'#121110';const b=$('theme-btn');if(b){b.setAttribute('aria-pressed',iv);b.textContent=window.DVLang?DVLang.t(iv?'theme.toObsidian':'theme.toIvory'):(iv?'☾ Tối':'☀ Sáng')}};const syncTitle=()=>{if(window.DVLang)document.title=DVLang.isEn()?'Capveyn — Decode Global Capital':'Capveyn — Đọc vị dòng vốn toàn cầu'};if($('theme-btn'))$('theme-btn').onclick=()=>setT(!isIv());setT(isIv());syncTitle();addEventListener('dv:lang',()=>{setT(isIv());syncTitle()})})();
 }
 </script>
 </body>
