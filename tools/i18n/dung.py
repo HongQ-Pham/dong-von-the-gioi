@@ -5,6 +5,7 @@ Nguồn (sửa ở đây, không sửa i18n/*.json bằng tay):
   tools/i18n/ui.tsv          giao diện: index, bảng giá, hồ sơ DN, phương pháp   -> i18n/en.json
   tools/i18n/du-lieu.tsv     nội dung dữ liệu (hồ sơ DN, tin, nguồn...)          -> i18n/en-du-lieu.json
   tools/i18n/dia-danh.tsv    địa danh, nước, thành phố                           -> i18n/en-dia-danh.json
+  tools/i18n/dong-von.tsv    bảng Dòng vốn trên index (+ mau_dong_von.py)        -> i18n/en-dong-von.json
   tools/i18n/dn.tsv          hồ sơ doanh nghiệp data/dn/<tệp>                     -> i18n/dn/<tệp> (một gói mỗi hồ sơ,
                              i18n.js tự tải khi trang đọc data/dn/<tệp> ở chế độ EN)
 Mỗi dòng TSV: <tiếng Việt>\t<tiếng Anh>. Dòng bắt đầu bằng # là ghi chú.
@@ -14,6 +15,7 @@ import json, os, sys
 D = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.join(D, '..', '..')
 sys.path.insert(0, D)
 from mau import PAT
+from mau_dong_von import PAT_DV, PAT_DAU
 
 
 def doc(ten):
@@ -80,6 +82,7 @@ if __name__ == '__main__':
     ghi('en.json', dict(dict=doc('ui.tsv'), pat=PAT))
     ghi('en-du-lieu.json', dict(dict=doc('du-lieu.tsv')))
     ghi('en-dia-danh.json', dict(dict=doc('dia-danh.tsv')))
+    ghi('en-dong-von.json', dict(dict=doc('dong-von.tsv'), pat_dau=PAT_DAU, pat=PAT_DV))
     t = ghi_dn() + thieu_nam()
     if t and '--chat' in sys.argv:
         raise SystemExit(1)

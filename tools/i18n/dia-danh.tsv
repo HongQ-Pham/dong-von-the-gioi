@@ -1,0 +1,697 @@
+# Địa danh. Tỉnh Việt Nam viết không dấu ở chế độ tiếng Anh; địa danh nước ngoài giữ nguyên.
+Bình Thuận	Binh Thuan
+Thái Nguyên	Thai Nguyen
+Bắc Ninh	Bac Ninh
+Phú Thọ	Phu Tho
+Nghệ An	Nghe An
+Tây Ninh	Tay Ninh
+Đồng Nai	Dong Nai
+Bình Dương (cũ)	Binh Duong (former)
+Bình Dương	Binh Duong
+Quảng Ninh	Quang Ninh
+Hải Phòng	Hai Phong
+Hà Nội	Hanoi
+TP.HCM	Ho Chi Minh City
+Anzoátegui	Anzoátegui
+Córdoba	Córdoba
+Tucumán	Tucumán
+Neuquén	Neuquén
+Pecém	Pecém
+# Thành phố (data/places.json) và tỉnh, bang (data/local_cn.json): tên Việt Nam viết không dấu, tên nước ngoài giữ nguyên
+Abaí	Abaí
+Abunã	Abunã
+Abéché	Abéché
+Acaraú	Acaraú
+Agnéby	Agnéby
+Ahuachapán	Ahuachapán
+Aiguá	Aiguá
+Aisén del General Carlos Ibáñez del Campo	Aisén del General Carlos Ibáñez del Campo
+Alausí	Alausí
+Almería	Almería
+Amapá	Amapá
+Andalucía	Andalucía
+Angra do Heroísmo	Angra do Heroísmo
+Anápolis	Anápolis
+Apatzingán	Apatzingán
+Apurímac	Apurímac
+Araguaína	Araguaína
+Aragón	Aragón
+Araranguá	Araranguá
+Araxá	Araxá
+Araçuaí	Araçuaí
+Aripuanã	Aripuanã
+Ascensión	Ascensión
+Asunción	Asunción
+Atakpamé	Atakpamé
+Atlántico	Atlántico
+Atlántico Norte	Atlántico Norte
+Atlántico Sur	Atlántico Sur
+Atlántida	Atlántida
+Atlântico	Atlântico
+Austur-Hérað	Austur-Hérað
+Avaré	Avaré
+Bacău	Bacău
+Bafatá	Bafatá
+Bafoulabé	Bafoulabé
+Bagé	Bagé
+Bahía Blanca	Bahía Blanca
+Balancán	Balancán
+Banskobystrický	Banskobystrický
+Banská Bystrica	Banská Bystrica
+Baní	Baní
+Batdâmbâng	Batdâmbâng
+Baturité	Baturité
+Bazéga	Bazéga
+Bella Unión	Bella Unión
+Belém	Belém
+Belén	Belén
+Benito Juárez	Benito Juárez
+Berbérati	Berbérati
+Bié	Bié
+Biên Hòa	Bien Hoa
+Bocaiúva	Bocaiúva
+Bogandé	Bogandé
+Boké	Boké
+Bolívar	Bolívar
+Boquerón	Boquerón
+Bordj Bou Arréridj	Bordj Bou Arréridj
+Borsod-Abaúj-Zemplén	Borsod-Abaúj-Zemplén
+Bossembélé	Bossembélé
+Bouaflé	Bouaflé
+Bouaké	Bouaké
+Boulkiemdé	Boulkiemdé
+Boumerdès	Boumerdès
+Boyacá	Boyacá
+Brasília	Brasília
+Bratislavský	Bratislavský
+Brăila	Brăila
+Buzău	Buzău
+Bács-Kiskun	Bács-Kiskun
+Bávaro	Bávaro
+Bântéay Méanchey	Bântéay Méanchey
+Béchar	Béchar
+Béja	Béja
+Béjaïa	Béjaïa
+Békés	Békés
+Békéscsaba	Békéscsaba
+Bélabo	Bélabo
+Béni Ounif	Béni Ounif
+Béziers	Béziers
+Bình Phước	Binh Phuoc
+Bình Định	Binh Dinh
+Bío-Bío	Bío-Bío
+Bălți	Bălți
+Bạc Liêu	Bac Lieu
+Bắc Giang	Bac Giang
+Bắc Kạn	Bac Kan
+Caacupé	Caacupé
+Caaguazú	Caaguazú
+Caazapá	Caazapá
+Caibarién	Caibarién
+Caicó	Caicó
+Camaná	Camaná
+Camaquã	Camaquã
+Cametá	Cametá
+Cancún	Cancún
+Canindeyú	Canindeyú
+Canindé	Canindé
+Cao Bằng	Cao Bang
+Cao Lãnh	Cao Lanh
+Capitão Poço	Capitão Poço
+Caquetá	Caquetá
+Caracaraí	Caracaraí
+Carhué	Carhué
+Carúpano	Carúpano
+Castilla y León	Castilla y León
+Catalão	Catalão
+Catió	Catió
+Ceará	Ceará
+Champotón	Champotón
+Chascomús	Chascomús
+Chillán	Chillán
+Chiquinquirá	Chiquinquirá
+Chiriquí	Chiriquí
+Chitré	Chitré
+Chișinău	Chișinău
+Chocó	Chocó
+Châu Đốc	Chau Doc
+Ciego de Ávila	Ciego de Ávila
+Ciudad Autónoma de Buenos Aires	Ciudad Autónoma de Buenos Aires
+Ciudad Bolívar	Ciudad Bolívar
+Ciudad Constitución	Ciudad Constitución
+Ciudad Cortés	Ciudad Cortés
+Ciudad Juárez	Ciudad Juárez
+Ciénaga	Ciénaga
+Cobán	Cobán
+Coclé	Coclé
+Codó	Codó
+Colíder	Colíder
+Colón	Colón
+Combarbalá	Combarbalá
+Conceição do Araguaia	Conceição do Araguaia
+Concepción	Concepción
+Concepción del Uruguay	Concepción del Uruguay
+Concórdia	Concórdia
+Constitución	Constitución
+Copiapó	Copiapó
+Copán	Copán
+Coroatá	Coroatá
+Coronel Suárez	Coronel Suárez
+Cortés	Cortés
+Corumbá	Corumbá
+Cotuí	Cotuí
+Covilhã	Covilhã
+Crateús	Crateús
+Criciúma	Criciúma
+Csongrád	Csongrád
+Cuauhtémoc	Cuauhtémoc
+Cuiabá	Cuiabá
+Culiacán	Culiacán
+Cumaná	Cumaná
+Curicó	Curicó
+Cuscatlán	Cuscatlán
+Cutral Có	Cutral Có
+Cà Mau	Ca Mau
+Cáceres	Cáceres
+Cádiz	Cádiz
+Cúcuta	Cúcuta
+Călărași	Călărași
+Cẩm Phả	Cam Pha
+Dajabón	Dajabón
+Darién	Darién
+Delémont	Delémont
+Denguélé	Denguélé
+Departamento de Cuscatlán	Departamento de Cuscatlán
+Divinópolis	Divinópolis
+Diébougou	Diébougou
+Djenné	Djenné
+Dubăsari	Dubăsari
+Dâmbovita	Dâmbovita
+Dédougou	Dédougou
+Département de l'Ouest	Département de l'Ouest
+Ebebiyín	Ebebiyín
+Edéa	Edéa
+Eirunepé	Eirunepé
+El Carmen de Bolívar	El Carmen de Bolívar
+El Goléa	El Goléa
+El Maitén	El Maitén
+El Paraíso	El Paraíso
+Elâzığ	Elâzığ
+Encarnación	Encarnación
+Entre Ríos	Entre Ríos
+Espírito Santo	Espírito Santo
+Estelí	Estelí
+Estância	Estância
+Eséka	Eséka
+Extrême-Nord	Extrême-Nord
+Falcón	Falcón
+Fejér	Fejér
+Ferkessédougou	Ferkessédougou
+Fernandópolis	Fernandópolis
+Florianópolis	Florianópolis
+Fort-Liberté	Fort-Liberté
+Franche-Comté	Franche-Comté
+Francisco Morazán	Francisco Morazán
+Fès - Boulemane	Fès - Boulemane
+Gabès	Gabès
+Gabú	Gabú
+Galápagos	Galápagos
+Garzón	Garzón
+Gaspé	Gaspé
+Genève	Genève
+Gharb - Chrarda - Béni Hssen	Gharb - Chrarda - Béni Hssen
+Gijón	Gijón
+Goianésia	Goianésia
+Goiás	Goiás
+Goiânia	Goiânia
+Gouré	Gouré
+Guainía	Guainía
+Guairá	Guairá
+Gualeguaychú	Gualeguaychú
+Guamúchil	Guamúchil
+Guanhães	Guanhães
+Guantánamo	Guantánamo
+Guaratinguetá	Guaratinguetá
+Guaxupé	Guaxupé
+Guayaramerín	Guayaramerín
+Guárico	Guárico
+Guéra	Guéra
+Gómez Palacio	Gómez Palacio
+Hajdú-Bihar	Hajdú-Bihar
+Hakkâri	Hakkâri
+Halachó	Halachó
+Haut-Ogooué	Haut-Ogooué
+Holguín	Holguín
+Hradec Králové	Hradec Králové
+Huajuapan de León	Huajuapan de León
+Huánuco	Huánuco
+Huíla	Huíla
+Hà Giang	Ha Giang
+Hà Tĩnh	Ha Tinh
+Hưng Yên	Hung Yen
+Hải Dương	Hai Duong
+Ibagué	Ibagué
+Icó	Icó
+Ijuí	Ijuí
+Ilhéus	Ilhéus
+Intibucá	Intibucá
+Inírida	Inírida
+Iporá	Iporá
+Ipú	Ipú
+Irecê	Irecê
+Islas de la Bahía	Islas de la Bahía
+Itaberaí	Itaberaí
+Itajaí	Itajaí
+Itambé	Itambé
+Itapúa	Itapúa
+Itaúna	Itaúna
+Itá	Itá
+Jacundá	Jacundá
+Jaguarão	Jaguarão
+Janaúba	Janaúba
+Januária	Januária
+Jaqué	Jaqué
+Jaraguá do Sul	Jaraguá do Sul
+Jataí	Jataí
+Jaén	Jaén
+Jaú	Jaú
+Jequié	Jequié
+Ji-Paraná	Ji-Paraná
+Jihoceský	Jihoceský
+Jimaní	Jimaní
+Joaquín V. González	Joaquín V. González
+José Batlle y Ordóñez	José Batlle y Ordóñez
+João Pessoa	João Pessoa
+Juan José Castelli	Juan José Castelli
+Juanjuí	Juanjuí
+Jundiaí	Jundiaí
+Junín	Junín
+Juradó	Juradó
+Jász-Nagykun-Szolnok	Jász-Nagykun-Szolnok
+Jérémie	Jérémie
+Kaposvár	Kaposvár
+Karlovarský	Karlovarský
+Kassérine	Kassérine
+Kaédi	Kaédi
+Kaôh Kong	Kaôh Kong
+Kecskemét	Kecskemét
+Keflavík	Keflavík
+Khánh Hòa	Khanh Hoa
+Kié-Ntem Province	Kié-Ntem Province
+Klaksvík	Klaksvík
+Komoé	Komoé
+Komárom-Esztergom	Komárom-Esztergom
+Koupéla	Koupéla
+Košický	Košický
+Kpalimé	Kpalimé
+Kraków	Kraków
+Královéhradecký	Královéhradecký
+Krâchéh	Krâchéh
+Kâmpóng Cham	Kâmpóng Cham
+Kâmpóng Chhnang	Kâmpóng Chhnang
+Kâmpóng Spœ	Kâmpóng Spœ
+Kâmpóng Thum	Kâmpóng Thum
+Kâmpôt	Kâmpôt
+Kébili	Kébili
+Kédougou	Kédougou
+Kémo	Kémo
+Kénédougou	Kénédougou
+Kérouané	Kérouané
+La Araucanía	La Araucanía
+La Asunción	La Asunción
+La RiviÃ¨re	La RiviÃ¨re
+La Réunion	La Réunion
+La Unión	La Unión
+Labé	Labé
+Lai Châu	Lai Chau
+Lambaréné	Lambaréné
+Lautém	Lautém
+Laâyoune - Boujdour - Sakia El Hamra	Laâyoune - Boujdour - Sakia El Hamra
+León	León
+Liberecký	Liberecký
+Libertador General San Martín	Libertador General San Martín
+Limón	Limón
+Liège	Liège
+Lomé	Lomé
+Los Ríos	Los Ríos
+Luján	Luján
+Lào Cai	Lao Cai
+Lázaro Cárdenas	Lázaro Cárdenas
+Lékoumou	Lékoumou
+Lódz	Lódz
+Lạng Sơn	Lang Son
+Macapá	Macapá
+Macará	Macará
+Macaé	Macaé
+Maceió	Maceió
+Magallanes y Antártica Chilena	Magallanes y Antártica Chilena
+Magangué	Magangué
+Maiquetía	Maiquetía
+Malé	Malé
+Mambéré-Kadéï	Mambéré-Kadéï
+Manicoré	Manicoré
+Mar de Ajó	Mar de Ajó
+Marabá	Marabá
+Marahoué	Marahoué
+Maranhão	Maranhão
+Maringá	Maringá
+María Elena	María Elena
+María Trinidad Sánchez	María Trinidad Sánchez
+Marília	Marília
+Mataró	Mataró
+Maturín	Maturín
+Maués	Maués
+Mazatlán	Mazatlán
+Medellín	Medellín
+Meknès - Tafilalet	Meknès - Tafilalet
+Miahuatlán	Miahuatlán
+Michoacán	Michoacán
+Midi-Pyrénées	Midi-Pyrénées
+Minatitlán	Minatitlán
+Mitú	Mitú
+Montería	Montería
+Montréal	Montréal
+Moravskoslezský	Moravskoslezský
+Morazán	Morazán
+Morón	Morón
+Mossoró	Mossoró
+Moyen-Ogooué	Moyen-Ogooué
+Moçâmedes	Moçâmedes
+Muriaé	Muriaé
+Málaga	Málaga
+Médenine	Médenine
+Médéa	Médéa
+Mékambo	Mékambo
+Ménaka	Ménaka
+Mérida	Mérida
+México	México
+Môndól Kiri	Môndól Kiri
+Mỹ Tho	My Tho
+N'Délé	N'Délé
+N'zi-Comoé	N'zi-Comoé
+Nabatîyé	Nabatîyé
+Nacozari de García	Nacozari de García
+Nam Định	Nam Dinh
+Nana-Grébizi	Nana-Grébizi
+Nana-Mambéré	Nana-Mambéré
+Naâma	Naâma
+Neuchâtel	Neuchâtel
+Ngaoundéré	Ngaoundéré
+Ngounié	Ngounié
+Ninh Bình	Ninh Binh
+Niquelândia	Niquelândia
+Niterói	Niterói
+Nouméa	Nouméa
+Novo Airão	Novo Airão
+Nuevo LeÃ³n	Nuevo LeÃ³n
+Nuevo León	Nuevo León
+Nuquí	Nuquí
+Nyíregyháza	Nyíregyháza
+Nzérékoré	Nzérékoré
+Nógrád	Nógrád
+Odienné	Odienné
+Ogooué-Ivindo	Ogooué-Ivindo
+Ogooué-Lolo	Ogooué-Lolo
+Ogooué-Maritime	Ogooué-Maritime
+Olavarría	Olavarría
+Omboué	Omboué
+Oriximiná	Oriximiná
+Orléans	Orléans
+Osório	Osório
+Ouham-Pendé	Ouham-Pendé
+Ouémé	Ouémé
+Ouésso	Ouésso
+Palmeira dos Índios	Palmeira dos Índios
+Paraguarí	Paraguarí
+Paranaguá	Paranaguá
+Paranaíba	Paranaíba
+Paraná	Paraná
+Paraíba	Paraíba
+Paraíso	Paraíso
+Parnaíba	Parnaíba
+Pará	Pará
+Paso Río Mayo	Paso Río Mayo
+Passoré	Passoré
+Paysandú	Paysandú
+País Vasco	País Vasco
+Penápolis	Penápolis
+Petatlán	Petatlán
+Petrópolis	Petrópolis
+Petén	Petén
+Phôngsali	Phôngsali
+Phú Yên	Phu Yen
+Piauí	Piauí
+Pinar del Río	Pinar del Río
+Pointe-à-Pitre	Pointe-à-Pitre
+Ponta Porã	Ponta Porã
+Popayán	Popayán
+Portimão	Portimão
+Porto União	Porto União
+Potosí	Potosí
+Preah Vihéar	Preah Vihéar
+Provence-Alpes-Côte-d'Azur	Provence-Alpes-Côte-d'Azur
+Provincia Limón	Provincia Limón
+Provincia San José	Provincia San José
+Provincia de Chiriquí	Provincia de Chiriquí
+Provincia de Coclé	Provincia de Coclé
+Provincia de Panamá	Provincia de Panamá
+Provincia de Panamá Oeste	Provincia de Panamá Oeste
+Puerto Aisén	Puerto Aisén
+Puerto Berrío	Puerto Berrío
+Puerto López	Puerto López
+Puerto San Julián	Puerto San Julián
+Puerto Suárez	Puerto Suárez
+Pánuco	Pánuco
+Pécs	Pécs
+Pô	Pô
+Quaraí	Quaraí
+Quellón	Quellón
+Querétaro	Querétaro
+Quibdó	Quibdó
+Quiché	Quiché
+Quindío	Quindío
+Quixadá	Quixadá
+Québec	Québec
+Quảng Ngãi	Quang Ngai
+Quảng Trị	Quang Tri
+Rabat - Salé - Zemmour - Zaer	Rabat - Salé - Zemmour - Zaer
+Rabat-Salé-Kenitra	Rabat-Salé-Kenitra
+RegiÃ³n Metropolitana de Santiago	RegiÃ³n Metropolitana de Santiago
+RegiÃ³n de Antofagasta	RegiÃ³n de Antofagasta
+RegiÃ³n de Atacama	RegiÃ³n de Atacama
+RegiÃ³n de Coquimbo	RegiÃ³n de Coquimbo
+RegiÃ³n de Los Lagos	RegiÃ³n de Los Lagos
+RegiÃ³n de Magallanes y AntÃ¡rtica Chilena	RegiÃ³n de Magallanes y AntÃ¡rtica Chilena
+RegiÃ³n de TarapacÃ¡	RegiÃ³n de TarapacÃ¡
+RegiÃ³n de ValparaÃ­so	RegiÃ³n de ValparaÃ­so
+RegiÃ³n del BÃ­o-BÃ­o	RegiÃ³n del BÃ­o-BÃ­o
+RegiÃ³n del Libertador Bernardo O'Higgins	RegiÃ³n del Libertador Bernardo O'Higgins
+Región Metropolitana de Santiago	Región Metropolitana de Santiago
+Región de Murcia	Región de Murcia
+Reykjavík	Reykjavík
+Rhône-Alpes	Rhône-Alpes
+Ribeirão Preto	Ribeirão Preto
+Rivière-du-Loup	Rivière-du-Loup
+Roatán	Roatán
+Roboré	Roboré
+Roche CaÃ¯m	Roche CaÃ¯m
+Rondonópolis	Rondonópolis
+Rondônia	Rondônia
+Rosário	Rosário
+Rosário do Sul	Rosário do Sul
+Rzeszów	Rzeszów
+Réo	Réo
+Río Bueno	Río Bueno
+Río Colorado	Río Colorado
+Río Cuarto	Río Cuarto
+Río Gallegos	Río Gallegos
+Río Negro	Río Negro
+Río Tercero	Río Tercero
+Río Verde	Río Verde
+Rôtânôkiri	Rôtânôkiri
+Rạch Giá	Rach Gia
+Sacatepéquez	Sacatepéquez
+Saint-Étienne	Saint-Étienne
+Salamá	Salamá
+Salgótarján	Salgótarján
+Salinópolis	Salinópolis
+Samaná	Samaná
+San Andrés	San Andrés
+San Cristóbal	San Cristóbal
+San Francisco de Macorís	San Francisco de Macorís
+San José	San José
+San José de Mayo	San José de Mayo
+San José del Guaviare	San José del Guaviare
+San Juan del Río	San Juan del Río
+San Luis Potosí	San Luis Potosí
+San Martín	San Martín
+San Martín Base	San Martín Base
+San Pedro de Macorís	San Pedro de Macorís
+San Quintín	San Quintín
+San Ramón	San Ramón
+San Ramón de la Nueva Orán	San Ramón de la Nueva Orán
+San Sebastián	San Sebastián
+San Vicente del Caguán	San Vicente del Caguán
+Sancti Spíritus	Sancti Spíritus
+Sangha-Mbaéré	Sangha-Mbaéré
+Sangolquí	Sangolquí
+Sanguié	Sanguié
+Santa Bárbara	Santa Bárbara
+Santa Cruz Cabrália	Santa Cruz Cabrália
+Santa Inês	Santa Inês
+Santa Lucía	Santa Lucía
+Santa Maria da Vitória	Santa Maria da Vitória
+Santa Rosa de Copán	Santa Rosa de Copán
+Santa Rosalía	Santa Rosalía
+Santa Vitória do Palmar	Santa Vitória do Palmar
+Santarém	Santarém
+Santiago Rodríguez	Santiago Rodríguez
+Santo André	Santo André
+Santo António	Santo António
+Santo Ângelo	Santo Ângelo
+Sauðárkrókur	Sauðárkrókur
+Savannakhét	Savannakhét
+Setúbal	Setúbal
+Sidi Bel Abbès	Sidi Bel Abbès
+Siemréab	Siemréab
+Sokodé	Sokodé
+Sololá	Sololá
+Sonsón	Sonsón
+Soubré	Soubré
+Souss - Massa - Draâ	Souss - Massa - Draâ
+St-Barthélemy	St-Barthélemy
+Stereá Elláda	Stereá Elláda
+Suchitepéquez	Suchitepéquez
+Sud-Comoé	Sud-Comoé
+Sveitarfélagið Hornafjörður	Sveitarfélagið Hornafjörður
+Szabolcs-Szatmár-Bereg	Szabolcs-Szatmár-Bereg
+Szekszárd	Szekszárd
+Székesfehérvár	Székesfehérvár
+Sánchez Ramírez	Sánchez Ramírez
+São Borja	São Borja
+São Carlos	São Carlos
+São Francisco do Sul	São Francisco do Sul
+São Gabriel	São Gabriel
+São Gabriel da Cachoeira	São Gabriel da Cachoeira
+São José de Ribamar	São José de Ribamar
+São José do Rio Preto	São José do Rio Preto
+São José dos Campos	São José dos Campos
+São José dos Pinhais	São José dos Pinhais
+São João da Boa Vista	São João da Boa Vista
+São João del Rei	São João del Rei
+São Lourenço do Sul	São Lourenço do Sul
+São Luiz Gonzaga	São Luiz Gonzaga
+São Luís	São Luís
+São Mateus	São Mateus
+São Miguel	São Miguel
+São Paulo	São Paulo
+São Tomé	São Tomé
+São Vicente	São Vicente
+Ségou	Ségou
+Séguéla	Séguéla
+Sélibaby	Sélibaby
+Séno	Séno
+Sétif	Sétif
+Sóc Trăng	Soc Trang
+Sơn La	Son La
+Sơn Tây	Son Tay
+Tacuarembó	Tacuarembó
+Takéo	Takéo
+Tamuín	Tamuín
+Tandjilé	Tandjilé
+Tanger - Tétouan	Tanger - Tétouan
+Tarapacá	Tarapacá
+Tatabánya	Tatabánya
+Tatuí	Tatuí
+Taubaté	Taubaté
+Tauá	Tauá
+Tefé	Tefé
+Telêmaco Borba	Telêmaco Borba
+Teziutlán	Teziutlán
+Teófilo Otoni	Teófilo Otoni
+Thanh Hóa	Thanh Hoa
+Thiès	Thiès
+Thái Bình	Thai Binh
+Thừa Thiên Huế	Thua Thien Hue
+Tillabéri	Tillabéri
+Timbaúba	Timbaúba
+Tingo María	Tingo María
+Tizimín	Tizimín
+Tiền Giang	Tien Giang
+Tocantinópolis	Tocantinópolis
+Toltén	Toltén
+Tolú	Tolú
+Torreón	Torreón
+Totonicapán	Totonicapán
+Trnavský	Trnavský
+Trois-Rivières	Trois-Rivières
+Trà Vinh	Tra Vinh
+Três Lagoas	Três Lagoas
+Tubarão	Tubarão
+Tucuruí	Tucuruí
+Tulcán	Tulcán
+Tuluá	Tuluá
+Tunuyán	Tunuyán
+Tupã	Tupã
+Tuxtla Gutiérrez	Tuxtla Gutiérrez
+Tuy Hòa	Tuy Hoa
+Tuyên Quang	Tuyen Quang
+Táchira	Táchira
+Târgoviște	Târgoviște
+Târgu Jiu	Târgu Jiu
+Tébessa	Tébessa
+Télimélé	Télimélé
+Tórshavn	Tórshavn
+Tôlanaro	Tôlanaro
+Tômbua	Tômbua
+Túquerres	Túquerres
+Uberlândia	Uberlândia
+Ubá	Ubá
+Uruará	Uruará
+Usulután	Usulután
+Uíge	Uíge
+Vallée du Bandama	Vallée du Bandama
+Valparaíso	Valparaíso
+Vaupés	Vaupés
+Veszprém	Veszprém
+Villa Constitución	Villa Constitución
+Villa María	Villa María
+Villa Unión	Villa Unión
+Villa Ángela	Villa Ángela
+Villazón	Villazón
+Vitória	Vitória
+Vitória da Conquista	Vitória da Conquista
+Việt Trì	Viet Tri
+Vác	Vác
+Várzea Grande	Várzea Grande
+Vâlcea	Vâlcea
+Vĩnh Long	Vinh Long
+Vĩnh Phúc	Vinh Phuc
+Wele-Nzás	Wele-Nzás
+Yacuíba	Yacuíba
+Yaoundé	Yaoundé
+Ygatimí	Ygatimí
+Ypacaraí	Ypacaraí
+Yucatán	Yucatán
+Yuscarán	Yuscarán
+Yélimané	Yélimané
+Yên Bái	Yen Bai
+Zahlé	Zahlé
+Zalău	Zalău
+Zielona Góra	Zielona Góra
+Ziniaré	Ziniaré
+Zlín	Zlín
+Zoundwéogo	Zoundwéogo
+Zárate	Zárate
+Ãstfold	Ãstfold
+Équateur	Équateur
+Évora	Évora
+Ísafjörður	Ísafjörður
+Óbidos	Óbidos
+České Budějovice	České Budějovice
+Đà Nẵng	Da Nang
+Đông Hà	Dong Ha
+Đắk Nông	Dak Nong
+Đồng Hới	Dong Hoi
+Łódź	Łódź
+Žilinský	Žilinský
