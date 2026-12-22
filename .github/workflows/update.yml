@@ -23,11 +23,12 @@ jobs:
             scripts
             data/live
             data/von-ngoai
+            data/dn
       - name: Lấy số cũ
         run: |
           mkdir -p live && cp data/live/*.json live/
           if git fetch -q --depth 1 origin live; then
-            for f in market flows vimo tongquan thegioi quy suc-khoe; do git show "FETCH_HEAD:$f.json" > /tmp/$f.json && cp /tmp/$f.json live/$f.json || true; done
+            for f in market flows vimo tongquan thegioi quy suc-khoe room-ngoai; do git show "FETCH_HEAD:$f.json" > /tmp/$f.json && cp /tmp/$f.json live/$f.json || true; done
           fi
       - name: Lấy lịch sử
         run: |
