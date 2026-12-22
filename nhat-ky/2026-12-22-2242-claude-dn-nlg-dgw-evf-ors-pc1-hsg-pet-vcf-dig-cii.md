@@ -4,7 +4,7 @@
 - Thêm 10 hồ sơ (thu_tu 42–51): NLG (Nam Long), DGW (Digiworld), EVF (EVNFinance), ORS (Chứng khoán Tiên Phong), PC1, HSG (Hoa Sen), PET (Petrosetco), VCF (Vinacafé Biên Hòa), DIG (DIC Corp), CII. Script: `tools/dn/dn_hose_101_e.py`, dùng 173 nguồn công khai có ngày. Số liệu chủ yếu là Q3 và 9T/2026. HSG ghi theo niên độ 01/10–30/09, số mới nhất là cả niên độ 2025–2026.
 - EVF làm theo khuôn ngân hàng: biểu đồ quý là LNTT, không có khối nợ vay. ORS làm theo khuôn công ty chứng khoán.
 - `danh-sach.json`: thay tên tạm bằng tên chính thức tiếng Việt, điền ngành, bỏ `ten_tam`. Chạy lại `tim_kiem.py`, `xuat_csv.py dn` và `kiem_tra_dn.py --ghi`.
-- Bản tiếng Anh: 1.563 chuỗi, ghi vào 10 tệp riêng `tools/i18n/dn/<mã>.tsv`. Không sửa `tools/i18n/dn.tsv`, nên `i18n/dn/_chung.json` không đổi.
+- Bản tiếng Anh: 1.556 chuỗi, ghi vào 10 tệp riêng `tools/i18n/dn/<mã>.tsv`. Không sửa `tools/i18n/dn.tsv`, nên `i18n/dn/_chung.json` không đổi.
 - Tách từ main mới nhất. Không còn PR `claude/dn-*` nào mở để bao gồm. Không có Issue "Link nguồn hồ sơ doanh nghiệp bị chết" nào đang mở; Issue #53 đã đóng.
 
 Đã kiểm tra trước khi đẩy:
