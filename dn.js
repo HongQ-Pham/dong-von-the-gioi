@@ -1,8 +1,34 @@
 /* Bản đồ doanh nghiệp — khuôn chung. Đọc data/dn/danh-sach.json và data/dn/<ma>.json */
 (async function(){
 const $=s=>document.querySelector(s);
-const nf=new Intl.NumberFormat('vi-VN',{maximumFractionDigits:2});
-const fmt=(v,d)=>v==null?'—':nf.format(d!=null?+v.toFixed(d):v);
+const isEn=()=>!!(window.DVLang&&DVLang.isEn());
+const nfVi=new Intl.NumberFormat('vi-VN',{maximumFractionDigits:2});
+const nfEn=new Intl.NumberFormat('en-US',{maximumFractionDigits:2});
+const nf={format:v=>(isEn()?nfEn:nfVi).format(v)};
+const fmt=(v,d)=>v==null?'—':(isEn()?nfEn:nfVi).format(d!=null?+v.toFixed(d):v);
+const fmtKy=s=>{
+ if(!s||!isEn())return String(s??'');
+ return String(s)
+  .replace(/\b(\d+)T\s*NĐ\s*(\d{2}-\d{2})\b/g,'$1M FY$2')
+  .replace(/\b(\d+)T\s*NĐ\b/g,'$1M FY')
+  .replace(/\bNĐ\s*(\d{2}-\d{2})\b/g,'FY$1')
+  .replace(/\bNĐ\b/g,'FY')
+  .replace(/\b(\d+)T\/(\d{4})\b/g,'$1M/$2')
+  .replace(/\b(\d+)T\b/g,'$1M')
+  .replace(/\bNăm\s+(\d{4})\b/gi,'FY $1');
+};
+const fmtNumStr=s=>{
+ if(!s||!isEn())return String(s??'');
+ return String(s)
+  .replace(/(\d)\.(\d{3})(?=\.\d{3}|\b|[^\d])/g,'$1,$2')
+  .replace(/(\d)\.(\d{3})(?=\.\d{3}|\b|[^\d])/g,'$1,$2')
+  .replace(/(\d),(\d{1,2})(%|\s*lần|\b)/g,'$1.$2$3');
+};
+const fmtNote=s=>{
+ if(!s||!isEn())return String(s??'');
+ const str=String(s);
+ return fmtNumStr(fmtKy(str));
+};
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const hide=(sel,yes=true)=>{const el=typeof sel==='string'?$(sel):sel;if(el)el.classList.toggle('hide',yes)};
 const getJ=async u=>{if(window.DN_INLINE&&window.DN_INLINE[u])return window.DN_INLINE[u];const r=await fetch(u,{cache:'no-cache'});if(!r.ok)throw new Error(r.status);return r.json()};
@@ -10,7 +36,6 @@ const getJ=async u=>{if(window.DN_INLINE&&window.DN_INLINE[u])return window.DN_I
 let META={},LIST=[],QUAL=null;
 try{META=await getJ('data/dn/danh-sach.json');LIST=META.cong_ty||[]}catch(e){}
 try{const rq=await fetch('data/chat-luong-dn.json',{cache:'no-cache'});if(rq.ok)QUAL=await rq.json()}catch(e){}
-const isEn=()=>!!(window.DVLang&&DVLang.isEn());
 const normTxt=s=>String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/đ/g,'d').replace(/Đ/g,'D').toLowerCase();
 const fmtIso=s=>{if(!s||!/^\d{4}-\d{2}-\d{2}/.test(s))return '';const p=s.slice(0,10).split('-');return `${p[2]}/${p[1]}/${p[0]}`};
 const isStale=s=>{if(!s)return false;const t=Date.parse(s);return Number.isFinite(t)&&(Date.now()-t)>365*86400e3};
@@ -135,7 +160,11 @@ document.title=(C.ngan||D.ten)+' — Capveyn';
 $('#nm').textContent=D.ten;$('#tk').textContent=(D.san||C.san||'')+': '+(D.ma||C.ma||'');
 $('#lede').textContent=D.gioi_thieu||C.mo_ta||'';
 $('#ksh').textContent='Ai kiểm soát '+(C.ngan||D.ten);$('#shh').textContent='Cổ đông lớn của '+(D.ma||C.ma);
-$('#kpis').innerHTML=(TC.chinh||[]).map(f=>`<div class="kpi"><div class="l">${esc(f.chi_tieu)}, ${esc(f.ky)}</div><div class="v">${fmt(f.gia_tri)}<small>${esc(f.don_vi)}</small></div><div class="m">${esc(f.ghi_chu)}${chips(f.nguon)}</div></div>`).join('');
+const renderKpis=()=>{
+ $('#kpis').innerHTML=(TC.chinh||[]).map(f=>`<div class="kpi"><div class="l">${esc(f.chi_tieu)}, ${esc(fmtKy(f.ky))}</div><div class="v">${fmt(f.gia_tri)}<small>${esc(f.don_vi)}</small></div><div class="m">${esc(fmtNote(f.ghi_chu))}${chips(f.nguon)}</div></div>`).join('');
+};
+renderKpis();
+addEventListener('dv:lang',renderKpis);
 $('#warn').textContent=(D.luu_y||'')+' Dữ liệu cập nhật '+D.phien_ban.split('-').reverse().join('/')+'. Chấm vàng: độ tin cậy trung bình, cần đối chiếu văn bản gốc.';
 
 /* ---- sở hữu tính xuyên ---- */
@@ -298,41 +327,71 @@ $('#shcap').innerHTML=esc(K.chu_thich_co_dong||'Theo công bố gần nhất.')+
 
 /* ---- tài chính ---- */
 (function(){const q=TC.quy||[];if(!q.length){hide($('#revq').parentElement);return}
- $('#revcap').innerHTML=esc(TC.chu_thich_quy||'Báo cáo tài chính hợp nhất, tỷ đồng.');$('#revq').parentElement.querySelector('h3').textContent=(TC.ten_quy||'Doanh thu thuần')+' theo quý';
- const w=640,h=280,m={t:24,r:10,b:44,l:56};const ymax=d3.max(q,d=>d.gia_tri)*1.12;
- const x=d3.scaleBand(q.map(d=>d.ky),[m.l,w-m.r]).padding(.28),y=d3.scaleLinear([0,ymax],[h-m.b,m.t]).nice();
- const s=d3.select('#revq').append('svg').attr('class','ch').attr('viewBox',`0 0 ${w} ${h}`).attr('width','100%').attr('role','img').attr('aria-label',(TC.ten_quy||'Doanh thu thuần')+' theo quý');
- s.append('g').selectAll('line').data(y.ticks(4)).join('line').attr('x1',m.l).attr('x2',w-m.r).attr('y1',y).attr('y2',y).attr('stroke','#1a2c49');
- s.append('g').selectAll('text').data(y.ticks(4)).join('text').attr('x',m.l-8).attr('y',d=>y(d)+4).attr('text-anchor','end').text(d=>d>=1e4?nf.format(d/1000)+'k':nf.format(d));
- const lastY=q[q.length-1].ky.slice(-4);
- const b=s.append('g').selectAll('g').data(q).join('g');
- b.append('rect').attr('x',d=>x(d.ky)).attr('width',x.bandwidth()).attr('y',d=>y(d.gia_tri)).attr('height',d=>y(0)-y(d.gia_tri)).attr('rx',2)
-  .attr('fill',d=>d.ky.endsWith(lastY)?'#6fb6ff':'#3f5f8f').attr('stroke',d=>d.so_quy?'#93a5bf':null).attr('stroke-dasharray',d=>d.so_quy?'4 3':null).attr('fill-opacity',d=>d.so_quy?.35:d.tin_cay==='trung_binh'?.6:1);
- b.append('text').attr('class','vt').attr('x',d=>x(d.ky)+x.bandwidth()/2).attr('y',d=>y(d.gia_tri)-6).attr('text-anchor','middle').text(d=>nf.format(d.gia_tri));
- b.append('text').attr('x',d=>x(d.ky)+x.bandwidth()/2).attr('y',h-m.b+18).attr('text-anchor','middle').text(d=>d.ky);
- b.append('title').text(d=>d.ky+': '+nf.format(d.gia_tri)+' tỷ'+(d.cach_tinh?' · tính: '+d.cach_tinh:'')+(d.ghi?' · '+d.ghi:''));
- d3.select('#revq').append('p').attr('class','note').html(q.map(d=>`${d.ky}${d.cach_tinh?'<span class="calc">tự tính</span>':''}${chips(d.nguon)}`).join(' · ')+q.filter(d=>d.cach_tinh).map(d=>`<br>${esc(d.ky)} ${esc(d.cach_tinh)}.`).join(''))})();
+ const drawRevq=()=>{
+  const en=isEn();
+  $('#revq').innerHTML='';
+  $('#revcap').innerHTML=esc(TC.chu_thich_quy||(en?'Consolidated financial statements, VND bn.':'Báo cáo tài chính hợp nhất, tỷ đồng.'));
+  $('#revq').parentElement.querySelector('h3').textContent=en?((TC.ten_quy&&!/doanh thu thuần/i.test(TC.ten_quy)?TC.ten_quy:'Net revenue')+' by quarter'):((TC.ten_quy||'Doanh thu thuần')+' theo quý');
+  const w=640,h=280,m={t:24,r:10,b:44,l:56};const ymax=d3.max(q,d=>d.gia_tri)*1.12;
+  const x=d3.scaleBand(q.map(d=>fmtKy(d.ky)),[m.l,w-m.r]).padding(.28),y=d3.scaleLinear([0,ymax],[h-m.b,m.t]).nice();
+  const s=d3.select('#revq').append('svg').attr('class','ch').attr('viewBox',`0 0 ${w} ${h}`).attr('width','100%').attr('role','img').attr('aria-label',(TC.ten_quy||'Doanh thu thuần')+' theo quý');
+  s.append('g').selectAll('line').data(y.ticks(4)).join('line').attr('x1',m.l).attr('x2',w-m.r).attr('y1',y).attr('y2',y).attr('stroke','var(--line)');
+  s.append('g').selectAll('text').data(y.ticks(4)).join('text').attr('x',m.l-8).attr('y',d=>y(d)+4).attr('text-anchor','end').text(d=>d>=1e4?nf.format(d/1000)+'k':nf.format(d));
+  const lastY=q[q.length-1].ky.slice(-4);
+  const b=s.append('g').selectAll('g').data(q).join('g');
+  b.append('rect').attr('x',d=>x(fmtKy(d.ky))).attr('width',x.bandwidth()).attr('y',d=>y(d.gia_tri)).attr('height',d=>y(0)-y(d.gia_tri)).attr('rx',2)
+   .attr('fill',d=>d.ky.endsWith(lastY)?'var(--gold)':'#756d63').attr('stroke',d=>d.so_quy?'var(--mute)':null).attr('stroke-dasharray',d=>d.so_quy?'4 3':null).attr('fill-opacity',d=>d.so_quy?.38:d.tin_cay==='trung_binh'?.65:1);
+  b.append('text').attr('class','vt').attr('x',d=>x(fmtKy(d.ky))+x.bandwidth()/2).attr('y',d=>y(d.gia_tri)-6).attr('text-anchor','middle').text(d=>nf.format(d.gia_tri));
+  b.append('text').attr('x',d=>x(fmtKy(d.ky))+x.bandwidth()/2).attr('y',h-m.b+18).attr('text-anchor','middle').text(d=>fmtKy(d.ky));
+  b.append('title').text(d=>fmtKy(d.ky)+': '+nf.format(d.gia_tri)+(en?' bn':' tỷ')+(d.cach_tinh?' · '+(en?'calc: ':'tính: ')+fmtNote(d.cach_tinh):'')+(d.ghi?' · '+fmtNote(d.ghi):''));
+  d3.select('#revq').append('p').attr('class','note').html(q.map(d=>`${esc(fmtKy(d.ky))}${d.cach_tinh?`<span class="calc">${en?'computed':'tự tính'}</span>`:''}${chips(d.nguon)}`).join(' · ')+q.filter(d=>d.cach_tinh).map(d=>`<br>${esc(fmtKy(d.ky))} ${esc(fmtNote(d.cach_tinh))}.`).join(''));
+ };
+ drawRevq();addEventListener('dv:lang',drawRevq)})();
 (function(){const g=d3.group(TC.kqkd||[],f=>f.ky);if(!g.size){hide($('#kq').parentElement);return}
- $('#kq').parentElement.querySelector('.cap').textContent=[...g.keys()].join(', ')+'.';
+ $('#kq').parentElement.querySelector('.cap').textContent=[...g.keys()].map(fmtKy).join(', ')+'.';
  let h='<table class="wide"><thead><tr><th>Chỉ tiêu</th><th class="r">Giá trị</th><th>Ghi chú</th></tr></thead><tbody>';
- for(const [k,fs] of g){h+=`<tr><td colspan="3" style="color:var(--gold);font-weight:600;padding-top:12px">${esc(k)}</td></tr>`+fs.map(f=>`<tr><td>${esc(f.chi_tieu)}${tin(f.tin_cay)}</td><td class="r"><b>${fmt(f.gia_tri)}</b>${f.don_vi&&f.don_vi!=='tỷ đồng'?' '+esc(f.don_vi):''}</td><td style="font-size:12.5px;color:var(--mute)">${esc(f.ghi_chu)}${chips(f.nguon)}</td></tr>`).join('')}
+ for(const [k,fs] of g){h+=`<tr><td colspan="3" style="color:var(--gold);font-weight:600;padding-top:12px">${esc(fmtKy(k))}</td></tr>`+fs.map(f=>`<tr><td>${esc(f.chi_tieu)}${tin(f.tin_cay)}</td><td class="r"><b>${fmt(f.gia_tri)}</b>${f.don_vi&&f.don_vi!=='tỷ đồng'?' '+esc(f.don_vi):''}</td><td style="font-size:12.5px;color:var(--mute)">${esc(fmtNote(f.ghi_chu))}${chips(f.nguon)}</td></tr>`).join('')}
  $('#kq').innerHTML=h+'</tbody></table>'})();
 (function(){const M=TC.mang;if(!M||!M.rows||!M.rows.length){hide('#segcard');return}
- const TL=M.ten_loi||'Lãi gộp';$('#segh').textContent='Doanh thu'+(M.rows.some(v=>v.lai_gop!=null)?' và '+TL.toLowerCase():'')+' theo mảng, '+M.ky;$('#segcap').textContent=M.chu_thich||'';
- const d=M.rows,w=640,rh=40,h=d.length*rh+40,m={l:200,r:70};
- const lo=Math.min(0,d3.min(d,v=>v.lai_gop??0))*1.15,hi=d3.max(d,v=>Math.max(v.doanh_thu,v.lai_gop??0));
- const x=d3.scaleLinear([lo,hi],[m.l+10,w-m.r]);
- const s=d3.select('#seg').append('svg').attr('class','ch').attr('viewBox',`0 0 ${w} ${h}`).attr('width','100%').attr('role','img').attr('aria-label','Doanh thu theo mảng');
- s.append('line').attr('x1',x(0)).attr('x2',x(0)).attr('y1',4).attr('y2',h-30).attr('stroke','#2a4066');
- const g=s.selectAll('g.r').data(d).join('g').attr('transform',(v,i)=>`translate(0,${i*rh+6})`);
- g.append('text').attr('x',0).attr('y',15).text(v=>v.mang).style('fill','var(--ink)').style('font-size','12.5px');
- g.append('text').attr('x',0).attr('y',29).text(v=>[v.tang!=null?(v.tang>=0?'+':'')+nf.format(v.tang)+'% doanh thu':'',v.bien!=null?'biên '+nf.format(v.bien)+'%':'',v.ty_trong!=null?nf.format(v.ty_trong)+'% tổng':''].filter(Boolean).join(' · ')).style('font-size','11px');
- g.append('rect').attr('x',x(0)).attr('y',4).attr('height',11).attr('width',v=>x(v.doanh_thu)-x(0)).attr('fill','#3f5f8f');
- g.append('rect').attr('x',v=>v.lai_gop<0?x(v.lai_gop):x(0)).attr('y',18).attr('height',11).attr('width',v=>v.lai_gop==null?0:Math.abs(x(v.lai_gop)-x(0))).attr('fill',v=>v.lai_gop<0?'#f2876e':'#58cdb0');
- g.append('text').attr('class','vt').attr('x',v=>x(v.doanh_thu)+5).attr('y',14).text(v=>nf.format(v.doanh_thu));
- g.filter(v=>v.lai_gop!=null).append('text').attr('x',v=>v.lai_gop<0?x(0)+5:x(v.lai_gop)+5).attr('y',28).text(v=>nf.format(v.lai_gop)).style('fill',v=>v.lai_gop<0?'#f2876e':'#58cdb0');
- s.append('g').attr('transform',`translate(${m.l},${h-12})`).html('<rect width="10" height="8" fill="#3f5f8f"/><text x="14" y="8">Doanh thu</text>'+(d.some(v=>v.lai_gop!=null)?'<rect x="90" width="10" height="8" fill="#58cdb0"/><text x="104" y="8">'+TL+'</text>'+(d.some(v=>v.lai_gop<0)?'<rect x="190" width="10" height="8" fill="#f2876e"/><text x="204" y="8">Lỗ</text>':''):''));
- d3.select('#seg').append('p').attr('class','note').html('Nguồn'+chips(M.nguon)+'. '+esc(M.ghi||''))})();
+ const drawSeg=()=>{
+  const en=isEn(), TL=M.ten_loi||'Lãi gộp';
+  const tlEn=/gộp/i.test(TL)?'gross profit':/trước thuế/i.test(TL)?'pre-tax profit':/sau thuế/i.test(TL)?'net profit':TL;
+  $('#seg').innerHTML='';
+  $('#segh').textContent=en
+   ?('Revenue'+(M.rows.some(v=>v.lai_gop!=null)?' and '+tlEn:'')+' by segment, '+fmtKy(M.ky))
+   :('Doanh thu'+(M.rows.some(v=>v.lai_gop!=null)?' và '+TL.toLowerCase():'')+' theo mảng, '+M.ky);
+  $('#segcap').textContent=fmtNote(M.chu_thich||'');
+  const d=M.rows,w=640,rh=40,h=d.length*rh+40,m={l:200,r:70};
+  const lo=Math.min(0,d3.min(d,v=>v.lai_gop??0))*1.15,hi=d3.max(d,v=>Math.max(v.doanh_thu,v.lai_gop??0));
+  const x=d3.scaleLinear([lo,hi],[m.l+10,w-m.r]);
+  const s=d3.select('#seg').append('svg').attr('class','ch').attr('viewBox',`0 0 ${w} ${h}`).attr('width','100%').attr('role','img').attr('aria-label',en?'Revenue by segment':'Doanh thu theo mảng');
+  s.append('line').attr('x1',x(0)).attr('x2',x(0)).attr('y1',4).attr('y2',h-30).attr('stroke','var(--line-hi)');
+  const g=s.selectAll('g.r').data(d).join('g').attr('transform',(v,i)=>`translate(0,${i*rh+6})`);
+  const segLabel=v=>{
+   const raw=String(v.mang||'');
+   if(!en)return raw;
+   const mm=raw.match(/^(.+?),\s*((?:\d+T|Q\d|Năm|NĐ)[^,]*)$/i);
+   return mm?`${mm[1]}, ${fmtKy(mm[2])}`:fmtKy(raw);
+  };
+  g.append('text').attr('x',0).attr('y',15).style('fill','var(--ink)').style('font-size','12.5px').each(function(v){
+   const raw=String(v.mang||''), el=d3.select(this);
+   const mm=en&&raw.match(/^(.+?),\s*((?:\d+T|Q\d|Năm|NĐ)[^,]*)$/i);
+   if(mm){el.append('tspan').text(mm[1]);el.append('tspan').text(', '+fmtKy(mm[2]))}
+   else el.text(segLabel(v));
+  });
+  g.append('text').attr('x',0).attr('y',29).text(v=>[
+   v.tang!=null?(v.tang>=0?'+':'')+nf.format(v.tang)+(en?'% revenue':'% doanh thu'):'',
+   v.bien!=null?(en?'margin ':'biên ')+nf.format(v.bien)+'%':'',
+   v.ty_trong!=null?nf.format(v.ty_trong)+(en?'% of total':'% tổng'):''
+  ].filter(Boolean).join(' · ')).style('font-size','11px');
+  g.append('rect').attr('x',x(0)).attr('y',4).attr('height',11).attr('width',v=>x(v.doanh_thu)-x(0)).attr('fill','var(--gold)');
+  g.append('rect').attr('x',v=>v.lai_gop<0?x(v.lai_gop):x(0)).attr('y',18).attr('height',11).attr('width',v=>v.lai_gop==null?0:Math.abs(x(v.lai_gop)-x(0))).attr('fill',v=>v.lai_gop<0?'var(--risk)':'var(--up)');
+  g.append('text').attr('class','vt').attr('x',v=>x(v.doanh_thu)+5).attr('y',14).text(v=>nf.format(v.doanh_thu));
+  g.filter(v=>v.lai_gop!=null).append('text').attr('x',v=>v.lai_gop<0?x(0)+5:x(v.lai_gop)+5).attr('y',28).text(v=>nf.format(v.lai_gop)).style('fill',v=>v.lai_gop<0?'var(--risk)':'var(--up)');
+  s.append('g').attr('transform',`translate(${m.l},${h-12})`).html(`<rect width="10" height="8" fill="var(--gold)"/><text x="14" y="8">${en?'Revenue':'Doanh thu'}</text>`+(d.some(v=>v.lai_gop!=null)?`<rect x="90" width="10" height="8" fill="var(--up)"/><text x="104" y="8">${esc(en?tlEn[0].toUpperCase()+tlEn.slice(1):TL)}</text>`+(d.some(v=>v.lai_gop<0)?`<rect x="190" width="10" height="8" fill="var(--risk)"/><text x="204" y="8">${en?'Loss':'Lỗ'}</text>`:''):''));
+  d3.select('#seg').append('p').attr('class','note').html((en?'Source':'Nguồn')+chips(M.nguon)+'. '+esc(fmtNote(M.ghi||'')));
+ };
+ drawSeg();addEventListener('dv:lang',drawSeg)})();
 (function(){const B=TC.can_doi_bd;
  if(B){$('#bsh').textContent='Bảng cân đối tại '+B.ky;
   const A=B.tong;const eq=B.phan.find(p=>/vốn chủ/i.test(p[0]));$('#bscap').textContent=eq?`Vốn chủ sở hữu chiếm ${nf.format(+(eq[1]/A*100).toFixed(1))}% tổng tài sản.`:'';
