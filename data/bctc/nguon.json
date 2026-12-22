@@ -1,0 +1,13 @@
+{
+  "ghi_chu": "Danh sách báo cáo tài chính gốc cần đọc. url lấy nguyên văn từ trang quan hệ cổ đông của doanh nghiệp (trang_ir). scripts/bctc.py đọc tệp này.",
+  "bao_cao": [
+    {
+      "ma": "VIC",
+      "ky": "9T/2026",
+      "loai": "hop_nhat",
+      "ngay_cong_bo": "2026-10-30",
+      "trang_ir": "https://vingroup.net/quan-he-co-dong/bao-cao-tai-chinh",
+      "url": "https://ircdn.vingroup.net/storage/Uploads/0_Baocaotaichinh/Nam%202026/Q3/Bao%20cao%20tai%20chinh%20hop%20nhat%20giua%20nien%20do_Q3.2026.pdf"
+    }
+  ]
+}

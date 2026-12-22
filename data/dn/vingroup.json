@@ -278,6 +278,12 @@
    "ngay": "2025",
    "url": "https://vnbusiness.vn/vinspeed-vuot-chu-tich-pham-nhat-vuong-tro-thanh-co-dong-lon-thu-2-tai-vingroup.html",
    "loai": "Báo chí"
+  },
+  "bctc-vic-9t-2026": {
+   "ten": "VIC — Báo cáo tài chính hợp nhất 9T/2026",
+   "ngay": "30/10/2026",
+   "url": "https://ircdn.vingroup.net/storage/Uploads/0_Baocaotaichinh/Nam%202026/Q3/Bao%20cao%20tai%20chinh%20hop%20nhat%20giua%20nien%20do_Q3.2026.pdf",
+   "loai": "Công bố thông tin chính thức"
   }
  },
  "thuc_the": [
@@ -2206,5 +2212,140 @@
     "tcbs0926"
    ]
   }
- ]
+ ],
+ "luu_chuyen_tien": {
+  "ky": "9T/2026",
+  "don_vi": "tỷ đồng",
+  "nguon": [
+   "bctc-vic-9t-2026"
+  ],
+  "tien_dau_ky": 72227,
+  "kinh_doanh": 156529,
+  "dau_tu": -325830,
+  "tai_chinh": 149677,
+  "chenh_lech_ty_gia": 0,
+  "tien_cuoi_ky": 52603,
+  "chi_tiet": {
+   "kinh_doanh": [
+    [
+     "Khoản phải trả",
+     415086
+    ],
+    [
+     "Khoản phải thu",
+     -205695
+    ],
+    [
+     "Hàng tồn kho",
+     -95562
+    ],
+    [
+     "Lợi nhuận trước thay đổi vốn lưu động",
+     86193
+    ],
+    [
+     "Lãi vay đã trả",
+     -26228
+    ],
+    [
+     "Thuế thu nhập đã nộp",
+     -11721
+    ],
+    [
+     "Khác",
+     -5544
+    ]
+   ],
+   "dau_tu": [
+    [
+     "Góp vốn vào đơn vị khác",
+     -271821
+    ],
+    [
+     "Mua sắm, xây dựng tài sản dài hạn",
+     -95925
+    ],
+    [
+     "Thu hồi vốn góp",
+     48029
+    ],
+    [
+     "Cho vay, mua công cụ nợ",
+     -27242
+    ],
+    [
+     "Thu hồi cho vay",
+     12472
+    ],
+    [
+     "Lãi, cổ tức nhận được",
+     5672
+    ],
+    [
+     "Thanh lý tài sản dài hạn",
+     2985
+    ]
+   ],
+   "tai_chinh": [
+    [
+     "Vay mới",
+     252018
+    ],
+    [
+     "Trả nợ gốc vay",
+     -122589
+    ],
+    [
+     "Phát hành cổ phiếu, nhận vốn góp",
+     28007
+    ],
+    [
+     "Cổ tức, lợi nhuận đã trả",
+     -7005
+    ],
+    [
+     "Mua lại cổ phiếu, trả vốn góp",
+     -754
+    ]
+   ]
+  }
+ },
+ "thac_nuoc": {
+  "ky": "9T/2026",
+  "don_vi": "tỷ đồng",
+  "nguon": [
+   "bctc-vic-9t-2026"
+  ],
+  "buoc": [
+   [
+    "Doanh thu thuần",
+    372499
+   ],
+   [
+    "Giá vốn",
+    -267618
+   ],
+   [
+    "Chi phí bán hàng và quản lý",
+    -43001
+   ],
+   [
+    "Tài chính, liên doanh liên kết",
+    -15525
+   ],
+   [
+    "Lợi nhuận khác",
+    17981
+   ],
+   [
+    "Thuế",
+    -20671
+   ],
+   [
+    "Lợi nhuận sau thuế",
+    43665
+   ]
+  ],
+  "co_dong_me": 38342
+ }
 }

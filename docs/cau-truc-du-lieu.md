@@ -58,6 +58,20 @@ Một số tài chính có dạng: `{chi_tieu, gia_tri, don_vi, ky, nguon[], tin
 - `no_vay`: `null` nếu không áp dụng (ngân hàng) hoặc chưa có. Nếu có: `{tieu_de, chu_thich, co_cau:{ky, chu_thich, nguon, loai, tien_te, lai, dong:[[tên, giá trị, nguồn, độ tin cậy, tô đỏ]], ghi}, chu_thich_tp, nguon_tp, trai_phieu:[...]}`.
 - `data/dn/danh-sach.json`: danh sách công ty (rổ VN30). `tep` là tên tệp hồ sơ; `null` nghĩa là chưa làm. Trang mở bằng `doanh-nghiep.html?ma=FPT`.
 
+## Dòng tiền và thác nước lợi nhuận (từ BCTC gốc, 22/12/2026)
+
+Hai khối cho sơ đồ Sankey dòng tiền và thác nước lợi nhuận (Issue #59). **Không viết tay**: `scripts/bctc.py` đọc PDF gốc
+trong `data/bctc/nguon.json` (OCR nếu là bản scan), giải các phương trình cân đối, ghi `data/bctc/<MÃ>-<kỳ>.json`;
+`scripts/bctc_vao_dn.py` đưa bảng có `trang_thai` = `khop` vào hồ sơ. Chỉ dùng cột kỳ này.
+
+| Khóa | Nội dung |
+|---|---|
+| `luu_chuyen_tien` | `ky`, `don_vi` (tỷ đồng), `nguon`, `tien_dau_ky`, `kinh_doanh`, `dau_tu`, `tai_chinh`, `chenh_lech_ty_gia`, `tien_cuoi_ky`; `chi_tiet.{kinh_doanh,dau_tu,tai_chinh}` = `[[nhãn, số]]`, xếp theo độ lớn. Số âm = tiền ra |
+| `thac_nuoc` | `ky`, `don_vi`, `nguon`, `buoc` = `[[nhãn, số]]`: doanh thu thuần, giá vốn, chi phí bán hàng và quản lý, tài chính và liên kết, lợi nhuận khác, thuế, bước cuối là lợi nhuận sau thuế; `co_dong_me` |
+
+`kiem_tra_dn.py` báo LỖI khi: đầu kỳ + 3 dòng tiền + tỷ giá lệch cuối kỳ quá 2 tỷ, chi tiết cộng lại lệch dòng tổng quá 2 tỷ,
+các bước thác nước cộng lại lệch lợi nhuận sau thuế quá 2 tỷ, hoặc nguồn chưa khai báo.
+
 ## Quy trình làm một hồ sơ mới
 
 1. Lấy số từ công bố chính thức: website quan hệ cổ đông của doanh nghiệp, HOSE, HNX, VSDC. Báo cáo phân tích của công ty chứng khoán dùng được khi nó là tệp công khai. Báo chí chỉ dùng khi thuật lại công bố, và phải ghi tên tờ báo.
