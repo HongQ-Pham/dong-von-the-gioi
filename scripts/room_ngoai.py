@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Room ngoại theo mã cho các công ty HOSE trong data/dn/danh-sach.json: <live>/room-ngoai.json.
+"""Room ngoại theo mã cho các công ty HOSE trong data/von-ngoai/ma-room.json (sao từ data/dn/danh-sach.json): <live>/room-ngoai.json.
 
 Chạy riêng: python3 scripts/room_ngoai.py <thư mục live> [<thư mục data>]
 von_ngoai.py gọi lay() mỗi lượt; room chỉ đổi theo phiên nên chỉ hỏi lại sau 15:30 giờ Việt Nam
@@ -12,7 +12,7 @@ Nguồn: Sở Giao dịch Chứng khoán TP.HCM, trang "Nước ngoài" của t�
 Chỉ giữ hai trường này. Cùng phản hồi có giá trị mua bán của khối ngoại theo mã:
 đó là dữ liệu có phí của sở, không lưu và không hiển thị (xem chua_co NGOAI_THEO_MA).
 """
-import datetime as dt, json, os, sys
+import datetime as dt, json, os, subprocess, sys
 from concurrent.futures import ThreadPoolExecutor
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from update import get, load, save
@@ -56,14 +56,29 @@ def doc_ma(ma):
     }
 
 
+def tep_cu(p):
+    """Tệp của lượt trước. Workflow không chép room-ngoai.json từ nhánh live sang, nên tự đọc."""
+    cu = load(p)
+    if cu:
+        return cu
+    try:
+        subprocess.run(["git", "fetch", "-q", "--depth", "1", "origin", "live"], check=True, timeout=60, capture_output=True)
+        r = subprocess.run(["git", "show", "FETCH_HEAD:room-ngoai.json"], check=True, timeout=30, capture_output=True)
+        cu = json.loads(r.stdout)
+        save(p, cu)
+        return cu
+    except Exception:
+        return {}
+
+
 def lay(live, data, ep=False):
     p = f"{live}/room-ngoai.json"
-    cu = load(p)
+    cu = tep_cu(p)
     bay_gio = gio_vn()
     if not ep and not can_lay(cu, bay_gio):
         return cu
-    with open(os.path.join(data, "dn", "danh-sach.json"), encoding="utf-8") as f:
-        ds = json.load(f)["cong_ty"]
+    with open(os.path.join(data, "von-ngoai", "ma-room.json"), encoding="utf-8") as f:
+        ds = [{"ma": m} for m in json.load(f)["ma"]]
     def mot(c):
         try:
             return c["ma"], doc_ma(c["ma"]), None
