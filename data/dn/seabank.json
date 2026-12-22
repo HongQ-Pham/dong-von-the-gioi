@@ -1,0 +1,341 @@
+{
+ "phien_ban": "2026-12-22",
+ "ten": "Ngân hàng TMCP Đông Nam Á",
+ "ma": "SSB",
+ "san": "HOSE",
+ "luu_y": "Chỉ dùng thông tin đã công bố công khai. Không phải khuyến nghị đầu tư.",
+ "nguon": {
+  "antd1126": {
+   "ten": "An ninh Thủ đô — SeABank lãi trước thuế 3.940 tỷ 9 tháng, tổng tài sản vượt 429.376 tỷ",
+   "ngay": "05/11/2026",
+   "url": "https://anninhthudo.vn/seabank-lai-truoc-thue-3940-ty-dong-9-thang-dau-nam-tong-tai-san-vuot-429376-ty-dong-post674651.antd",
+   "loai": "Báo chí"
+  },
+  "dnse0926": {
+   "ten": "DNSE — Người thân lãnh đạo SeABank đăng ký bán 8 triệu cổ phiếu SSB",
+   "ngay": "20/09/2026",
+   "url": "https://www.dnse.com.vn/senses/tin-tuc/nguoi-than-lanh-dao-seabank-dang-ky-ban-8-trieu-co-phieu-ssb-35286901",
+   "loai": "Tổng hợp thị trường"
+  },
+  "vb_tg": {
+   "ten": "Vietbao — SeABank lãi gần 3.940 tỷ sau 9 tháng, tiền gửi khách hàng giảm gần một nửa",
+   "ngay": "11/2026",
+   "url": "https://vietbao.vn/seabank-lai-truoc-thue-gan-3940-ty-dong-sau-9-thang-tien-gui-khach-hang-giam-gan-mot-nua-614105.html",
+   "loai": "Báo chí"
+  },
+  "ssb_dh26": {
+   "ten": "SeABank — Tài liệu ĐHĐCĐ thường niên 2026",
+   "ngay": "2026",
+   "url": "https://cloud-cdn.seabank.com.vn/seabank-web/TAI%20LIEU%20DHDCD%202026_VN_ver%205.1.pdf",
+   "loai": "Doanh nghiệp tự công bố"
+  }
+ },
+ "thuc_the": [
+  {
+   "id": "ssb",
+   "ten": "Ngân hàng TMCP Đông Nam Á",
+   "loai": "ngan_hang",
+   "ma": "SSB",
+   "san": "HOSE",
+   "ngan": "SeABank",
+   "trungtam": true,
+   "mo_ta": "NHNN chấp thuận tăng vốn điều lệ từ 34.288 lên 34.688 tỷ đồng ngày 28/10/2026."
+  },
+  {
+   "id": "ntn",
+   "ten": "Nguyễn Thị Nga",
+   "loai": "ca_nhan",
+   "vai": "Phó Chủ tịch thường trực HĐQT"
+  },
+  {
+   "id": "ltt",
+   "ten": "Lê Thu Thủy",
+   "loai": "ca_nhan",
+   "vai": "Phó Chủ tịch HĐQT; con gái bà Nguyễn Thị Nga"
+  },
+  {
+   "id": "lta",
+   "ten": "Lê Tuấn Anh",
+   "loai": "ca_nhan",
+   "vai": "Con trai bà Nguyễn Thị Nga; cổ đông",
+   "an_vai": true
+  }
+ ],
+ "quan_he": [
+  {
+   "tu": "lta",
+   "den": "ssb",
+   "loai": "so_huu",
+   "ty_le": 1.1,
+   "ngay": "09/2026",
+   "nguon": [
+    "dnse0926"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Gần 38,2 triệu cổ phiếu; đăng ký bán 8 triệu, nếu xong còn 0,869%."
+  },
+  {
+   "tu": "ntn",
+   "den": "ssb",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "09/2026",
+   "nguon": [
+    "dnse0926"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Phó Chủ tịch thường trực HĐQT"
+  },
+  {
+   "tu": "ltt",
+   "den": "ssb",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "09/2026",
+   "nguon": [
+    "dnse0926"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Phó Chủ tịch HĐQT"
+  },
+  {
+   "tu": "ltt",
+   "den": "ntn",
+   "loai": "gia_dinh",
+   "ty_le": null,
+   "ngay": "",
+   "nguon": [
+    "dnse0926"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Con gái"
+  },
+  {
+   "tu": "lta",
+   "den": "ntn",
+   "loai": "gia_dinh",
+   "ty_le": null,
+   "ngay": "",
+   "nguon": [
+    "dnse0926"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Con trai"
+  }
+ ],
+ "tai_chinh": {
+  "chinh": [
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 3940,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "antd1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 429376,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "antd1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+8,31% từ đầu năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Dư nợ tín dụng",
+    "gia_tri": 272634,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "antd1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+11,3%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tỷ lệ nợ xấu",
+    "gia_tri": 2.28,
+    "don_vi": "%",
+    "ky": "30/09/2026",
+    "nguon": [
+     "antd1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   }
+  ],
+  "quy": [
+   {
+    "ky": "6T/2026",
+    "gia_tri": 2625,
+    "so_quy": 2,
+    "nguon": [
+     "antd1126"
+    ],
+    "cach_tinh": "= 9T (3.940) − Q3 (≈1.315)",
+    "tin_cay": "trung_binh"
+   },
+   {
+    "ky": "Q3/2026",
+    "gia_tri": 1315,
+    "nguon": [
+     "antd1126"
+    ],
+    "ghi": "+37,5%"
+   }
+  ],
+  "kqkd": [
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 1315,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "antd1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+37,5%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Thu nhập lãi thuần",
+    "gia_tri": 7132,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "antd1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "103% kế hoạch 9 tháng",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 3940,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "antd1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   }
+  ],
+  "can_doi": [
+   {
+    "chi_tieu": "Tiền gửi và giấy tờ có giá",
+    "gia_tri": 242809,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "antd1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+9,48%",
+    "cach_tinh": ""
+   }
+  ],
+  "tinh_ra": [],
+  "ten_quy": "Lợi nhuận trước thuế"
+ },
+ "hoat_dong": [],
+ "su_kien": [
+  {
+   "ngay": "2026-09-20",
+   "noi_dung": "Ông Lê Tuấn Anh đăng ký bán 8 triệu cổ phiếu SSB",
+   "loai": "von",
+   "nguon": [
+    "dnse0926"
+   ]
+  },
+  {
+   "ngay": "2026-10-28",
+   "noi_dung": "NHNN chấp thuận tăng vốn điều lệ lên 34.688 tỷ",
+   "loai": "von",
+   "nguon": [
+    "antd1126"
+   ]
+  },
+  {
+   "ngay": "2026-11-05",
+   "noi_dung": "KQKD 9 tháng: LNTT 3.940 tỷ; nợ xấu 2,28%",
+   "loai": "ket_qua",
+   "nguon": [
+    "antd1126"
+   ]
+  }
+ ],
+ "doi_chieu": [
+  {
+   "chi_tieu": "Tiền gửi khách hàng",
+   "cac_so": [
+    [
+     "Tiền gửi và giấy tờ có giá +9,48%",
+     "An ninh Thủ đô",
+     "antd1126"
+    ],
+    [
+     "Tiền gửi khách hàng giảm gần một nửa",
+     "Vietbao",
+     "vb_tg"
+    ]
+   ],
+   "ket_luan": "Hai chỉ tiêu khác nhau (tổng gồm giấy tờ có giá và tiền gửi tổ chức tín dụng); cần BCTC quý III để tách."
+  }
+ ],
+ "chua_co": [
+  "Tỷ lệ sở hữu của bà Nguyễn Thị Nga, bà Lê Thu Thủy và Tập đoàn BRG.",
+  "Chủ tịch HĐQT và Tổng Giám đốc 2026.",
+  "Kế hoạch lợi nhuận 2026.",
+  "CAR."
+ ],
+ "rui_ro": [
+  {
+   "muc": "Cơ cấu huy động",
+   "noi_dung": "Báo chí nêu tiền gửi khách hàng giảm gần một nửa, bù bằng nguồn vốn khác.",
+   "nguon": [
+    "vb_tg"
+   ]
+  },
+  {
+   "muc": "Người thân lãnh đạo bán cổ phiếu",
+   "noi_dung": "Ông Lê Tuấn Anh và một số lãnh đạo đăng ký bán cổ phiếu trong 2026.",
+   "nguon": [
+    "dnse0926"
+   ]
+  }
+ ],
+ "gioi_thieu": "Ngân hàng tư nhân gắn với gia đình bà Nguyễn Thị Nga (Tập đoàn BRG). Quy mô nhỏ hơn các ngân hàng VN30 khác (tổng tài sản khoảng 430.000 tỷ). Người thân lãnh đạo liên tục bán bớt cổ phiếu trong 2026.",
+ "kiem_soat": {
+  "nhom": [
+   "ntn",
+   "ltt",
+   "lta"
+  ],
+  "ten_nhom": "Gia đình bà Nguyễn Thị Nga",
+  "chu_thich_co_dong": "Chỉ có tỷ lệ của ông Lê Tuấn Anh (09/2026).",
+  "nguon_co_dong": [
+   "dnse0926"
+  ],
+  "ghi_chu": "Gia đình bà Nga giữ hai ghế Phó Chủ tịch HĐQT. Tỷ lệ sở hữu của bà Nga, bà Thủy và BRG chưa có từ nguồn công khai đã đọc.",
+  "nguon": [
+   "dnse0926"
+  ]
+ },
+ "no_vay": null
+}

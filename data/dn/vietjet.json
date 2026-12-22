@@ -1,0 +1,382 @@
+{
+ "phien_ban": "2026-12-22",
+ "ten": "CTCP Hàng không VietJet",
+ "ma": "VJC",
+ "san": "HOSE",
+ "luu_y": "Chỉ dùng thông tin đã công bố công khai. Không phải khuyến nghị đầu tư.",
+ "nguon": {
+  "vnn1126": {
+   "ten": "Việt Nam News — Vietjet doanh thu 9 tháng 2,88 tỷ USD, lợi nhuận tăng",
+   "ngay": "04/11/2026",
+   "url": "https://vietnamnews.vn/economy/1803521/vietjet-posts-nine-month-revenue-of-2-88-billion-profit-rises.html",
+   "loai": "Báo chí"
+  },
+  "fpts0626": {
+   "ten": "FPTS — Báo cáo định giá cập nhật VJC",
+   "ngay": "23/06/2026",
+   "url": "https://static1.vietstock.vn/edocs/20941/20260623VJCValuation_Updated_ReportKhoaDDFinal_c02a9399.pdf",
+   "loai": "Công ty chứng khoán"
+  }
+ },
+ "thuc_the": [
+  {
+   "id": "vjc",
+   "ten": "CTCP Hàng không VietJet",
+   "loai": "cong_ty",
+   "ma": "VJC",
+   "san": "HOSE",
+   "nganh": "Hàng không",
+   "ngan": "Vietjet",
+   "trungtam": true
+  },
+  {
+   "id": "ntpt",
+   "ten": "Nguyễn Thị Phương Thảo",
+   "loai": "ca_nhan",
+   "vai": "Chủ tịch HĐQT"
+  },
+  {
+   "id": "hdsunny",
+   "ten": "Công ty TNHH Đầu tư Hướng Dương Sunny",
+   "loai": "holding",
+   "ngan": "Hướng Dương Sunny",
+   "mo_ta": "Bà Nguyễn Thị Phương Thảo là Chủ tịch Hội đồng thành viên."
+  },
+  {
+   "id": "sovico",
+   "ten": "CTCP Tập đoàn Sovico",
+   "loai": "holding",
+   "ngan": "Sovico"
+  }
+ ],
+ "quan_he": [
+  {
+   "tu": "ntpt",
+   "den": "vjc",
+   "loai": "so_huu",
+   "ty_le": 8.0,
+   "ngay": "cuối 2025",
+   "nguon": [
+    "fpts0626"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "hdsunny",
+   "den": "vjc",
+   "loai": "so_huu",
+   "ty_le": 26.2,
+   "ngay": "cuối 2025",
+   "nguon": [
+    "fpts0626"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "sovico",
+   "den": "vjc",
+   "loai": "so_huu",
+   "ty_le": 7.6,
+   "ngay": "cuối 2025",
+   "nguon": [
+    "fpts0626"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "ntpt",
+   "den": "hdsunny",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "",
+   "nguon": [
+    "fpts0626"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Chủ tịch Hội đồng thành viên"
+  },
+  {
+   "tu": "ntpt",
+   "den": "sovico",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "",
+   "nguon": [
+    "fpts0626"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "",
+   "chuc": "Chủ tịch HĐQT"
+  },
+  {
+   "tu": "ntpt",
+   "den": "vjc",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "",
+   "nguon": [
+    "fpts0626"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Chủ tịch HĐQT"
+  }
+ ],
+ "tai_chinh": {
+  "chinh": [
+   {
+    "chi_tieu": "Doanh thu",
+    "gia_tri": 74390,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "vnn1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "≈2,88 tỷ USD",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 1720,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "vnn1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 152800,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnn1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Nợ ròng / vốn chủ sở hữu",
+    "gia_tri": 2.4,
+    "don_vi": "lần",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnn1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   }
+  ],
+  "quy": [
+   {
+    "ky": "6T/2026",
+    "gia_tri": 51540,
+    "so_quy": 2,
+    "nguon": [
+     "vnn1126"
+    ],
+    "cach_tinh": "= 9T (74.390) − Q3 (22.850)",
+    "tin_cay": "trung_binh"
+   },
+   {
+    "ky": "Q3/2026",
+    "gia_tri": 22850,
+    "nguon": [
+     "vnn1126"
+    ],
+    "ghi": "+35%"
+   }
+  ],
+  "kqkd": [
+   {
+    "chi_tieu": "Doanh thu",
+    "gia_tri": 22850,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "vnn1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+35%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 348,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "vnn1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu",
+    "gia_tri": 74390,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "vnn1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 1720,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "vnn1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   }
+  ],
+  "can_doi": [],
+  "tinh_ra": [
+   {
+    "chi_tieu": "Biên LNST 9 tháng",
+    "cong_thuc": "1.720 / 74.390",
+    "ket_qua": 2.3,
+    "don_vi": "%",
+    "ky": "9T/2026"
+   }
+  ]
+ },
+ "hoat_dong": [
+  {
+   "chi_tieu": "Chuyến bay",
+   "gia_tri": 39000,
+   "don_vi": "chuyến",
+   "ky": "Q3/2026",
+   "nguon": [
+    "vnn1126"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Hành khách",
+   "gia_tri": 7.3,
+   "don_vi": "triệu lượt",
+   "ky": "Q3/2026",
+   "nguon": [
+    "vnn1126"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Đội tàu bay",
+   "gia_tri": 104,
+   "don_vi": "tàu",
+   "ky": "cuối 2025",
+   "nguon": [
+    "fpts0626"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "cach_tinh": ""
+  }
+ ],
+ "su_kien": [
+  {
+   "ngay": "2026-11-04",
+   "noi_dung": "KQKD 9 tháng: doanh thu 74.390 tỷ, LNST 1.720 tỷ",
+   "loai": "ket_qua",
+   "nguon": [
+    "vnn1126"
+   ]
+  }
+ ],
+ "doi_chieu": [],
+ "chua_co": [
+  "Lợi nhuận trước thuế; kế hoạch 2026.",
+  "Tên các cổ đông CTCP Aviation (4,2%), Dynamic & Development (5,9%) trong biểu đồ FPTS chưa rõ.",
+  "Danh sách trái phiếu."
+ ],
+ "rui_ro": [
+  {
+   "muc": "Giá nhiên liệu",
+   "noi_dung": "Nhiên liệu chiếm khoảng 38% chi phí; giá Jet A1 tăng 61–126% so với cùng kỳ do chiến sự Mỹ – Iran.",
+   "nguon": [
+    "fpts0626"
+   ]
+  },
+  {
+   "muc": "Đòn bẩy",
+   "noi_dung": "FPTS dự phóng nợ/vốn chủ khoảng 5,6 lần năm 2026.",
+   "nguon": [
+    "fpts0626"
+   ]
+  },
+  {
+   "muc": "Cạnh tranh",
+   "noi_dung": "Hãng mới Sun PhuQuoc Airways.",
+   "nguon": [
+    "fpts0626"
+   ]
+  }
+ ],
+ "gioi_thieu": "Hãng hàng không giá rẻ lớn nhất Việt Nam, của bà Nguyễn Thị Phương Thảo (Sovico, HDBank). Đội bay 104 tàu cuối 2025. Đòn bẩy rất cao (nợ ròng/vốn chủ 2,4 lần), nhạy với giá nhiên liệu.",
+ "kiem_soat": {
+  "nhom": [
+   "ntpt",
+   "hdsunny",
+   "sovico"
+  ],
+  "ten_nhom": "Bà Nguyễn Thị Phương Thảo và các công ty liên quan",
+  "chu_thich_co_dong": "FPTS dựa trên số cuối 2025.",
+  "nguon_co_dong": [
+   "fpts0626"
+  ],
+  "ghi_chu": "Trực tiếp 8,0% và gián tiếp khoảng 33,8% (Hướng Dương Sunny 26,2%, Sovico 7,6%), cộng khoảng 41,8%. HDBank thoái 1,01% cuối 2025.",
+  "nguon": [
+   "fpts0626"
+  ]
+ },
+ "no_vay": {
+  "chu_thich": "Đòn bẩy cao do thuê và mua tàu bay.",
+  "co_cau": {
+   "ky": "30/09/2026",
+   "chu_thich": "Theo công bố KQKD.",
+   "nguon": [
+    "vnn1126"
+   ],
+   "dong": [
+    [
+     "Nợ ròng / vốn chủ sở hữu",
+     "2,4 lần",
+     [
+      "vnn1126"
+     ]
+    ],
+    [
+     "Hệ số thanh toán",
+     "1,38 lần",
+     [
+      "vnn1126"
+     ]
+    ]
+   ]
+  },
+  "trai_phieu": []
+ }
+}

@@ -1,0 +1,292 @@
+{
+ "phien_ban": "2026-12-22",
+ "ten": "CTCP Chứng khoán Kỹ Thương",
+ "ma": "TCX",
+ "san": "HOSE",
+ "luu_y": "Chỉ dùng thông tin đã công bố công khai. Không phải khuyến nghị đầu tư.",
+ "nguon": {
+  "bpl1126": {
+   "ten": "Báo Pháp luật — TCBS kiện toàn bộ máy lãnh đạo, lợi nhuận 9 tháng vượt 5.700 tỷ",
+   "ngay": "16/11/2026",
+   "url": "https://doanhnhan.baophapluat.vn/tcbs-tcx-kien-toan-bo-may-lanh-dao-loi-nhuan-9-thang-vuot-5-700-ty-dong.html",
+   "loai": "Báo chí"
+  },
+  "ndt1025": {
+   "ten": "Nhà Đầu tư — Hơn 2,3 tỷ cổ phiếu TCX chính thức được niêm yết trên HoSE",
+   "ngay": "10/10/2025",
+   "url": "https://nhadautu.vn/hon-23-ty-co-phieu-tcx-chinh-thuc-duoc-niem-yet-tren-hose-d99825.html",
+   "loai": "Báo chí"
+  },
+  "cafef_ceo": {
+   "ten": "CafeF — TCBS bổ nhiệm Tổng Giám đốc",
+   "ngay": "19/09/2026",
+   "url": "https://cafef.vn/tcbs-bo-nhiem-tong-giam-doc-188260919110855839.chn",
+   "loai": "Báo chí"
+  }
+ },
+ "thuc_the": [
+  {
+   "id": "tcx",
+   "ten": "CTCP Chứng khoán Kỹ Thương",
+   "loai": "cong_ty",
+   "ma": "TCX",
+   "san": "HOSE",
+   "nganh": "Chứng khoán",
+   "ngan": "TCBS",
+   "trungtam": true,
+   "mo_ta": "Hơn 2,3 tỷ cổ phiếu, vốn điều lệ hơn 23.133 tỷ đồng (10/2025)."
+  },
+  {
+   "id": "tcb",
+   "ten": "Ngân hàng TMCP Kỹ Thương Việt Nam",
+   "loai": "ngan_hang",
+   "ma": "TCB",
+   "ngan": "Techcombank"
+  },
+  {
+   "id": "ptHY",
+   "ten": "Phan Thị Hải Yến",
+   "loai": "ca_nhan",
+   "vai": "Ứng viên HĐQT (11/2026); Phó TGĐ Techcombank"
+  },
+  {
+   "id": "crypto",
+   "ten": "Sàn giao dịch tài sản mã hóa Techcom",
+   "loai": "cong_ty",
+   "ngan": "Sàn tài sản mã hóa Techcom"
+  }
+ ],
+ "quan_he": [
+  {
+   "tu": "tcb",
+   "den": "tcx",
+   "loai": "so_huu",
+   "ty_le": 79.82,
+   "ngay": "10/2025",
+   "nguon": [
+    "ndt1025"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Sau IPO; khối ngoại 6,38% qua 89 cổ đông."
+  },
+  {
+   "tu": "ptHY",
+   "den": "tcx",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "26/11/2026",
+   "nguon": [
+    "bpl1126"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "",
+   "chuc": "Đề cử thay ông Alexandre Macaire trong HĐQT"
+  },
+  {
+   "tu": "tcx",
+   "den": "crypto",
+   "loai": "gop_von",
+   "ty_le": 11,
+   "ngay": "dự kiến",
+   "nguon": [
+    "bpl1126"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "HĐQT xin ý kiến mua cổ phần trong đợt tăng vốn lên 10.000 tỷ; sở hữu dự kiến 11%."
+  }
+ ],
+ "tai_chinh": {
+  "chinh": [
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 5708,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+13%; 76% kế hoạch",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 2152,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Cao nhất lịch sử",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 96974,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+20%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Thu nhập ròng ngân hàng đầu tư",
+    "gia_tri": 740,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+45%",
+    "cach_tinh": ""
+   }
+  ],
+  "quy": [
+   {
+    "ky": "6T/2026",
+    "gia_tri": 3556,
+    "so_quy": 2,
+    "nguon": [
+     "bpl1126"
+    ],
+    "cach_tinh": "= 9T (5.708) − Q3 (2.152)",
+    "tin_cay": "trung_binh"
+   },
+   {
+    "ky": "Q3/2026",
+    "gia_tri": 2152,
+    "nguon": [
+     "bpl1126"
+    ]
+   }
+  ],
+  "kqkd": [
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 5708,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+13%; 76% kế hoạch",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 2152,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Cao nhất lịch sử",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 96974,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+20%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Thu nhập ròng ngân hàng đầu tư",
+    "gia_tri": 740,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+45%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Thu nhập ròng huy động vốn và phân phối trái phiếu",
+    "gia_tri": 1155,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+1%",
+    "cach_tinh": ""
+   }
+  ],
+  "can_doi": [],
+  "tinh_ra": [],
+  "ten_quy": "Lợi nhuận trước thuế"
+ },
+ "hoat_dong": [],
+ "su_kien": [
+  {
+   "ngay": "2025-10-09",
+   "noi_dung": "HOSE chấp thuận niêm yết hơn 2,3 tỷ cổ phiếu TCX",
+   "loai": "von",
+   "nguon": [
+    "ndt1025"
+   ]
+  },
+  {
+   "ngay": "2026-09-19",
+   "noi_dung": "Bổ nhiệm Tổng Giám đốc mới",
+   "loai": "quan_tri",
+   "nguon": [
+    "cafef_ceo"
+   ]
+  },
+  {
+   "ngay": "2026-11-26",
+   "noi_dung": "Hạn lấy ý kiến cổ đông: miễn nhiệm ông Alexandre Macaire, bầu bà Phan Thị Hải Yến vào HĐQT",
+   "loai": "quan_tri",
+   "nguon": [
+    "bpl1126"
+   ]
+  }
+ ],
+ "doi_chieu": [],
+ "chua_co": [
+  "Tên Tổng Giám đốc mới (09/2026) và Chủ tịch HĐQT.",
+  "Dư nợ ký quỹ, vốn chủ sở hữu.",
+  "Tỷ lệ Techcombank năm 2026."
+ ],
+ "rui_ro": [
+  {
+   "muc": "Mảng tài sản mã hóa",
+   "noi_dung": "Dự kiến góp vốn vào sàn tài sản mã hóa Techcom, lĩnh vực pháp lý mới.",
+   "nguon": [
+    "bpl1126"
+   ]
+  }
+ ],
+ "gioi_thieu": "Công ty chứng khoán của Techcombank, IPO và niêm yết HOSE năm 2025. Techcombank giữ 79,82% sau IPO. Mạnh về môi giới trực tuyến, phân phối trái phiếu và cho vay ký quỹ.",
+ "kiem_soat": {
+  "nhom": [
+   "tcb"
+  ],
+  "ten_nhom": "Techcombank",
+  "chu_thich_co_dong": "Sau IPO, 10/2025.",
+  "nguon_co_dong": [
+   "ndt1025"
+  ],
+  "ghi_chu": "Gần 27.000 cổ đông; khối ngoại 6,38%.",
+  "nguon": [
+   "ndt1025"
+  ]
+ },
+ "no_vay": null
+}

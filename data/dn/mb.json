@@ -1,0 +1,481 @@
+{
+ "phien_ban": "2026-12-22",
+ "ten": "Ngân hàng TMCP Quân đội",
+ "ma": "MBB",
+ "san": "HOSE",
+ "luu_y": "Chỉ dùng thông tin đã công bố công khai. Không phải khuyến nghị đầu tư.",
+ "nguon": {
+  "bpl0826": {
+   "ten": "Báo Pháp luật — Lợi nhuận MBBank vượt 20.000 tỷ bán niên 2026",
+   "ngay": "01/08/2026",
+   "url": "https://doanhnhan.baophapluat.vn/loi-nhuan-mbbank-mbb-vuot-20-000-ty-dong-ban-nien-2026-tin-dung-tang-truong-13.html",
+   "loai": "Báo chí"
+  },
+  "acbs0826": {
+   "ten": "ACBS — Cập nhật MBB",
+   "ngay": "10/08/2026",
+   "url": "https://acbs.com.vn/acbsmedia/2026/08/MBB_cap-nhat_ACBS_10.08.2026-VN.pdf",
+   "loai": "Công ty chứng khoán"
+  },
+  "vnb0226": {
+   "ten": "VnBusiness — MB còn 11 cổ đông sở hữu trên 1% vốn điều lệ",
+   "ngay": "06/02/2026",
+   "url": "https://vnbusiness.vn/mb-con-11-co-dong-so-huu-tren-1-von-dieu-le.html",
+   "loai": "Báo chí"
+  },
+  "bpl_vtl": {
+   "ten": "Báo Pháp luật — Viettel chi hơn 1.184 tỷ mua 118,4 triệu cổ phiếu MBB",
+   "ngay": "21/08/2026",
+   "url": "https://doanhnhan.baophapluat.vn/viettel-chi-hon-1-184-ty-dong-mua-118-4-trieu-co-phieu-mbb-giu-vung-14-7-von-tai-mb.html",
+   "loai": "Báo chí"
+  },
+  "ma_ceo": {
+   "ten": "Mekong ASEAN — Ông Phạm Như Ánh làm Tổng giám đốc MB",
+   "ngay": "",
+   "url": "https://mekongasean.vn/ong-pham-nhu-anh-lam-tong-giam-doc-mb-15267.html",
+   "loai": "Báo chí"
+  },
+  "vnba_ct": {
+   "ten": "Hiệp hội Ngân hàng — Ông Lưu Trung Thái làm Chủ tịch HĐQT MB",
+   "ngay": "",
+   "url": "https://vnba.org.vn/vi/ong-luu-trung-thai-lam-chu-tich-hdqt-mb-10229.htm",
+   "loai": "Báo chí"
+  }
+ },
+ "thuc_the": [
+  {
+   "id": "mbb",
+   "ten": "Ngân hàng TMCP Quân đội",
+   "loai": "ngan_hang",
+   "ma": "MBB",
+   "san": "HOSE",
+   "ngan": "MB",
+   "trungtam": true,
+   "mo_ta": "Khoảng 8.055 triệu cổ phiếu lưu hành (08/2026), trước đợt chào bán 805,5 triệu cổ phiếu cho cổ đông hiện hữu."
+  },
+  {
+   "id": "viettel",
+   "ten": "Tập đoàn Công nghiệp – Viễn thông Quân đội (Viettel)",
+   "loai": "nha_nuoc",
+   "ngan": "Viettel"
+  },
+  {
+   "id": "scic",
+   "ten": "Tổng Công ty Đầu tư và Kinh doanh vốn Nhà nước (SCIC)",
+   "loai": "nha_nuoc",
+   "ngan": "SCIC"
+  },
+  {
+   "id": "vnh",
+   "ten": "Tổng Công ty Trực thăng Việt Nam",
+   "loai": "nha_nuoc",
+   "ngan": "Trực thăng VN"
+  },
+  {
+   "id": "tcsg",
+   "ten": "Tổng Công ty Tân Cảng Sài Gòn",
+   "loai": "nha_nuoc",
+   "ngan": "Tân Cảng SG"
+  },
+  {
+   "id": "vcb",
+   "ten": "Ngân hàng TMCP Ngoại thương Việt Nam",
+   "loai": "ngan_hang",
+   "ma": "VCB",
+   "ngan": "Vietcombank"
+  },
+  {
+   "id": "pyn",
+   "ten": "PYN Elite Fund",
+   "loai": "holding",
+   "ngan": "PYN Elite",
+   "nuoc_ngoai": true
+  },
+  {
+   "id": "ltt",
+   "ten": "Lưu Trung Thái",
+   "loai": "ca_nhan",
+   "vai": "Chủ tịch HĐQT"
+  },
+  {
+   "id": "pna",
+   "ten": "Phạm Như Ánh",
+   "loai": "ca_nhan",
+   "vai": "Tổng Giám đốc"
+  }
+ ],
+ "quan_he": [
+  {
+   "tu": "viettel",
+   "den": "mbb",
+   "loai": "so_huu",
+   "ty_le": 18.4,
+   "ngay": "08/2026",
+   "nguon": [
+    "acbs0826"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "ACBS ghi 18,4%; danh sách 10/2024 ghi 14,7% (780 triệu cổ phiếu). Viettel mua thêm 118,4 triệu cổ phiếu trong đợt chào bán 25/08–07/09/2026."
+  },
+  {
+   "tu": "scic",
+   "den": "mbb",
+   "loai": "so_huu",
+   "ty_le": 9.8,
+   "ngay": "08/2026",
+   "nguon": [
+    "acbs0826",
+    "vnb0226"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "9,83% theo danh sách 10/2024."
+  },
+  {
+   "tu": "vnh",
+   "den": "mbb",
+   "loai": "so_huu",
+   "ty_le": 7.0,
+   "ngay": "08/2026",
+   "nguon": [
+    "acbs0826"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Danh sách 10/2024 ghi 8,43%."
+  },
+  {
+   "tu": "tcsg",
+   "den": "mbb",
+   "loai": "so_huu",
+   "ty_le": 6.2,
+   "ngay": "08/2026",
+   "nguon": [
+    "acbs0826"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Danh sách 10/2024 ghi 7,1%."
+  },
+  {
+   "tu": "vcb",
+   "den": "mbb",
+   "loai": "so_huu",
+   "ty_le": 3.8,
+   "ngay": "08/2026",
+   "nguon": [
+    "acbs0826"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "pyn",
+   "den": "mbb",
+   "loai": "so_huu",
+   "ty_le": 1.02,
+   "ngay": "12/2025",
+   "nguon": [
+    "vnb0226"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "ltt",
+   "den": "mbb",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "",
+   "nguon": [
+    "vnba_ct"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Chưa đối chiếu với báo cáo thường niên 2025.",
+   "chuc": "Chủ tịch HĐQT"
+  },
+  {
+   "tu": "pna",
+   "den": "mbb",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "",
+   "nguon": [
+    "ma_ceo"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Chưa đối chiếu với báo cáo thường niên 2025.",
+   "chuc": "Tổng Giám đốc"
+  }
+ ],
+ "tai_chinh": {
+  "chinh": [
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 20188,
+    "don_vi": "tỷ đồng",
+    "ky": "6T/2026",
+    "nguon": [
+     "bpl0826"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+27%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 1733013,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "acbs0826",
+     "bpl0826"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+7% từ đầu năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Dư nợ tín dụng",
+    "gia_tri": 1260000,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "bpl0826"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+13% từ đầu năm; khoảng 1,26 triệu tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tỷ lệ nợ xấu",
+    "gia_tri": 1.45,
+    "don_vi": "%",
+    "ky": "30/06/2026",
+    "nguon": [
+     "bpl0826"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Từ 1,29% đầu năm",
+    "cach_tinh": ""
+   }
+  ],
+  "quy": [
+   {
+    "ky": "Q1/2026",
+    "gia_tri": 9628,
+    "nguon": [
+     "bpl0826"
+    ],
+    "cach_tinh": "= 6T (20.188) − Q2 (≈10.560)",
+    "tin_cay": "trung_binh"
+   },
+   {
+    "ky": "Q2/2026",
+    "gia_tri": 10560,
+    "nguon": [
+     "bpl0826"
+    ],
+    "ghi": "+41%"
+   }
+  ],
+  "kqkd": [
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 10560,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "bpl0826"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+41%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 20188,
+    "don_vi": "tỷ đồng",
+    "ky": "6T/2026",
+    "nguon": [
+     "bpl0826"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+27%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "NIM",
+    "gia_tri": 4.23,
+    "don_vi": "%",
+    "ky": "Q2/2026",
+    "nguon": [
+     "acbs0826"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+36 điểm cơ bản so với Q1",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế dự báo (ACBS)",
+    "gia_tri": 42407,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2026",
+    "nguon": [
+     "acbs0826"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "Dự báo của công ty chứng khoán, không phải kế hoạch ngân hàng.",
+    "cach_tinh": ""
+   }
+  ],
+  "can_doi": [
+   {
+    "chi_tieu": "Tiền gửi khách hàng",
+    "gia_tri": 963815,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "bpl0826"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+5% từ đầu năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng huy động",
+    "gia_tri": 1150000,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "bpl0826"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+8%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Nợ xấu",
+    "gia_tri": 17797,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "bpl0826"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+27% từ đầu năm",
+    "cach_tinh": ""
+   }
+  ],
+  "tinh_ra": [],
+  "ten_quy": "Lợi nhuận trước thuế"
+ },
+ "hoat_dong": [],
+ "su_kien": [
+  {
+   "ngay": "2026-01-28",
+   "noi_dung": "Công bố danh sách 11 cổ đông sở hữu trên 1% vốn",
+   "loai": "von",
+   "nguon": [
+    "vnb0226"
+   ]
+  },
+  {
+   "ngay": "2026-08-01",
+   "noi_dung": "KQKD 6 tháng: LNTT 20.188 tỷ, +27%",
+   "loai": "ket_qua",
+   "nguon": [
+    "bpl0826"
+   ]
+  },
+  {
+   "ngay": "2026-08-25",
+   "noi_dung": "Chào bán 805,5 triệu cổ phiếu cho cổ đông hiện hữu (tỷ lệ 10:1, giá 10.000 đồng), đến 07/09/2026",
+   "loai": "von",
+   "nguon": [
+    "bpl_vtl"
+   ]
+  }
+ ],
+ "doi_chieu": [
+  {
+   "chi_tieu": "Tỷ lệ sở hữu của Viettel",
+   "cac_so": [
+    [
+     "14,7%",
+     "Danh sách cổ đông 10/2024 (VnBusiness)",
+     "vnb0226"
+    ],
+    [
+     "18,4%",
+     "ACBS 08/2026",
+     "acbs0826"
+    ]
+   ],
+   "ket_luan": "Hai mốc thời gian khác nhau; cần danh sách cổ đông sau đợt chào bán 09/2026."
+  },
+  {
+   "chi_tieu": "Tỷ lệ nợ xấu 30/06/2026",
+   "cac_so": [
+    [
+     "1,45%",
+     "Báo Pháp luật",
+     "bpl0826"
+    ],
+    [
+     "1,4–1,5%",
+     "ACBS",
+     "acbs0826"
+    ]
+   ],
+   "ket_luan": "Chênh do làm tròn; dùng 1,45%."
+  }
+ ],
+ "chua_co": [
+  "Kết quả kinh doanh quý III/2026 (chưa tìm được bài công bố đáng tin).",
+  "Tỷ lệ sở hữu tại công ty con (MBS, MIC, MB Ageas Life, Mcredit, MB Campuchia).",
+  "Danh sách HĐQT đầy đủ nhiệm kỳ hiện tại.",
+  "Cổ đông lớn sau đợt chào bán 09/2026."
+ ],
+ "rui_ro": [
+  {
+   "muc": "Cho vay bất động sản",
+   "noi_dung": "Cho vay doanh nghiệp bất động sản và xây dựng tăng 76,6% so với cùng kỳ, lên 17,1% dư nợ.",
+   "nguon": [
+    "acbs0826"
+   ]
+  },
+  {
+   "muc": "Nợ xấu tăng",
+   "noi_dung": "Nợ xấu tăng 27% trong 6 tháng; ACBS dự báo chi phí dự phòng 2026 khoảng 20.135 tỷ (2025: 13.744 tỷ).",
+   "nguon": [
+    "bpl0826",
+    "acbs0826"
+   ]
+  },
+  {
+   "muc": "Room ngoại gần kín",
+   "noi_dung": "Room cho nhà đầu tư nước ngoài còn khoảng 1%.",
+   "nguon": [
+    "acbs0826"
+   ]
+  }
+ ],
+ "gioi_thieu": "Ngân hàng do khối doanh nghiệp quân đội và nhà nước nắm nhóm cổ phần lớn nhất (Viettel, SCIC, Trực thăng Việt Nam, Tân Cảng Sài Gòn). Room ngoại gần kín. Tín dụng tăng nhanh nhưng nợ xấu và tỷ trọng cho vay bất động sản cũng tăng trong 2026.",
+ "kiem_soat": {
+  "nhom": [
+   "viettel",
+   "scic",
+   "vnh",
+   "tcsg"
+  ],
+  "ten_nhom": "Khối doanh nghiệp quân đội và nhà nước",
+  "chu_thich_co_dong": "Tỷ lệ theo ACBS 08/2026.",
+  "nguon_co_dong": [
+   "acbs0826"
+  ],
+  "ghi_chu": "Bốn cổ đông nhà nước và quân đội cộng lại khoảng 41%. Room ngoại còn khoảng 1% (08/2026). Tháng 01/2026 MB có 11 cổ đông trên 1% vốn.",
+  "nguon": [
+   "acbs0826",
+   "vnb0226"
+  ]
+ },
+ "no_vay": null
+}

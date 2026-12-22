@@ -1,0 +1,318 @@
+{
+ "phien_ban": "2026-12-22",
+ "ten": "CTCP Sữa Việt Nam",
+ "ma": "VNM",
+ "san": "HOSE",
+ "luu_y": "Chỉ dùng thông tin đã công bố công khai. Không phải khuyến nghị đầu tư.",
+ "nguon": {
+  "bpl1026": {
+   "ten": "Báo Pháp luật — Vinamilk lãi ròng quý III tăng 17%, hoàn thành gần 88% kế hoạch năm",
+   "ngay": "31/10/2026",
+   "url": "https://doanhnhan.baophapluat.vn/sua-viet-nam-vinamilk-lai-rong-quy-iii-tang-17-hoan-thanh-gan-88-ke-hoach-loi-nhuan-nam.html",
+   "loai": "Báo chí"
+  },
+  "inv0126": {
+   "ten": "The Investor — JC&C lên kế hoạch thoái toàn bộ 6% còn lại tại Vinamilk",
+   "ngay": "25/01/2026",
+   "url": "https://theinvestor.vn/jcc-plans-full-exit-from-vietnams-dairy-giant-vinamilk-with-sale-of-remaining-6-stake-d18221.html",
+   "loai": "Báo chí"
+  },
+  "inv_ac": {
+   "ten": "The Investor — Thành viên HĐQT Alain Cany rời Vinamilk sau khi JC&C giảm sở hữu",
+   "ngay": "2026",
+   "url": "https://theinvestor.vn/vinamilk-board-member-alain-cany-to-step-down-following-jccs-ownership-reduction-d18320.html",
+   "loai": "Báo chí"
+  }
+ },
+ "thuc_the": [
+  {
+   "id": "vnm",
+   "ten": "CTCP Sữa Việt Nam",
+   "loai": "cong_ty",
+   "ma": "VNM",
+   "san": "HOSE",
+   "nganh": "Sữa và thực phẩm",
+   "ngan": "Vinamilk",
+   "trungtam": true
+  },
+  {
+   "id": "scic",
+   "ten": "Tổng Công ty Đầu tư và Kinh doanh vốn Nhà nước (SCIC)",
+   "loai": "nha_nuoc",
+   "ngan": "SCIC"
+  },
+  {
+   "id": "fn",
+   "ten": "F&N Dairy Investments Pte. Ltd.",
+   "loai": "holding",
+   "ngan": "F&N",
+   "nuoc_ngoai": true,
+   "mo_ta": "Thuộc Fraser and Neave (Singapore)."
+  },
+  {
+   "id": "pv",
+   "ten": "Platinum Victory Pte. Ltd. (JC&C)",
+   "loai": "holding",
+   "ngan": "Platinum Victory",
+   "nuoc_ngoai": true,
+   "mo_ta": "Thuộc Jardine Cycle & Carriage."
+  }
+ ],
+ "quan_he": [
+  {
+   "tu": "scic",
+   "den": "vnm",
+   "loai": "so_huu",
+   "ty_le": 36.0,
+   "ngay": "01/2026",
+   "nguon": [
+    "inv0126"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Gần 752,5 triệu cổ phiếu."
+  },
+  {
+   "tu": "fn",
+   "den": "vnm",
+   "loai": "so_huu",
+   "ty_le": 25.0,
+   "ngay": "01/2026",
+   "nguon": [
+    "inv0126"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "\"Gần 25%\"; mua thêm 96 triệu cổ phiếu (4,6%) từ Platinum Victory 12/2025."
+  },
+  {
+   "tu": "pv",
+   "den": "vnm",
+   "loai": "so_huu",
+   "ty_le": 6.02,
+   "ngay": "01/2026",
+   "nguon": [
+    "inv0126"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Đăng ký bán toàn bộ 125,76 triệu cổ phiếu 28/01–26/02/2026; kết quả chưa xác nhận trong nguồn đã đọc."
+  }
+ ],
+ "tai_chinh": {
+  "chinh": [
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 53461,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+14,5%; 80,4% kế hoạch",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 8605,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+30,6%; 87,6% kế hoạch",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 57892,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tiền và tiền gửi có kỳ hạn",
+    "gia_tri": 26940,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng 26.940 tỷ\"; 46,5% tổng tài sản",
+    "cach_tinh": ""
+   }
+  ],
+  "quy": [
+   {
+    "ky": "6T/2026",
+    "gia_tri": 34996,
+    "so_quy": 2,
+    "nguon": [
+     "bpl1026"
+    ],
+    "cach_tinh": "= 9T (53.461) − Q3 (18.465)",
+    "tin_cay": "trung_binh"
+   },
+   {
+    "ky": "Q3/2026",
+    "gia_tri": 18465,
+    "nguon": [
+     "bpl1026"
+    ],
+    "ghi": "+8,7%"
+   }
+  ],
+  "kqkd": [
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 18465,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+8,7%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 3694,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "LNST thuộc cổ đông công ty mẹ",
+    "gia_tri": 2964,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+17,3%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu nước ngoài",
+    "gia_tri": 12148,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+27,9%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Biên lợi nhuận gộp",
+    "gia_tri": 42.5,
+    "don_vi": "%",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   }
+  ],
+  "can_doi": [
+   {
+    "chi_tieu": "Vốn chủ sở hữu",
+    "gia_tri": 38264,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Dòng tiền kinh doanh",
+    "gia_tri": 7746,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+10,5%",
+    "cach_tinh": ""
+   }
+  ],
+  "tinh_ra": []
+ },
+ "hoat_dong": [],
+ "su_kien": [
+  {
+   "ngay": "2025-12",
+   "noi_dung": "F&N mua 96 triệu cổ phiếu (4,6%) từ Platinum Victory, giá trị khoảng 6.010 tỷ",
+   "loai": "von",
+   "nguon": [
+    "inv0126"
+   ]
+  },
+  {
+   "ngay": "2026-01-28",
+   "noi_dung": "Platinum Victory đăng ký bán toàn bộ 6,02% (đến 26/02/2026)",
+   "loai": "von",
+   "nguon": [
+    "inv0126"
+   ]
+  },
+  {
+   "ngay": "2026-10-31",
+   "noi_dung": "KQKD 9 tháng: LNST 8.605 tỷ, +30,6%",
+   "loai": "ket_qua",
+   "nguon": [
+    "bpl1026"
+   ]
+  }
+ ],
+ "doi_chieu": [],
+ "chua_co": [
+  "Kết quả đợt bán của Platinum Victory (02/2026).",
+  "Chủ tịch HĐQT, Tổng Giám đốc 2026.",
+  "Tỷ lệ tại công ty con (Mộc Châu Milk, Driftwood, Angkor Milk...)."
+ ],
+ "rui_ro": [
+  {
+   "muc": "Cổ đông lớn thay đổi",
+   "noi_dung": "JC&C thoái toàn bộ; Nhà nước nhiều lần đăng ký thoái vốn; F&N có thể tăng sở hữu.",
+   "nguon": [
+    "inv0126"
+   ]
+  }
+ ],
+ "gioi_thieu": "Doanh nghiệp sữa lớn nhất Việt Nam. Nhà nước (SCIC) nắm 36%, F&N (Singapore, thuộc ThaiBev) gần 25%. Nắm lượng tiền và tiền gửi gần 27.000 tỷ, gần nửa tổng tài sản. JC&C rút khỏi Vinamilk đầu 2026.",
+ "kiem_soat": {
+  "nhom": [
+   "scic"
+  ],
+  "ten_nhom": "SCIC (Nhà nước)",
+  "chu_thich_co_dong": "Theo The Investor, 01/2026.",
+  "nguon_co_dong": [
+   "inv0126"
+  ],
+  "ghi_chu": "SCIC 36% đủ quyền phủ quyết; F&N gần 25% là cổ đông lớn thứ hai và đã nhiều lần muốn tăng sở hữu.",
+  "nguon": [
+   "inv0126"
+  ]
+ },
+ "no_vay": null
+}

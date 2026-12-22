@@ -1,0 +1,259 @@
+{
+ "phien_ban": "2026-12-22",
+ "ten": "Tập đoàn Công nghiệp Cao su Việt Nam – CTCP",
+ "ma": "GVR",
+ "san": "HOSE",
+ "luu_y": "Chỉ dùng thông tin đã công bố công khai. Không phải khuyến nghị đầu tư.",
+ "nguon": {
+  "bpl1026": {
+   "ten": "Báo Pháp luật — Cao su Việt Nam ước lãi hơn 6.800 tỷ, lợi nhuận cả năm dự báo vượt 52% kế hoạch",
+   "ngay": "06/10/2026",
+   "url": "https://doanhnhan.baophapluat.vn/cao-su-viet-nam-gvr-uoc-lai-hon-6-800-ty-dong-loi-nhuan-ca-nam-du-bao-vuot-52-ke-hoach.html",
+   "loai": "Báo chí"
+  },
+  "bpl0626": {
+   "ten": "Báo Pháp luật — GVR không bị hủy tư cách công ty đại chúng dù chưa đạt chuẩn",
+   "ngay": "08/06/2026",
+   "url": "https://doanhnhan.baophapluat.vn/tap-doan-cong-nghiep-cao-su-viet-nam-gvr-khong-bi-huy-tu-cach-cong-ty-dai-chung-du-chua-dat-chuan.html",
+   "loai": "Báo chí"
+  },
+  "acbs_agm": {
+   "ten": "ACBS — GVR: ĐHĐCĐ 2026",
+   "ngay": "06/2026",
+   "url": "https://acbs.com.vn/acbsmedia/2026/06/GVR_2026-AGM-VN.pdf",
+   "loai": "Công ty chứng khoán"
+  }
+ },
+ "thuc_the": [
+  {
+   "id": "gvr",
+   "ten": "Tập đoàn Công nghiệp Cao su Việt Nam – CTCP",
+   "loai": "holding",
+   "ma": "GVR",
+   "san": "HOSE",
+   "nganh": "Cao su, khu công nghiệp",
+   "ngan": "Cao su Việt Nam",
+   "trungtam": true
+  },
+  {
+   "id": "btc",
+   "ten": "Bộ Tài chính",
+   "loai": "nha_nuoc",
+   "ngan": "Bộ Tài chính"
+  }
+ ],
+ "quan_he": [
+  {
+   "tu": "btc",
+   "den": "gvr",
+   "loai": "so_huu",
+   "ty_le": 96.77,
+   "ngay": "06/2026",
+   "nguon": [
+    "bpl0626"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  }
+ ],
+ "tai_chinh": {
+  "chinh": [
+   {
+    "chi_tieu": "Doanh thu hợp nhất",
+    "gia_tri": 29428,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "Số ước; +28,9%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 6818,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "Số ước; +9,6%; 98,8% kế hoạch",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 5311,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "Số ước; +1,8%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế ước cả năm",
+    "gia_tri": 10488,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "Ước của công ty; 152% kế hoạch",
+    "cach_tinh": ""
+   }
+  ],
+  "quy": [],
+  "kqkd": [
+   {
+    "chi_tieu": "Doanh thu hợp nhất",
+    "gia_tri": 29428,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "Số ước; +28,9%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 6818,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "Số ước; +9,6%; 98,8% kế hoạch",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 5311,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "Số ước; +1,8%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế ước cả năm",
+    "gia_tri": 10488,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "Ước của công ty; 152% kế hoạch",
+    "cach_tinh": ""
+   }
+  ],
+  "can_doi": [],
+  "tinh_ra": []
+ },
+ "hoat_dong": [
+  {
+   "chi_tieu": "Mủ cao su tiêu thụ",
+   "gia_tri": 407688,
+   "don_vi": "tấn",
+   "ky": "9T/2026",
+   "nguon": [
+    "bpl1026"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Giá bình quân ≈53,7 triệu đồng/tấn",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Doanh thu chế biến gỗ (7 công ty con)",
+   "gia_tri": 4907,
+   "don_vi": "tỷ đồng",
+   "ky": "9T/2026",
+   "nguon": [
+    "bpl1026"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Đất khu công nghiệp cho thuê mới",
+   "gia_tri": 18.3,
+   "don_vi": "ha",
+   "ky": "9T/2026",
+   "nguon": [
+    "bpl1026"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "cach_tinh": ""
+  }
+ ],
+ "su_kien": [
+  {
+   "ngay": "2026-06-08",
+   "noi_dung": "Công bố vẫn giữ tư cách công ty đại chúng theo quy định chuyển tiếp",
+   "loai": "quan_tri",
+   "nguon": [
+    "bpl0626"
+   ]
+  },
+  {
+   "ngay": "2026-10-06",
+   "noi_dung": "Ước KQKD 9 tháng: LNTT 6.818 tỷ",
+   "loai": "ket_qua",
+   "nguon": [
+    "bpl1026"
+   ]
+  }
+ ],
+ "doi_chieu": [],
+ "chua_co": [
+  "BCTC hợp nhất Q3/2026 (số hiện tại là ước).",
+  "Danh sách hơn 80 công ty con và tỷ lệ.",
+  "Lãnh đạo 2026.",
+  "Tổng tài sản, nợ vay."
+ ],
+ "rui_ro": [
+  {
+   "muc": "Số liệu ước",
+   "noi_dung": "Kết quả 9 tháng là số ước của ban điều hành, chưa phải BCTC.",
+   "nguon": [
+    "bpl1026"
+   ]
+  },
+  {
+   "muc": "Thanh khoản cổ phiếu",
+   "noi_dung": "Cổ phiếu tự do chỉ 3,23%.",
+   "nguon": [
+    "bpl0626"
+   ]
+  }
+ ],
+ "gioi_thieu": "Tập đoàn cao su nhà nước, quỹ đất lớn nhất Việt Nam; ngoài mủ cao su còn chế biến gỗ và khu công nghiệp. Bộ Tài chính nắm 96,77%. Lợi nhuận 2026 ước vượt xa kế hoạch nhờ giá và sản lượng mủ.",
+ "kiem_soat": {
+  "nhom": [
+   "btc"
+  ],
+  "ten_nhom": "Bộ Tài chính (Nhà nước)",
+  "chu_thich_co_dong": "06/2026.",
+  "nguon_co_dong": [
+   "bpl0626"
+  ],
+  "ghi_chu": "21.458 cổ đông khác nắm 3,23%. GVR chưa đạt ngưỡng 10% cổ phiếu tự do nhưng vẫn giữ tư cách đại chúng theo quy định chuyển tiếp (Nghị định 57/2026).",
+  "nguon": [
+   "bpl0626"
+  ]
+ },
+ "no_vay": null
+}

@@ -1,0 +1,312 @@
+{
+ "phien_ban": "2026-12-22",
+ "ten": "Ngân hàng TMCP Lộc Phát Việt Nam",
+ "ma": "LPB",
+ "san": "HOSE",
+ "luu_y": "Chỉ dùng thông tin đã công bố công khai. Không phải khuyến nghị đầu tư.",
+ "nguon": {
+  "bpl1026": {
+   "ten": "Báo Pháp luật — LPBank báo lãi hơn 10.400 tỷ, tín dụng và huy động tăng trên 23%",
+   "ngay": "21/10/2026",
+   "url": "https://doanhnhan.baophapluat.vn/lpbank-lpb-bao-lai-hon-10-400-ty-dong-tang-truong-tin-dung-va-huy-dong-dat-tren-23.html",
+   "loai": "Báo chí"
+  },
+  "vt0726": {
+   "ten": "VietTimes — Ông Phạm Nhật Vượng và bà Phạm Thu Hương nắm gần 10% vốn LPBank",
+   "ngay": "27/07/2026",
+   "url": "https://viettimes.vn/ong-pham-nhat-vuong-va-ba-pham-thu-huong-nam-gan-10-von-lpbank-post203588.html",
+   "loai": "Báo chí"
+  },
+  "ndt0426": {
+   "ten": "Nhà Đầu tư — Ông Nguyễn Đức Thụy ứng cử HĐQT Sacombank (từng là Chủ tịch LPBank)",
+   "ngay": "21/04/2026",
+   "url": "https://nhadautu.vn/tong-giam-doc-nguyen-duc-thuy-ung-cu-vao-hdqt-sacombank-co-phieu-stb-tang-manh-d104460.html",
+   "loai": "Báo chí"
+  },
+  "vb_tt": {
+   "ten": "Vietbao — Hơn 306 triệu cổ phiếu LPBank giao dịch thỏa thuận, sắp đón cổ đông lớn mới?",
+   "ngay": "12/2026",
+   "url": "https://vietbao.vn/hon-306-trieu-co-phieu-lpbank-giao-dich-thoa-thuan-ngan-hang-sap-don-co-dong-lon-moi-615732.html",
+   "loai": "Báo chí"
+  }
+ },
+ "thuc_the": [
+  {
+   "id": "lpb",
+   "ten": "Ngân hàng TMCP Lộc Phát Việt Nam",
+   "loai": "ngan_hang",
+   "ma": "LPB",
+   "san": "HOSE",
+   "ngan": "LPBank",
+   "trungtam": true
+  },
+  {
+   "id": "pnv",
+   "ten": "Phạm Nhật Vượng",
+   "loai": "ca_nhan",
+   "vai": "Cổ đông; Chủ tịch Vingroup"
+  },
+  {
+   "id": "pth",
+   "ten": "Phạm Thu Hương",
+   "loai": "ca_nhan",
+   "vai": "Cổ đông; vợ ông Phạm Nhật Vượng"
+  },
+  {
+   "id": "vnpost",
+   "ten": "Tổng Công ty Bưu điện Việt Nam",
+   "loai": "nha_nuoc",
+   "ngan": "VNPost"
+  },
+  {
+   "id": "ndt",
+   "ten": "Nguyễn Đức Thụy",
+   "loai": "ca_nhan",
+   "vai": "Cựu Chủ tịch HĐQT (2022–2025); nay là Tổng Giám đốc Sacombank"
+  }
+ ],
+ "quan_he": [
+  {
+   "tu": "pth",
+   "den": "lpb",
+   "loai": "so_huu",
+   "ty_le": 4.965,
+   "ngay": "07/2026",
+   "nguon": [
+    "vt0726"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Hơn 148 triệu cổ phiếu."
+  },
+  {
+   "tu": "pnv",
+   "den": "lpb",
+   "loai": "so_huu",
+   "ty_le": 4.894,
+   "ngay": "23/06/2026",
+   "nguon": [
+    "vt0726"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "146,2 triệu cổ phiếu; xuất hiện lần đầu trong danh sách cập nhật 23/06/2026."
+  },
+  {
+   "tu": "pth",
+   "den": "pnv",
+   "loai": "gia_dinh",
+   "ty_le": null,
+   "ngay": "",
+   "nguon": [
+    "vt0726"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Vợ"
+  },
+  {
+   "tu": "vnpost",
+   "den": "lpb",
+   "loai": "so_huu",
+   "ty_le": 6.537,
+   "ngay": "07/2026",
+   "nguon": [
+    "vt0726"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Hơn 195,2 triệu cổ phiếu."
+  },
+  {
+   "tu": "ndt",
+   "den": "lpb",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "2022–2025",
+   "nguon": [
+    "vt0726",
+    "ndt0426"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "",
+   "chuc": "Cựu Chủ tịch HĐQT"
+  }
+ ],
+ "tai_chinh": {
+  "chinh": [
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 10421,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+gần 9%; ≈70% kế hoạch 14.982 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 694183,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+29% so với cùng kỳ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Cho vay khách hàng",
+    "gia_tri": 481570,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+23% từ đầu năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tỷ lệ nợ xấu",
+    "gia_tri": 1.87,
+    "don_vi": "%",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   }
+  ],
+  "quy": [
+   {
+    "ky": "6T/2026",
+    "gia_tri": 5973,
+    "so_quy": 2,
+    "nguon": [
+     "bpl1026"
+    ],
+    "cach_tinh": "= 9T (10.421) − Q3 (4.448)",
+    "tin_cay": "trung_binh"
+   },
+   {
+    "ky": "Q3/2026",
+    "gia_tri": 4448,
+    "nguon": [
+     "bpl1026"
+    ],
+    "ghi": "+29%"
+   }
+  ],
+  "kqkd": [
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 4448,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+29%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 10421,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế kế hoạch",
+    "gia_tri": 14982,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   }
+  ],
+  "can_doi": [
+   {
+    "chi_tieu": "Huy động thị trường 1",
+    "gia_tri": 520976,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+30% từ đầu năm",
+    "cach_tinh": ""
+   }
+  ],
+  "tinh_ra": [],
+  "ten_quy": "Lợi nhuận trước thuế"
+ },
+ "hoat_dong": [],
+ "su_kien": [
+  {
+   "ngay": "2026-06-23",
+   "noi_dung": "Ông Phạm Nhật Vượng xuất hiện trong danh sách cổ đông trên 1% (4,894%)",
+   "loai": "von",
+   "nguon": [
+    "vt0726"
+   ]
+  },
+  {
+   "ngay": "2026-10-21",
+   "noi_dung": "KQKD 9 tháng: LNTT 10.421 tỷ, đạt 70% kế hoạch",
+   "loai": "ket_qua",
+   "nguon": [
+    "bpl1026"
+   ]
+  }
+ ],
+ "doi_chieu": [],
+ "chua_co": [
+  "Chủ tịch HĐQT và Tổng Giám đốc hiện tại (sau khi ông Nguyễn Đức Thụy rời LPBank).",
+  "Bên mua 306 triệu cổ phiếu thỏa thuận 12/2026.",
+  "Danh sách đầy đủ cổ đông trên 1%."
+ ],
+ "rui_ro": [
+  {
+   "muc": "Thay đổi cổ đông lớn",
+   "noi_dung": "Nhóm cổ đông mới (gia đình ông Phạm Nhật Vượng) và các giao dịch thỏa thuận lớn cuối 2026 có thể thay đổi quyền kiểm soát.",
+   "nguon": [
+    "vt0726",
+    "vb_tt"
+   ]
+  }
+ ],
+ "gioi_thieu": "Ngân hàng tư nhân, trước là Ngân hàng Bưu điện Liên Việt. Tổng Công ty Bưu điện Việt Nam là cổ đông tổ chức lớn. Từ 06/2026 vợ chồng ông Phạm Nhật Vượng (Vingroup) thành cổ đông, nắm gần 10%.",
+ "kiem_soat": {
+  "nhom": [
+   "pnv",
+   "pth"
+  ],
+  "ten_nhom": "Vợ chồng ông Phạm Nhật Vượng",
+  "chu_thich_co_dong": "Danh sách cổ đông trên 1% cập nhật 07/2026.",
+  "nguon_co_dong": [
+   "vt0726"
+  ],
+  "ghi_chu": "Vợ chồng ông Vượng nắm gần 9,86%, lớn hơn Bưu điện Việt Nam (6,54%). Cuối 12/2026 có hơn 306 triệu cổ phiếu giao dịch thỏa thuận, báo chí đặt câu hỏi về cổ đông lớn mới.",
+  "nguon": [
+   "vt0726",
+   "vb_tt"
+  ]
+ },
+ "no_vay": null
+}

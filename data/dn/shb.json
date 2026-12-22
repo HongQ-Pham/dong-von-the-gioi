@@ -1,0 +1,380 @@
+{
+ "phien_ban": "2026-12-22",
+ "ten": "Ngân hàng TMCP Sài Gòn – Hà Nội",
+ "ma": "SHB",
+ "san": "HOSE",
+ "luu_y": "Chỉ dùng thông tin đã công bố công khai. Không phải khuyến nghị đầu tư.",
+ "nguon": {
+  "vnn1026": {
+   "ten": "Việt Nam News — SHB báo lợi nhuận tăng 17%, hoàn tất phát hành cổ phiếu",
+   "ngay": "10/2026",
+   "url": "https://vietnamnews.vn/economy/1802316/shb-reports-17-profit-growth-completes-share-issuance.html",
+   "loai": "Báo chí"
+  },
+  "vcci1024": {
+   "ten": "VCCI — Tập đoàn T&T sở hữu gần 8% cổ phần SHB (danh sách cổ đông trên 1%)",
+   "ngay": "25/10/2024",
+   "url": "https://vcci.com.vn/tin-tuc/tap-doan-tt-so-huu-gan-8-co-phan-shb",
+   "loai": "Báo chí"
+  },
+  "cafef0726": {
+   "ten": "CafeF — SHB lãi hơn 9.000 tỷ trong 6 tháng, hoàn thành 51% kế hoạch năm",
+   "ngay": "31/07/2026",
+   "url": "https://cafef.vn/shb-lai-hon-9000-ty-dong-trong-6-thang-hoan-thanh-51-ke-hoach-nam-188260731123736395.chn",
+   "loai": "Báo chí"
+  },
+  "vnn_q1": {
+   "ten": "VietNamNet — Quý I/2026, SHB báo lãi trước thuế 4.656 tỷ",
+   "ngay": "04/2026",
+   "url": "https://vietnamnet.vn/quy-i-2026-ngan-hang-shb-bao-lai-truoc-thue-4-656-ty-dong-2515004.html",
+   "loai": "Báo chí"
+  }
+ },
+ "thuc_the": [
+  {
+   "id": "shb",
+   "ten": "Ngân hàng TMCP Sài Gòn – Hà Nội",
+   "loai": "ngan_hang",
+   "ma": "SHB",
+   "san": "HOSE",
+   "ngan": "SHB",
+   "trungtam": true,
+   "mo_ta": "Vốn điều lệ hơn 53.400 tỷ đồng sau đợt phát hành 750 triệu cổ phiếu (2026)."
+  },
+  {
+   "id": "dqh",
+   "ten": "Đỗ Quang Hiển",
+   "loai": "ca_nhan",
+   "vai": "Chủ tịch HĐQT"
+  },
+  {
+   "id": "dqv",
+   "ten": "Đỗ Quang Vinh",
+   "loai": "ca_nhan",
+   "vai": "Con trai ông Đỗ Quang Hiển; cổ đông",
+   "an_vai": true
+  },
+  {
+   "id": "dvq",
+   "ten": "Đỗ Vinh Quang",
+   "loai": "ca_nhan",
+   "vai": "Con trai ông Đỗ Quang Hiển; cổ đông",
+   "an_vai": true
+  },
+  {
+   "id": "dtth",
+   "ten": "Đỗ Thị Thu Hà",
+   "loai": "ca_nhan",
+   "vai": "Cổ đông trên 1%",
+   "an_vai": true
+  },
+  {
+   "id": "tt",
+   "ten": "CTCP Tập đoàn T&T",
+   "loai": "holding",
+   "ngan": "T&T Group",
+   "mo_ta": "Tập đoàn do ông Đỗ Quang Hiển sáng lập."
+  },
+  {
+   "id": "shs",
+   "ten": "CTCP Chứng khoán Sài Gòn – Hà Nội (SHS)",
+   "loai": "cong_ty",
+   "nganh": "Chứng khoán",
+   "ngan": "SHS"
+  }
+ ],
+ "quan_he": [
+  {
+   "tu": "tt",
+   "den": "shb",
+   "loai": "so_huu",
+   "ty_le": 7.85,
+   "ngay": "10/2024",
+   "nguon": [
+    "vcci1024"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "dqh",
+   "den": "shb",
+   "loai": "so_huu",
+   "ty_le": 2.72,
+   "ngay": "10/2024",
+   "nguon": [
+    "vcci1024"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "dqv",
+   "den": "shb",
+   "loai": "so_huu",
+   "ty_le": 2.77,
+   "ngay": "10/2024",
+   "nguon": [
+    "vcci1024"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "dvq",
+   "den": "shb",
+   "loai": "so_huu",
+   "ty_le": 2.93,
+   "ngay": "10/2024",
+   "nguon": [
+    "vcci1024"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "dtth",
+   "den": "shb",
+   "loai": "so_huu",
+   "ty_le": 2.03,
+   "ngay": "10/2024",
+   "nguon": [
+    "vcci1024"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "shs",
+   "den": "shb",
+   "loai": "so_huu",
+   "ty_le": 1.46,
+   "ngay": "10/2024",
+   "nguon": [
+    "vcci1024"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "dqh",
+   "den": "tt",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "",
+   "nguon": [
+    "vcci1024"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Người sáng lập"
+  },
+  {
+   "tu": "dqv",
+   "den": "dqh",
+   "loai": "gia_dinh",
+   "ty_le": null,
+   "ngay": "",
+   "nguon": [
+    "vcci1024"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "",
+   "chuc": "Con trai"
+  },
+  {
+   "tu": "dvq",
+   "den": "dqh",
+   "loai": "gia_dinh",
+   "ty_le": null,
+   "ngay": "",
+   "nguon": [
+    "vcci1024"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "",
+   "chuc": "Con trai"
+  },
+  {
+   "tu": "dqh",
+   "den": "shb",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "",
+   "nguon": [
+    "vcci1024"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Chủ tịch HĐQT"
+  }
+ ],
+ "tai_chinh": {
+  "chinh": [
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 14300,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "vnn1026"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "Ước tính; +17%; ≈81% kế hoạch năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 993500,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnn1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+11,4% từ cuối 2025",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Dư nợ tín dụng",
+    "gia_tri": 678500,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnn1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+9,5%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Huy động thị trường 1",
+    "gia_tri": 720800,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnn1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+12,2%",
+    "cach_tinh": ""
+   }
+  ],
+  "quy": [
+   {
+    "ky": "Q1/2026",
+    "gia_tri": 4656,
+    "nguon": [
+     "vnn_q1"
+    ]
+   }
+  ],
+  "kqkd": [
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 4656,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1/2026",
+    "nguon": [
+     "vnn_q1"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng thu nhập hoạt động",
+    "gia_tri": 26300,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "vnn1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+16%; ngoài lãi ≈30%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "ROE",
+    "gia_tri": 25.9,
+    "don_vi": "%",
+    "ky": "9T/2026",
+    "nguon": [
+     "vnn1026"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "Ước tính",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "CIR",
+    "gia_tri": 19.2,
+    "don_vi": "%",
+    "ky": "9T/2026",
+    "nguon": [
+     "vnn1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   }
+  ],
+  "can_doi": [],
+  "tinh_ra": [],
+  "ten_quy": "Lợi nhuận trước thuế"
+ },
+ "hoat_dong": [],
+ "su_kien": [
+  {
+   "ngay": "2026-07-31",
+   "noi_dung": "KQKD 6 tháng: lãi hơn 9.000 tỷ, đạt 51% kế hoạch năm",
+   "loai": "ket_qua",
+   "nguon": [
+    "cafef0726"
+   ]
+  },
+  {
+   "ngay": "2026-10",
+   "noi_dung": "Hội nghị nhà đầu tư: LNTT 9 tháng ước 14.300 tỷ; hoàn tất phát hành 750 triệu cổ phiếu",
+   "loai": "ket_qua",
+   "nguon": [
+    "vnn1026"
+   ]
+  }
+ ],
+ "doi_chieu": [],
+ "chua_co": [
+  "Tỷ lệ nợ xấu và CAR 30/09/2026.",
+  "Danh sách cổ đông trên 1% sau đợt phát hành 2026.",
+  "Tổng Giám đốc 2026.",
+  "LNTT Q2 và Q3/2026 tách riêng (số 6 tháng chỉ có \"hơn 9.000 tỷ\")."
+ ],
+ "rui_ro": [
+  {
+   "muc": "Tập trung sở hữu gia đình",
+   "noi_dung": "Nhóm ông Đỗ Quang Hiển và T&T chi phối HĐQT; tỷ lệ công khai mới nhất là 10/2024.",
+   "nguon": [
+    "vcci1024"
+   ]
+  }
+ ],
+ "gioi_thieu": "Ngân hàng do gia đình ông Đỗ Quang Hiển và Tập đoàn T&T chi phối. Chi phí hoạt động thấp nhất nhóm (CIR ≈19%). Năm 2026 hoàn tất phát hành 750 triệu cổ phiếu, vốn điều lệ vượt 53.400 tỷ.",
+ "kiem_soat": {
+  "nhom": [
+   "dqh",
+   "dqv",
+   "dvq",
+   "tt"
+  ],
+  "ten_nhom": "Gia đình ông Đỗ Quang Hiển và T&T",
+  "chu_thich_co_dong": "Danh sách cổ đông trên 1% công bố 10/2024; chưa có danh sách mới sau đợt phát hành 2026.",
+  "nguon_co_dong": [
+   "vcci1024"
+  ],
+  "ghi_chu": "Ông Hiển, hai con trai và T&T cộng lại khoảng 16,3% (10/2024). Thêm Thủ công mỹ nghệ và người liên quan 2,44%, SHS 1,46%.",
+  "nguon": [
+   "vcci1024"
+  ]
+ },
+ "no_vay": null
+}
