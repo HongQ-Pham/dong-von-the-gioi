@@ -240,13 +240,76 @@ html[data-theme=ivory] #lang-btn{background:#fffdf8;color:var(--mute)}
 #theme-btn{margin-left:6px}
 @media(max-width:1280px) and (min-width:761px){#gnav .nav-items>a{padding:0 7px;font-size:12.5px}}
 @media(max-width:760px){
- #gnav{display:flex;align-items:center;gap:4px;padding:4px 6px calc(4px + env(safe-area-inset-bottom))}
- #gnav .nav-items{display:flex!important;flex:1 1 auto;overflow-x:auto;scrollbar-width:none;scroll-snap-type:x proximity;gap:2px;width:auto}
- #gnav .nav-items>a{flex:0 0 auto;min-width:66px;width:auto!important;padding:4px 7px;scroll-snap-align:start}
- #lang-btn{height:38px;padding:0 7px;margin-left:2px;font-size:10.5px}
- #theme-btn{display:inline-flex!important;height:38px;padding:0 8px;margin-left:0;font-size:11px}
+ html,body{overflow-x:clip;max-width:100%}
+ #gnav{display:flex;align-items:center;gap:4px;width:100%;max-width:100vw;overflow:hidden;padding:4px 6px calc(4px + env(safe-area-inset-bottom))}
+ #gnav .nav-items{display:flex!important;flex:1 1 0;min-width:0;overflow-x:auto;scrollbar-width:none;scroll-snap-type:x proximity;gap:2px;width:auto}
+ #gnav .nav-items>a{flex:0 0 auto;min-width:60px;width:auto!important;padding:4px 6px;scroll-snap-align:start}
+ #lang-btn{height:38px;padding:0 7px;margin-left:2px;font-size:10.5px;flex:0 0 auto}
+ #theme-btn{display:inline-flex!important;height:38px;padding:0 8px;margin-left:0;font-size:11px;flex:0 0 auto}
+ .kpi .src{white-space:normal;max-width:100%;line-height:1.25}
 }
 #gnav .brand span{letter-spacing:.1em;font-size:15px}
+/* ===== Issue #53: Danh mục toàn HOSE, độ phủ & cảnh báo độ mới dữ liệu ===== */
+.mast-top{display:flex;align-items:center;gap:8px 10px;flex-wrap:wrap;margin:0 0 12px}
+.back-dir{display:inline-flex;align-items:center;gap:5px;padding:4px 10px;border-radius:999px;border:1px solid var(--line-hi);background:rgba(255,255,255,.035);color:var(--ink);font-size:12.5px;font-weight:500;text-decoration:none}
+.back-dir:hover{border-color:var(--gold);color:var(--gold)}
+.cov-pill,.fresh-pill{display:inline-flex;align-items:center;gap:6px;padding:4px 10px;border-radius:999px;border:1px solid var(--line);background:rgba(235,225,206,.04);color:var(--mute);font-size:12px;font-family:var(--mono)}
+.fresh-pill{color:var(--up);border-color:rgba(67,207,159,.32);background:rgba(67,207,159,.08)}
+.fresh-pill.stale{color:#f5a08c;border-color:rgba(238,124,104,.48);background:rgba(238,124,104,.13);font-weight:600}
+html[data-theme=ivory] .back-dir{background:#fffdf8}
+html[data-theme=ivory] .cov-pill{background:#efe7d8;color:#4a5160}
+html[data-theme=ivory] .fresh-pill{color:#0f7b5b;border-color:rgba(15,123,91,.34);background:rgba(15,123,91,.09)}
+html[data-theme=ivory] .fresh-pill.stale{color:#a82a20;border-color:rgba(184,55,44,.42);background:rgba(184,55,44,.1)}
+#dir-view{padding:26px 0 36px;border-bottom:0}
+.dir-head{display:flex;align-items:flex-end;justify-content:space-between;gap:16px 24px;flex-wrap:wrap;padding-bottom:18px;border-bottom:1px solid var(--line)}
+.dir-head h1{font-size:clamp(26px,3.6vw,38px);line-height:1.12}
+.dir-head p{margin:6px 0 0;color:var(--mute);max-width:64ch;font-size:14.5px}
+.cov-box{min-width:250px;flex:0 1 320px;padding:12px 14px;border-radius:12px;background:var(--panel);border:1px solid var(--line-hi)}
+.cov-row{display:flex;align-items:baseline;justify-content:space-between;gap:10px;font-size:13px}
+.cov-row b{font-family:var(--mono);font-size:16px;color:var(--gold)}
+.cov-row span{color:var(--mute)}
+.cov-bar{height:6px;border-radius:999px;background:rgba(235,225,206,.12);margin-top:8px;overflow:hidden}
+.cov-bar i{display:block;height:100%;border-radius:999px;background:linear-gradient(90deg,var(--gold),var(--up));transition:width .35s ease}
+.cov-sub{margin-top:6px;font-size:11.5px;color:var(--faint)}
+.dir-tools{display:flex;align-items:center;gap:8px 10px;flex-wrap:wrap;margin:18px 0 14px}
+.dir-tools input{flex:1 1 220px;min-width:0;height:36px;padding:0 13px;border-radius:999px;border:1px solid var(--line-hi);background:var(--panel);color:var(--ink);font-size:13.5px}
+.dir-tools input:focus{outline:none;border-color:var(--gold)}
+.dir-grp{display:inline-flex;gap:4px;flex-wrap:wrap}
+.dir-grp button{height:34px;padding:0 11px;border-radius:999px;border:1px solid var(--line);background:none;color:var(--mute);font-size:12.5px;font-weight:500;white-space:nowrap}
+.dir-grp button:hover{color:var(--ink);border-color:var(--line-hi)}
+.dir-grp button[aria-pressed=true]{background:rgba(217,176,97,.16);border-color:rgba(217,176,97,.5);color:var(--ink);font-weight:600}
+.dir-tools select{height:34px;padding:0 10px;border-radius:999px;border:1px solid var(--line-hi);background:var(--panel);color:var(--ink);font-size:12.5px;max-width:100%}
+.dir-count{margin:0 0 10px;font-size:12.5px;color:var(--mute);font-family:var(--mono)}
+.dir-tbl-wrap{border:1px solid var(--line);border-radius:12px;background:var(--panel);overflow:hidden}
+.dir-tbl{width:100%;border-collapse:collapse;font-size:14px}
+.dir-tbl th{padding:10px 12px;font-size:12px;text-transform:uppercase;letter-spacing:.04em;background:rgba(255,255,255,.02)}
+.dir-tbl td{padding:10px 12px;vertical-align:middle}
+.dir-tbl tbody tr.ready{cursor:pointer;transition:background .12s}
+.dir-tbl tbody tr.ready:hover{background:rgba(217,176,97,.08)}
+.dir-code{font-family:var(--mono);font-weight:700;color:var(--gold);text-decoration:none;font-size:14px;display:inline-block}
+.dir-code.dim{color:var(--mute);font-weight:600}
+.dir-name{font-weight:500;color:var(--ink);display:block;line-height:1.35}
+.dir-subm{display:none;font-size:11.5px;color:var(--mute);margin-top:2px}
+.tmp-tag{display:inline-block;margin-left:6px;padding:1px 6px;border-radius:4px;font-size:10.5px;font-weight:500;color:var(--mute);border:1px solid var(--line);vertical-align:1px}
+.st-badge{display:inline-flex;align-items:center;gap:5px;padding:3px 9px;border-radius:999px;font-size:12px;font-weight:600;white-space:nowrap}
+.st-ok{color:var(--up);background:rgba(67,207,159,.12);border:1px solid rgba(67,207,159,.35)}
+.st-wait{color:var(--mute);background:rgba(235,225,206,.05);border:1px solid var(--line)}
+.ro-tag{display:inline-block;padding:2px 7px;border-radius:5px;font-size:11.5px;font-family:var(--mono);color:var(--mute);border:1px solid var(--line);white-space:nowrap}
+.ro-tag.vn30{color:var(--gold);border-color:rgba(217,176,97,.4);background:rgba(217,176,97,.08)}
+.dir-empty{padding:28px 16px;text-align:center;color:var(--mute);font-size:14px}
+html[data-theme=ivory] .dir-grp button[aria-pressed=true]{background:rgba(155,44,59,.1);border-color:rgba(155,44,59,.4);color:#85202e}
+html[data-theme=ivory] .dir-tbl th{background:rgba(23,27,36,.03)}
+html[data-theme=ivory] .dir-tbl tbody tr.ready:hover{background:rgba(155,44,59,.06)}
+html[data-theme=ivory] .st-ok{color:#0f7b5b;background:rgba(15,123,91,.1);border-color:rgba(15,123,91,.32)}
+html[data-theme=ivory] .ro-tag.vn30{color:#85202e;border-color:rgba(155,44,59,.35);background:rgba(155,44,59,.07)}
+@media(max-width:760px){
+ .cov-box{min-width:0;width:100%;flex:1 1 100%}
+ .dir-tools input,.dir-tools select{width:100%;flex:1 1 100%}
+ .dir-tbl th.col-ind,.dir-tbl td.col-ind,.dir-tbl th.col-ro,.dir-tbl td.col-ro{display:none}
+ .dir-tbl td,.dir-tbl th{padding:9px 8px}
+ .dir-subm{display:block}
+ .st-badge{font-size:11px;padding:2px 7px}
+}
 </style>
 </head>
 <body>
@@ -280,7 +343,52 @@ html[data-theme=ivory] #lang-btn{background:#fffdf8;color:var(--mute)}
 </header>
 
 <main class="wrap">
+ <section id="dir-view" class="hide" aria-label="Danh mục doanh nghiệp niêm yết HOSE">
+  <div class="dir-head">
+   <div>
+    <h1 data-i18n="dn.dir.title">Danh mục doanh nghiệp niêm yết HOSE</h1>
+    <p data-i18n="dn.dir.sub">Bản đồ sở hữu, tài chính và nguồn công bố mở rộng dần từ VN30 ra toàn sàn HOSE.</p>
+   </div>
+   <div class="cov-box" aria-live="polite">
+    <div class="cov-row"><span id="dir-cov-lbl">Độ phủ hồ sơ</span><b id="dir-cov-num">—</b></div>
+    <div class="cov-bar"><i id="dir-cov-fill" style="width:0%"></i></div>
+    <div class="cov-sub" id="dir-cov-sub"></div>
+   </div>
+  </div>
+  <div class="dir-tools">
+   <input id="dir-q" type="search" placeholder="Lọc nhanh mã, tên doanh nghiệp, ngành…" data-i18n-ph="dn.dir.search" autocomplete="off">
+   <div class="dir-grp" id="dir-st" role="group" aria-label="Lọc theo trạng thái">
+    <button type="button" data-st="all" aria-pressed="true" data-i18n="dn.dir.all">Tất cả</button>
+    <button type="button" data-st="ready" aria-pressed="false" data-i18n="dn.dir.ready">Đầy đủ</button>
+    <button type="button" data-st="pending" aria-pressed="false" data-i18n="dn.dir.pending">Đang thu thập</button>
+   </div>
+   <div class="dir-grp" id="dir-ro" role="group" aria-label="Lọc theo rổ"></div>
+   <select id="dir-ind" aria-label="Lọc theo ngành"></select>
+  </div>
+  <p class="dir-count" id="dir-count"></p>
+  <div class="dir-tbl-wrap">
+   <table class="dir-tbl">
+    <thead>
+     <tr>
+      <th data-i18n="dn.dir.colCode">Mã</th>
+      <th data-i18n="dn.dir.colName">Doanh nghiệp</th>
+      <th class="col-ind" data-i18n="dn.dir.colInd">Ngành</th>
+      <th class="col-ro" data-i18n="dn.dir.colBasket">Rổ</th>
+      <th data-i18n="dn.dir.colStatus">Trạng thái</th>
+     </tr>
+    </thead>
+    <tbody id="dir-tb"></tbody>
+   </table>
+  </div>
+ </section>
+
+ <div id="prof-view">
  <div class="mast">
+  <div class="mast-top">
+   <a class="back-dir" href="doanh-nghiep.html" data-i18n="dn.dir.back">← Danh mục toàn HOSE</a>
+   <span class="cov-pill" id="prof-cov"></span>
+   <span class="fresh-pill hide" id="prof-fresh"></span>
+  </div>
   <div class="who"><h1 id="nm">Đang tải…</h1><span class="tick" id="tk"></span></div>
   <p class="lede" id="lede"></p>
   <div class="kpis" id="kpis"></div>
@@ -367,6 +475,7 @@ html[data-theme=ivory] #lang-btn{background:#fffdf8;color:var(--mute)}
    <div><b>Qichacha, Tianyancha</b><span>Trung Quốc · bản đồ cổ phần, người kiểm soát thực tế</span><p>Mượn bản đồ thâm nhập cổ phần và cảnh báo sở hữu chéo, rủi ro bên liên quan.</p></div>
   </div>
  </section>
+ </div>
 </main>
 <footer class="wrap" id="foot"></footer>
 

@@ -7,9 +7,101 @@ const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&g
 const hide=(sel,yes=true)=>{const el=typeof sel==='string'?$(sel):sel;if(el)el.classList.toggle('hide',yes)};
 const getJ=async u=>{if(window.DN_INLINE&&window.DN_INLINE[u])return window.DN_INLINE[u];const r=await fetch(u,{cache:'no-cache'});if(!r.ok)throw new Error(r.status);return r.json()};
 
-let LIST=[];try{LIST=(await getJ('data/dn/danh-sach.json')).cong_ty}catch(e){}
-const want=(new URLSearchParams(location.search).get('ma')||'VIC').toUpperCase();
-const item=LIST.find(c=>c.ma===want&&c.tep)||LIST.find(c=>c.ma==='VIC')||{ma:'VIC',tep:'vingroup.json'};
+let META={},LIST=[],QUAL=null;
+try{META=await getJ('data/dn/danh-sach.json');LIST=META.cong_ty||[]}catch(e){}
+try{const rq=await fetch('data/chat-luong-dn.json',{cache:'no-cache'});if(rq.ok)QUAL=await rq.json()}catch(e){}
+const isEn=()=>!!(window.DVLang&&DVLang.isEn());
+const normTxt=s=>String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/đ/g,'d').replace(/Đ/g,'D').toLowerCase();
+const fmtIso=s=>{if(!s||!/^\d{4}-\d{2}-\d{2}/.test(s))return '';const p=s.slice(0,10).split('-');return `${p[2]}/${p[1]}/${p[0]}`};
+const isStale=s=>{if(!s)return false;const t=Date.parse(s);return Number.isFinite(t)&&(Date.now()-t)>365*86400e3};
+const covHave=QUAL?.do_phu?.co_ho_so??LIST.filter(c=>c.tep).length;
+const covTotal=QUAL?.do_phu?.tong??LIST.length;
+const covPct=covTotal?Math.round(covHave*100/covTotal):0;
+
+const rawMa=(new URLSearchParams(location.search).get('ma')||'').trim().toUpperCase();
+if(!rawMa&&$('#dir-view')){
+ hide('#prof-view',true);hide('#secnav',true);hide('#dir-view',false);
+ let stF='all',roF='all',indF='all';
+ const ros=[...new Set(LIST.map(c=>c.ro).filter(Boolean))];
+ const inds=[...new Set(LIST.map(c=>c.nganh).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'vi'));
+ const hasNoInd=LIST.some(c=>!c.nganh);
+ const renderCov=()=>{
+  const en=isEn();
+  document.title=en?'HOSE Listed Companies Directory — Capveyn':'Danh mục doanh nghiệp niêm yết HOSE — Capveyn';
+  if($('#dir-cov-lbl'))$('#dir-cov-lbl').textContent=en?'Profile coverage':'Độ phủ hồ sơ';
+  if($('#dir-cov-num'))$('#dir-cov-num').textContent=en?`${covHave}/${covTotal} profiles (${covPct}%)`:`Đã có ${covHave}/${covTotal} hồ sơ (${covPct}%)`;
+  if($('#dir-cov-fill'))$('#dir-cov-fill').style.width=covPct+'%';
+  if($('#dir-cov-sub'))$('#dir-cov-sub').textContent=en?`Updated ${fmtIso(META.cap_nhat)||META.cap_nhat||''} · Expanding daily across HOSE`:`Cập nhật ${fmtIso(META.cap_nhat)||META.cap_nhat||''} · Bổ sung hồ sơ mới hằng ngày`;
+  const roWrap=$('#dir-ro');
+  if(roWrap){
+   roWrap.innerHTML=[['all',en?'All indices':'Mọi rổ'],...ros.map(r=>[r,r==='VN30'?'VN30':(en?'Top 100 HOSE':'Top 100 HOSE')])].map(([v,lbl])=>`<button type="button" data-ro="${esc(v)}" aria-pressed="${roF===v}">${esc(lbl)}</button>`).join('');
+   roWrap.onclick=e=>{const b=e.target.closest('button');if(!b)return;roF=b.dataset.ro;roWrap.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x.dataset.ro===roF));renderRows()};
+  }
+  const indSel=$('#dir-ind');
+  if(indSel){
+   const cur=indF;
+   indSel.innerHTML=`<option value="all">${en?'All sectors':'Mọi ngành'}</option>`+inds.map(x=>`<option value="${esc(x)}">${esc(x)}</option>`).join('')+(hasNoInd?`<option value="__none">${en?'Unclassified':'Chưa phân ngành'}</option>`:'');
+   indSel.value=cur;
+  }
+ };
+ const renderRows=()=>{
+  const en=isEn(),q=normTxt($('#dir-q')?.value.trim()||'');
+  const rows=LIST.filter(c=>{
+   if(stF==='ready'&&!c.tep)return false;
+   if(stF==='pending'&&c.tep)return false;
+   if(roF!=='all'&&c.ro!==roF)return false;
+   if(indF==='__none'&&c.nganh)return false;
+   if(indF!=='all'&&indF!=='__none'&&c.nganh!==indF)return false;
+   if(q&&!normTxt([c.ma,c.ten,c.nganh,c.ro].join(' ')).includes(q))return false;
+   return true;
+  });
+  if($('#dir-count'))$('#dir-count').textContent=en?`Showing ${rows.length} / ${LIST.length} companies`:`Hiển thị ${rows.length} / ${LIST.length} doanh nghiệp`;
+  const tb=$('#dir-tb');if(!tb)return;
+  if(!rows.length){tb.innerHTML=`<tr><td colspan="5" class="dir-empty">${en?'No matching companies found.':'Không tìm thấy doanh nghiệp phù hợp với bộ lọc.'}</td></tr>`;return}
+  tb.innerHTML=rows.map(c=>{
+   const ok=!!c.tep;
+   const qm=QUAL?.ho_so?.[c.ma];
+   const ownDt=qm?.so_huu_moi_nhat?fmtIso(qm.so_huu_moi_nhat):'';
+   const stale=qm?.so_huu_moi_nhat&&isStale(qm.so_huu_moi_nhat);
+   const roShort=c.ro==='VN30'?'VN30':'Top 100';
+   const indTxt=c.nganh||(en?'—':'—');
+   const stBadge=ok?`<span class="st-badge st-ok">${en?'Complete':'Đầy đủ'}</span>`:`<span class="st-badge st-wait">${en?'In progress':'Đang thu thập'}</span>`;
+   const subMeta=[c.nganh||'',roShort,ownDt?(en?`Own: ${ownDt}`:`Sở hữu: ${ownDt}`):''].filter(Boolean).join(' · ');
+   const tmpTag=c.ten_tam?`<span class="tmp-tag">${en?'Temp name':'Tên tạm'}</span>`:'';
+   const staleDot=stale?` <span title="${en?'Ownership disclosure older than 1 year':'Số liệu sở hữu cũ hơn 1 năm'}" style="color:var(--risk)">●</span>`:'';
+   return `<tr class="${ok?'ready':'pending'}"${ok?` data-ma="${esc(c.ma)}"`:''}>
+    <td>${ok?`<a class="dir-code" href="?ma=${esc(c.ma)}">${esc(c.ma)}</a>`:`<span class="dir-code dim">${esc(c.ma)}</span>`}</td>
+    <td><span class="dir-name">${esc(c.ten)}${tmpTag}${staleDot}</span><span class="dir-subm">${esc(subMeta)}</span></td>
+    <td class="col-ind">${esc(indTxt)}</td>
+    <td class="col-ro"><span class="ro-tag${c.ro==='VN30'?' vn30':''}">${esc(roShort)}</span></td>
+    <td>${stBadge}</td>
+   </tr>`;
+  }).join('');
+  tb.querySelectorAll('tr.ready').forEach(tr=>tr.onclick=e=>{if(!e.target.closest('a'))location.search='?ma='+encodeURIComponent(tr.dataset.ma)});
+ };
+ $('#dir-q')?.addEventListener('input',renderRows);
+ $('#dir-ind')?.addEventListener('change',e=>{indF=e.target.value;renderRows()});
+ $('#dir-st')?.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;stF=b.dataset.st;$('#dir-st').querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x.dataset.st===stF));renderRows()});
+ renderCov();renderRows();
+ addEventListener('dv:lang',()=>{renderCov();renderRows()});
+ if($('#foot'))$('#foot').innerHTML=`Capveyn · Danh mục doanh nghiệp HOSE · cập nhật ${esc(fmtIso(META.cap_nhat)||META.cap_nhat||'')}. Đã có ${covHave}/${covTotal} hồ sơ. Dữ liệu: <a href="data/dn/danh-sach.json">danh-sach.json</a>.`;
+ return;
+}
+
+const want=rawMa||'VIC';
+const foundInList=LIST.find(c=>c.ma===want);
+const item=(foundInList&&foundInList.tep)?foundInList:(!foundInList?(LIST.find(c=>c.ma==='VIC')||{ma:'VIC',tep:'vingroup.json'}):null);
+if($('#prof-cov'))$('#prof-cov').textContent=isEn()?`Coverage: ${covHave}/${covTotal} profiles`:`Đã có ${covHave}/${covTotal} hồ sơ`;
+if(!item){
+ hide('#secnav',true);
+ $('#nm').textContent=`${foundInList.ma} — ${foundInList.ten}`;
+ $('#tk').textContent=foundInList.ro||'HOSE';
+ $('#lede').textContent=isEn()?'This company profile is currently being collected from public filings.':'Hồ sơ doanh nghiệp này đang được thu thập từ báo cáo công bố công khai.';
+ $('#kpis').innerHTML='';
+ $('#warn').innerHTML=`<a class="back-dir" href="doanh-nghiep.html">${isEn()?'← Back to HOSE Directory':'← Quay lại Danh mục toàn HOSE'}</a>`;
+ document.querySelectorAll('#prof-view section').forEach(s=>hide(s,true));
+ return;
+}
 let D;
 try{D=await getJ('data/dn/'+item.tep)}
 catch(e){$('#nm').textContent='Không tải được dữ liệu';$('#insp').innerHTML='<p>Mở trang qua máy chủ web (ví dụ <code>python -m http.server</code>), không mở trực tiếp tệp.</p>';return}
@@ -23,8 +115,23 @@ const tin=t=>t==='trung_binh'?'<span class="chk" title="Độ tin cậy trung b�
 const label=e=>e.ngan||e.ten;
 const TC=D.tai_chinh||{};
 
+/* ---- độ mới số liệu sở hữu từ data/chat-luong-dn.json (nếu có) ---- */
+(function(){
+ const qInfo=QUAL?.ho_so?.[D.ma||item.ma];
+ const ownIso=qInfo?.so_huu_moi_nhat||'';
+ const finIso=qInfo?.tai_chinh_moi_nhat||'';
+ const fp=$('#prof-fresh');if(!fp||!ownIso)return;
+ const stale=isStale(ownIso);
+ const ownTxt=fmtIso(ownIso)||ownIso;
+ const finTxt=finIso?fmtIso(finIso):'';
+ fp.classList.remove('hide');
+ fp.classList.toggle('stale',stale);
+ fp.textContent=(stale?'⚠ ':'')+`Số liệu sở hữu tại ${ownTxt}`+(finTxt?` · BCTC ${finTxt}`:'');
+ if(stale)fp.title='Số liệu sở hữu cũ hơn 1 năm (một số ngân hàng không còn công bố danh sách cổ đông trên 1% từ 07/2024).';
+})();
+
 /* ---- đầu trang ---- */
-document.title='Bản đồ doanh nghiệp · '+(C.ngan||D.ten);
+document.title=(C.ngan||D.ten)+' — Capveyn';
 $('#nm').textContent=D.ten;$('#tk').textContent=(D.san||C.san||'')+': '+(D.ma||C.ma||'');
 $('#lede').textContent=D.gioi_thieu||C.mo_ta||'';
 $('#ksh').textContent='Ai kiểm soát '+(C.ngan||D.ten);$('#shh').textContent='Cổ đông lớn của '+(D.ma||C.ma);
@@ -155,7 +262,7 @@ function renderList(){const q=norm(fq.value.trim());if(!q){fl.classList.remove('
  list=[...a,...b];act=list.length?0:-1;
  fl.innerHTML=list.length?list.map((x,i)=>x.k==='e'?`<li role="option" id="o${i}" aria-selected="${i===act}" data-i="${i}"><span>${esc(x.e.ten)}</span><small>${esc(x.e.ma||kindTxt(x.e).split(' · ')[0])}</small></li>`
   :`<li role="option" id="o${i}" aria-selected="${i===act}" data-i="${i}"><span>${esc(x.c.ma)} · ${esc(x.c.ten)}</span><small>${x.c.tep?'Mở hồ sơ':'Đang thu thập'}</small></li>`).join('')
-  :`<li class="none">Chưa có. Hiện có ${LIST.filter(c=>c.tep).length} hồ sơ; các mã VN30 khác đang được thu thập dần.</li>`;
+  :`<li class="none">Chưa có. Đã có ${covHave}/${covTotal} hồ sơ (${covPct}%); các mã còn lại đang được bổ sung dần.</li>`;
  fl.classList.add('on')}
 function pick(i){const x=list[i];if(!x)return;fq.value='';fl.classList.remove('on');
  if(x.k==='c'){if(x.c.tep)location.search='?ma='+x.c.ma;return}
