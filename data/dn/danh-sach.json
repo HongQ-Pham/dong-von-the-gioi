@@ -375,93 +375,83 @@
   },
   {
    "ma": "VND",
-   "ten": "VNDIRECT Securities Corp",
-   "nganh": "",
+   "ten": "CTCP Chứng khoán VNDIRECT",
+   "nganh": "Chứng khoán",
    "ro": "Top 100 vốn hóa HOSE",
-   "tep": null,
-   "thu_tu": 22,
-   "ten_tam": true
+   "tep": "vnd.json",
+   "thu_tu": 22
   },
   {
    "ma": "VCI",
-   "ten": "Viet Capital Securities JSC",
-   "nganh": "",
+   "ten": "CTCP Chứng khoán Vietcap",
+   "nganh": "Chứng khoán",
    "ro": "Top 100 vốn hóa HOSE",
-   "tep": null,
-   "thu_tu": 23,
-   "ten_tam": true
+   "tep": "vci.json",
+   "thu_tu": 23
   },
   {
    "ma": "HAG",
-   "ten": "Hoang Anh Gia Lai JSC",
-   "nganh": "",
+   "ten": "CTCP Hoàng Anh Gia Lai",
+   "nganh": "Nông nghiệp (trái cây, cà phê, chăn nuôi)",
    "ro": "Top 100 vốn hóa HOSE",
-   "tep": null,
-   "thu_tu": 24,
-   "ten_tam": true
+   "tep": "hag.json",
+   "thu_tu": 24
   },
   {
    "ma": "VGC",
-   "ten": "Viglacera Corp JSC",
-   "nganh": "",
+   "ten": "Tổng Công ty Viglacera – CTCP",
+   "nganh": "Bất động sản khu công nghiệp, vật liệu xây dựng",
    "ro": "Top 100 vốn hóa HOSE",
-   "tep": null,
-   "thu_tu": 25,
-   "ten_tam": true
+   "tep": "vgc.json",
+   "thu_tu": 25
   },
   {
    "ma": "KDH",
-   "ten": "Khang Dien House Trading and Investment JSC",
-   "nganh": "",
+   "ten": "CTCP Đầu tư và Kinh doanh Nhà Khang Điền",
+   "nganh": "Bất động sản nhà ở",
    "ro": "Top 100 vốn hóa HOSE",
-   "tep": null,
-   "thu_tu": 26,
-   "ten_tam": true
+   "tep": "kdh.json",
+   "thu_tu": 26
   },
   {
    "ma": "PVD",
-   "ten": "PetroVietnam Drilling & Well Service Corp",
-   "nganh": "",
+   "ten": "Tổng Công ty CP Khoan và Dịch vụ Khoan Dầu khí",
+   "nganh": "Dịch vụ khoan dầu khí",
    "ro": "Top 100 vốn hóa HOSE",
-   "tep": null,
-   "thu_tu": 27,
-   "ten_tam": true
+   "tep": "pvd.json",
+   "thu_tu": 27
   },
   {
    "ma": "DCM",
-   "ten": "Petrovietnam Camau Fertilizer",
-   "nganh": "",
+   "ten": "Tổng Công ty Phân bón Dầu khí Cà Mau",
+   "nganh": "Phân bón (urê, NPK)",
    "ro": "Top 100 vốn hóa HOSE",
-   "tep": null,
-   "thu_tu": 28,
-   "ten_tam": true
+   "tep": "dcm.json",
+   "thu_tu": 28
   },
   {
    "ma": "KDC",
-   "ten": "Kido Group Corp",
-   "nganh": "",
+   "ten": "CTCP Tập đoàn KIDO",
+   "nganh": "Thực phẩm thiết yếu (dầu ăn, thực phẩm đóng gói)",
    "ro": "Top 100 vốn hóa HOSE",
-   "tep": null,
-   "thu_tu": 29,
-   "ten_tam": true
+   "tep": "kdc.json",
+   "thu_tu": 29
   },
   {
    "ma": "DPM",
-   "ten": "PetroVietnam Fertilizer and Chemicals Corp",
-   "nganh": "",
+   "ten": "Tổng Công ty Phân bón và Hóa chất Dầu khí – CTCP",
+   "nganh": "Phân bón và hóa chất",
    "ro": "Top 100 vốn hóa HOSE",
-   "tep": null,
-   "thu_tu": 30,
-   "ten_tam": true
+   "tep": "dpm.json",
+   "thu_tu": 30
   },
   {
    "ma": "BAF",
-   "ten": "BAF Viet Nam Agriculture JSC",
-   "nganh": "",
+   "ten": "CTCP Nông nghiệp BAF Việt Nam",
+   "nganh": "Chăn nuôi heo, thức ăn chăn nuôi, thực phẩm",
    "ro": "Top 100 vốn hóa HOSE",
-   "tep": null,
-   "thu_tu": 31,
-   "ten_tam": true
+   "tep": "baf.json",
+   "thu_tu": 31
   },
   {
    "ma": "DXG",

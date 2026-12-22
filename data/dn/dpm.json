@@ -1,0 +1,1270 @@
+{
+ "phien_ban": "2026-12-22",
+ "ten": "Tổng Công ty Phân bón và Hóa chất Dầu khí – CTCP",
+ "ma": "DPM",
+ "san": "HOSE",
+ "luu_y": "Chỉ dùng thông tin đã công bố công khai. Không phải khuyến nghị đầu tư.",
+ "nguon": {
+  "bpl0526": {
+   "ten": "Báo Pháp luật — Đạm Phú Mỹ (DPM) báo lãi quý I/2026 tăng gần gấp đôi cùng kỳ",
+   "ngay": "05/05/2026",
+   "url": "https://doanhnhan.baophapluat.vn/dam-phu-my-dpm-bao-lai-quy-i-2026-tang-gan-gap-doi-cung-ky.html",
+   "loai": "Báo chí"
+  },
+  "tp0526": {
+   "ten": "Tiền Phong — PVFCCo - Phú Mỹ (DPM) đặt doanh thu 17.600 tỷ đồng và tăng tốc chuyển dịch xanh",
+   "ngay": "08/05/2026",
+   "url": "https://tienphong.vn/pvfcco-phu-my-dpm-dat-doanh-thu-17-600-ty-dong-va-tang-toc-chuyen-dich-xanh-post1841682.html",
+   "loai": "Báo chí"
+  },
+  "tct0426": {
+   "ten": "Tạp chí Công Thương — PVFCCo - Phú Mỹ đặt mục tiêu doanh thu 17.600 tỷ đồng, tăng tốc chuyển dịch xanh",
+   "ngay": "23/04/2026",
+   "url": "https://tapchicongthuong.vn/pvfcco-phu-my-dat-muc-tieu-doanh-thu-17-600-ty-dong--tang-toc-chuyen-dich-xanh-512418.htm",
+   "loai": "Báo chí"
+  },
+  "tct0426b": {
+   "ten": "Tạp chí Công Thương — PVFCCo tái bổ nhiệm lãnh đạo cấp cao, tăng cường ổn định quản trị",
+   "ngay": "14/04/2026",
+   "url": "https://tapchicongthuong.vn/pvfcco-tai-bo-nhiem-lanh-dao-cap-cao--tang-cuong-on-dinh-quan-tri-510062.htm",
+   "loai": "Báo chí"
+  },
+  "bpl0326": {
+   "ten": "Báo Pháp luật — Phân bón và Hóa chất Dầu khí (DPM) đặt mục tiêu lãi năm 2026 đạt 680 tỷ đồng, sắp chi nghìn tỷ trả cổ tức",
+   "ngay": "31/03/2026",
+   "url": "https://doanhnhan.baophapluat.vn/phan-bon-va-hoa-chat-dau-khi-dpm-dat-muc-tieu-lai-nam-2026-dat-680-ty-dong-sap-chi-nghin-ty-tra-co-tuc.html",
+   "loai": "Báo chí"
+  },
+  "bpl0726": {
+   "ten": "Báo Pháp luật — Sản lượng tiêu thụ vượt mốc 970.000 tấn, Đạm Phú Mỹ (DPM) chốt quyền chia cổ tức 15% bằng tiền mặt",
+   "ngay": "17/07/2026",
+   "url": "https://doanhnhan.baophapluat.vn/san-luong-tieu-thu-vuot-moc-970-000-tan-dam-phu-my-dpm-chot-quyen-chia-co-tuc-15-bang-tien-mat.html",
+   "loai": "Báo chí"
+  },
+  "nqs0726": {
+   "ten": "Người Quan sát — Giá urê tăng mạnh, Đạm Phú Mỹ (DPM) báo lãi đột biến, ôm hơn 10.000 tỷ đồng tiền gửi ngân hàng",
+   "ngay": "30/07/2026",
+   "url": "https://nguoiquansat.vn/gia-ure-tang-manh-dam-phu-my-dpm-bao-lai-dot-bien-om-hon-10-000-ty-dong-tien-gui-ngan-hang-307425.html",
+   "loai": "Báo chí"
+  },
+  "acbs0826": {
+   "ten": "ACBS — DPM: Cập nhật nhanh KQKD quý II/2026",
+   "ngay": "05/08/2026",
+   "url": "https://acbs.com.vn/acbsmedia/2026/08/DPM_Cap-nhat-nhanh-05.08.2026.pdf",
+   "loai": "Công ty chứng khoán"
+  },
+  "sb0826": {
+   "ten": "Stockbiz (dẫn KIS) — DPM: lộ lý do khiến Đạm Phú Mỹ khó lặp lại mức lãi kỷ lục ở quý II",
+   "ngay": "20/08/2026",
+   "url": "https://stockbiz.vn/tin-tuc/dpm-lo-ly-do-khien-dam-phu-my-kho-lap-lai-muc-lai-ky-luc-o-quy-ii/41514250",
+   "loai": "Tổng hợp thị trường"
+  },
+  "nqs0826": {
+   "ten": "Người Quan sát — Đạm Phú Mỹ (DPM) lập công ty con vốn 220 tỷ đồng",
+   "ngay": "18/08/2026",
+   "url": "https://nguoiquansat.vn/dam-phu-my-dpm-lap-cong-ty-con-von-220-ty-dong-311234.html",
+   "loai": "Báo chí"
+  },
+  "vnb1026": {
+   "ten": "VnBusiness — 9 tháng đầu năm 2026: PVFCCo – Phú Mỹ duy trì đà tăng trưởng, mở rộng không gian phát triển",
+   "ngay": "23/10/2026",
+   "url": "https://vnbusiness.vn/9-thang-dau-nam-2026-pvfcco-phu-my-duy-tri-da-tang-truong-mo-rong-khong-gian-phat-trien.html",
+   "loai": "Báo chí"
+  },
+  "h24_1026": {
+   "ten": "24HMoney (VDSC) — DPM: Doanh thu tăng nhưng lợi nhuận giảm 83%, biên lợi nhuận đã tạo đáy?",
+   "ngay": "31/10/2026",
+   "url": "https://24hmoney.vn/posts/-c55a2852549.html",
+   "loai": "Tổng hợp thị trường"
+  },
+  "cafef1126": {
+   "ten": "CafeF — 9 tháng đã hoàn thành gấp đôi mục tiêu lợi nhuận cả năm, ông lớn ngành phân bón tăng 113% kế hoạch năm 2026",
+   "ngay": "05/11/2026",
+   "url": "https://cafef.vn/9-thang-da-hoan-thanh-gap-doi-muc-tieu-loi-nhuan-ca-nam-ong-lon-nganh-phan-bon-tang-113-ke-hoach-nam-2026-188261105105540776.chn",
+   "loai": "Báo chí"
+  },
+  "bpl1126": {
+   "ten": "Báo Pháp luật — PVFCCo – Phú Mỹ nâng kế hoạch lợi nhuận 2026 lên 1.445 tỷ đồng",
+   "ngay": "05/11/2026",
+   "url": "https://doanhnhan.baophapluat.vn/pvfcco-phu-my-nang-ke-hoach-loi-nhuan-2026-len-1-445-ty-dong.html",
+   "loai": "Báo chí"
+  },
+  "inv1126": {
+   "ten": "Investify — Đạm Phú Mỹ nâng kế hoạch lãi gấp đôi, lãi quý III giảm 81%",
+   "ngay": "05/11/2026",
+   "url": "https://investify.vn/blog/2026-11-05-dam-phu-my-nang-ke-hoach-lai",
+   "loai": "Tổng hợp thị trường"
+  },
+  "dbnd1126": {
+   "ten": "Đại biểu Nhân dân — Công bố và trao quyết định bổ nhiệm Phó Tổng Giám đốc PVFCCo - Phú Mỹ",
+   "ngay": "04/11/2026",
+   "url": "https://daibieunhandan.vn/cong-bo-va-trao-quyet-dinh-bo-nhiem-pho-tong-giam-doc-pvfcco-phu-my-10441831.html",
+   "loai": "Báo chí"
+  },
+  "h24_1126": {
+   "ten": "24HMoney — Phân hóa cực lớn tại nhóm phân bón quý III",
+   "ngay": "12/11/2026",
+   "url": "https://24hmoney.vn/news/phan-hoa-cuc-lon-tai-nhom-phan-bon-quy-iii-ong-lon-lai-hang-tram-ty-doanh-nghiep-giam-soc-gan-96-c2a2857717.html",
+   "loai": "Tổng hợp thị trường"
+  },
+  "bm1126": {
+   "ten": "Báo Mới — PVFCCo lãi quý III giảm hơn 80%, đem 9.100 tỷ đồng gửi ngân hàng",
+   "ngay": "23/11/2026",
+   "url": "https://baomoi.com/pvfcco-lai-quy-iii-giam-hon-80-dem-9-100-ty-dong-gui-ngan-hang-c56579741.epi",
+   "loai": "Tổng hợp thị trường"
+  },
+  "h24_1226": {
+   "ten": "24HMoney — DPM cuối năm 2026 có gì?",
+   "ngay": "08/12/2026",
+   "url": "https://24hmoney.vn/news/dpm-cuoi-nam-2026-co-gi-c30a2867699.html",
+   "loai": "Tổng hợp thị trường"
+  },
+  "abs0326": {
+   "ten": "ABS — DPM: Báo cáo cập nhật",
+   "ngay": "27/03/2026",
+   "url": "https://www.abs.vn/wp-content/uploads/2026/03/DPM_260327_Note-1.pdf",
+   "loai": "Công ty chứng khoán"
+  }
+ },
+ "thuc_the": [
+  {
+   "id": "dpm",
+   "ten": "Tổng Công ty Phân bón và Hóa chất Dầu khí – CTCP",
+   "loai": "cong_ty",
+   "ma": "DPM",
+   "san": "HOSE",
+   "nganh": "Phân bón và hóa chất",
+   "ngan": "Đạm Phú Mỹ (PVFCCo)",
+   "trungtam": true,
+   "mo_ta": "Vốn điều lệ khoảng 6.800 tỷ đồng (679.925.021 cổ phiếu, 31/12/2025)."
+  },
+  {
+   "id": "pvn",
+   "ten": "Tập đoàn Công nghiệp – Năng lượng Quốc gia Việt Nam (Petrovietnam)",
+   "loai": "nha_nuoc",
+   "ngan": "PVN",
+   "mo_ta": "Cổ đông chi phối; cung cấp khí nguyên liệu."
+  },
+  {
+   "id": "cdk",
+   "ten": "Cổ đông khác",
+   "loai": "holding",
+   "ngan": "Cổ đông khác"
+  },
+  {
+   "id": "nxh",
+   "ten": "Nguyễn Xuân Hòa",
+   "loai": "ca_nhan",
+   "vai": "Chủ tịch HĐQT"
+  },
+  {
+   "id": "pct",
+   "ten": "Phan Công Thành",
+   "loai": "ca_nhan",
+   "vai": "Tổng Giám đốc"
+  },
+  {
+   "id": "hcpm",
+   "ten": "Công ty TNHH Hóa chất Phú Mỹ",
+   "loai": "cong_ty",
+   "ngan": "Hóa chất Phú Mỹ",
+   "mo_ta": "Vốn điều lệ 220 tỷ đồng, sản xuất và bán buôn hóa chất cơ bản (08/2026)."
+  },
+  {
+   "id": "vnpoly",
+   "ten": "CTCP Hóa dầu và Xơ sợi Đình Vũ (VNPOLY)",
+   "loai": "cong_ty",
+   "ngan": "Xơ sợi Đình Vũ",
+   "mo_ta": "Công ty liên kết; DPM có nghĩa vụ bảo lãnh trả thay khoảng 57,5 triệu USD cho PVN."
+  }
+ ],
+ "quan_he": [
+  {
+   "tu": "pvn",
+   "den": "dpm",
+   "loai": "so_huu",
+   "ty_le": 59.59,
+   "ngay": "05/08/2026",
+   "nguon": [
+    "acbs0826"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "cdk",
+   "den": "dpm",
+   "loai": "so_huu",
+   "ty_le": 40.41,
+   "ngay": "05/08/2026",
+   "nguon": [
+    "acbs0826"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Phần còn lại sau PVN (tự tính); nguồn không nêu cổ đông lớn khác."
+  },
+  {
+   "tu": "nxh",
+   "den": "dpm",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "04/11/2026",
+   "nguon": [
+    "tct0426",
+    "tct0426b",
+    "dbnd1126"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Chủ tịch HĐQT, Bí thư Đảng ủy"
+  },
+  {
+   "tu": "pct",
+   "den": "dpm",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "23/04/2026",
+   "nguon": [
+    "tct0426",
+    "tp0526"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Tổng Giám đốc"
+  },
+  {
+   "tu": "dpm",
+   "den": "hcpm",
+   "loai": "so_huu",
+   "ty_le": 100,
+   "ngay": "18/08/2026",
+   "nguon": [
+    "nqs0826"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Góp toàn bộ bằng tiền."
+  },
+  {
+   "tu": "dpm",
+   "den": "vnpoly",
+   "loai": "gop_von",
+   "ty_le": null,
+   "ngay": "27/03/2026",
+   "nguon": [
+    "abs0326"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Công ty liên kết, nguồn không nêu tỷ lệ."
+  },
+  {
+   "tu": "dpm",
+   "den": "vnpoly",
+   "loai": "bao_dam",
+   "ty_le": null,
+   "ngay": "27/03/2026",
+   "nguon": [
+    "abs0326"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Nghĩa vụ bảo lãnh: trả PVN khoảng 57,5 triệu USD; đã trích 158,5 tỷ (2024) và 138,3 tỷ (2025), khoảng 46% nghĩa vụ."
+  }
+ ],
+ "tai_chinh": {
+  "chinh": [
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 16737,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "cafef1126",
+     "h24_1226"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+27%; 90% kế hoạch đã nâng",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 1734,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "cafef1126",
+     "inv1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+57%; 98% kế hoạch đã nâng",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 1371,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "cafef1126",
+     "h24_1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+59%; 95% kế hoạch đã nâng",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 18383,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "cafef1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+3% so với đầu năm",
+    "cach_tinh": ""
+   }
+  ],
+  "quy": [
+   {
+    "ky": "Q1/2026",
+    "gia_tri": 5623,
+    "nguon": [
+     "bpl0526"
+    ],
+    "ghi": "+36,5%"
+   },
+   {
+    "ky": "Q2/2026",
+    "gia_tri": 6986,
+    "nguon": [
+     "nqs0726",
+     "sb0826"
+    ],
+    "ghi": "+31,8%"
+   },
+   {
+    "ky": "Q3/2026",
+    "gia_tri": 4128,
+    "nguon": [
+     "h24_1226",
+     "inv1126"
+    ],
+    "ghi": "+11%; −41% so với Q2"
+   }
+  ],
+  "kqkd": [
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 4128,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "h24_1226",
+     "inv1126",
+     "h24_1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+11%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận gộp",
+    "gia_tri": 581,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "h24_1026",
+     "h24_1226"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−19%; biên gộp 14,1% (cùng kỳ 19,3%, Q2 23,8%)",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu tài chính",
+    "gia_tri": 66,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "h24_1226"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−43%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 45,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "inv1126",
+     "bm1126",
+     "h24_1126"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng/gần 45 tỷ\"; −81% (cùng kỳ 239 tỷ)",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "LNST thuộc cổ đông công ty mẹ",
+    "gia_tri": 40.3,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "h24_1226",
+     "h24_1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−83%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 6986,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "nqs0726",
+     "sb0826"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+32%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận gộp",
+    "gia_tri": 1665,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "nqs0726",
+     "sb0826"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+86%; biên gộp 23,8%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 1116,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "nqs0726"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"; +122%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 916,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "sb0826",
+     "acbs0826"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+121,5%; ACBS ghi 915 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 5623,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1/2026",
+    "nguon": [
+     "bpl0526"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+36,5%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận gộp",
+    "gia_tri": 941,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1/2026",
+    "nguon": [
+     "bpl0526"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+43,7%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 410.8,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1/2026",
+    "nguon": [
+     "bpl0526"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Khoảng 1,9 lần cùng kỳ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 12609,
+    "don_vi": "tỷ đồng",
+    "ky": "6T/2026",
+    "nguon": [
+     "nqs0726",
+     "acbs0826"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+34%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 1631,
+    "don_vi": "tỷ đồng",
+    "ky": "6T/2026",
+    "nguon": [
+     "nqs0726"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"; +116%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 1326,
+    "don_vi": "tỷ đồng",
+    "ky": "6T/2026",
+    "nguon": [
+     "acbs0826"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Khoảng 2,1 lần cùng kỳ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 16737,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "cafef1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+27%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 1734,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "cafef1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+57%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 1371,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "cafef1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+59%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "LNST thuộc cổ đông công ty mẹ",
+    "gia_tri": 1348,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bm1126"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn 1.348 tỷ\"; nguồn tổng hợp",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Kế hoạch doanh thu hợp nhất (đã nâng)",
+    "gia_tri": 19000,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2026",
+    "nguon": [
+     "bpl1126",
+     "cafef1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Ban đầu 17.600 tỷ; nghị quyết 04/11/2026",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Kế hoạch LNTT hợp nhất (đã nâng)",
+    "gia_tri": 1770,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2026",
+    "nguon": [
+     "bpl1126",
+     "cafef1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Ban đầu 850 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Kế hoạch LNST hợp nhất (đã nâng)",
+    "gia_tri": 1445,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2026",
+    "nguon": [
+     "bpl1126",
+     "cafef1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Ban đầu 680 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 16564,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "abs0326"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+22,7%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 1352.6,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "tp0526",
+     "abs0326"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "330% kế hoạch",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 1095,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "tp0526"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Cổ đông công ty mẹ 1.074 tỷ (ABS)",
+    "cach_tinh": ""
+   }
+  ],
+  "can_doi": [
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 18383,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "cafef1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+3%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Đầu tư tài chính ngắn hạn",
+    "gia_tri": 9100,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bm1126"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn 9.100 tỷ\", chủ yếu tiền gửi ngân hàng",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 18496,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "nqs0726"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"; +4%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tiền, tương đương tiền và đầu tư ngắn hạn",
+    "gia_tri": 10230,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "nqs0726"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "Khoảng 55% tổng tài sản",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Nợ phải trả",
+    "gia_tri": 6951,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "nqs0726"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"; +11%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Hàng tồn kho",
+    "gia_tri": 2627,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "nqs0726"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "Giảm gần 24%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 18156,
+    "don_vi": "tỷ đồng",
+    "ky": "31/03/2026",
+    "nguon": [
+     "bpl0526"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tiền và tiền gửi ngân hàng",
+    "gia_tri": 9044,
+    "don_vi": "tỷ đồng",
+    "ky": "31/03/2026",
+    "nguon": [
+     "bpl0526"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 17777,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "abs0326"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vốn chủ sở hữu",
+    "gia_tri": 11533,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "abs0326"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Nợ phải trả",
+    "gia_tri": 6244,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "abs0326"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tiền và tiền gửi ngân hàng",
+    "gia_tri": 9003,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "abs0326"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   }
+  ],
+  "tinh_ra": [
+   {
+    "chi_tieu": "Vốn chủ sở hữu suy ra",
+    "gia_tri": 11545,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "nqs0726"
+    ],
+    "tin_cay": "trung_binh",
+    "cong_thuc": "18.496 − 6.951"
+   },
+   {
+    "chi_tieu": "Nợ phải trả / Vốn chủ sở hữu",
+    "gia_tri": 0.6,
+    "don_vi": "lần",
+    "ky": "30/06/2026",
+    "nguon": [
+     "nqs0726"
+    ],
+    "tin_cay": "trung_binh",
+    "cong_thuc": "6.951 / 11.545"
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế Q3/2026 suy ra",
+    "gia_tri": 103,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "cafef1126",
+     "nqs0726"
+    ],
+    "tin_cay": "trung_binh",
+    "cong_thuc": "9T 1.734 − 6T 1.631"
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế Q1/2026 suy ra",
+    "gia_tri": 515,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1/2026",
+    "nguon": [
+     "nqs0726",
+     "tp0526"
+    ],
+    "tin_cay": "trung_binh",
+    "cong_thuc": "6T 1.631 − Q2 1.116; khớp số ước 515 tỷ tại ĐHĐCĐ"
+   },
+   {
+    "chi_tieu": "Tỷ lệ hoàn thành kế hoạch LNTT đã nâng",
+    "gia_tri": 98,
+    "don_vi": "%",
+    "ky": "9T/2026",
+    "nguon": [
+     "cafef1126"
+    ],
+    "tin_cay": "cao",
+    "cong_thuc": "1.734 / 1.770"
+   }
+  ]
+ },
+ "hoat_dong": [
+  {
+   "chi_tieu": "Sản lượng urê Phú Mỹ (quy đổi)",
+   "gia_tri": 688000,
+   "don_vi": "tấn",
+   "ky": "9T/2026",
+   "nguon": [
+    "vnb1026"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Ước tính; 105% kế hoạch 9 tháng",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Sản lượng NPK",
+   "gia_tri": 160000,
+   "don_vi": "tấn",
+   "ky": "9T/2026",
+   "nguon": [
+    "vnb1026"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "\"Gần\"; 115% kế hoạch",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Tổng phân bón tiêu thụ",
+   "gia_tri": 1210000,
+   "don_vi": "tấn",
+   "ky": "9T/2026",
+   "nguon": [
+    "vnb1026"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "\"Hơn\"; vượt 22% kế hoạch",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Urê xuất khẩu",
+   "gia_tri": 163000,
+   "don_vi": "tấn",
+   "ky": "9T/2026",
+   "nguon": [
+    "vnb1026"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "\"Gần\"",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Phân bón kinh doanh (nhập khẩu, thương mại)",
+   "gia_tri": 393000,
+   "don_vi": "tấn",
+   "ky": "9T/2026",
+   "nguon": [
+    "vnb1026"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "\"Gần\"; vượt 80% kế hoạch",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Giá khí đầu vào",
+   "gia_tri": 11.23,
+   "don_vi": "USD/mmBTU",
+   "ky": "Q2/2026",
+   "nguon": [
+    "sb0826"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "+8% so với cùng kỳ (theo KIS)",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Sản lượng urê Phú Mỹ",
+   "gia_tri": 889200,
+   "don_vi": "tấn",
+   "ky": "Năm 2025",
+   "nguon": [
+    "tp0526"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Sản lượng NPK",
+   "gia_tri": 203600,
+   "don_vi": "tấn",
+   "ky": "Năm 2025",
+   "nguon": [
+    "tp0526"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "+53%",
+   "cach_tinh": ""
+  }
+ ],
+ "su_kien": [
+  {
+   "ngay": "2025-12",
+   "noi_dung": "Đưa sản phẩm DAP Phú Mỹ ra thị trường",
+   "loai": "san_pham",
+   "nguon": [
+    "abs0326"
+   ]
+  },
+  {
+   "ngay": "2026-03-31",
+   "noi_dung": "Công bố kế hoạch 2026: doanh thu hơn 17.600 tỷ, LNST 680 tỷ; cổ tức 2025 tiền mặt 15%",
+   "loai": "ke_hoach",
+   "nguon": [
+    "bpl0326"
+   ]
+  },
+  {
+   "ngay": "2026-04-13",
+   "noi_dung": "Tái bổ nhiệm Phó Tổng Giám đốc Tạ Quang Huy và Trần Thị Phương Thảo",
+   "loai": "quan_tri",
+   "nguon": [
+    "tct0426b"
+   ]
+  },
+  {
+   "ngay": "2026-04-23",
+   "noi_dung": "ĐHĐCĐ 2026: thông qua kế hoạch LNTT 850 tỷ, cổ tức 2026 dự kiến 12%; bổ sung ông Cao Chí Kiên, ông Triệu Quốc Tuấn (độc lập) vào HĐQT",
+   "loai": "quan_tri",
+   "nguon": [
+    "tp0526",
+    "tct0426"
+   ]
+  },
+  {
+   "ngay": "2026-05-05",
+   "noi_dung": "KQKD Q1/2026: doanh thu 5.623 tỷ (+36,5%), LNST 410,8 tỷ",
+   "loai": "ket_qua",
+   "nguon": [
+    "bpl0526"
+   ]
+  },
+  {
+   "ngay": "2026-07",
+   "noi_dung": "Chốt danh sách nhận cổ tức tiền mặt 15% năm 2025 (khoảng 1.019 tỷ)",
+   "loai": "co_tuc",
+   "nguon": [
+    "bpl0726",
+    "bpl0326"
+   ]
+  },
+  {
+   "ngay": "2026-07-30",
+   "noi_dung": "KQKD 6 tháng: LNTT khoảng 1.631 tỷ (+116%)",
+   "loai": "ket_qua",
+   "nguon": [
+    "nqs0726"
+   ]
+  },
+  {
+   "ngay": "2026-08-18",
+   "noi_dung": "Lập Công ty TNHH Hóa chất Phú Mỹ, vốn 220 tỷ, sở hữu 100%",
+   "loai": "mo_rong",
+   "nguon": [
+    "nqs0826"
+   ]
+  },
+  {
+   "ngay": "2026-10-31",
+   "noi_dung": "KQKD Q3/2026: LNST cổ đông mẹ khoảng 40 tỷ, −83%",
+   "loai": "ket_qua",
+   "nguon": [
+    "h24_1026"
+   ]
+  },
+  {
+   "ngay": "2026-11-01",
+   "noi_dung": "Ông Lê Trọng Đĩnh Chi làm Phó Tổng Giám đốc, kiêm Giám đốc Nhà máy Đạm Phú Mỹ",
+   "loai": "quan_tri",
+   "nguon": [
+    "dbnd1126"
+   ]
+  },
+  {
+   "ngay": "2026-11-04",
+   "noi_dung": "HĐQT nâng kế hoạch 2026: doanh thu 19.000 tỷ, LNTT 1.770 tỷ, LNST 1.445 tỷ",
+   "loai": "ke_hoach",
+   "nguon": [
+    "bpl1126",
+    "cafef1126"
+   ]
+  }
+ ],
+ "doi_chieu": [
+  {
+   "chi_tieu": "LNST Q3/2026",
+   "cac_so": [
+    [
+     "khoảng 45 tỷ (hợp nhất)",
+     "Investify, Báo Mới, 24HMoney",
+     "inv1126"
+    ],
+    [
+     "40 tỷ (cổ đông mẹ)",
+     "24HMoney (VDSC) 31/10",
+     "h24_1026"
+    ],
+    [
+     "40,3 tỷ (cổ đông mẹ)",
+     "24HMoney 08/12",
+     "h24_1226"
+    ]
+   ],
+   "ket_luan": "Khác phạm vi: 45 tỷ là LNST hợp nhất (1.371 − 1.326), 40 tỷ là phần cổ đông công ty mẹ."
+  },
+  {
+   "chi_tieu": "LNST 9T/2026",
+   "cac_so": [
+    [
+     "1.371 tỷ",
+     "CafeF",
+     "cafef1126"
+    ],
+    [
+     "hơn 1.348 tỷ",
+     "Báo Mới",
+     "bm1126"
+    ]
+   ],
+   "ket_luan": "1.371 tỷ là LNST hợp nhất; 1.348 tỷ nhiều khả năng là phần cổ đông mẹ."
+  },
+  {
+   "chi_tieu": "Doanh thu năm 2025",
+   "cac_so": [
+    [
+     "17.074,7 tỷ (tổng doanh thu)",
+     "Tiền Phong",
+     "tp0526"
+    ],
+    [
+     "16.564 tỷ (doanh thu thuần)",
+     "ABS",
+     "abs0326"
+    ]
+   ],
+   "ket_luan": "Khác phạm vi; dùng doanh thu thuần để so với 2026."
+  },
+  {
+   "chi_tieu": "Doanh thu Q1/2026",
+   "cac_so": [
+    [
+     "khoảng 5.706 tỷ (ước tại ĐHĐCĐ)",
+     "Tiền Phong",
+     "tp0526"
+    ],
+    [
+     "5.623 tỷ (BCTC)",
+     "Báo Pháp luật",
+     "bpl0526"
+    ]
+   ],
+   "ket_luan": "Số ước trước khi có BCTC; dùng 5.623 tỷ."
+  }
+ ],
+ "chua_co": [
+  "Vốn chủ sở hữu, nợ phải trả, tiền và nợ vay tại 30/09/2026.",
+  "LNTT riêng Q1 và Q3/2026 công bố trực tiếp (đang suy ra).",
+  "Danh sách đầy đủ công ty con (các công ty phân bón vùng miền, bao bì) và tỷ lệ sở hữu; tỷ lệ tại VNPOLY.",
+  "Cổ đông lớn khác ngoài PVN theo báo cáo quản trị 2026.",
+  "Ngày chốt và ngày trả cổ tức 2025 chính xác."
+ ],
+ "rui_ro": [
+  {
+   "muc": "Giá khí đầu vào",
+   "noi_dung": "Giá khí neo theo dầu FO Singapore; quý III giá khí tăng khoảng 18% trong khi giá urê bán ra giảm khoảng 4%, biên gộp còn 14,1%.",
+   "nguon": [
+    "inv1126",
+    "abs0326",
+    "sb0826"
+   ]
+  },
+  {
+   "muc": "Giá urê giảm từ đỉnh",
+   "noi_dung": "Giá urê từ khoảng 850 USD/tấn (04/2026) giảm về khoảng 380–400 USD/tấn; xuất khẩu có thể giảm khi Trung Quốc cấp lại hạn ngạch.",
+   "nguon": [
+    "acbs0826",
+    "sb0826",
+    "h24_1226"
+   ]
+  },
+  {
+   "muc": "Nghĩa vụ bảo lãnh VNPOLY",
+   "noi_dung": "Phải trả PVN khoảng 57,5 triệu USD thay VNPOLY; còn trích lập khoảng 29–35 tỷ mỗi quý trong 10–12 quý tới; phải thu liên quan đã trích dự phòng 521,9 tỷ.",
+   "nguon": [
+    "abs0326"
+   ]
+  },
+  {
+   "muc": "Nhu cầu nội địa và thời tiết",
+   "noi_dung": "El Niño có thể làm giảm cầu urê đến đầu 2027; giá phân bón cao có thể làm giảm tiêu thụ trong nước.",
+   "nguon": [
+    "acbs0826",
+    "h24_1226"
+   ]
+  },
+  {
+   "muc": "Chi phí hoạt động tăng",
+   "noi_dung": "Chi phí quản lý 9 tháng tăng 47%; quý III chi phí bán hàng tăng 21%.",
+   "nguon": [
+    "inv1126",
+    "h24_1026"
+   ]
+  }
+ ],
+ "gioi_thieu": "Nhà sản xuất urê Phú Mỹ, NPK, UFC85 và hóa chất (PVFCCo), nhà máy tại Phú Mỹ, dùng khí do PVN cung cấp với giá neo theo dầu FO Singapore. PVN nắm 59,59% vốn. Năm 2026 lãi lớn nửa đầu năm nhờ giá urê tăng vọt, nhưng quý III lợi nhuận giảm hơn 80% khi giá khí tăng nhanh hơn giá bán; công ty vẫn nâng kế hoạch LNST năm lên 1.445 tỷ. Giữ hơn 9.000 tỷ tiền và tiền gửi.",
+ "kiem_soat": {
+  "nhom": [
+   "pvn"
+  ],
+  "ten_nhom": "Petrovietnam (Nhà nước)",
+  "chu_thich_co_dong": "ACBS 05/08/2026.",
+  "nguon_co_dong": [
+   "acbs0826"
+  ],
+  "ghi_chu": "PVN nắm 59,59% vốn, cử người giữ ghế Chủ tịch HĐQT; ĐHĐCĐ 2026 gọi PVN là cổ đông lớn và cam kết cấp khí. Nguồn không nêu cổ đông lớn khác.",
+  "nguon": [
+   "acbs0826",
+   "tp0526"
+  ]
+ },
+ "no_vay": {
+  "tieu_de": "Nợ vay",
+  "chu_thich": "Toàn bộ nợ vay là vay ngắn hạn tài trợ vốn lưu động; tiền và tiền gửi (hơn 9.000 tỷ) lớn hơn nhiều so với nợ vay. Kế hoạch đầu tư 2026 (gần 1.400 tỷ) dùng toàn bộ vốn chủ.",
+  "co_cau": {
+   "ky": "30/06/2026",
+   "chu_thich": "Theo BCTC do báo chí và công ty chứng khoán thuật lại.",
+   "nguon": [
+    "nqs0726",
+    "bpl0526",
+    "abs0326"
+   ],
+   "dong": [
+    [
+     "Vay và nợ thuê tài chính ngắn hạn, 30/06/2026",
+     "khoảng 3.232 tỷ (giảm hơn 22% so với đầu năm)",
+     [
+      "nqs0726"
+     ],
+     "trung_binh",
+     false
+    ],
+    [
+     "Vay ngắn hạn, 31/03/2026",
+     "hơn 3.100 tỷ",
+     [
+      "bpl0526"
+     ],
+     "trung_binh",
+     false
+    ],
+    [
+     "Nợ vay, 31/12/2025",
+     "4.164 tỷ, toàn bộ ngắn hạn",
+     [
+      "abs0326"
+     ],
+     "cao",
+     false
+    ],
+    [
+     "Nghĩa vụ bảo lãnh VNPOLY",
+     "khoảng 57,5 triệu USD phải trả PVN; đã thực hiện khoảng 46%",
+     [
+      "abs0326"
+     ],
+     "cao",
+     true
+    ],
+    [
+     "Nhu cầu vốn đầu tư 2026",
+     "gần 1.400 tỷ, toàn bộ từ vốn chủ",
+     [
+      "cafef1126",
+      "bpl1126"
+     ],
+     "cao",
+     false
+    ]
+   ]
+  },
+  "chu_thich_tp": "Chưa thấy trái phiếu đang lưu hành trong các nguồn đã đọc.",
+  "nguon_tp": [
+   "abs0326"
+  ],
+  "trai_phieu": []
+ }
+}

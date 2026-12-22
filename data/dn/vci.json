@@ -1,0 +1,1218 @@
+{
+ "phien_ban": "2026-12-22",
+ "ten": "CTCP Chứng khoán Vietcap",
+ "ma": "VCI",
+ "san": "HOSE",
+ "luu_y": "Chỉ dùng thông tin đã công bố công khai. Không phải khuyến nghị đầu tư.",
+ "nguon": {
+  "vnf1022": {
+   "ten": "VietnamFinance — Chi phí lãi vay bào mòn lợi nhuận, dòng tiền Vietcap âm hơn 6.185 tỷ đồng",
+   "ngay": "22/10/2026",
+   "url": "https://vietnamfinance.vn/chi-phi-lai-vay-bao-mon-loi-nhuan-dong-tien-vietcap-am-hon-6185-ty-dong-d152435.html",
+   "loai": "Báo chí"
+  },
+  "bpl1021": {
+   "ten": "Báo Pháp luật — Chứng khoán Vietcap (VCI) báo lãi 9 tháng tăng trưởng, mảng tư vấn và cho vay bứt phá",
+   "ngay": "21/10/2026",
+   "url": "https://doanhnhan.baophapluat.vn/chung-khoan-vietcap-vci-bao-lai-9-thang-tang-truong-mang-tu-van-va-cho-vay-but-pha.html",
+   "loai": "Báo chí"
+  },
+  "h24_1113": {
+   "ten": "24HMoney — VCI quý III/2026: tự doanh kỳ vọng phục hồi",
+   "ngay": "13/11/2026",
+   "url": "https://24hmoney.vn/news/vci-quy-iii-2026-tu-doanh-ky-vong-phuc-hoi-c30a2858046.html",
+   "loai": "Tổng hợp thị trường"
+  },
+  "er0811": {
+   "ten": "Vietcap — Earnings release: Vietcap achieves profit before tax of VND271bn in Q2 2026",
+   "ngay": "11/08/2026",
+   "url": "https://www.vietcap.com.vn/en/news/vietcap-achieves-profit-before-tax-of-vnd271bn-in-q2-2026",
+   "loai": "Doanh nghiệp tự công bố"
+  },
+  "er0126": {
+   "ten": "Vietcap — Earnings release: Vietcap achieves profit before tax of VND1,629bn in 2025",
+   "ngay": "26/01/2026",
+   "url": "https://www.vietcap.com.vn/en/news/vietcap-achieves-profit-before-tax-of-vnd1-629bn-in-2025",
+   "loai": "Doanh nghiệp tự công bố"
+  },
+  "bpl0721": {
+   "ten": "Báo Pháp luật — Tự doanh báo lỗ, Chứng khoán Vietcap (VCI) chật vật với mục tiêu lợi nhuận năm",
+   "ngay": "21/07/2026",
+   "url": "https://doanhnhan.baophapluat.vn/tu-doanh-bao-lo-chung-khoan-vietcap-vci-chat-vat-voi-muc-tieu-loi-nhuan-nam.html",
+   "loai": "Báo chí"
+  },
+  "bpl0330": {
+   "ten": "Báo Pháp luật — ĐHĐCĐ 2026 Chứng khoán Vietcap (VCI): chốt mục tiêu lãi 2.300 tỷ, lộ diện nhóm cổ đông nắm giữ 30% vốn điều lệ",
+   "ngay": "30/03/2026",
+   "url": "https://doanhnhan.baophapluat.vn/dhdcd-2026-chung-khoan-vietcap-vci-chot-muc-tieu-lai-2-300-ty-dong-lo-dien-nhom-co-dong-nam-giu-30-von-dieu-le.html",
+   "loai": "Báo chí"
+  },
+  "bpl0306": {
+   "ten": "Báo Pháp luật — Chứng khoán Vietcap (VCI) đặt mục tiêu lãi 2.300 tỷ đồng, nâng vốn điều lệ vượt mốc 11.500 tỷ",
+   "ngay": "06/03/2026",
+   "url": "https://doanhnhan.baophapluat.vn/chung-khoan-vietcap-vci-dat-muc-tieu-lai-2-300-ty-dong-nang-von-dieu-le-vuot-moc-11-500-ty.html",
+   "loai": "Báo chí"
+  },
+  "nq0331": {
+   "ten": "Vietcap — CBTT Nghị quyết và Biên bản họp ĐHĐCĐ thường niên năm 2026",
+   "ngay": "31/03/2026",
+   "url": "https://www.vietcap.com.vn/api/cms-api/uploads/froala/files/20260331%20-%20VCI%20-%20CBTT%20Nghi%20quyet%20va%20Bien%20ban%20hop%20DHDCD%20TN%20nam%202026.pdf",
+   "loai": "Doanh nghiệp tự công bố"
+  },
+  "dnse0514": {
+   "ten": "DNSE — Quỹ Đầu tư do bà Nguyễn Thanh Phượng làm Chủ tịch bán hết cổ phiếu VCI",
+   "ngay": "14/05/2026",
+   "url": "https://www.dnse.com.vn/senses/tin-tuc/quy-dau-tu-do-ba-nguyen-thanh-phuong-lam-chu-tich-ban-het-co-phieu-vci-35227010",
+   "loai": "Tổng hợp thị trường"
+  },
+  "bpl0514": {
+   "ten": "Báo Pháp luật — Người thân lãnh đạo và quỹ liên quan đồng loạt thoái vốn tại Chứng khoán Vietcap (VCI)",
+   "ngay": "14/05/2026",
+   "url": "https://doanhnhan.baophapluat.vn/nguoi-than-lanh-dao-va-quy-lien-quan-dong-loat-thoai-von-tai-chung-khoan-vietcap-vci.html",
+   "loai": "Báo chí"
+  },
+  "vne0826": {
+   "ten": "VnEconomy — Ông Tô Hải nâng tỷ lệ sở hữu tại VCI lên 17,83%",
+   "ngay": "26/08/2026",
+   "url": "https://vneconomy.vn/ong-to-hai-nang-ty-le-so-huu-tai-vci-len-1783.htm",
+   "loai": "Báo chí"
+  },
+  "bpl0910": {
+   "ten": "Báo Pháp luật — Chứng khoán Vietcap (VCI): công ty của Chủ tịch đăng ký thoái vốn sau khi ông Tô Hải mua vào lượng lớn",
+   "ngay": "10/09/2026",
+   "url": "https://doanhnhan.baophapluat.vn/chung-khoan-vietcap-vci-cong-ty-cua-chu-tich-dang-ky-thoai-von-sau-khi-tong-giam-doc-mua-vao-luong-lon.html",
+   "loai": "Báo chí"
+  },
+  "vne1012": {
+   "ten": "VnEconomy — VCAM thoái vốn, rời ghế cổ đông tại VCI",
+   "ngay": "12/10/2026",
+   "url": "https://vneconomy.vn/vcam-thoai-von-roi-ghe-co-dong-lon-tai-vci.htm",
+   "loai": "Báo chí"
+  },
+  "vb0819": {
+   "ten": "Việt Báo — Vietcap chi gần 390 tỷ đồng mua cổ phần doanh nghiệp đứng sau Katinat, Phê La",
+   "ngay": "19/08/2026",
+   "url": "https://vietbao.vn/vietcap-chi-gan-390-ty-dong-mua-co-phan-doanh-nghiep-dung-sau-katinat-phe-la-603842.html",
+   "loai": "Báo chí"
+  },
+  "nda1025": {
+   "ten": "Nhà Đầu tư — Chứng khoán Vietcap gom thêm cổ phiếu FPT, tạm lỗ 82 tỷ (số Q3/2025, dùng làm nền so sánh)",
+   "ngay": "16/10/2025",
+   "url": "https://nhadautu.vn/chung-khoan-vietcap-gom-them-co-phieu-fpt-tam-lo-82-ty-d99997.html",
+   "loai": "Báo chí"
+  }
+ },
+ "thuc_the": [
+  {
+   "id": "vci",
+   "ten": "CTCP Chứng khoán Vietcap",
+   "loai": "cong_ty",
+   "ma": "VCI",
+   "san": "HOSE",
+   "nganh": "Chứng khoán",
+   "ngan": "Vietcap",
+   "trungtam": true,
+   "mo_ta": "Vốn điều lệ hơn 11.522 tỷ đồng; khoảng 1.152,2 triệu cổ phiếu sau ESOP (07/2026)."
+  },
+  {
+   "id": "th",
+   "ten": "Tô Hải",
+   "loai": "ca_nhan",
+   "vai": "Cổ đông lớn nhất; thành viên HĐQT"
+  },
+  {
+   "id": "ntp",
+   "ten": "Nguyễn Thanh Phượng",
+   "loai": "ca_nhan",
+   "vai": "Chủ tịch HĐQT"
+  },
+  {
+   "id": "tmp",
+   "ten": "Tôn Minh Phương",
+   "loai": "ca_nhan",
+   "vai": "Tổng Giám đốc, thành viên HĐQT"
+  },
+  {
+   "id": "tntk",
+   "ten": "Trương Nguyễn Thiên Kim",
+   "loai": "ca_nhan",
+   "vai": "Vợ ông Tô Hải; đã bán hết cổ phiếu (05/2026)",
+   "an_vai": true
+  },
+  {
+   "id": "bmn",
+   "ten": "Bùi Minh Nguyệt",
+   "loai": "ca_nhan",
+   "vai": "Thành viên Ban kiểm soát",
+   "an_vai": true
+  },
+  {
+   "id": "nhom30",
+   "ten": "Nhóm cổ đông đề cử do bà Bùi Minh Nguyệt đại diện",
+   "loai": "holding",
+   "ngan": "Nhóm cổ đông ~30%",
+   "mo_ta": "Gần 344 triệu cổ phiếu, mỗi thành viên dưới 5%; nguồn không nêu danh tính từng thành viên."
+  },
+  {
+   "id": "vcam",
+   "ten": "CTCP Quản lý Quỹ đầu tư Chứng khoán Bản Việt (VCAM)",
+   "loai": "cong_ty",
+   "ngan": "VCAM",
+   "vai": "Đã thoái hết vốn tại VCI (10/2026)"
+  },
+  {
+   "id": "hadasa",
+   "ten": "Hadasa Holdings (Katinat, Phê La)",
+   "loai": "cong_ty",
+   "ngan": "Hadasa",
+   "vai": "VCI đầu tư (AFS)"
+  },
+  {
+   "id": "fpt",
+   "ten": "CTCP FPT",
+   "loai": "cong_ty",
+   "ma": "FPT",
+   "san": "HOSE",
+   "ngan": "FPT",
+   "vai": "Cổ phiếu trong danh mục AFS"
+  },
+  {
+   "id": "kdh",
+   "ten": "CTCP Đầu tư và Kinh doanh Nhà Khang Điền",
+   "loai": "cong_ty",
+   "ma": "KDH",
+   "san": "HOSE",
+   "ngan": "Khang Điền",
+   "vai": "Cổ phiếu trong danh mục AFS"
+  }
+ ],
+ "quan_he": [
+  {
+   "tu": "th",
+   "den": "vci",
+   "loai": "so_huu",
+   "ty_le": 17.83,
+   "ngay": "24/08/2026",
+   "nguon": [
+    "vne0826",
+    "vne1012",
+    "bpl0910"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Khoảng 205,3–205,4 triệu cổ phiếu sau khi mua thỏa thuận 31,05 triệu cổ phiếu (04–24/08/2026); trước đó 15,13–15,19%."
+  },
+  {
+   "tu": "ntp",
+   "den": "vci",
+   "loai": "so_huu",
+   "ty_le": 2.67,
+   "ngay": "10/2026",
+   "nguon": [
+    "vne1012",
+    "bpl0910",
+    "dnse0514"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Hơn 30,8 triệu cổ phiếu (nguồn tháng 05/2026 ghi 2,68%)."
+  },
+  {
+   "tu": "nhom30",
+   "den": "vci",
+   "loai": "so_huu",
+   "ty_le": 30,
+   "ngay": "03/2026",
+   "nguon": [
+    "bpl0330"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Gần 344 triệu cổ phiếu, gần 30% vốn; nhóm cùng đề cử nhân sự tại ĐHĐCĐ 2026, mỗi thành viên dưới 5%."
+  },
+  {
+   "tu": "ntp",
+   "den": "vci",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "2026",
+   "nguon": [
+    "bpl0330",
+    "vne1012"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Chủ tịch HĐQT (nhiệm kỳ 2026–2031)"
+  },
+  {
+   "tu": "tmp",
+   "den": "vci",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "03/2026",
+   "nguon": [
+    "bpl0330"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Tổng Giám đốc, thành viên HĐQT 2026–2031"
+  },
+  {
+   "tu": "th",
+   "den": "vci",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "03/2026",
+   "nguon": [
+    "bpl0330",
+    "vne0826"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Thôi Tổng Giám đốc từ 11/2025 theo Báo Pháp luật 30/03/2026.",
+   "chuc": "Thành viên HĐQT"
+  },
+  {
+   "tu": "bmn",
+   "den": "vci",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "03/2026",
+   "nguon": [
+    "bpl0330"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Thành viên Ban kiểm soát 2026–2031"
+  },
+  {
+   "tu": "bmn",
+   "den": "nhom30",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "03/2026",
+   "nguon": [
+    "bpl0330"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "",
+   "chuc": "Đại diện nhóm đề cử"
+  },
+  {
+   "tu": "tntk",
+   "den": "th",
+   "loai": "gia_dinh",
+   "ty_le": null,
+   "ngay": "05/2026",
+   "nguon": [
+    "vne0826",
+    "dnse0514"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Vợ ông Tô Hải; đã bán toàn bộ 16,91 triệu cổ phiếu VCI (1,47%) từ 15/04 đến 04/05/2026."
+  },
+  {
+   "tu": "ntp",
+   "den": "vcam",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "10/2026",
+   "nguon": [
+    "vne1012",
+    "bpl0910"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Chủ tịch HĐQT VCAM"
+  },
+  {
+   "tu": "vci",
+   "den": "hadasa",
+   "loai": "so_huu",
+   "ty_le": null,
+   "ngay": "23/04/2026",
+   "nguon": [
+    "vb0819"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "9,28 triệu cổ phần, gần 390 tỷ đồng, ghi vào AFS; nguồn không nêu tỷ lệ."
+  },
+  {
+   "tu": "vci",
+   "den": "fpt",
+   "loai": "so_huu",
+   "ty_le": null,
+   "ngay": "30/06/2026",
+   "nguon": [
+    "bpl0721"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "AFS: giá gốc 649 tỷ, tạm lỗ 212 tỷ."
+  },
+  {
+   "tu": "vci",
+   "den": "kdh",
+   "loai": "so_huu",
+   "ty_le": null,
+   "ngay": "30/06/2026",
+   "nguon": [
+    "bpl0721"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "AFS: giá gốc 930 tỷ, tạm lỗ 187 tỷ."
+  }
+ ],
+ "tai_chinh": {
+  "chinh": [
+   {
+    "chi_tieu": "Doanh thu hoạt động",
+    "gia_tri": 3887,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "vnf1022"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+12,5%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 1102,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "vnf1022",
+     "bpl1021"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+khoảng 1,5%; đạt 47,9% kế hoạch 2.300 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 959,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "vnf1022",
+     "bpl1021"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "Khoảng 959 tỷ, +6,6%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Dư nợ margin và ứng trước",
+    "gia_tri": 17308,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnf1022",
+     "bpl1021"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "+khoảng 7% từ đầu năm",
+    "cach_tinh": ""
+   }
+  ],
+  "quy": [
+   {
+    "ky": "Q1/2026",
+    "gia_tri": 404,
+    "nguon": [
+     "er0811"
+    ]
+   },
+   {
+    "ky": "Q2/2026",
+    "gia_tri": 271,
+    "nguon": [
+     "er0811"
+    ],
+    "ghi": "+28%"
+   },
+   {
+    "ky": "Q3/2026",
+    "gia_tri": 427,
+    "nguon": [
+     "vnf1022"
+    ],
+    "ghi": "−17,8%",
+    "tin_cay": "trung_binh"
+   }
+  ],
+  "kqkd": [
+   {
+    "chi_tieu": "Doanh thu hoạt động",
+    "gia_tri": 1305,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "vnf1022",
+     "h24_1113"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "−9,6%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 427,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "vnf1022"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "−17,8%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 367,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "vnf1022",
+     "bpl1021"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−12,6%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lãi cho vay và phải thu",
+    "gia_tri": 472,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "vnf1022",
+     "bpl1021"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+50,5%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu tư vấn tài chính",
+    "gia_tri": 128,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "vnf1022"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Gấp hơn 21 lần cùng kỳ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu môi giới",
+    "gia_tri": 187,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "vnf1022",
+     "bpl1021"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "Giảm gần một nửa",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lãi từ tài sản FVTPL",
+    "gia_tri": 294,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "vnf1022"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−56,2%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lãi từ tài sản AFS",
+    "gia_tri": 200,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "vnf1022"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "Gần 200 tỷ, gấp hơn 3,4 lần",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chi phí lãi vay",
+    "gia_tri": 385,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "vnf1022"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Tăng hơn 100%; chi phí tài chính 452 tỷ, gấp 2,2 lần",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 519,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2025",
+    "nguon": [
+     "nda1025"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Nền so sánh",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng doanh thu",
+    "gia_tri": 1191,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "er0811"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+2%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 251,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "er0811"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+36%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng doanh thu",
+    "gia_tri": 2619,
+    "don_vi": "tỷ đồng",
+    "ky": "6T/2026",
+    "nguon": [
+     "er0811"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+28%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 675,
+    "don_vi": "tỷ đồng",
+    "ky": "6T/2026",
+    "nguon": [
+     "er0811",
+     "bpl0721"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+19%; đạt khoảng 29% kế hoạch",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 591,
+    "don_vi": "tỷ đồng",
+    "ky": "6T/2026",
+    "nguon": [
+     "er0811",
+     "bpl0721"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+24%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng doanh thu",
+    "gia_tri": 5021,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "bpl0306"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "Gần 5.021 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 1629,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "er0126",
+     "bpl0306"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+50%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 1342,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "er0126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+47%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Kế hoạch lợi nhuận trước thuế",
+    "gia_tri": 2300,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2026",
+    "nguon": [
+     "nq0331",
+     "bpl0330"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+41%; kế hoạch tổng doanh thu 6.525 tỷ (+30%)",
+    "cach_tinh": ""
+   }
+  ],
+  "can_doi": [
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 40401,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnf1022",
+     "bpl1021"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+khoảng 12% từ đầu năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vay ngắn hạn",
+    "gia_tri": 22709,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnf1022",
+     "bpl1021"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+41,4% từ đầu năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tài sản AFS (giá thị trường)",
+    "gia_tri": 13618,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnf1022",
+     "bpl1021"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Cao hơn giá gốc khoảng 1.044 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tài sản FVTPL",
+    "gia_tri": 4237,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnf1022",
+     "bpl1021"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+khoảng 89%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Đầu tư HTM",
+    "gia_tri": 821,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1021"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Tăng gấp đôi",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tiền",
+    "gia_tri": 3000,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1021"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "Hơn 3.000 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vốn điều lệ",
+    "gia_tri": 11522,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnf1022",
+     "bpl0306"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "Hơn 11.522 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 39727,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "er0811",
+     "bpl0721"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+10% từ đầu năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vốn chủ sở hữu",
+    "gia_tri": 17138,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "er0811"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−5% từ đầu năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vay ngắn hạn",
+    "gia_tri": 21704,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "er0811",
+     "bpl0721"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Toàn bộ ngắn hạn; khoảng 96% nợ phải trả",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 36006,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "er0126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+35%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vốn chủ sở hữu",
+    "gia_tri": 18010,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "er0126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+39%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vay",
+    "gia_tri": 16065,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "er0126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Toàn bộ ngắn hạn",
+    "cach_tinh": ""
+   }
+  ],
+  "tinh_ra": [
+   {
+    "chi_tieu": "Tỷ lệ hoàn thành kế hoạch LNTT 9T/2026",
+    "gia_tri": 47.9,
+    "don_vi": "%",
+    "ky": "9T/2026",
+    "nguon": [
+     "vnf1022",
+     "nq0331"
+    ],
+    "tin_cay": "cao",
+    "cong_thuc": "1.102 / 2.300"
+   },
+   {
+    "chi_tieu": "LNTT quý IV cần để đạt kế hoạch",
+    "gia_tri": 1198,
+    "don_vi": "tỷ đồng",
+    "ky": "Q4/2026",
+    "nguon": [
+     "vnf1022",
+     "nq0331"
+    ],
+    "tin_cay": "cao",
+    "cong_thuc": "2.300 − 1.102 (báo chí ghi khoảng 1.199 tỷ)"
+   },
+   {
+    "chi_tieu": "Vay / Vốn chủ sở hữu",
+    "gia_tri": 1.27,
+    "don_vi": "lần",
+    "ky": "30/06/2026",
+    "nguon": [
+     "er0811"
+    ],
+    "tin_cay": "cao",
+    "cong_thuc": "21.704 / 17.138"
+   },
+   {
+    "chi_tieu": "LNTT Q1+Q2+Q3/2026 (đối chiếu số 9T)",
+    "gia_tri": 1102,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "er0811",
+     "vnf1022"
+    ],
+    "tin_cay": "cao",
+    "cong_thuc": "404 + 271 + 427 = 1.102"
+   }
+  ],
+  "ten_quy": "Lợi nhuận trước thuế"
+ },
+ "hoat_dong": [],
+ "su_kien": [
+  {
+   "ngay": "2025-11",
+   "noi_dung": "Ông Tô Hải thôi chức Tổng Giám đốc",
+   "loai": "quan_tri",
+   "nguon": [
+    "bpl0330"
+   ]
+  },
+  {
+   "ngay": "2025-12",
+   "noi_dung": "Phát hành riêng lẻ 127,5 triệu cổ phiếu giá 31.000 đồng; 850,1 triệu cổ phiếu lưu hành cuối 2025",
+   "loai": "von",
+   "nguon": [
+    "er0126"
+   ]
+  },
+  {
+   "ngay": "2026-01-26",
+   "noi_dung": "Công bố KQKD 2025: LNTT 1.629 tỷ, +50%",
+   "loai": "ket_qua",
+   "nguon": [
+    "er0126"
+   ]
+  },
+  {
+   "ngay": "2026-02-02",
+   "noi_dung": "ĐHĐCĐ bất thường thông qua phát hành cổ phiếu thưởng tỷ lệ 20:7 (hơn 297,5 triệu cổ phiếu)",
+   "loai": "von",
+   "nguon": [
+    "nq0331",
+    "bpl0306"
+   ]
+  },
+  {
+   "ngay": "2026-03",
+   "noi_dung": "ĐHĐCĐ 2026: kế hoạch LNTT 2.300 tỷ, ESOP tối đa 4,6 triệu cổ phiếu giá 11.000 đồng, bầu HĐQT 7 người nhiệm kỳ 2026–2031",
+   "loai": "quan_tri",
+   "nguon": [
+    "bpl0330",
+    "nq0331"
+   ]
+  },
+  {
+   "ngay": "2026-04-23",
+   "noi_dung": "Mua 9,28 triệu cổ phần Hadasa Holdings (Katinat, Phê La), gần 390 tỷ",
+   "loai": "dau_tu",
+   "nguon": [
+    "vb0819"
+   ]
+  },
+  {
+   "ngay": "2026-05-04",
+   "noi_dung": "Bà Trương Nguyễn Thiên Kim (vợ ông Tô Hải) bán hết 16,91 triệu cổ phiếu",
+   "loai": "co_dong",
+   "nguon": [
+    "vne0826",
+    "dnse0514"
+   ]
+  },
+  {
+   "ngay": "2026-05-08",
+   "noi_dung": "Quỹ Bản Việt Discovery (VCAMDF) bán hết 135.000 cổ phiếu VCI",
+   "loai": "co_dong",
+   "nguon": [
+    "dnse0514",
+    "bpl0514"
+   ]
+  },
+  {
+   "ngay": "2026-06",
+   "noi_dung": "Ký vay hợp vốn tín chấp 170 triệu USD, có thể nâng lên 370 triệu USD",
+   "loai": "von",
+   "nguon": [
+    "er0811"
+   ]
+  },
+  {
+   "ngay": "2026-07",
+   "noi_dung": "Cổ phiếu ESOP có hiệu lực; số cổ phiếu lưu hành lên 1.152,2 triệu",
+   "loai": "von",
+   "nguon": [
+    "er0811"
+   ]
+  },
+  {
+   "ngay": "2026-08-24",
+   "noi_dung": "Ông Tô Hải mua xong 31,05 triệu cổ phiếu, nâng sở hữu lên 17,83%",
+   "loai": "co_dong",
+   "nguon": [
+    "vne0826"
+   ]
+  },
+  {
+   "ngay": "2026-10-08",
+   "noi_dung": "VCAM bán hết 580.500 cổ phiếu VCI",
+   "loai": "co_dong",
+   "nguon": [
+    "vne1012",
+    "bpl0910"
+   ]
+  },
+  {
+   "ngay": "2026-10-22",
+   "noi_dung": "KQKD 9 tháng: LNTT 1.102 tỷ, đạt 47,9% kế hoạch",
+   "loai": "ket_qua",
+   "nguon": [
+    "vnf1022"
+   ]
+  }
+ ],
+ "doi_chieu": [
+  {
+   "chi_tieu": "Chức vụ ông Tô Hải",
+   "cac_so": [
+    [
+     "Thôi Tổng Giám đốc từ 11/2025; TGĐ là bà Tôn Minh Phương",
+     "Báo Pháp luật 30/03/2026",
+     "bpl0330"
+    ],
+    [
+     "Thành viên HĐQT kiêm Tổng Giám đốc",
+     "Báo Pháp luật 14/05 và 10/09/2026",
+     "bpl0910"
+    ],
+    [
+     "Thành viên HĐQT",
+     "VnEconomy 26/08/2026",
+     "vne0826"
+    ]
+   ],
+   "ket_luan": "Dùng thông tin tại ĐHĐCĐ 2026 và VnEconomy: ông Tô Hải là thành viên HĐQT; các bài sau có thể ghi chức danh cũ."
+  },
+  {
+   "chi_tieu": "Tỷ lệ sở hữu ông Tô Hải sau 24/08/2026",
+   "cac_so": [
+    [
+     "17,83% (205,3–205,4 triệu cp)",
+     "VnEconomy",
+     "vne0826"
+    ],
+    [
+     "17,84% (hơn 205,5 triệu cp)",
+     "Báo Pháp luật",
+     "bpl0910"
+    ]
+   ],
+   "ket_luan": "Lệch làm tròn; dùng 17,83%."
+  },
+  {
+   "chi_tieu": "Doanh thu tư vấn Q3/2026",
+   "cac_so": [
+    [
+     "128 tỷ, gấp hơn 21 lần",
+     "VietnamFinance",
+     "vnf1022"
+    ],
+    [
+     "hơn 130 tỷ, gấp 16 lần",
+     "Báo Pháp luật",
+     "bpl1021"
+    ]
+   ],
+   "ket_luan": "Chưa xác định số gốc; dùng 128 tỷ."
+  },
+  {
+   "chi_tieu": "Doanh thu Q2/2026",
+   "cac_so": [
+    [
+     "1.191 tỷ tổng doanh thu, +2%",
+     "Thông cáo Vietcap",
+     "er0811"
+    ],
+    [
+     "1.176 tỷ doanh thu hoạt động, đi ngang",
+     "Báo Pháp luật",
+     "bpl0721"
+    ]
+   ],
+   "ket_luan": "Khác phạm vi (tổng doanh thu gồm doanh thu tài chính)."
+  },
+  {
+   "chi_tieu": "Vốn điều lệ sau tăng vốn 2026",
+   "cac_so": [
+    [
+     "11.476,35 tỷ (chỉ cổ phiếu thưởng)",
+     "Nghị quyết ĐHĐCĐ",
+     "nq0331"
+    ],
+    [
+     "hơn 11.522 tỷ (gồm ESOP)",
+     "Báo Pháp luật, VietnamFinance",
+     "bpl0306"
+    ]
+   ],
+   "ket_luan": "11.522 tỷ là sau cả cổ phiếu thưởng và ESOP."
+  }
+ ],
+ "chua_co": [
+  "Vốn chủ sở hữu và tổng nợ phải trả tại 30/09/2026 (Báo Pháp luật chỉ ghi nợ phải trả gần 60% tổng nguồn vốn).",
+  "Danh tính và số cổ phiếu từng thành viên nhóm cổ đông gần 30%.",
+  "Danh sách cổ đông lớn chính thức mới nhất (báo cáo quản trị 2026).",
+  "Công ty con, công ty liên kết (nếu có); tỷ lệ sở hữu tại Hadasa Holdings.",
+  "Kết quả bầu HĐQT chính thức và ngày họp ĐHĐCĐ 2026 (nghị quyết đã đọc không nêu rõ).",
+  "Cổ tức 2025 đợt 2 (dự kiến 2,5%) đã chi trả hay chưa.",
+  "Tỷ lệ an toàn tài chính 2026."
+ ],
+ "rui_ro": [
+  {
+   "muc": "Chi phí lãi vay tăng nhanh",
+   "noi_dung": "Vay ngắn hạn tăng hơn 40% trong 9 tháng; chi phí lãi vay quý III gấp đôi cùng kỳ, làm LNTT quý giảm 17,8% dù doanh thu cho vay tăng 50%.",
+   "nguon": [
+    "vnf1022",
+    "bpl1021"
+   ]
+  },
+  {
+   "muc": "Dòng tiền kinh doanh âm",
+   "noi_dung": "Dòng tiền thuần từ hoạt động kinh doanh 9T/2026 âm hơn 6.185 tỷ, bù bằng hơn 6.063 tỷ từ hoạt động tài chính (chủ yếu đi vay).",
+   "nguon": [
+    "vnf1022"
+   ]
+  },
+  {
+   "muc": "Cổ phiếu trong danh mục giảm giá",
+   "noi_dung": "Tại 30/06/2026, khoản FPT tạm lỗ 212 tỷ và KDH tạm lỗ 187 tỷ trong danh mục AFS; lỗ ròng FVTPL quý II là 71 tỷ.",
+   "nguon": [
+    "bpl0721"
+   ]
+  },
+  {
+   "muc": "Môi giới suy giảm",
+   "noi_dung": "Doanh thu môi giới quý III giảm gần một nửa; thị phần HOSE khoảng 7,8%, xếp thứ 4.",
+   "nguon": [
+    "vnf1022",
+    "h24_1113"
+   ]
+  },
+  {
+   "muc": "Áp lực kế hoạch năm",
+   "noi_dung": "Sau 9 tháng mới đạt 47,9% kế hoạch LNTT; quý IV cần khoảng 1.199 tỷ, cao hơn mọi quý trong năm.",
+   "nguon": [
+    "vnf1022"
+   ]
+  }
+ ],
+ "gioi_thieu": "Công ty chứng khoán TP.HCM (tên cũ Chứng khoán Bản Việt), vốn điều lệ khoảng 11.522 tỷ đồng sau đợt cổ phiếu thưởng và ESOP 2026. Ông Tô Hải là cổ đông lớn nhất (17,83% từ 08/2026), bà Nguyễn Thanh Phượng là Chủ tịch HĐQT. Mảng cho vay ký quỹ (dư nợ kỷ lục hơn 17.300 tỷ) và tư vấn tài chính tăng mạnh năm 2026, trong khi môi giới và tự doanh đi xuống; vay ngắn hạn tăng hơn 40% khiến chi phí lãi vay quý III gấp đôi cùng kỳ.",
+ "kiem_soat": {
+  "nhom": [
+   "th"
+  ],
+  "ten_nhom": "Ông Tô Hải",
+  "chu_thich_co_dong": "Tỷ lệ ở các mốc 03/2026 (nhóm 30%), 08/2026 (ông Tô Hải), 10/2026 (bà Phượng).",
+  "nguon_co_dong": [
+   "vne0826",
+   "vne1012",
+   "bpl0330"
+  ],
+  "ghi_chu": "Không có cổ đông chi phối. Ông Tô Hải là cổ đông lớn duy nhất được nêu (17,83%); một nhóm cổ đông do bà Bùi Minh Nguyệt đại diện cùng nắm gần 30% nhưng từng người dưới 5%. Bà Nguyễn Thanh Phượng nắm 2,67% và là Chủ tịch HĐQT.",
+  "nguon": [
+   "bpl0330",
+   "vne0826",
+   "vne1012"
+  ]
+ },
+ "no_vay": {
+  "chu_thich": "Toàn bộ nợ vay là ngắn hạn, chủ yếu tài trợ cho vay ký quỹ; vay tăng 41% trong 9 tháng, có thêm khoản vay hợp vốn nước ngoài tín chấp tháng 06/2026.",
+  "co_cau": {
+   "ky": "30/09/2026",
+   "chu_thich": "Theo BCTC Q3/2026 do báo chí thuật lại và thông cáo kết quả kinh doanh của Vietcap.",
+   "nguon": [
+    "vnf1022",
+    "er0811"
+   ],
+   "dong": [
+    [
+     "Vay ngắn hạn 30/09/2026",
+     "22.709 tỷ (+41,4% từ đầu năm)",
+     [
+      "vnf1022",
+      "bpl1021"
+     ]
+    ],
+    [
+     "Vay ngắn hạn 30/06/2026",
+     "21.704 tỷ, khoảng 96% nợ phải trả",
+     [
+      "er0811",
+      "bpl0721"
+     ]
+    ],
+    [
+     "Vay 31/12/2025",
+     "16.065 tỷ, toàn bộ ngắn hạn",
+     [
+      "er0126"
+     ]
+    ],
+    [
+     "Vay hợp vốn tín chấp (06/2026)",
+     "170 triệu USD (≈4.471 tỷ), có thể nâng lên 370 triệu USD",
+     [
+      "er0811",
+      "vnf1022"
+     ]
+    ],
+    [
+     "Chi phí lãi vay Q3/2026",
+     "385 tỷ, tăng hơn 100%",
+     [
+      "vnf1022"
+     ]
+    ]
+   ]
+  },
+  "nguon_tp": [
+   "er0126",
+   "vnf1022"
+  ],
+  "chu_thich_tp": "Không thấy trái phiếu đang lưu hành trong các nguồn đã đọc; thông cáo 2025 ghi toàn bộ nợ vay là ngắn hạn.",
+  "trai_phieu": []
+ }
+}

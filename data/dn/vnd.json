@@ -1,0 +1,1016 @@
+{
+ "phien_ban": "2026-12-22",
+ "ten": "CTCP Chứng khoán VNDIRECT",
+ "ma": "VND",
+ "san": "HOSE",
+ "luu_y": "Chỉ dùng thông tin đã công bố công khai. Không phải khuyến nghị đầu tư.",
+ "nguon": {
+  "vnf1022": {
+   "ten": "VietnamFinance — VNDIRECT: Lợi nhuận giảm 65%, gánh nặng trăm tỷ vì \"ôm\" cổ phiếu HSG",
+   "ngay": "22/10/2026",
+   "url": "https://vietnamfinance.vn/vndirect-loi-nhuan-giam-65-ganh-nang-tram-ty-vi-om-co-phieu-hsg-d152460.html",
+   "loai": "Báo chí"
+  },
+  "bpl1021": {
+   "ten": "Báo Pháp luật — Chứng khoán VNDIRECT (VND) duy trì đà tăng trưởng 9 tháng, xử lý thành công nợ xấu Trung Nam",
+   "ngay": "21/10/2026",
+   "url": "https://doanhnhan.baophapluat.vn/chung-khoan-vndirect-vnd-duy-tri-da-tang-truong-9-thang-xu-ly-thanh-cong-no-xau-trung-nam.html",
+   "loai": "Báo chí"
+  },
+  "mk1021": {
+   "ten": "Mekong ASEAN — Lãi VNDirect xuống đáy 7 quý, khoản đầu tư HSG tạm lỗ 29%",
+   "ngay": "21/10/2026",
+   "url": "https://mekongasean.vn/lai-vndirect-xuong-day-7-quy-khoan-dau-tu-hsg-tam-lo-29-60941.html",
+   "loai": "Báo chí"
+  },
+  "bpl0721": {
+   "ten": "Báo Pháp luật — Lợi nhuận Chứng khoán VNDIRECT (VND) tăng 139% trong quý II/2026",
+   "ngay": "21/07/2026",
+   "url": "https://doanhnhan.baophapluat.vn/loi-nhuan-chung-khoan-vndirect-vnd-tang-139-trong-quy-ii-2026.html",
+   "loai": "Báo chí"
+  },
+  "tbtc0421": {
+   "ten": "Thời báo Tài chính Việt Nam — Chứng khoán VNDirect ghi nhận lợi nhuận hơn 500 tỷ đồng trong quý I/2026",
+   "ngay": "21/04/2026",
+   "url": "https://thoibaotaichinhvietnam.vn/chung-khoan-vndirect-ghi-nhan-loi-nhuan-hon-500-ty-dong-trong-quy-i2026-196070.html",
+   "loai": "Báo chí"
+  },
+  "bctn25": {
+   "ten": "VNDIRECT — Báo cáo thường niên năm 2025",
+   "ngay": "04/2026",
+   "url": "https://www.vndirect.com.vn/cmsupload/beta/BCTN240426-1_21mb.pdf",
+   "loai": "Doanh nghiệp tự công bố"
+  },
+  "dnse0521": {
+   "ten": "DNSE — VNDirect sắp trả cổ tức tỷ lệ 5%, Tập đoàn IPA nhận gần 200 tỷ đồng",
+   "ngay": "21/05/2026",
+   "url": "https://www.dnse.com.vn/senses/tin-tuc/vndirect-sap-tra-co-tuc-ty-le-5-tap-doan-ipa-nhan-gan-200-ty-dong-35229312",
+   "loai": "Tổng hợp thị trường"
+  },
+  "bpl0518a": {
+   "ten": "Báo Pháp luật — ĐHĐCĐ VNDIRECT 2026: sẵn sàng bứt phá với mục tiêu lãi vượt 3.000 tỷ, tự tin gỡ nút thắt trái phiếu Trung Nam",
+   "ngay": "18/05/2026",
+   "url": "https://doanhnhan.baophapluat.vn/dhdcd-vndirect-vnd-2026-san-sang-but-pha-voi-muc-tieu-lai-vuot-3-000-ty-dong-tu-tin-go-nut-that-trai-phieu-trung-nam.html",
+   "loai": "Báo chí"
+  },
+  "bpl0518b": {
+   "ten": "Báo Pháp luật — ĐHĐCĐ VNDIRECT 2026: nắm 4.000 tỷ trái phiếu Trung Nam, chủ động ghìm cương cho vay margin",
+   "ngay": "18/05/2026",
+   "url": "https://doanhnhan.baophapluat.vn/dhdcd-vndirect-vnd-2026-nam-4-000-ty-trai-phieu-trung-nam-chu-dong-ghim-cuong-cho-vay-margin-de-siet-quan-tri-rui-ro.html",
+   "loai": "Báo chí"
+  },
+  "sb0518": {
+   "ten": "Stockbiz (tổng hợp từ Người đưa tin) — VNDirect đặt mục tiêu lãi kỷ lục 2.414 tỷ đồng, dự kiến phát hành thêm 462 triệu cổ phiếu",
+   "ngay": "18/05/2026",
+   "url": "https://stockbiz.vn/tin-tuc/vnd-vndirect-dat-muc-tieu-lai-ky-luc-2414-ty-dong-du-kien-phat-hanh-them-462-trieu-co-phieu/40007632",
+   "loai": "Tổng hợp thị trường"
+  }
+ },
+ "thuc_the": [
+  {
+   "id": "vnd",
+   "ten": "CTCP Chứng khoán VNDIRECT",
+   "loai": "cong_ty",
+   "ma": "VND",
+   "san": "HOSE",
+   "nganh": "Chứng khoán",
+   "ngan": "VNDIRECT",
+   "trungtam": true,
+   "mo_ta": "Vốn điều lệ 15.223 tỷ đồng (31/12/2025); khoảng 1,52 tỷ cổ phiếu lưu hành."
+  },
+  {
+   "id": "ipa",
+   "ten": "CTCP Tập đoàn Đầu tư I.P.A",
+   "loai": "holding",
+   "ma": "IPA",
+   "ngan": "Tập đoàn I.P.A",
+   "vai": "Cổ đông lớn nhất"
+  },
+  {
+   "id": "pmh",
+   "ten": "Phạm Minh Hương",
+   "loai": "ca_nhan",
+   "vai": "Chủ tịch HĐQT"
+  },
+  {
+   "id": "nvl",
+   "ten": "Nguyễn Vũ Long",
+   "loai": "ca_nhan",
+   "vai": "Tổng Giám đốc, thành viên HĐQT"
+  },
+  {
+   "id": "vh",
+   "ten": "Vũ Hiền",
+   "loai": "ca_nhan",
+   "vai": "Phó Chủ tịch thường trực HĐQT"
+  },
+  {
+   "id": "mhd",
+   "ten": "Mai Hữu Đạt",
+   "loai": "ca_nhan",
+   "vai": "Phó Chủ tịch HĐQT"
+  },
+  {
+   "id": "pti",
+   "ten": "Tổng CTCP Bảo hiểm Bưu điện (PTI)",
+   "loai": "cong_ty",
+   "ma": "PTI",
+   "ngan": "Bảo hiểm PTI",
+   "vai": "Công ty liên kết"
+  },
+  {
+   "id": "tn",
+   "ten": "CTCP Năng lượng Trung Nam (nhóm Trung Nam)",
+   "loai": "cong_ty",
+   "ngan": "Trung Nam",
+   "vai": "Tổ chức phát hành trái phiếu VNDIRECT đang quản lý"
+  }
+ ],
+ "quan_he": [
+  {
+   "tu": "ipa",
+   "den": "vnd",
+   "loai": "so_huu",
+   "ty_le": 25.84,
+   "ngay": "05/11/2025",
+   "nguon": [
+    "bctn25",
+    "dnse0521"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "393.318.477 cổ phần theo danh sách chốt 05/11/2025; vẫn khoảng 393,3 triệu cổ phiếu khi chốt quyền cổ tức 01/06/2026."
+  },
+  {
+   "tu": "pmh",
+   "den": "vnd",
+   "loai": "so_huu",
+   "ty_le": 2.95,
+   "ngay": "21/05/2026",
+   "nguon": [
+    "dnse0521",
+    "bctn25"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Khoảng 44,9 triệu cổ phiếu; tỷ lệ tự tính = 44,9 / 1.522,3 triệu cổ phiếu."
+  },
+  {
+   "tu": "pmh",
+   "den": "vnd",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "2026",
+   "nguon": [
+    "bctn25",
+    "bpl0518a"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Chủ tịch HĐQT"
+  },
+  {
+   "tu": "nvl",
+   "den": "vnd",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "2026",
+   "nguon": [
+    "bctn25"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Tổng Giám đốc kiêm thành viên HĐQT"
+  },
+  {
+   "tu": "vh",
+   "den": "vnd",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "11/10/2024",
+   "nguon": [
+    "bctn25"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Phó Chủ tịch thường trực HĐQT"
+  },
+  {
+   "tu": "mhd",
+   "den": "vnd",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "2026",
+   "nguon": [
+    "bctn25"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Phó Chủ tịch HĐQT"
+  },
+  {
+   "tu": "vnd",
+   "den": "pti",
+   "loai": "so_huu",
+   "ty_le": 20,
+   "ngay": "31/12/2025",
+   "nguon": [
+    "bctn25"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Vốn góp 836,1 tỷ đồng; PTI lãi trước thuế 373 tỷ năm 2025."
+  },
+  {
+   "tu": "vnd",
+   "den": "tn",
+   "loai": "kinh_doanh",
+   "ty_le": null,
+   "ngay": "18/05/2026",
+   "nguon": [
+    "bpl0518a",
+    "bpl0518b"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "VNDIRECT quản lý hơn 4.000 tỷ trái phiếu Trung Nam; phải thu khó đòi giảm từ 1.835 tỷ (đầu năm) còn 43 tỷ (30/09/2026)."
+  }
+ ],
+ "tai_chinh": {
+  "chinh": [
+   {
+    "chi_tieu": "Doanh thu hoạt động",
+    "gia_tri": 5391,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "vnf1022"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "Khoảng 5.391 tỷ, +3,4%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 2199,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "tbtc0421",
+     "bpl0721",
+     "vnf1022"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "Tự cộng 3 quý",
+    "cach_tinh": "= Q1 (681) + Q2 (1.106) + Q3 (412)"
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 1757,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1021",
+     "mk1021",
+     "vnf1022"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+gần 5%; đạt 73% kế hoạch LNST 2.414 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Danh mục FVTPL (giá trị hợp lý)",
+    "gia_tri": 22612,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "mk1021",
+     "bpl1021"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Giá gốc hơn 22.572 tỷ; trái phiếu hơn 14.789 tỷ",
+    "cach_tinh": ""
+   }
+  ],
+  "quy": [
+   {
+    "ky": "Q1/2026",
+    "gia_tri": 681,
+    "nguon": [
+     "tbtc0421"
+    ],
+    "ghi": "+42%"
+   },
+   {
+    "ky": "Q2/2026",
+    "gia_tri": 1106,
+    "nguon": [
+     "bpl0721"
+    ],
+    "ghi": "+127%"
+   },
+   {
+    "ky": "Q3/2026",
+    "gia_tri": 412,
+    "nguon": [
+     "vnf1022"
+    ],
+    "ghi": "Cùng kỳ: chưa có số"
+   }
+  ],
+  "kqkd": [
+   {
+    "chi_tieu": "Doanh thu hoạt động",
+    "gia_tri": 1715,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "vnf1022",
+     "mk1021",
+     "bpl1021"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−22,6%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 412,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "vnf1022"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 329.5,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "vnf1022",
+     "mk1021"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−65%; thấp nhất 7 quý",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chi phí hoạt động",
+    "gia_tri": 844,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "vnf1022"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+khoảng 31%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lãi từ tài sản FVTPL",
+    "gia_tri": 1137,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "vnf1022",
+     "bpl1021"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Lỗ FVTPL tăng từ 355 lên hơn 702 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu môi giới",
+    "gia_tri": 115,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "vnf1022"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Giảm gần 70%; Báo Pháp luật ghi 114 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lãi cho vay và phải thu",
+    "gia_tri": 375,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1021",
+     "vnf1022"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Gần như không đổi",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu hoạt động",
+    "gia_tri": 1869,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "bpl0721"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+10%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 883,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "bpl0721"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+139%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu hoạt động",
+    "gia_tri": 1807,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1/2026",
+    "nguon": [
+     "tbtc0421"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "+44% (khoảng 1.807 tỷ)",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 545,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1/2026",
+    "nguon": [
+     "tbtc0421"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "+43%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 1787,
+    "don_vi": "tỷ đồng",
+    "ky": "6T/2026",
+    "nguon": [
+     "bpl0721"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+85%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 1428,
+    "don_vi": "tỷ đồng",
+    "ky": "6T/2026",
+    "nguon": [
+     "bpl0721"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Gấp đôi cùng kỳ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 5091,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "bpl0518a"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 2508,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "bctn25"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+20%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 2022,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "bctn25",
+     "bpl0518a"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+18%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Kế hoạch lợi nhuận trước thuế",
+    "gia_tri": 3018,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2026",
+    "nguon": [
+     "bpl0518a",
+     "bpl0518b"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+20%; LNST kế hoạch 2.414 tỷ, doanh thu thuần 5.569 tỷ",
+    "cach_tinh": ""
+   }
+  ],
+  "can_doi": [
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 45636,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnf1022",
+     "mk1021",
+     "bpl1021"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "Khoảng 45.636 tỷ, −12% từ đầu năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Nợ phải trả",
+    "gia_tri": 23874,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnf1022",
+     "bpl1021"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Đầu năm 30.726 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vay ngắn hạn",
+    "gia_tri": 20018,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnf1022",
+     "bpl1021",
+     "mk1021"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Đầu năm 26.463 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Dư nợ cho vay",
+    "gia_tri": 12232,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnf1022",
+     "bpl1021"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−14,6% (đầu năm 14.319 tỷ)",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Đầu tư nắm giữ đến ngày đáo hạn (HTM)",
+    "gia_tri": 6996,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnf1022"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "Đầu năm 8.558 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Trái phiếu trong FVTPL",
+    "gia_tri": 14789,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "mk1021",
+     "bpl1021"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Công cụ thị trường tiền tệ trong FVTPL",
+    "gia_tri": 4859,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "mk1021"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Phải thu khó đòi",
+    "gia_tri": 207,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1021"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−89%; riêng Trung Nam còn 43 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 49866,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "bpl0721"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 51629,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "bctn25"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+17%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vốn chủ sở hữu",
+    "gia_tri": 20903,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "bctn25"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tiền và tương đương tiền",
+    "gia_tri": 881,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "bctn25"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   }
+  ],
+  "tinh_ra": [
+   {
+    "chi_tieu": "Vốn chủ sở hữu (suy ra)",
+    "gia_tri": 21762,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnf1022",
+     "mk1021"
+    ],
+    "tin_cay": "trung_binh",
+    "cong_thuc": "Tổng tài sản 45.636 − Nợ phải trả 23.874"
+   },
+   {
+    "chi_tieu": "Nợ phải trả / Vốn chủ sở hữu",
+    "gia_tri": 1.1,
+    "don_vi": "lần",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnf1022"
+    ],
+    "tin_cay": "trung_binh",
+    "cong_thuc": "23.874 / 21.762"
+   },
+   {
+    "chi_tieu": "Tỷ lệ hoàn thành kế hoạch LNTT 9T/2026",
+    "gia_tri": 72.9,
+    "don_vi": "%",
+    "ky": "9T/2026",
+    "nguon": [
+     "tbtc0421",
+     "bpl0721",
+     "vnf1022",
+     "bpl0518a"
+    ],
+    "tin_cay": "trung_binh",
+    "cong_thuc": "2.199 / 3.018"
+   },
+   {
+    "chi_tieu": "Tỷ lệ hoàn thành kế hoạch LNST 9T/2026",
+    "gia_tri": 72.8,
+    "don_vi": "%",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1021",
+     "bpl0518a"
+    ],
+    "tin_cay": "cao",
+    "cong_thuc": "1.757 / 2.414 (báo chí ghi 73%)"
+   }
+  ],
+  "ten_quy": "Lợi nhuận trước thuế"
+ },
+ "hoat_dong": [],
+ "su_kien": [
+  {
+   "ngay": "2024-10-11",
+   "noi_dung": "Ông Vũ Hiền được bầu Phó Chủ tịch thường trực HĐQT",
+   "loai": "quan_tri",
+   "nguon": [
+    "bctn25"
+   ]
+  },
+  {
+   "ngay": "2025-11-05",
+   "noi_dung": "Chốt danh sách cổ đông: I.P.A nắm 393,3 triệu cổ phần (25,84%)",
+   "loai": "co_dong",
+   "nguon": [
+    "bctn25"
+   ]
+  },
+  {
+   "ngay": "2025-12-12",
+   "noi_dung": "Phát hành hai lô trái phiếu ra công chúng VND125032 và VND125033, tổng khoảng 1.998 tỷ",
+   "loai": "von",
+   "nguon": [
+    "bctn25"
+   ]
+  },
+  {
+   "ngay": "2026-04-21",
+   "noi_dung": "Công bố KQKD Q1/2026: LNTT hơn 681 tỷ, +42%",
+   "loai": "ket_qua",
+   "nguon": [
+    "tbtc0421"
+   ]
+  },
+  {
+   "ngay": "2026-05-18",
+   "noi_dung": "ĐHĐCĐ 2026: kế hoạch LNTT 3.018 tỷ, cổ tức tiền 5%, phương án phát hành tối đa khoảng 462 triệu cổ phiếu (riêng lẻ, cổ đông hiện hữu 5:1, ESOP)",
+   "loai": "quan_tri",
+   "nguon": [
+    "bpl0518a",
+    "sb0518"
+   ]
+  },
+  {
+   "ngay": "2026-06-01",
+   "noi_dung": "Chốt quyền cổ tức tiền 5% (khoảng 761 tỷ), dự kiến trả 19/06/2026",
+   "loai": "co_tuc",
+   "nguon": [
+    "dnse0521"
+   ]
+  },
+  {
+   "ngay": "2026-07-21",
+   "noi_dung": "KQKD Q2/2026: LNTT 1.106 tỷ, +127%",
+   "loai": "ket_qua",
+   "nguon": [
+    "bpl0721"
+   ]
+  },
+  {
+   "ngay": "2026-10-21",
+   "noi_dung": "KQKD 9 tháng: LNST 1.757 tỷ, +gần 5%; Q3 LNST −65%",
+   "loai": "ket_qua",
+   "nguon": [
+    "bpl1021",
+    "mk1021"
+   ]
+  }
+ ],
+ "doi_chieu": [
+  {
+   "chi_tieu": "Vay ngắn hạn đầu năm 2026",
+   "cac_so": [
+    [
+     "26.263 tỷ",
+     "VietnamFinance",
+     "vnf1022"
+    ],
+    [
+     "26.463 tỷ",
+     "Báo Pháp luật, Mekong ASEAN",
+     "bpl1021"
+    ],
+    [
+     "26.462,9 tỷ",
+     "BCTN 2025 (31/12/2025)",
+     "bctn25"
+    ]
+   ],
+   "ket_luan": "Dùng 26.463 tỷ theo BCTN; số của VietnamFinance nhiều khả năng sai chữ số."
+  },
+  {
+   "chi_tieu": "Doanh thu môi giới Q3/2026",
+   "cac_so": [
+    [
+     "khoảng 115 tỷ",
+     "VietnamFinance",
+     "vnf1022"
+    ],
+    [
+     "114 tỷ",
+     "Báo Pháp luật",
+     "bpl1021"
+    ]
+   ],
+   "ket_luan": "Lệch do làm tròn."
+  },
+  {
+   "chi_tieu": "Tổng nợ phải trả đầu năm 2026",
+   "cac_so": [
+    [
+     "30.727 tỷ",
+     "VietnamFinance",
+     "vnf1022"
+    ],
+    [
+     "30.726 tỷ",
+     "Báo Pháp luật / BCTN",
+     "bpl1021"
+    ]
+   ],
+   "ket_luan": "Lệch làm tròn; BCTN ghi 30.725,99 tỷ."
+  }
+ ],
+ "chua_co": [
+  "LNTT 9T/2026 và LNTT Q3/2025 công bố trực tiếp (LNTT 9T đang tự cộng 2.199 tỷ).",
+  "Vốn chủ sở hữu, tiền và tương đương tiền tại 30/09/2026 (vốn chủ đang suy ra).",
+  "Danh sách cổ đông lớn mới nhất năm 2026 và quan hệ giữa bà Phạm Minh Hương với Tập đoàn I.P.A.",
+  "Tiến độ đợt phát hành khoảng 462 triệu cổ phiếu theo nghị quyết ĐHĐCĐ 2026.",
+  "Số dư trái phiếu đang lưu hành tại 30/09/2026; lãi suất từng lô.",
+  "Danh sách HĐQT đầy đủ và thay đổi nhân sự năm 2026.",
+  "Tỷ lệ an toàn tài chính, thị phần môi giới 2026."
+ ],
+ "rui_ro": [
+  {
+   "muc": "Phụ thuộc tự doanh",
+   "noi_dung": "Danh mục FVTPL hơn 22.600 tỷ, gần một nửa tổng tài sản; lỗ FVTPL quý III tăng lên hơn 702 tỷ, kéo LNST quý giảm 65%.",
+   "nguon": [
+    "vnf1022",
+    "mk1021"
+   ]
+  },
+  {
+   "muc": "Cổ phiếu trong danh mục giảm giá",
+   "noi_dung": "Nắm khoảng 55,3 triệu cổ phiếu HSG, giá trị hợp lý 394 tỷ, thấp hơn giá gốc khoảng 29% (≈160 tỷ); MWG cũng dưới giá gốc.",
+   "nguon": [
+    "vnf1022",
+    "mk1021"
+   ]
+  },
+  {
+   "muc": "Trái phiếu Trung Nam",
+   "noi_dung": "Đang quản lý hơn 4.000 tỷ trái phiếu nhóm Trung Nam; ban điều hành gọi dòng tiền Trung Nam là nút thắt lớn nhất. Phải thu khó đòi đã giảm còn 43 tỷ sau hoàn nhập khoảng 332 tỷ dự phòng.",
+   "nguon": [
+    "bpl0518a",
+    "bpl0518b",
+    "bpl1021"
+   ]
+  },
+  {
+   "muc": "Mất thị phần môi giới",
+   "noi_dung": "Doanh thu môi giới quý III giảm gần 70%; lãnh đạo nói chủ động chấp nhận giảm thị phần để giữ an toàn vốn.",
+   "nguon": [
+    "vnf1022",
+    "bpl0518b"
+   ]
+  },
+  {
+   "muc": "Rủi ro do doanh nghiệp tự nêu",
+   "noi_dung": "BCTN 2025 nêu rủi ro thị trường, lãi suất, tín dụng (ký quỹ, trái phiếu doanh nghiệp), thanh khoản và an ninh mạng.",
+   "nguon": [
+    "bctn25"
+   ]
+  }
+ ],
+ "gioi_thieu": "Công ty chứng khoán lớn tại Hà Nội, vốn điều lệ khoảng 15.223 tỷ đồng. Tập đoàn I.P.A là cổ đông lớn nhất (25,84%), bà Phạm Minh Hương làm Chủ tịch HĐQT. Nguồn thu lớn nhất là tự doanh (danh mục FVTPL hơn 22.600 tỷ, chủ yếu trái phiếu), kế đến cho vay ký quỹ; lãi quý III/2026 giảm mạnh nhưng 9 tháng vẫn tăng nhẹ, và khoản phải thu khó đòi của nhóm Trung Nam đã giảm từ hơn 1.800 tỷ còn 43 tỷ.",
+ "kiem_soat": {
+  "nhom": [
+   "ipa",
+   "pmh"
+  ],
+  "ten_nhom": "Tập đoàn I.P.A và bà Phạm Minh Hương",
+  "chu_thich_co_dong": "I.P.A theo danh sách chốt 05/11/2025 (BCTN 2025); số cổ phiếu cá nhân theo DNSE 21/05/2026.",
+  "nguon_co_dong": [
+   "bctn25",
+   "dnse0521"
+  ],
+  "ghi_chu": "I.P.A nắm 25,84%, đủ quyền phủ quyết nhưng không chi phối quá bán. Bà Phạm Minh Hương vừa là Chủ tịch HĐQT VNDIRECT vừa là cổ đông cá nhân khoảng 2,95%; nguồn đã đọc không nêu rõ quan hệ sở hữu giữa bà và I.P.A nên không vẽ quan hệ đó.",
+  "nguon": [
+   "bctn25",
+   "dnse0521"
+  ]
+ },
+ "no_vay": {
+  "chu_thich": "Nợ vay chủ yếu là vay ngắn hạn để cho vay ký quỹ và đầu tư giấy tờ có giá; đã giảm khoảng 6.400 tỷ trong 9 tháng 2026. Năm 2025 phát hành thêm trái phiếu, tỷ trọng trái phiếu trong nguồn vốn tăng từ 1% lên 4%.",
+  "co_cau": {
+   "ky": "30/09/2026",
+   "chu_thich": "Theo BCTC Q3/2026 do báo chí thuật lại; đầu năm theo BCTN 2025.",
+   "nguon": [
+    "vnf1022",
+    "bpl1021",
+    "bctn25"
+   ],
+   "dong": [
+    [
+     "Vay ngắn hạn 30/09/2026",
+     "20.018 tỷ (đầu năm 26.463 tỷ)",
+     [
+      "vnf1022",
+      "bpl1021",
+      "mk1021"
+     ]
+    ],
+    [
+     "Vay và thuê tài chính ngắn hạn 30/06/2026",
+     "17.416 tỷ, gần 83% tổng nợ",
+     [
+      "bpl0721"
+     ]
+    ],
+    [
+     "Tổng nợ phải trả 30/09/2026",
+     "23.874 tỷ (đầu năm 30.726 tỷ)",
+     [
+      "vnf1022",
+      "bpl1021"
+     ]
+    ],
+    [
+     "Trái phiếu phát hành năm 2025",
+     "2.248,4 tỷ (3 lô)",
+     [
+      "bctn25"
+     ]
+    ]
+   ]
+  },
+  "nguon_tp": [
+   "bctn25"
+  ],
+  "chu_thich_tp": "Các lô phát hành năm 2025 theo BCTN 2025; chưa có số dư từng lô tại 30/09/2026.",
+  "trai_phieu": [
+   {
+    "ma": "VND32501",
+    "loai": "Riêng lẻ",
+    "quy_mo": 250,
+    "lai": "",
+    "dao_han": "27/08/2026",
+    "bao_dam": "",
+    "trang_thai": "Đến hạn 27/08/2026; chưa có xác nhận tất toán trong nguồn đã đọc",
+    "nguon": [
+     "bctn25"
+    ]
+   },
+   {
+    "ma": "VND125032",
+    "loai": "Ra công chúng, phát hành 12/12/2025",
+    "quy_mo": 999.4,
+    "lai": "",
+    "dao_han": "2027",
+    "bao_dam": "",
+    "trang_thai": "Đang lưu hành",
+    "nguon": [
+     "bctn25"
+    ]
+   },
+   {
+    "ma": "VND125033",
+    "loai": "Ra công chúng, phát hành 12/12/2025",
+    "quy_mo": 999.0,
+    "lai": "",
+    "dao_han": "2028",
+    "bao_dam": "",
+    "trang_thai": "Đang lưu hành",
+    "nguon": [
+     "bctn25"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,1425 @@
+{
+ "phien_ban": "2026-12-22",
+ "ten": "CTCP Đầu tư và Kinh doanh Nhà Khang Điền",
+ "ma": "KDH",
+ "san": "HOSE",
+ "luu_y": "Chỉ dùng thông tin đã công bố công khai. Không phải khuyến nghị đầu tư.",
+ "nguon": {
+  "bpl1126a": {
+   "ten": "Báo Pháp luật — Đầu tư và Kinh doanh Nhà Khang Điền (KDH) lãi hơn 1.267 tỷ đồng sau 9 tháng, hàng tồn kho gần 30.000 tỷ",
+   "ngay": "02/11/2026",
+   "url": "https://doanhnhan.baophapluat.vn/dau-tu-va-kinh-doanh-nha-khang-dien-kdh-lai-hon-1-267-ty-dong-sau-9-thang-hang-ton-kho-gan-30-000-ty.html",
+   "loai": "Báo chí"
+  },
+  "inv1126": {
+   "ten": "The Investor — Vietnam's property major Khang Dien posts profit surge on one-off gains",
+   "ngay": "05/11/2026",
+   "url": "https://theinvestor.vn/vietnams-property-major-khang-dien-posts-profit-surge-on-one-off-gains-d20361.html",
+   "loai": "Báo chí"
+  },
+  "nqs1126": {
+   "ten": "Người Quan sát — Khang Điền (KDH) lãi hơn 1.200 tỷ đồng dù doanh thu giảm 83%",
+   "ngay": "10/11/2026",
+   "url": "https://nguoiquansat.vn/khang-dien-kdh-lai-hon-1-200-ty-dong-du-doanh-thu-giam-83-dong-luc-den-tu-dau-327155.html",
+   "loai": "Báo chí"
+  },
+  "vb1126": {
+   "ten": "Việt Báo — Nhóm quỹ VinaCapital nâng sở hữu tại Nhà Khang Điền lên 7,2%",
+   "ngay": "10/11/2026",
+   "url": "https://vietbao.vn/nhom-quy-vinacapital-nang-so-huu-tai-nha-khang-dien-len-72-615279.html",
+   "loai": "Báo chí"
+  },
+  "bpl1126b": {
+   "ten": "Báo Pháp luật — Nhóm VinaCapital gom mạnh cổ phiếu Nhà Khang Điền (KDH), lợi nhuận 9 tháng vượt 1.267 tỷ đồng",
+   "ngay": "12/11/2026",
+   "url": "https://doanhnhan.baophapluat.vn/nhom-vinacapital-gom-manh-co-phieu-nha-khang-dien-kdh-loi-nhuan-9-thang-vuot-1-267-ty-dong.md",
+   "loai": "Báo chí"
+  },
+  "bpl1126d": {
+   "ten": "Báo Pháp luật — Nhà Khang Điền (KDH) rót thêm 2.500 tỷ đồng vào công ty con, tăng vốn dự án 11A lên gần 13.000 tỷ",
+   "ngay": "14/11/2026",
+   "url": "https://doanhnhan.baophapluat.vn/nha-khang-dien-kdh-rot-them-2-500-ty-dong-vao-cong-ty-con-tang-von-du-an-11a-len-gan-13-000-ty.md",
+   "loai": "Báo chí"
+  },
+  "nqs1126b": {
+   "ten": "Người Quan sát — Khang Điền (KDH) được dự báo lãi vượt 1.500 tỷ đồng năm 2026 (tổng hợp báo cáo ACBS)",
+   "ngay": "16/11/2026",
+   "url": "https://nguoiquansat.vn/khang-dien-kdh-duoc-du-bao-lai-vuot-1-500-ty-dong-nam-2026-328438.html",
+   "loai": "Báo chí"
+  },
+  "bpl1126c": {
+   "ten": "Báo Pháp luật — VinaCapital gom vượt mốc 100 triệu cổ phiếu KDH, Dragon Capital chính thức rời nhóm cổ đông lớn",
+   "ngay": "19/11/2026",
+   "url": "https://doanhnhan.baophapluat.vn/vinacapital-gom-vuot-moc-100-trieu-co-phieu-kdh-dragon-capital-chinh-thuc-roi-nhom-co-dong-lon.html",
+   "loai": "Báo chí"
+  },
+  "bpl0926": {
+   "ten": "Báo Pháp luật — Nhà Khang Điền (KDH) sắp phát hành 123 triệu cổ phiếu, Phó Tổng giám đốc chi đậm gom hàng",
+   "ngay": "05/09/2026",
+   "url": "https://doanhnhan.baophapluat.vn/nha-khang-dien-kdh-sap-phat-hanh-123-trieu-co-phieu-pho-tong-giam-doc-chi-dam-gom-hang.html",
+   "loai": "Báo chí"
+  },
+  "bpl0826": {
+   "ten": "Báo Pháp luật — Thiếu gia 9x Nhà Khang Điền (KDH) vươn lên thành cổ đông lớn nhất gia đình Lý Điền Sơn",
+   "ngay": "24/08/2026",
+   "url": "https://doanhnhan.baophapluat.vn/thieu-gia-9x-nha-khang-dien-kdh-vuon-len-thanh-co-dong-lon-nhat-gia-dinh-ly-dien-son.html",
+   "loai": "Báo chí"
+  },
+  "bpl0826b": {
+   "ten": "Báo Pháp luật — Bán 2% vốn dự án, Khang Điền (KDH) bất ngờ thu về khoản lợi nhuận tài chính gần 900 tỷ đồng",
+   "ngay": "07/08/2026",
+   "url": "https://doanhnhan.baophapluat.vn/ban-2-von-du-an-khang-dien-kdh-bat-ngo-thu-ve-khoan-loi-nhuan-tai-chinh-gan-900-ty-dong.html",
+   "loai": "Báo chí"
+  },
+  "mk0726": {
+   "ten": "Mekong ASEAN — Khang Điền lập đỉnh lợi nhuận nhờ khoản thu tài chính gần 900 tỷ đồng",
+   "ngay": "31/07/2026",
+   "url": "https://mekongasean.vn/khang-dien-lap-dinh-loi-nhuan-nho-khoan-thu-tai-chinh-gan-900-ty-dong-57951.html",
+   "loai": "Báo chí"
+  },
+  "bdt0426": {
+   "ten": "Báo Đầu tư — Nhà Khang Điền ghi nhận lãi đột biến quý I/2026 nhờ mua rẻ một công ty",
+   "ngay": "30/04/2026",
+   "url": "https://baodautu.vn/nha-khang-dien-ghi-nhan-lai-dot-bien-quy-i2026-nho-mua-re-mot-cong-ty-d581426.html",
+   "loai": "Báo chí"
+  },
+  "bpl0426": {
+   "ten": "Báo Pháp luật — ĐHĐCĐ Khang Điền (KDH) 2026: sạch nợ trái phiếu, nói không với phát hành vốn mới và mục tiêu lãi 1.500 tỷ đồng",
+   "ngay": "23/04/2026",
+   "url": "https://doanhnhan.baophapluat.vn/dhdcd-khang-dien-kdh-2026-sach-no-trai-phieu-noi-khong-voi-phat-hanh-von-moi-va-muc-tieu-lai-1-500-ty-dong.html",
+   "loai": "Báo chí"
+  },
+  "bpl0526": {
+   "ten": "Báo Pháp luật — Loạt sai phạm trái phiếu tại Nhà Khang Điền (KDH): sử dụng vốn sai mục đích, hồ sơ thiếu trung thực",
+   "ngay": "13/05/2026",
+   "url": "https://doanhnhan.baophapluat.vn/loat-sai-pham-trai-phieu-tai-nha-khang-dien-kdh-su-dung-von-sai-muc-dich-ho-so-thieu-trung-thuc.html",
+   "loai": "Báo chí"
+  },
+  "vnb0326": {
+   "ten": "VnBusiness — Khang Điền chốt ngày họp ĐHĐCĐ 2026, hé lộ nhiều vấn đề tài chính đáng chú ý",
+   "ngay": "07/03/2026",
+   "url": "https://vnbusiness.vn/khang-dien-chot-ngay-hop-dhdcd-2026-he-lo-nhieu-van-de-tai-chinh-dang-chu-y.html",
+   "loai": "Báo chí"
+  }
+ },
+ "thuc_the": [
+  {
+   "id": "kdh",
+   "ten": "CTCP Đầu tư và Kinh doanh Nhà Khang Điền",
+   "loai": "holding",
+   "ma": "KDH",
+   "san": "HOSE",
+   "nganh": "Bất động sản nhà ở",
+   "ngan": "Nhà Khang Điền",
+   "trungtam": true,
+   "mo_ta": "Vốn điều lệ hơn 11.220 tỷ đồng; dự kiến lên hơn 12.450 tỷ sau đợt cổ tức cổ phiếu 10% và ESOP (nửa cuối 2026)."
+  },
+  {
+   "id": "vcg",
+   "ten": "Nhóm quỹ do VinaCapital quản lý",
+   "loai": "holding",
+   "ngan": "Nhóm VinaCapital",
+   "nuoc_ngoai": true,
+   "mo_ta": "Gồm Longwoods Worldwide Limited và các quỹ mở VinaCapital."
+  },
+  {
+   "id": "dc",
+   "ten": "Nhóm quỹ Dragon Capital",
+   "loai": "holding",
+   "ngan": "Dragon Capital",
+   "nuoc_ngoai": true
+  },
+  {
+   "id": "mttt",
+   "ten": "Mai Trần Thanh Trang",
+   "loai": "ca_nhan",
+   "vai": "Chủ tịch HĐQT"
+  },
+  {
+   "id": "lds",
+   "ten": "Lý Điền Sơn",
+   "loai": "ca_nhan",
+   "vai": "Phó Chủ tịch HĐQT"
+  },
+  {
+   "id": "vvm",
+   "ten": "Vương Văn Minh",
+   "loai": "ca_nhan",
+   "vai": "Tổng Giám đốc"
+  },
+  {
+   "id": "ltk",
+   "ten": "Lý Tuấn Kiệt",
+   "loai": "ca_nhan",
+   "vai": "Phó Tổng Giám đốc"
+  },
+  {
+   "id": "dtn",
+   "ten": "Đoàn Thị Nguyên",
+   "loai": "ca_nhan",
+   "vai": "Cổ đông, mẹ ông Lý Điền Sơn",
+   "an_vai": true
+  },
+  {
+   "id": "lhk",
+   "ten": "Lê Hoàng Khởi",
+   "loai": "ca_nhan",
+   "vai": "Phó Tổng Giám đốc",
+   "an_vai": true
+  },
+  {
+   "id": "ntd",
+   "ten": "Nguyễn Thùy Dương",
+   "loai": "ca_nhan",
+   "vai": "Phó Tổng Giám đốc",
+   "an_vai": true
+  },
+  {
+   "id": "keppel",
+   "ten": "Keppel",
+   "loai": "holding",
+   "ngan": "Keppel",
+   "nuoc_ngoai": true
+  },
+  {
+   "id": "phucthong",
+   "ten": "Công ty TNHH Kinh doanh Bất động sản Phúc Thông",
+   "loai": "cong_ty",
+   "ngan": "Phúc Thông"
+  },
+  {
+   "id": "anlap",
+   "ten": "CTCP Phát triển Bất động sản An Lập",
+   "loai": "cong_ty",
+   "ngan": "An Lập"
+  },
+  {
+   "id": "khangphuc",
+   "ten": "Công ty TNHH MTV Đầu tư Kinh doanh nhà Khang Phúc",
+   "loai": "cong_ty",
+   "ngan": "Khang Phúc (dự án 11A)"
+  },
+  {
+   "id": "btm",
+   "ten": "Công ty TNHH Bất động sản Bình Trưng Mới",
+   "loai": "cong_ty",
+   "ngan": "Bình Trưng Mới (liên kết)"
+  },
+  {
+   "id": "phuocnguyen",
+   "ten": "CTCP Đầu tư Bất động sản Phước Nguyên",
+   "loai": "cong_ty",
+   "ngan": "Phước Nguyên"
+  },
+  {
+   "id": "gladia",
+   "ten": "Dự án Gladia by the Waters (liên doanh KDH – Keppel)",
+   "loai": "cong_ty",
+   "ngan": "Gladia by the Waters"
+  },
+  {
+   "id": "lmx",
+   "ten": "Dự án Lê Minh Xuân mở rộng",
+   "loai": "cong_ty",
+   "ngan": "Lê Minh Xuân mở rộng"
+  }
+ ],
+ "quan_he": [
+  {
+   "tu": "vcg",
+   "den": "kdh",
+   "loai": "so_huu",
+   "ty_le": 8.0542,
+   "ngay": "17/11/2026",
+   "nguon": [
+    "bpl1126c",
+    "bpl1126b",
+    "vb1126"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Hơn 100,3 triệu cp sau khi Longwoods mua thêm 1 triệu cp; trước đó gần 99,3 triệu cp (7,9739%). Từ 6,2% đầu 11/2026."
+  },
+  {
+   "tu": "dc",
+   "den": "kdh",
+   "loai": "so_huu",
+   "ty_le": 4.99,
+   "ngay": "12/11/2026",
+   "nguon": [
+    "bpl1126c"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Bán 710.000 cp, còn 62,19 triệu cp; không còn là cổ đông lớn."
+  },
+  {
+   "tu": "ltk",
+   "den": "kdh",
+   "loai": "so_huu",
+   "ty_le": 1.838,
+   "ngay": "21/08/2026",
+   "nguon": [
+    "bpl0926",
+    "bpl0826",
+    "vb1126"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "20.623.635 cp sau khi mua 20 triệu cp (23/07–21/08/2026); trước đó 0,056%."
+  },
+  {
+   "tu": "dtn",
+   "den": "kdh",
+   "loai": "so_huu",
+   "ty_le": null,
+   "ngay": "31/12/2025",
+   "nguon": [
+    "bpl0826"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Hơn 17,82 triệu cp (khoảng 1,6%, tự tính theo khoảng 1.122 triệu cp); phần lớn do ông Lý Điền Sơn tặng 17,7 triệu cp tháng 11/2025."
+  },
+  {
+   "tu": "lds",
+   "den": "kdh",
+   "loai": "so_huu",
+   "ty_le": null,
+   "ngay": "31/12/2025",
+   "nguon": [
+    "bpl0826"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "1.125.159 cp sau khi tặng cổ phiếu cho mẹ (khoảng 0,1%)."
+  },
+  {
+   "tu": "mttt",
+   "den": "kdh",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "22/04/2026",
+   "nguon": [
+    "bpl0426",
+    "bpl0926"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Đăng ký mua 1,4 triệu cp ESOP 2026.",
+   "chuc": "Chủ tịch HĐQT"
+  },
+  {
+   "tu": "lds",
+   "den": "kdh",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "09/2026",
+   "nguon": [
+    "bpl0926",
+    "bpl0826"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Đăng ký mua 1,3 triệu cp ESOP 2026.",
+   "chuc": "Phó Chủ tịch HĐQT"
+  },
+  {
+   "tu": "vvm",
+   "den": "kdh",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "22/04/2026",
+   "nguon": [
+    "bpl0426",
+    "bpl0926"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Đăng ký mua 1,2 triệu cp ESOP 2026.",
+   "chuc": "Tổng Giám đốc"
+  },
+  {
+   "tu": "ltk",
+   "den": "kdh",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "03/2026",
+   "nguon": [
+    "bpl0826",
+    "bpl0926"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Từ 03/2026; trước đó là Giám đốc Khối Điều hành Tổ chức, Phó Giám đốc Tài chính.",
+   "chuc": "Phó Tổng Giám đốc"
+  },
+  {
+   "tu": "lhk",
+   "den": "kdh",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "09/2026",
+   "nguon": [
+    "bpl0926"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Phó Tổng Giám đốc"
+  },
+  {
+   "tu": "ntd",
+   "den": "kdh",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "22/04/2026",
+   "nguon": [
+    "bpl0426"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Phó Tổng Giám đốc"
+  },
+  {
+   "tu": "lds",
+   "den": "ltk",
+   "loai": "gia_dinh",
+   "ty_le": null,
+   "ngay": "08/2026",
+   "nguon": [
+    "bpl0926",
+    "bpl0826"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Con trai ông Lý Điền Sơn."
+  },
+  {
+   "tu": "dtn",
+   "den": "lds",
+   "loai": "gia_dinh",
+   "ty_le": null,
+   "ngay": "08/2026",
+   "nguon": [
+    "bpl0826"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Mẹ ông Lý Điền Sơn."
+  },
+  {
+   "tu": "kdh",
+   "den": "phucthong",
+   "loai": "so_huu",
+   "ty_le": 99,
+   "ngay": "03/2026",
+   "nguon": [
+    "vnb0326"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "phucthong",
+   "den": "anlap",
+   "loai": "so_huu",
+   "ty_le": 99,
+   "ngay": "02/03/2026",
+   "nguon": [
+    "vnb0326",
+    "bdt0426",
+    "nqs1126b"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Mua 99% vốn giá 2.552,8 tỷ, hoàn tất 02/03/2026; lãi mua rẻ 285,2 tỷ. Dự án 8,2 ha, chuyển sang khoảng 3.000 căn nhà ở xã hội."
+  },
+  {
+   "tu": "kdh",
+   "den": "khangphuc",
+   "loai": "so_huu",
+   "ty_le": 100,
+   "ngay": "14/11/2026",
+   "nguon": [
+    "bpl1126d"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Góp thêm 2.500 tỷ, vốn điều lệ từ 6.100 lên 8.600 tỷ (hạn 31/12/2026). Chủ dự án 11A (16,4 ha, Bình Hưng): tổng vốn tăng từ 4.770 lên 12.948 tỷ; đã đầu tư 2.158,28 tỷ đến 30/09/2026."
+  },
+  {
+   "tu": "kdh",
+   "den": "phuocnguyen",
+   "loai": "so_huu",
+   "ty_le": null,
+   "ngay": "11/2026",
+   "nguon": [
+    "inv1126"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Công ty con gián tiếp; nắm phần vốn còn lại tại Bình Trưng Mới."
+  },
+  {
+   "tu": "phuocnguyen",
+   "den": "btm",
+   "loai": "so_huu",
+   "ty_le": 48.95,
+   "ngay": "23/06/2026",
+   "nguon": [
+    "bpl0826b",
+    "inv1126"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Nhóm KDH bán 2% cho ông Nguyễn Tuấn Thành giá 68,3 tỷ (hoàn tất 23/06/2026), sở hữu từ 50,95% xuống 48,95%; Bình Trưng Mới chuyển thành công ty liên kết. The Investor ghi khoảng 49%."
+  },
+  {
+   "tu": "kdh",
+   "den": "gladia",
+   "loai": "so_huu",
+   "ty_le": 51,
+   "ngay": "11/2026",
+   "nguon": [
+    "nqs1126"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Tỷ lệ theo dự án do Vietcap nêu; pháp nhân chủ dự án chưa xác định. Dự án 11,8 ha, Bình Trưng Đông."
+  },
+  {
+   "tu": "keppel",
+   "den": "gladia",
+   "loai": "so_huu",
+   "ty_le": 49,
+   "ngay": "11/2026",
+   "nguon": [
+    "nqs1126"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Đối tác liên doanh."
+  },
+  {
+   "tu": "kdh",
+   "den": "lmx",
+   "loai": "so_huu",
+   "ty_le": 100,
+   "ngay": "11/2026",
+   "nguon": [
+    "nqs1126b"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "109,9 ha; ACBS ghi chuyển sang khoảng 30.000 căn nhà ở xã hội, BCTN 2025 vẫn ghi là khu công nghiệp."
+  }
+ ],
+ "tai_chinh": {
+  "chinh": [
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 483.4,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1126a",
+     "vb1126",
+     "inv1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−83,1%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế hợp nhất",
+    "gia_tri": 1267.7,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1126a",
+     "vb1126",
+     "nqs1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+50,8%; 84,5% kế hoạch 1.500 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 43310,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1126a",
+     "nqs1126b"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+27,1% so với đầu năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng vay ngắn và dài hạn",
+    "gia_tri": 17776,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1126a"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+75,1%; 76,7% nợ phải trả",
+    "cach_tinh": ""
+   }
+  ],
+  "quy": [
+   {
+    "ky": "Q4/2025",
+    "gia_tri": 793,
+    "nguon": [
+     "vnb0326"
+    ],
+    "ghi": "Tăng hơn gấp đôi"
+   },
+   {
+    "ky": "Q1/2026",
+    "gia_tri": 327.05,
+    "nguon": [
+     "bdt0426"
+    ],
+    "ghi": "+175,6%; gồm lãi mua rẻ An Lập 285,2 tỷ"
+   },
+   {
+    "ky": "Q2/2026",
+    "gia_tri": 750,
+    "nguon": [
+     "mk0726"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi": "\"Gần 750 tỷ\"; +277%"
+   },
+   {
+    "ky": "Q3/2026",
+    "gia_tri": 168.79,
+    "nguon": [
+     "vb1126",
+     "bpl1126a"
+    ],
+    "ghi": "−67,9%"
+   }
+  ],
+  "kqkd": [
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 41.43,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1126a",
+     "vb1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−96,2%; chuyển nhượng BĐS gần 25 tỷ (cùng kỳ hơn 1.080 tỷ)",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận gộp",
+    "gia_tri": 6.15,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1126a",
+     "vb1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−99,2%; biên gộp 14,8% (cùng kỳ 70,6%)",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lãi từ công ty liên doanh, liên kết",
+    "gia_tri": 132.7,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1126a",
+     "vb1126",
+     "inv1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Cùng kỳ không có",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận khác",
+    "gia_tri": 126.63,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "vb1126",
+     "nqs1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Chủ yếu bồi thường đất bị ảnh hưởng bởi dự án giao thông; cùng kỳ lỗ 5,24 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 168.79,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1126a",
+     "vb1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−67,9%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "LNST cổ đông công ty mẹ",
+    "gia_tri": 176,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "nqs1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Theo Vietcap; −25% so với cùng kỳ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu tài chính",
+    "gia_tri": 916,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "nqs1126",
+     "inv1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Gấp khoảng 32 lần; gần 896 tỷ từ chuyển nhượng vốn Bình Trưng Mới",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "LNST cổ đông công ty mẹ",
+    "gia_tri": 1209,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "nqs1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+117%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 160,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "mk0726"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn 160 tỷ\"; −85%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu tài chính",
+    "gia_tri": 906,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "mk0726"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn 906 tỷ\"; xem đối chiếu",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 800,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "mk0726"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn 800 tỷ\"; +226%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 1156,
+    "don_vi": "tỷ đồng",
+    "ky": "6T/2026",
+    "nguon": [
+     "mk0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+188%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 281.36,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1/2026",
+    "nguon": [
+     "bdt0426"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−60,4%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận khác",
+    "gia_tri": 279.14,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1/2026",
+    "nguon": [
+     "bdt0426"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Chủ yếu lãi mua rẻ An Lập 285,2 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 4673.8,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "vnb0326"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+42,6%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 1045,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "nqs1126b"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "Theo ACBS; VnBusiness ghi khoảng 1.100 tỷ (+30%); xem đối chiếu",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Kế hoạch doanh thu",
+    "gia_tri": 4200,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2026",
+    "nguon": [
+     "bpl0426",
+     "vb1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Kế hoạch lợi nhuận sau thuế",
+    "gia_tri": 1500,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2026",
+    "nguon": [
+     "bpl0426",
+     "vb1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+44% so với 2025",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Cổ tức cổ phiếu năm 2025",
+    "gia_tri": 10,
+    "don_vi": "%",
+    "ky": "Năm 2025",
+    "nguon": [
+     "bpl0926",
+     "bpl0426"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Dự kiến phát hành 112,22 triệu cp, nửa cuối 2026",
+    "cach_tinh": ""
+   }
+  ],
+  "can_doi": [
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 43310,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1126a",
+     "nqs1126b"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Hàng tồn kho",
+    "gia_tri": 29912,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1126a"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+28,6%; 69,1% tổng tài sản; phần lớn quyền sử dụng đất đang thế chấp vay ngân hàng",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tiền và tương đương tiền",
+    "gia_tri": 6199,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1126a"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn\"; +143,6%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng nợ phải trả",
+    "gia_tri": 23165,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1126a",
+     "nqs1126b"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+79,4%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Người mua trả tiền trước",
+    "gia_tri": 1863,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1126a"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+189%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng vay ngắn và dài hạn",
+    "gia_tri": 17776,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1126a"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng nợ phải trả",
+    "gia_tri": 19500,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "mk0726"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Gần\"; +51%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 39861.9,
+    "don_vi": "tỷ đồng",
+    "ky": "31/03/2026",
+    "nguon": [
+     "bdt0426"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+17%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 34064.3,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "vnb0326"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+10,8%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Hàng tồn kho",
+    "gia_tri": 23264.4,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "vnb0326"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tiền và tương đương tiền",
+    "gia_tri": 2546.6,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "vnb0326"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   }
+  ],
+  "tinh_ra": [
+   {
+    "chi_tieu": "Vốn chủ sở hữu suy ra",
+    "gia_tri": 20145,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1126a"
+    ],
+    "tin_cay": "trung_binh",
+    "cong_thuc": "43.310 − 23.165"
+   },
+   {
+    "chi_tieu": "Nợ vay / vốn chủ sở hữu",
+    "gia_tri": 0.88,
+    "don_vi": "lần",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1126a"
+    ],
+    "tin_cay": "trung_binh",
+    "cong_thuc": "17.776 / 20.145"
+   },
+   {
+    "chi_tieu": "Tỷ lệ hoàn thành kế hoạch LNST 9T/2026",
+    "gia_tri": 84.5,
+    "don_vi": "%",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1126a",
+     "bpl0426"
+    ],
+    "tin_cay": "cao",
+    "cong_thuc": "1.267,7 / 1.500"
+   },
+   {
+    "chi_tieu": "Khoản thu một lần chính trong 9T/2026",
+    "gia_tri": 1310,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "nqs1126b",
+     "inv1126"
+    ],
+    "tin_cay": "trung_binh",
+    "cong_thuc": "Lãi mua rẻ An Lập 285 + bồi thường 129 + lãi chuyển nhượng Bình Trưng Mới 896 (trước thuế)"
+   },
+   {
+    "chi_tieu": "LNST Q2/2026 suy ra",
+    "gia_tri": 771.9,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "bpl1126a",
+     "bdt0426",
+     "vb1126"
+    ],
+    "tin_cay": "trung_binh",
+    "cong_thuc": "9T 1.267,68 − Q3 168,79 − Q1 327,05; Mekong ASEAN ghi \"gần 750 tỷ\""
+   }
+  ],
+  "ten_quy": "Lợi nhuận sau thuế hợp nhất"
+ },
+ "hoat_dong": [
+  {
+   "chi_tieu": "Tổng mức đầu tư dự án 11A",
+   "gia_tri": 12948,
+   "don_vi": "tỷ đồng",
+   "ky": "11/2026",
+   "nguon": [
+    "bpl1126d"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Tăng từ 4.770 tỷ; 16,4 ha; mở bán từ Q1/2028 theo ACBS",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Giá trị giao dịch phân khu thấp tầng Gladia",
+   "gia_tri": 4000,
+   "don_vi": "tỷ đồng",
+   "ky": "04/2026",
+   "nguon": [
+    "bpl0426"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "\"Hơn 4.000 tỷ\", hơn 100 sản phẩm; cao tầng hơn 600 căn mở bán Q3/2026",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Hạn mức tín dụng VietinBank cho BT Mả Lạng và Chợ Gà – Gạo",
+   "gia_tri": 13500,
+   "don_vi": "tỷ đồng",
+   "ky": "22/10/2026",
+   "nguon": [
+    "nqs1126"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "\"Gần 13.500 tỷ\"; chưa rõ đã giải ngân bao nhiêu",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Tổng vốn đầu tư dự án BT Mả Lạng – Chợ Gà Gạo",
+   "gia_tri": 15700,
+   "don_vi": "tỷ đồng",
+   "ky": "11/2026",
+   "nguon": [
+    "nqs1126b"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "\"Khoảng\"; khởi công 2027",
+   "cach_tinh": ""
+  }
+ ],
+ "su_kien": [
+  {
+   "ngay": "2026-02-06",
+   "noi_dung": "Thanh tra Chính phủ ban hành Kết luận 46/KL-TTCP nêu sai phạm trong phát hành, sử dụng vốn trái phiếu",
+   "loai": "phap_ly",
+   "nguon": [
+    "bpl0526",
+    "vnb0326"
+   ]
+  },
+  {
+   "ngay": "2026-03-02",
+   "noi_dung": "Hoàn tất mua 99% CTCP Phát triển BĐS An Lập giá 2.552,8 tỷ qua Phúc Thông",
+   "loai": "mo_rong",
+   "nguon": [
+    "bdt0426",
+    "vnb0326"
+   ]
+  },
+  {
+   "ngay": "2026-04-22",
+   "noi_dung": "ĐHĐCĐ 2026: kế hoạch doanh thu 4.200 tỷ, LNST 1.500 tỷ, cổ tức 10%, ESOP 10,86 triệu cp",
+   "loai": "quan_tri",
+   "nguon": [
+    "bpl0426"
+   ]
+  },
+  {
+   "ngay": "2026-05-08",
+   "noi_dung": "UBCKNN gửi văn bản yêu cầu thực hiện kết luận thanh tra; không xử phạt vì hết thời hiệu",
+   "loai": "phap_ly",
+   "nguon": [
+    "bpl0526"
+   ]
+  },
+  {
+   "ngay": "2026-06-23",
+   "noi_dung": "Bán 2% vốn Bình Trưng Mới giá 68,3 tỷ, Bình Trưng Mới thành công ty liên kết, ghi nhận gần 896 tỷ doanh thu tài chính",
+   "loai": "thoai_von",
+   "nguon": [
+    "bpl0826b",
+    "inv1126"
+   ]
+  },
+  {
+   "ngay": "2026-08-21",
+   "noi_dung": "Ông Lý Tuấn Kiệt hoàn tất mua 20 triệu cp, nâng sở hữu lên 1,838%",
+   "loai": "co_dong",
+   "nguon": [
+    "bpl0926",
+    "bpl0826"
+   ]
+  },
+  {
+   "ngay": "2026-09-05",
+   "noi_dung": "Công bố kế hoạch phát hành 112,22 triệu cp cổ tức 10% và 10,864 triệu cp ESOP",
+   "loai": "von",
+   "nguon": [
+    "bpl0926"
+   ]
+  },
+  {
+   "ngay": "2026-10-22",
+   "noi_dung": "Ký thỏa thuận tín dụng với VietinBank, hạn mức gần 13.500 tỷ cho dự án BT",
+   "loai": "no",
+   "nguon": [
+    "nqs1126"
+   ]
+  },
+  {
+   "ngay": "2026-11-02",
+   "noi_dung": "KQKD 9T/2026: doanh thu 483,4 tỷ (−83,1%), LNST 1.267,7 tỷ (+50,8%)",
+   "loai": "ket_qua",
+   "nguon": [
+    "bpl1126a"
+   ]
+  },
+  {
+   "ngay": "2026-11-06",
+   "noi_dung": "Longwoods (VinaCapital) mua thỏa thuận 12,5 triệu cp KDH, khoảng 179,4 tỷ",
+   "loai": "co_dong",
+   "nguon": [
+    "vb1126",
+    "bpl1126b"
+   ]
+  },
+  {
+   "ngay": "2026-11-12",
+   "noi_dung": "Dragon Capital xuống 4,99%, không còn là cổ đông lớn",
+   "loai": "co_dong",
+   "nguon": [
+    "bpl1126c"
+   ]
+  },
+  {
+   "ngay": "2026-11-14",
+   "noi_dung": "Góp thêm 2.500 tỷ vào Khang Phúc; tổng vốn dự án 11A lên 12.948 tỷ",
+   "loai": "mo_rong",
+   "nguon": [
+    "bpl1126d"
+   ]
+  },
+  {
+   "ngay": "2026-11-17",
+   "noi_dung": "Nhóm VinaCapital vượt 100 triệu cp, đạt 8,0542%",
+   "loai": "co_dong",
+   "nguon": [
+    "bpl1126c"
+   ]
+  }
+ ],
+ "doi_chieu": [
+  {
+   "chi_tieu": "LNST năm 2025",
+   "cac_so": [
+    [
+     "khoảng 1.100 tỷ, +30%",
+     "VnBusiness 07/03/2026",
+     "vnb0326"
+    ],
+    [
+     "1.045 tỷ",
+     "ACBS (Người Quan sát 16/11/2026)",
+     "nqs1126b"
+    ]
+   ],
+   "ket_luan": "Kế hoạch 1.500 tỷ được nêu là +44% so với 2025, ngụ ý khoảng 1.042 tỷ, khớp 1.045 tỷ hơn; chưa có BCTC kiểm toán để xác nhận."
+  },
+  {
+   "chi_tieu": "Doanh thu tài chính Q2/2026",
+   "cac_so": [
+    [
+     "hơn 896 tỷ",
+     "Báo Pháp luật 07/08/2026",
+     "bpl0826b"
+    ],
+    [
+     "hơn 906 tỷ",
+     "Mekong ASEAN 31/07/2026",
+     "mk0726"
+    ]
+   ],
+   "ket_luan": "896 tỷ có thể là riêng lãi chuyển nhượng Bình Trưng Mới (The Investor), 906 tỷ là tổng doanh thu tài chính quý."
+  },
+  {
+   "chi_tieu": "Tỷ lệ nhóm VinaCapital",
+   "cac_so": [
+    [
+     "7,2% sau khi mua 12,5 triệu cp ngày 06/11",
+     "Việt Báo",
+     "vb1126"
+    ],
+    [
+     "8,09% sau giao dịch 10/11",
+     "Báo Pháp luật 12/11",
+     "bpl1126b"
+    ],
+    [
+     "7,9739% → 8,0542% (17/11)",
+     "Báo Pháp luật 19/11",
+     "bpl1126c"
+    ]
+   ],
+   "ket_luan": "Các thông báo không khớp nhau; dùng số mới nhất 8,0542% (19/11/2026)."
+  },
+  {
+   "chi_tieu": "LNST Q2/2026",
+   "cac_so": [
+    [
+     "gần 750 tỷ",
+     "Mekong ASEAN",
+     "mk0726"
+    ],
+    [
+     "771,9 tỷ (tự tính 9T − Q1 − Q3)",
+     "Báo Pháp luật, Báo Đầu tư",
+     "bpl1126a"
+    ]
+   ],
+   "ket_luan": "Chênh khoảng 22 tỷ, có thể do Q1 được điều chỉnh trong BCTC bán niên soát xét; giữ 750 tỷ (trung bình) trên biểu đồ."
+  },
+  {
+   "chi_tieu": "Vốn chủ sở hữu",
+   "cac_so": [
+    [
+     "khoảng 21.526 tỷ 31/03/2026 (vay 15.348,2 bằng 71,3% vốn chủ, tự tính)",
+     "Báo Đầu tư",
+     "bdt0426"
+    ],
+    [
+     "khoảng 20.145 tỷ 30/09/2026 (tài sản − nợ, tự tính)",
+     "Báo Pháp luật",
+     "bpl1126a"
+    ]
+   ],
+   "ket_luan": "Vốn chủ suy ra giảm dù có lãi; có thể do Bình Trưng Mới thôi hợp nhất (giảm lợi ích cổ đông thiểu số) hoặc trả cổ tức. Cần BCTC để xác nhận."
+  }
+ ],
+ "chua_co": [
+  "Danh sách cổ đông lớn chốt cùng một ngày (BCTN 2025, báo cáo quản trị 2026) và các công ty liên quan tới gia đình ông Lý Điền Sơn.",
+  "Lợi nhuận trước thuế Q3 và 9T/2026.",
+  "Vốn chủ sở hữu công bố tại 30/09/2026 (đang dùng số suy ra 20.145 tỷ) và cơ cấu vay ngắn/dài hạn tại 30/09/2026.",
+  "Tình trạng hoàn tất đợt phát hành cổ phiếu cổ tức 10% và ESOP.",
+  "Pháp nhân chủ dự án Gladia và tỷ lệ Keppel theo thuyết minh BCTC.",
+  "Danh sách đầy đủ công ty con (Bình Trưng, Tân Tạo, Lê Minh Xuân…) kèm tỷ lệ."
+ ],
+ "rui_ro": [
+  {
+   "muc": "Lợi nhuận dựa vào khoản một lần",
+   "noi_dung": "Doanh thu 9 tháng chỉ 483 tỷ (−83%); lợi nhuận đến chủ yếu từ lãi mua rẻ An Lập, bán vốn Bình Trưng Mới và tiền bồi thường đất, không lặp lại hằng năm.",
+   "nguon": [
+    "nqs1126b",
+    "inv1126",
+    "bpl1126a"
+   ]
+  },
+  {
+   "muc": "Nợ vay tăng nhanh",
+   "noi_dung": "Vay tăng 75% trong 9 tháng lên 17.776 tỷ, phần lớn đất dự án đang thế chấp; dòng tiền kinh doanh âm 5 năm liên tiếp đến 2025.",
+   "nguon": [
+    "bpl1126a",
+    "vnb0326"
+   ]
+  },
+  {
+   "muc": "Pháp lý và điều chỉnh quy hoạch",
+   "noi_dung": "Nhiều dự án (Bình Trưng Mới, An Lập, Lê Minh Xuân mở rộng, Tân Tạo) đang chuyển đổi hoặc điều chỉnh quy hoạch; thời điểm mở bán lùi sang 2027–2028.",
+   "nguon": [
+    "nqs1126b"
+   ]
+  },
+  {
+   "muc": "Tuân thủ trái phiếu",
+   "noi_dung": "Kết luận 46/KL-TTCP (06/02/2026) nêu hồ sơ phát hành trái phiếu riêng lẻ thiếu chính xác, công bố chậm và dùng hơn 100 tỷ sai phương án; UBCKNN không xử phạt vì hết thời hiệu.",
+   "nguon": [
+    "bpl0526",
+    "vnb0326"
+   ]
+  }
+ ],
+ "gioi_thieu": "Chủ đầu tư nhà ở tại TP.HCM, tập trung khu Đông và Nam thành phố (Gladia by the Waters hợp tác với Keppel, dự án 11A, Bình Trưng Mới, Tân Tạo, Lê Minh Xuân mở rộng). Năm 2026 doanh thu bán nhà rất thấp do giữa hai chu kỳ mở bán, nhưng lợi nhuận 9 tháng vẫn đạt khoảng 1.268 tỷ nhờ các khoản một lần: lãi mua rẻ An Lập, bán 2% vốn Bình Trưng Mới và tiền bồi thường đất. Nợ vay tăng nhanh lên khoảng 17.776 tỷ để thâu tóm quỹ đất. Cổ đông lớn nhất được công bố là nhóm quỹ VinaCapital (khoảng 8,05%).",
+ "kiem_soat": {
+  "nhom": [
+   "lds",
+   "ltk",
+   "dtn"
+  ],
+  "ten_nhom": "Gia đình ông Lý Điền Sơn (nhà sáng lập)",
+  "chu_thich_co_dong": "Tổng hợp từ thông báo giao dịch 08–11/2026; không phải danh sách chốt cùng ngày.",
+  "nguon_co_dong": [
+   "bpl1126c",
+   "bpl0926",
+   "bpl0826"
+  ],
+  "ghi_chu": "Nguồn công khai không nêu cổ đông nào nắm trên 10%. Phần sở hữu trực tiếp đã công bố của gia đình ông Lý Điền Sơn chỉ khoảng 3,5% (ông Kiệt 1,838%, bà Nguyên khoảng 1,6%, ông Sơn khoảng 0,1%); nhóm VinaCapital (8,05%) là cổ đông lớn duy nhất từ 5% trở lên sau khi Dragon Capital xuống 4,99%. Các công ty liên quan tới gia đình (nếu có) chưa có nguồn.",
+  "nguon": [
+   "bpl1126c",
+   "bpl0826",
+   "bpl0926"
+  ]
+ },
+ "no_vay": {
+  "tieu_de": "Nợ vay và trái phiếu",
+  "chu_thich": "Nợ vay ngân hàng tăng từ khoảng 10.149 tỷ cuối 2025 lên 17.776 tỷ tại 30/09/2026, chủ yếu vay dài hạn để mua quỹ đất (An Lập) và làm dự án; công ty cho biết không còn dư nợ trái phiếu từ giữa 2025.",
+  "co_cau": {
+   "ky": "30/09/2026",
+   "chu_thich": "Theo BCTC hợp nhất do báo chí thuật lại.",
+   "nguon": [
+    "bpl1126a",
+    "mk0726",
+    "bdt0426",
+    "vnb0326"
+   ],
+   "dong": [
+    [
+     "Tổng vay 30/09/2026",
+     "17.776 tỷ (+75,1% từ đầu năm), chủ yếu ngân hàng",
+     [
+      "bpl1126a"
+     ],
+     "cao",
+     false
+    ],
+    [
+     "Nợ vay / vốn chủ sở hữu (tự tính)",
+     "khoảng 0,88 lần",
+     [
+      "bpl1126a"
+     ],
+     "trung_binh",
+     false
+    ],
+    [
+     "Tổng vay 30/06/2026",
+     "khoảng 16.660 tỷ, khoảng 85% nợ phải trả",
+     [
+      "mk0726"
+     ],
+     "trung_binh",
+     false
+    ],
+    [
+     "Tổng vay 31/03/2026",
+     "15.348,2 tỷ (ngắn hạn 1.952,4; dài hạn 13.395,8), bằng 71,3% vốn chủ",
+     [
+      "bdt0426"
+     ],
+     "cao",
+     false
+    ],
+    [
+     "Tổng vay 31/12/2025",
+     "10.149,4 tỷ (ngắn hạn 1.801,8; dài hạn 8.347,6)",
+     [
+      "vnb0326"
+     ],
+     "cao",
+     false
+    ],
+    [
+     "Lưu chuyển tiền kinh doanh 6T/2026",
+     "âm gần 1.500 tỷ",
+     [
+      "mk0726"
+     ],
+     "trung_binh",
+     true
+    ],
+    [
+     "Lưu chuyển tiền kinh doanh năm 2025",
+     "âm 3.174,7 tỷ (năm thứ năm liên tiếp âm)",
+     [
+      "vnb0326"
+     ],
+     "cao",
+     true
+    ]
+   ]
+  },
+  "chu_thich_tp": "Công ty cho biết đã tất toán toàn bộ trái phiếu từ giữa 2025 và không có kế hoạch phát hành trái phiếu năm 2026.",
+  "nguon_tp": [
+   "bpl0426"
+  ],
+  "trai_phieu": []
+ }
+}
