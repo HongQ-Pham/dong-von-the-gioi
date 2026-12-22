@@ -268,7 +268,7 @@
  let lazyState=0, loading=null, busy=false;
  const norm=s=>s.replace(/\s+/g,' ').trim();
  const numConv=v=>v.replace(/\d{1,3}(?:\.\d{3})+(?:,\d+)?|\d+,\d+/g,m=>m.replace(/\./g,'\u0001').replace(/,/g,'.').replace(/\u0001/g,','));
- const KEPT=new Set(), NAME_RE=/^\p{Lu}\p{L}*(?: \p{Lu}\p{L}*){0,4}$/u;
+ const KEPT=new Set(["Côte d'Ivoire",'São Tomé and Príncipe','Curaçao','Réunion','Türkiye','Union Générale','Đổi Mới','Shōwa','pengő']), NAME_RE=/^\p{Lu}\p{L}*(?: \p{Lu}\p{L}*){0,4}$/u;
  function mkRep(rep){return function(){const g=[].slice.call(arguments,1,-2);return rep.replace(/\$(\d)/g,(_,i)=>{const v=g[i-1]||'';if(!VI_RE.test(v))return numConv(v);const t=trCore(v);if((t==null||t===v)&&NAME_RE.test(v))KEPT.add(v);return t??v})}}
  function unName(x){for(const n of KEPT)if(x.includes(n))x=x.split(n).join('');return x}
  function addDict(o){if(!o)return;if(o.dict||o.pat){Object.assign(EN,o.dict||{});for(const[r,f]of(o.pat||[]))PAT.push([new RegExp(r,'gu'),mkRep(f)])}else Object.assign(EN,o);CVC.clear();if(cur==='en')sweep()}
