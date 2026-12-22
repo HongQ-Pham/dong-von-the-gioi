@@ -2,23 +2,25 @@
 """Bảng vốn ngoại hằng ngày cho màn hình đầu: <live>/von-ngoai.json.
 
 Chạy: python3 scripts/von_ngoai.py <thư mục live> [<thư mục data>]
-Chỉ dùng số đã lấy ở các bước trước (flows.json, tongquan.json) và lịch tĩnh data/von-ngoai/lich-chi-so.json.
-Không lấy thêm từ mạng. Chỉ số chưa có nguồn thì ghi rõ "chưa có số" kèm lý do, không ước đoán.
+Dùng số đã lấy ở các bước trước (flows.json, tongquan.json), lịch tĩnh data/von-ngoai/lich-chi-so.json
+và room ngoại theo mã (room_ngoai.py, chỉ hỏi HOSE mỗi phiên một lần, ghi <live>/room-ngoai.json).
+Chỉ số chưa có nguồn thì ghi rõ "chưa có số" kèm lý do, không ước đoán.
 """
 import datetime as dt, json, os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from update import load, save
+import room_ngoai
 
 GOC = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 # Chỉ số trong đặc tả mà kho chưa có nguồn. Giao diện hiện đúng lý do, không hiện số cũ.
 CHUA_CO = {
-    "TY_GIA_TRUNG_TAM": "Chưa có bước lấy tỷ giá trung tâm từ Ngân hàng Nhà nước. USD/VND đang hiện là giá thị trường (Yahoo).",
-    "LS_LIEN_NGAN_HANG": "Chưa có bước lấy lãi suất liên ngân hàng từ Ngân hàng Nhà nước.",
-    "OMO": "Chưa có bước lấy kết quả thị trường mở từ Ngân hàng Nhà nước.",
+    "TY_GIA_TRUNG_TAM": "Trang sbv.gov.vn chặn truy cập tự động (tường lửa trả 403, kiểm 22/12/2026), nên chưa có bước lấy tỷ giá trung tâm. USD/VND đang hiện là giá thị trường (Yahoo).",
+    "LS_LIEN_NGAN_HANG": "Trang sbv.gov.vn chặn truy cập tự động (tường lửa trả 403, kiểm 22/12/2026), nên chưa có bước lấy lãi suất liên ngân hàng.",
+    "OMO": "Trang sbv.gov.vn chặn truy cập tự động (tường lửa trả 403, kiểm 22/12/2026), nên chưa có bước lấy kết quả thị trường mở và tín phiếu.",
     "ETF": "Chưa có bước lấy số chứng chỉ quỹ lưu hành của các ETF ngoại.",
     "NGOAI_THEO_MA": "Số khối ngoại theo từng mã là dữ liệu có phí của sở giao dịch; cần hợp đồng trước khi hiển thị.",
-    "ROOM": "Chưa có bước đọc tệp room ngoại hằng ngày của VSDC.",
+    "ROOM": "Chưa lấy được room ngoại theo mã từ HOSE ở lượt này.",
 }
 
 
@@ -105,14 +107,21 @@ def main():
     kn = khoi_ngoai(flows, tq)
     dot = dot_ftse(lich, hom_nay)
     S = tq.get("s") or {}
+    try:
+        room = room_ngoai.tom_tat(room_ngoai.lay(live, data))
+    except Exception as e:
+        print("room ngoại lỗi:", str(e)[:120])
+        room = None
+    chua_co = {k: v for k, v in CHUA_CO.items() if not (k == "ROOM" and room)}
     thi_truong = {k: {x: S[k].get(x) for x in ("n", "v", "d5", "pv")} | {"nguon": "Yahoo Finance"} for k in ("USDVND", "DXY", "US10Y") if k in S}
     out = {
         "t": int(dt.datetime.now(dt.timezone.utc).timestamp()),
         "khoi_ngoai": kn,
         "thi_truong": thi_truong,
         "ftse_ke_tiep": dot,
+        "room": room,
         "ket_luan": ket_luan(kn, tq, dot),
-        "chua_co": CHUA_CO,
+        "chua_co": chua_co,
     }
     save(f"{live}/von-ngoai.json", out)
     print("vốn ngoại:", out["ket_luan"])
