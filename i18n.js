@@ -374,3 +374,6 @@
   startTr();
  });
 })();
+/* Nạp so-thich.js (sở thích đọc vĩ mô / vi mô, chỉ lưu trên máy người dùng) cho mọi trang có i18n.js,
+   để không phải sửa thẻ <script> của từng trang. */
+(function(){if(window.CVSoThich||document.querySelector('script[src$="so-thich.js"]'))return;const me=document.currentScript,s=document.createElement('script');s.src=(me&&me.src?me.src.replace(/i18n\.js(\?.*)?$/,''):'')+'so-thich.js';s.defer=true;document.head.appendChild(s)})();

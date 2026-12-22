@@ -255,6 +255,21 @@ html[data-theme=ivory] .act a.sec{background:#ede5d6;border-color:rgba(24,22,21,
     </ul>
   </section>
 
+  <section id="so-thich">
+    <h2>Gợi ý theo sở thích đọc</h2>
+    <p>Trang ghi lại bạn hay xem phần vĩ mô (địa cầu, lịch sử, tin của các cơ quan, số liệu từng nước) hay phần vi mô (hồ sơ doanh nghiệp, bảng giá), rồi xếp tin và gợi ý nội dung theo đó. Cần khoảng 8 lượt xem trở lên và một phía chiếm từ 60% mới bắt đầu gợi ý.</p>
+    <ul>
+      <li>Dữ liệu chỉ nằm trong trình duyệt trên máy này (localStorage, khóa <code>cv.so-thich</code>). Không gửi lên máy chủ nào, không có tài khoản, không dùng cookie.</li>
+      <li>Mỗi lượt chỉ lưu thời điểm, loại (vĩ mô hoặc vi mô), nhóm tin hoặc mã doanh nghiệp. Lượt cũ giảm một nửa sau 14 ngày; giữ tối đa 400 lượt.</li>
+      <li>Gợi ý chỉ là thứ tự hiển thị, không phải khuyến nghị đầu tư.</li>
+    </ul>
+    <p><span>Sở thích đọc trên máy này:</span> <span data-st-tom></span></p>
+    <div class="act">
+      <button type="button" class="sec" data-st-xoa>Xóa dữ liệu sở thích</button>
+      <label><input type="checkbox" data-st-tat> <span>Không ghi sở thích đọc</span></label>
+    </div>
+  </section>
+
   <section>
     <h2 data-i18n="pp.gap">Còn thiếu</h2>
     <ul>
