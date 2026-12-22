@@ -284,6 +284,12 @@
    "ngay": "30/10/2026",
    "url": "https://ircdn.vingroup.net/storage/Uploads/0_Baocaotaichinh/Nam%202026/Q3/Bao%20cao%20tai%20chinh%20hop%20nhat%20giua%20nien%20do_Q3.2026.pdf",
    "loai": "Công bố thông tin chính thức"
+  },
+  "sec20f25": {
+   "ten": "VinFast Auto Ltd. — Báo cáo năm 20-F năm tài chính 2025 nộp SEC",
+   "ngay": "04/2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001913510/000110465926052266/vfs-20251231x20f.htm",
+   "loai": "Công bố thông tin chính thức"
   }
  },
  "thuc_the": [
@@ -500,6 +506,14 @@
    "san": "HOSE",
    "nganh": "Ngân hàng",
    "ngan": "LPBank"
+  },
+  {
+   "id": "asian_star",
+   "ten": "Asian Star Trading & Investment Pte. Ltd.",
+   "loai": "holding",
+   "ngan": "Asian Star",
+   "nganh": "Công ty đầu tư (nắm cổ phần)",
+   "mo_ta": "Cổ đông của VinFast; 20-F ghi do ông Phạm Nhật Vượng sở hữu đa số."
   }
  ],
  "quan_he": [
@@ -716,10 +730,11 @@
    "ty_le": 50.7,
    "ngay": "31/03/2026",
    "nguon": [
-    "tcbs0926"
+    "tcbs0926",
+    "sec20f25"
    ],
    "tin_cay": "cao",
-   "ghi_chu": "Hợp nhất. VinFast niêm yết Nasdaq."
+   "ghi_chu": "Hợp nhất. VinFast niêm yết Nasdaq. 20-F năm 2025 cũng ghi 50,7% tại ngày lập báo cáo."
   },
   {
    "tu": "vic",
@@ -1115,6 +1130,30 @@
    "tin_cay": "cao",
    "ghi_chu": "",
    "chuc": "Cổ phiếu VHM/VPL làm tài sản bảo đảm trái phiếu 230 tỷ won"
+  },
+  {
+   "tu": "vig",
+   "den": "vfs",
+   "loai": "so_huu",
+   "ty_le": 32.9,
+   "ngay": "20-F năm 2025, 04/2026",
+   "nguon": [
+    "sec20f25"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Theo mục rủi ro của 20-F: Vingroup, VIG và Asian Star nắm lần lượt 50,7%, 32,9% và 14,3%; cả ba đều do ông Phạm Nhật Vượng sở hữu đa số."
+  },
+  {
+   "tu": "asian_star",
+   "den": "vfs",
+   "loai": "so_huu",
+   "ty_le": 14.3,
+   "ngay": "20-F năm 2025, 04/2026",
+   "nguon": [
+    "sec20f25"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Theo mục rủi ro của 20-F năm 2025."
   }
  ],
  "tai_chinh": {
@@ -2101,8 +2140,8 @@
  "chua_co": [
   "Danh sách đầy đủ công ty con, liên kết kèm tỷ lệ trong thuyết minh BCTC Q3/2026 (hiện dùng bảng TCBS, ngày 31/03/2026).",
   "Giao dịch với bên liên quan (mua bán, cho vay, bảo lãnh giữa VIC – VIG – VinFast – VinSpeed) từ thuyết minh BCTC.",
-  "Tỷ lệ của VIG tại VinFast và cấu trúc quyền biểu quyết của VinFast: cần mục 7 (Major Shareholders) trong 20-F năm 2025 nộp SEC ngày 30/04/2026.",
-  "Nghị quyết ĐHĐCĐ 23/04/2026 gốc để xác nhận 8 thành viên HĐQT nhiệm kỳ 2026–2031 (hiện lấy theo BCTN 2025 công bố 07/05/2026).",
+  "Số cổ phần và quyền biểu quyết từng cổ đông VinFast: bảng mục 7 (Major Shareholders) của 20-F năm 2025 (đã có tỷ lệ sở hữu 50,7% / 32,9% / 14,3% từ mục rủi ro).",
+  "Nghị quyết ĐHĐCĐ 23/04/2026 để xác nhận 8 thành viên HĐQT nhiệm kỳ 2026–2031: Vingroup đã đăng bản công bố, nhưng tệp PDF là ảnh quét, cần OCR (hiện lấy theo BCTN 2025 công bố 07/05/2026).",
   "Quy mô, lãi suất, ngày đáo hạn đầy đủ của từng lô trái phiếu trong nước đang lưu hành (dữ liệu HNX).",
   "Ngân hàng cho vay và tài sản bảo đảm theo từng khoản vay.",
   "Nhà cung cấp và khách hàng lớn: doanh nghiệp Việt Nam hầu như không công bố."
