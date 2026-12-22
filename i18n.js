@@ -4,7 +4,7 @@
  const DICT={
   vi:{
    'brand.html':'Capveyn',
-   'brand.sub':'Dòng vốn thế giới',
+   'brand.sub':'Đọc vị dòng vốn toàn cầu',
    'nav.flows':'Dòng vốn',
    'nav.companies':'Doanh nghiệp',
    'nav.markets':'Bảng giá',
@@ -107,7 +107,7 @@
   },
   en:{
    'brand.html':'Capveyn',
-   'brand.sub':'Global Capital Flows',
+   'brand.sub':'Decode Global Capital',
    'nav.flows':'Capital Flows',
    'nav.companies':'Companies',
    'nav.markets':'Markets',
