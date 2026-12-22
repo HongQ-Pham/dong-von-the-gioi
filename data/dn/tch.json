@@ -1,0 +1,1334 @@
+{
+ "phien_ban": "2026-12-22",
+ "ten": "CTCP Đầu tư Dịch vụ Tài chính Hoàng Huy",
+ "ma": "TCH",
+ "san": "HOSE",
+ "luu_y": "Chỉ dùng thông tin đã công bố công khai. Không phải khuyến nghị đầu tư.",
+ "nguon": {
+  "bpl1026": {
+   "ten": "Báo Pháp luật — Tài chính Hoàng Huy (TCH) lợi nhuận quý II tăng vọt hơn 1.300%, nguồn thu từ New City II",
+   "ngay": "30/10/2026",
+   "url": "https://doanhnhan.baophapluat.vn/tai-chinh-hoang-huy-tch-loi-nhuan-quy-ii-tang-vot-hon-1300-nguon-thu-tu-du-an-new-city-ii-but-pha.html",
+   "loai": "Báo chí"
+  },
+  "mk1026": {
+   "ten": "Mekong ASEAN — Hoàng Huy báo lãi tăng 13 lần, rót 3.000 tỷ đồng vào hai dự án mới",
+   "ngay": "30/10/2026",
+   "url": "https://mekongasean.vn/hoang-huy-bao-lai-tang-13-lan-rot-3000-ty-dong-vao-hai-du-an-moi-61282.html",
+   "loai": "Báo chí"
+  },
+  "mk1026b": {
+   "ten": "Mekong ASEAN — Khối tài sản lớn và \"phép thử\" với năng lực của Hoàng Huy",
+   "ngay": "27/10/2026",
+   "url": "https://mekongasean.vn/khoi-tai-san-lon-va-phep-thu-voi-nang-luc-cua-hoang-huy-61090.html",
+   "loai": "Báo chí"
+  },
+  "mk1126": {
+   "ten": "Mekong ASEAN — Sau DXG, Dragon Capital tiếp tục nâng sở hữu tại một công ty bất động sản",
+   "ngay": "17/11/2026",
+   "url": "https://mekongasean.vn/sau-dxg-dragon-capital-tiep-tuc-nang-so-huu-tai-mot-cong-ty-bat-dong-san-61894.html",
+   "loai": "Báo chí"
+  },
+  "bpl0826": {
+   "ten": "Báo Pháp luật — Tài chính Hoàng Huy (TCH) chốt quyền phát hành hơn 91 triệu cổ phiếu thưởng",
+   "ngay": "15/08/2026",
+   "url": "https://doanhnhan.baophapluat.vn/tai-chinh-hoang-huy-tch-chot-quyen-phat-hanh-hon-91-trieu-co-phieu-thuong-von-dieu-le-vuot-10-000-ty-dong.html",
+   "loai": "Báo chí"
+  },
+  "bpl0826b": {
+   "ten": "Báo Pháp luật — Tài chính Hoàng Huy (TCH) báo lãi quý I tăng gấp ba lần, sạch nợ vay tài chính",
+   "ngay": "12/08/2026",
+   "url": "https://doanhnhan.baophapluat.vn/tai-chinh-hoang-huy-tch-bao-lai-quy-i-tang-gap-ba-lan-sach-no-vay-tai-chinh.html",
+   "loai": "Báo chí"
+  },
+  "shs0826": {
+   "ten": "SHS — Báo cáo cập nhật TCH tháng 8/2026",
+   "ngay": "08/08/2026",
+   "url": "https://s3-storage.shs.com.vn/shs-website/Cap_nhat_TCH_T8_2026_d5200d2ec5.pdf",
+   "loai": "Công ty chứng khoán"
+  },
+  "mk0826": {
+   "ten": "Mekong ASEAN — Hoàng Huy Group triển khai chia cổ phiếu thưởng",
+   "ngay": "05/08/2026",
+   "url": "https://mekongasean.vn/hoang-huy-group-trie-n-khai-chia-co-phieu-thuo-ng-58148.html",
+   "loai": "Báo chí"
+  },
+  "nqs0726": {
+   "ten": "Người Quan sát — Tài chính Hoàng Huy lãi tăng 191%, cầm gần 6.500 tỷ đồng từ người mua trả trước",
+   "ngay": "30/07/2026",
+   "url": "https://nguoiquansat.vn/tai-chinh-hoang-huy-lai-tang-191-cam-gan-6-500-ty-dong-tu-nguoi-mua-tra-tien-truoc-307270.html",
+   "loai": "Báo chí"
+  },
+  "dnse0726": {
+   "ten": "DNSE — BCTC quý 2/2026 TCH: LNST công ty mẹ đạt 125,42 tỷ đồng",
+   "ngay": "30/07/2026",
+   "url": "https://www.dnse.com.vn/senses/tin-tuc/bctc-quy-22026-tch-loi-nhuan-sau-thue-cong-ty-me-quy-2-gap-2-lan-so-voi-cung-ky-dat-12542-ty-dong-35253170",
+   "loai": "Báo chí"
+  },
+  "cf0726": {
+   "ten": "CafeF — Lideco \"đổ\" hơn 300 tỷ vào cổ phiếu TCH",
+   "ngay": "29/07/2026",
+   "url": "https://cafef.vn/do-hon-300-ty-vao-co-phieu-tch-sau-3-thang-lideco-tu-tam-lai-61-ty-ve-hoa-von-lo-nang-voi-dbc-va-hhs-188260728230625313.chn",
+   "loai": "Báo chí"
+  },
+  "tl0726": {
+   "ten": "The Leader — Dồn lực cho Hải Phòng, Hoàng Huy chờ hái quả ngọt",
+   "ngay": "26/07/2026",
+   "url": "https://theleader.vn/don-luc-cho-hai-phong-hoang-huy-cho-hai-qua-ngot-d47009.html",
+   "loai": "Báo chí"
+  },
+  "bpl0626": {
+   "ten": "Báo Pháp luật — Bán thêm 3,23 triệu cổ phiếu, Dragon Capital không còn là cổ đông lớn tại TCH",
+   "ngay": "20/06/2026",
+   "url": "https://doanhnhan.baophapluat.vn/ban-them-3-23-trieu-co-phieu-nhom-quy-dragon-capital-khong-con-la-co-dong-lon-tai-tai-chinh-hoang-huy-tch.html",
+   "loai": "Báo chí"
+  },
+  "shs0526": {
+   "ten": "SHS — Báo cáo cập nhật TCH tháng 5/2026",
+   "ngay": "21/05/2026",
+   "url": "https://s3-storage.shs.com.vn/shs-website/Bao_cao_Cap_nhat_TCH_T5_2026_31fe03518e.pdf",
+   "loai": "Công ty chứng khoán"
+  },
+  "24h0426": {
+   "ten": "24HMoney — TCH bị phạt và truy thu thuế hơn 20 tỷ đồng, Dragon Capital tăng sở hữu lên hơn 6%",
+   "ngay": "08/04/2026",
+   "url": "https://24hmoney.vn/news/tch-bi-phat-va-truy-thu-thue-hon-20-ty-dong-nhom-dragon-capital-lai-tang-so-huu-len-hon-6-c1a2769273.html",
+   "loai": "Báo chí"
+  },
+  "ndt0625": {
+   "ten": "Nhà Đầu tư — HHS chính thức sở hữu 51% Bất động sản CRV",
+   "ngay": "18/06/2025",
+   "url": "https://nhadautu.vn/hhs-chinh-thuc-tro-thanh-cong-ty-me-bat-dong-san-crv-d97029.html",
+   "loai": "Báo chí"
+  },
+  "mk0625": {
+   "ten": "Mekong ASEAN — Hoàng Huy TCH chốt ngày mua 64 triệu cổ phiếu HHS phát hành riêng lẻ",
+   "ngay": "02/06/2025",
+   "url": "https://mekongasean.vn/hoa-ng-huy-tch-chot-nga-y-mua-64-trieu-co-phieu-hhs-phat-ha-nh-rieng-le-42165.html",
+   "loai": "Báo chí"
+  }
+ },
+ "thuc_the": [
+  {
+   "id": "tch",
+   "ten": "CTCP Đầu tư Dịch vụ Tài chính Hoàng Huy",
+   "loai": "holding",
+   "ma": "TCH",
+   "san": "HOSE",
+   "nganh": "Bất động sản, phân phối ô tô",
+   "ngan": "Tài chính Hoàng Huy",
+   "trungtam": true,
+   "mo_ta": "Vốn điều lệ 9.121 tỷ đồng, dự kiến lên hơn 10.033 tỷ sau đợt thưởng cổ phiếu 10:1 (chốt quyền 04/09/2026). Niên độ tài chính 01/04–31/03."
+  },
+  {
+   "id": "dhh",
+   "ten": "Đỗ Hữu Hạ",
+   "loai": "ca_nhan",
+   "vai": "Chủ tịch HĐQT, nhà sáng lập"
+  },
+  {
+   "id": "hhf",
+   "ten": "CTCP HH Finance",
+   "loai": "holding",
+   "ngan": "HH Finance",
+   "mo_ta": "Thành lập cuối 06/2025; ông Đỗ Hữu Hạ là Chủ tịch kiêm Tổng Giám đốc."
+  },
+  {
+   "id": "dc",
+   "ten": "Nhóm quỹ Dragon Capital",
+   "loai": "holding",
+   "ngan": "Dragon Capital",
+   "nuoc_ngoai": true,
+   "mo_ta": "Gồm Hanoi Investments Holdings, Vietnam Enterprise Investments, Norges Bank, Samsung Vietnam Securities Master Investment Trust, Saigon Investments."
+  },
+  {
+   "id": "ntl",
+   "ten": "CTCP Phát triển Đô thị Từ Liêm (Lideco)",
+   "loai": "cong_ty",
+   "ma": "NTL",
+   "ngan": "Lideco"
+  },
+  {
+   "id": "vth",
+   "ten": "Vũ Thị Huyền",
+   "loai": "ca_nhan",
+   "vai": "Trưởng Ban Kiểm soát",
+   "an_vai": true
+  },
+  {
+   "id": "hhs",
+   "ten": "CTCP Đầu tư Dịch vụ Hoàng Huy",
+   "loai": "cong_ty",
+   "ma": "HHS",
+   "san": "HOSE",
+   "ngan": "HHS"
+  },
+  {
+   "id": "crv",
+   "ten": "CTCP Tập đoàn Bất động sản CRV",
+   "loai": "cong_ty",
+   "ma": "CRV",
+   "ngan": "CRV",
+   "mo_ta": "Chủ đầu tư Hoàng Huy New City II, Grand Tower, Hoàng Huy Commerce tòa H1."
+  },
+  {
+   "id": "hhcap",
+   "ten": "Công ty HHS Capital",
+   "loai": "cong_ty",
+   "ngan": "HHS Capital"
+  },
+  {
+   "id": "hgiang",
+   "ten": "Công ty Hoàng Giang (công ty con của HHS)",
+   "loai": "cong_ty",
+   "ngan": "Hoàng Giang"
+  },
+  {
+   "id": "dailoc",
+   "ten": "CTCP Phát triển Nhà Đại Lộc",
+   "loai": "cong_ty",
+   "ngan": "Đại Lộc",
+   "mo_ta": "Công ty con gián tiếp của TCH; trúng đấu giá lô I.14/CTHH-01 Bắc sông Cấm."
+  },
+  {
+   "id": "greenriver",
+   "ten": "Dự án Hoàng Huy Green River (Thủy Nguyên, Hải Phòng)",
+   "loai": "cong_ty",
+   "ngan": "Green River"
+  },
+  {
+   "id": "newcity2",
+   "ten": "Dự án Hoàng Huy New City II (Thủy Nguyên, Hải Phòng)",
+   "loai": "cong_ty",
+   "ngan": "New City II"
+  },
+  {
+   "id": "h2",
+   "ten": "Dự án Hoàng Huy Commerce tòa H2 (Rose Residence)",
+   "loai": "cong_ty",
+   "ngan": "Commerce H2"
+  },
+  {
+   "id": "tohieu",
+   "ten": "Dự án 150 Tô Hiệu (Hải Phòng)",
+   "loai": "cong_ty",
+   "ngan": "150 Tô Hiệu"
+  },
+  {
+   "id": "i14",
+   "ten": "Lô I.14/CTHH-01 khu đô thị Bắc sông Cấm",
+   "loai": "cong_ty",
+   "ngan": "Lô I.14 Bắc sông Cấm"
+  }
+ ],
+ "quan_he": [
+  {
+   "tu": "dhh",
+   "den": "tch",
+   "loai": "so_huu",
+   "ty_le": 30.17,
+   "ngay": "08/2026",
+   "nguon": [
+    "bpl0826"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Hơn 275,2 triệu cp trước đợt thưởng 10:1; dự kiến nhận thêm khoảng 27,5 triệu cp."
+  },
+  {
+   "tu": "hhf",
+   "den": "tch",
+   "loai": "so_huu",
+   "ty_le": 5.81,
+   "ngay": "08/2026",
+   "nguon": [
+    "bpl0826"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Hơn 53 triệu cp trước đợt thưởng; dự kiến nhận thêm khoảng 5,3 triệu cp."
+  },
+  {
+   "tu": "dc",
+   "den": "tch",
+   "loai": "so_huu",
+   "ty_le": 5.0449,
+   "ngay": "13/11/2026",
+   "nguon": [
+    "mk1126"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Hơn 50,61 triệu cp sau khi mua ròng 1,38 triệu cp, trở lại nhóm cổ đông lớn; trước đó 4,9074%. Từng xuống 4,71% ngày 15/06/2026."
+  },
+  {
+   "tu": "ntl",
+   "den": "tch",
+   "loai": "so_huu",
+   "ty_le": null,
+   "ngay": "30/06/2026",
+   "nguon": [
+    "cf0726"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Hơn 21,3 triệu cp, giá vốn khoảng 310 tỷ (BCTC Lideco); khoảng 2,3% vốn trước đợt thưởng (tự tính theo 912,1 triệu cp)."
+  },
+  {
+   "tu": "dhh",
+   "den": "tch",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "08/2026",
+   "nguon": [
+    "bpl0826"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Chủ tịch HĐQT"
+  },
+  {
+   "tu": "dhh",
+   "den": "hhf",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "08/2026",
+   "nguon": [
+    "bpl0826"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Chủ tịch HĐQT kiêm Tổng Giám đốc"
+  },
+  {
+   "tu": "tch",
+   "den": "hhs",
+   "loai": "so_huu",
+   "ty_le": 58.31,
+   "ngay": "06/2025",
+   "nguon": [
+    "mk0625",
+    "ndt0625"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Khoảng 251,9 triệu cp sau khi mua 64 triệu cp phát hành riêng lẻ giá 12.500 đ (06/2025); trước đó 51,06%. Chưa có số cập nhật 2026."
+  },
+  {
+   "tu": "hhs",
+   "den": "crv",
+   "loai": "so_huu",
+   "ty_le": 35.17,
+   "ngay": "18/06/2025",
+   "nguon": [
+    "ndt0625"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Trực tiếp; cộng HHS Capital 7,45% và Hoàng Giang 8,41% thành 51,03%."
+  },
+  {
+   "tu": "hhs",
+   "den": "hhcap",
+   "loai": "so_huu",
+   "ty_le": 99.996,
+   "ngay": "18/06/2025",
+   "nguon": [
+    "ndt0625",
+    "mk0625"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "hhcap",
+   "den": "crv",
+   "loai": "so_huu",
+   "ty_le": 7.45,
+   "ngay": "18/06/2025",
+   "nguon": [
+    "ndt0625"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "hhs",
+   "den": "hgiang",
+   "loai": "so_huu",
+   "ty_le": null,
+   "ngay": "18/06/2025",
+   "nguon": [
+    "ndt0625"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Công ty con của HHS; tỷ lệ chưa có."
+  },
+  {
+   "tu": "hgiang",
+   "den": "crv",
+   "loai": "so_huu",
+   "ty_le": 8.41,
+   "ngay": "18/06/2025",
+   "nguon": [
+    "ndt0625"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "crv",
+   "den": "newcity2",
+   "loai": "so_huu",
+   "ty_le": null,
+   "ngay": "10/2026",
+   "nguon": [
+    "mk1026b",
+    "nqs0726"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "CRV triển khai dự án; SHS ghi tỷ lệ lợi ích của TCH tại dự án là 68%."
+  },
+  {
+   "tu": "tch",
+   "den": "greenriver",
+   "loai": "so_huu",
+   "ty_le": 100,
+   "ngay": "05/2026",
+   "nguon": [
+    "shs0526"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Tỷ lệ lợi ích theo SHS; khoảng 32,5 ha, vốn khoảng 4.050 tỷ."
+  },
+  {
+   "tu": "tch",
+   "den": "h2",
+   "loai": "so_huu",
+   "ty_le": 100,
+   "ngay": "05/2026",
+   "nguon": [
+    "shs0526"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Tỷ lệ lợi ích theo SHS; vốn đầu tư khoảng 2.199 tỷ, 976 căn."
+  },
+  {
+   "tu": "tch",
+   "den": "tohieu",
+   "loai": "so_huu",
+   "ty_le": null,
+   "ngay": "12/08/2026",
+   "nguon": [
+    "mk1026",
+    "mk1026b"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Được giao hơn 16.177 m² đất ngày 12/08/2026; tổng vốn hơn 3.179 tỷ, khoảng 998 căn hộ."
+  },
+  {
+   "tu": "tch",
+   "den": "dailoc",
+   "loai": "so_huu",
+   "ty_le": null,
+   "ngay": "10/2026",
+   "nguon": [
+    "mk1026",
+    "mk1026b"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Công ty con gián tiếp; tỷ lệ chưa công bố trong nguồn."
+  },
+  {
+   "tu": "dailoc",
+   "den": "i14",
+   "loai": "so_huu",
+   "ty_le": 100,
+   "ngay": "05/2026",
+   "nguon": [
+    "mk1026",
+    "shs0826"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Trúng đấu giá khoảng 1.322 tỷ (05/2026), được giao đất 23/07/2026 theo SHS."
+  }
+ ],
+ "tai_chinh": {
+  "chinh": [
+   {
+    "chi_tieu": "Doanh thu thuần hợp nhất",
+    "gia_tri": 2409,
+    "don_vi": "tỷ đồng",
+    "ky": "6T niên độ 2026 (04–09/2026)",
+    "nguon": [
+     "mk1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Gấp 3,3 lần; 48% kế hoạch 5.000 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế hợp nhất",
+    "gia_tri": 914,
+    "don_vi": "tỷ đồng",
+    "ky": "6T niên độ 2026 (04–09/2026)",
+    "nguon": [
+     "mk1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Gấp 8 lần; 46% kế hoạch 2.000 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 22217,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "mk1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+376 tỷ so với 31/03/2026",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Nợ vay tài chính",
+    "gia_tri": 0,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "mk1026",
+     "bpl0826b"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Không có vay nợ tài chính",
+    "cach_tinh": ""
+   }
+  ],
+  "quy": [
+   {
+    "ky": "Q4 NĐ2025 (01–03/2026)",
+    "gia_tri": 92.45,
+    "nguon": [
+     "bpl0626"
+    ],
+    "ghi": "−63,7%"
+   },
+   {
+    "ky": "Q1 NĐ2026 (04–06/2026)",
+    "gia_tri": 164,
+    "nguon": [
+     "bpl0826b",
+     "nqs0726",
+     "shs0826"
+    ],
+    "ghi": "+191%"
+   },
+   {
+    "ky": "Q2 NĐ2026 (07–09/2026)",
+    "gia_tri": 750.54,
+    "nguon": [
+     "bpl1026",
+     "mk1026"
+    ],
+    "ghi": "+1.332%"
+   }
+  ],
+  "kqkd": [
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 1960.89,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2 NĐ2026 (07–09/2026)",
+    "nguon": [
+     "bpl1026",
+     "mk1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+566,8%; bất động sản 1.752 tỷ (gần 90%), biên gộp BĐS 52,5%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận gộp",
+    "gia_tri": 956,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2 NĐ2026 (07–09/2026)",
+    "nguon": [
+     "mk1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Gấp 10,7 lần",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu tài chính",
+    "gia_tri": 74.7,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2 NĐ2026 (07–09/2026)",
+    "nguon": [
+     "mk1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+86%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 750.54,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2 NĐ2026 (07–09/2026)",
+    "nguon": [
+     "bpl1026",
+     "mk1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+1.332%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần (công ty mẹ)",
+    "gia_tri": 57.61,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2 NĐ2026 (07–09/2026)",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+150%; riêng lẻ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 451,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1 NĐ2026 (04–06/2026)",
+    "nguon": [
+     "bpl0826b",
+     "shs0826"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+15,5%; BĐS 203, ô tô và linh kiện 202, cho thuê – dịch vụ 47",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận gộp",
+    "gia_tri": 140,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1 NĐ2026 (04–06/2026)",
+    "nguon": [
+     "bpl0826b"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+24,3%; biên gộp 31,1%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu tài chính",
+    "gia_tri": 101,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1 NĐ2026 (04–06/2026)",
+    "nguon": [
+     "shs0826",
+     "nqs0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Chủ yếu lãi tiền gửi, cho vay",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 164,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1 NĐ2026 (04–06/2026)",
+    "nguon": [
+     "bpl0826b",
+     "nqs0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+191%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "LNST cổ đông công ty mẹ",
+    "gia_tri": 125.42,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1 NĐ2026 (04–06/2026)",
+    "nguon": [
+     "dnse0726",
+     "bpl0826b"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+231%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 394.08,
+    "don_vi": "tỷ đồng",
+    "ky": "Q4 NĐ2025 (01–03/2026)",
+    "nguon": [
+     "bpl0626"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−54,1%; biên gộp 31,8%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 1447.3,
+    "don_vi": "tỷ đồng",
+    "ky": "Niên độ 2025 (04/2025–03/2026)",
+    "nguon": [
+     "bpl0626",
+     "shs0526",
+     "mk1026b"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−69%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 256.4,
+    "don_vi": "tỷ đồng",
+    "ky": "Niên độ 2025 (04/2025–03/2026)",
+    "nguon": [
+     "bpl0626",
+     "shs0526"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−77,1%; xem đối chiếu",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Kế hoạch doanh thu",
+    "gia_tri": 5000,
+    "don_vi": "tỷ đồng",
+    "ky": "Niên độ 2026 (04/2026–03/2027)",
+    "nguon": [
+     "mk0826",
+     "nqs0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Kế hoạch lợi nhuận sau thuế",
+    "gia_tri": 2000,
+    "don_vi": "tỷ đồng",
+    "ky": "Niên độ 2026 (04/2026–03/2027)",
+    "nguon": [
+     "mk0826",
+     "nqs0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Kế hoạch cổ tức",
+    "gia_tri": 10,
+    "don_vi": "%",
+    "ky": "Niên độ 2026 (04/2026–03/2027)",
+    "nguon": [
+     "mk0826",
+     "tl0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Thưởng cổ phiếu",
+    "gia_tri": 10,
+    "don_vi": "%",
+    "ky": "09/2026",
+    "nguon": [
+     "bpl0826",
+     "mk0826"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Tỷ lệ 10:1, hơn 91,2 triệu cp; nguồn thặng dư vốn và lợi nhuận chưa phân phối",
+    "cach_tinh": ""
+   }
+  ],
+  "can_doi": [
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 22217,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "mk1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Hàng tồn kho",
+    "gia_tri": 15258,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "mk1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+3.654 tỷ; khoảng 68,7% tổng tài sản; New City II 7.390 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tiền và tương đương tiền",
+    "gia_tri": 1035,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "mk1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Từ 1.694 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Đầu tư tài chính ngắn hạn",
+    "gia_tri": 2203,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "mk1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Từ 4.228 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng nợ phải trả",
+    "gia_tri": 6937,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "mk1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−538 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Người mua trả tiền trước ngắn hạn",
+    "gia_tri": 5600,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "mk1026"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Gần\"; giảm hơn 525 tỷ do bàn giao",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 22278,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "bpl0826b",
+     "shs0826"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vốn chủ sở hữu",
+    "gia_tri": 14529,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "bpl0826b",
+     "shs0826"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Hàng tồn kho",
+    "gia_tri": 13681,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "shs0826",
+     "nqs0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tiền và đầu tư tài chính ngắn hạn",
+    "gia_tri": 4582,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "bpl0826b",
+     "shs0826"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Người mua trả tiền trước",
+    "gia_tri": 6492,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "bpl0826b",
+     "nqs0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 21841,
+    "don_vi": "tỷ đồng",
+    "ky": "31/03/2026",
+    "nguon": [
+     "shs0526",
+     "shs0826",
+     "mk1026b"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vốn chủ sở hữu",
+    "gia_tri": 14363,
+    "don_vi": "tỷ đồng",
+    "ky": "31/03/2026",
+    "nguon": [
+     "shs0526"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tiền và tiền gửi ngắn hạn",
+    "gia_tri": 5956,
+    "don_vi": "tỷ đồng",
+    "ky": "31/03/2026",
+    "nguon": [
+     "shs0526"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Người mua trả tiền trước ngắn hạn",
+    "gia_tri": 6125,
+    "don_vi": "tỷ đồng",
+    "ky": "31/03/2026",
+    "nguon": [
+     "shs0526",
+     "bpl0626",
+     "mk1026b"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   }
+  ],
+  "tinh_ra": [
+   {
+    "chi_tieu": "Vốn chủ sở hữu suy ra",
+    "gia_tri": 15280,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "mk1026"
+    ],
+    "tin_cay": "trung_binh",
+    "cong_thuc": "22.217 − 6.937"
+   },
+   {
+    "chi_tieu": "Tiền và đầu tư ngắn hạn",
+    "gia_tri": 3238,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "mk1026"
+    ],
+    "tin_cay": "trung_binh",
+    "cong_thuc": "1.035 + 2.203"
+   },
+   {
+    "chi_tieu": "Tỷ lệ hoàn thành kế hoạch LNST 6T",
+    "gia_tri": 45.7,
+    "don_vi": "%",
+    "ky": "6T niên độ 2026",
+    "nguon": [
+     "mk1026",
+     "mk0826"
+    ],
+    "tin_cay": "trung_binh",
+    "cong_thuc": "914 / 2.000"
+   },
+   {
+    "chi_tieu": "LNST 6T suy ra từ hai quý",
+    "gia_tri": 914.5,
+    "don_vi": "tỷ đồng",
+    "ky": "6T niên độ 2026",
+    "nguon": [
+     "bpl0826b",
+     "bpl1026"
+    ],
+    "tin_cay": "trung_binh",
+    "cong_thuc": "164 + 750,54"
+   }
+  ],
+  "ten_quy": "Lợi nhuận sau thuế hợp nhất"
+ },
+ "hoat_dong": [
+  {
+   "chi_tieu": "Chi phí dở dang lô I.14 Bắc sông Cấm",
+   "gia_tri": 1329,
+   "don_vi": "tỷ đồng",
+   "ky": "30/09/2026",
+   "nguon": [
+    "mk1026"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Giá trúng đấu giá khoảng 1.300–1.322 tỷ",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Tồn kho dự án 150 Tô Hiệu",
+   "gia_tri": 1678,
+   "don_vi": "tỷ đồng",
+   "ky": "30/09/2026",
+   "nguon": [
+    "mk1026"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Đầu kỳ 4,4 tỷ; tổng vốn hơn 3.179 tỷ",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Người mua trả trước tại New City II",
+   "gia_tri": 4132,
+   "don_vi": "tỷ đồng",
+   "ky": "30/06/2026",
+   "nguon": [
+    "nqs0726"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Người mua trả trước tại Green River",
+   "gia_tri": 1780,
+   "don_vi": "tỷ đồng",
+   "ky": "30/06/2026",
+   "nguon": [
+    "nqs0726"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Tỷ lệ đã bán nhà ở thấp tầng Green River",
+   "gia_tri": 50,
+   "don_vi": "%",
+   "ky": "07/2026",
+   "nguon": [
+    "tl0726"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "\"Khoảng\" 50% trong 820 căn; nhà ở xã hội khoảng 75% trong 441 căn",
+   "cach_tinh": ""
+  }
+ ],
+ "su_kien": [
+  {
+   "ngay": "2026-04-02",
+   "noi_dung": "Nhóm Dragon Capital mua 650.000 cp, nâng sở hữu lên gần 6,06%",
+   "loai": "co_dong",
+   "nguon": [
+    "24h0426"
+   ]
+  },
+  {
+   "ngay": "2026-04-03",
+   "noi_dung": "Thuế TP Hải Phòng phạt và truy thu thuế hơn 20 tỷ đồng",
+   "loai": "phap_ly",
+   "nguon": [
+    "24h0426"
+   ]
+  },
+  {
+   "ngay": "2026-05",
+   "noi_dung": "Đại Lộc (công ty con gián tiếp) trúng đấu giá lô I.14/CTHH-01 Bắc sông Cấm, khoảng 1.300 tỷ",
+   "loai": "mo_rong",
+   "nguon": [
+    "mk1026b",
+    "mk1026"
+   ]
+  },
+  {
+   "ngay": "2026-06-15",
+   "noi_dung": "Dragon Capital bán 3,23 triệu cp, xuống 4,71%, không còn là cổ đông lớn",
+   "loai": "co_dong",
+   "nguon": [
+    "bpl0626"
+   ]
+  },
+  {
+   "ngay": "2026-07-24",
+   "noi_dung": "ĐHĐCĐ thường niên: kế hoạch doanh thu 5.000 tỷ, LNST 2.000 tỷ, cổ tức 10%, thưởng cổ phiếu 10:1",
+   "loai": "quan_tri",
+   "nguon": [
+    "mk0826"
+   ]
+  },
+  {
+   "ngay": "2026-08-12",
+   "noi_dung": "Hải Phòng giao hơn 16.177 m² đất dự án 150 Tô Hiệu",
+   "loai": "mo_rong",
+   "nguon": [
+    "mk1026",
+    "mk1026b"
+   ]
+  },
+  {
+   "ngay": "2026-09-04",
+   "noi_dung": "Chốt quyền nhận hơn 91,2 triệu cp thưởng, vốn điều lệ lên hơn 10.033 tỷ",
+   "loai": "von",
+   "nguon": [
+    "bpl0826"
+   ]
+  },
+  {
+   "ngay": "2026-10-30",
+   "noi_dung": "KQKD Q2 niên độ 2026: doanh thu 1.961 tỷ, LNST 750,5 tỷ, gấp khoảng 14 lần",
+   "loai": "ket_qua",
+   "nguon": [
+    "bpl1026",
+    "mk1026"
+   ]
+  },
+  {
+   "ngay": "2026-11-13",
+   "noi_dung": "Dragon Capital mua ròng 1,38 triệu cp, trở lại cổ đông lớn với 5,0449%",
+   "loai": "co_dong",
+   "nguon": [
+    "mk1126"
+   ]
+  }
+ ],
+ "doi_chieu": [
+  {
+   "chi_tieu": "LNST niên độ 2025 (04/2025–03/2026)",
+   "cac_so": [
+    [
+     "256,4 tỷ",
+     "Báo Pháp luật 20/06/2026",
+     "bpl0626"
+    ],
+    [
+     "256 tỷ",
+     "SHS 05/2026",
+     "shs0526"
+    ],
+    [
+     "259 tỷ",
+     "Mekong ASEAN 05/08/2026",
+     "mk0826"
+    ]
+   ],
+   "ket_luan": "256,4 tỷ là số trong BCTC quý IV; 259 tỷ có thể là số kiểm toán hoặc LNST trước điều chỉnh. Giữ 256,4 tỷ."
+  },
+  {
+   "chi_tieu": "Doanh thu thuần Q2 niên độ 2026",
+   "cac_so": [
+    [
+     "1.960,89 tỷ",
+     "Báo Pháp luật",
+     "bpl1026"
+    ],
+    [
+     "1.958 tỷ",
+     "Mekong ASEAN",
+     "mk1026"
+    ]
+   ],
+   "ket_luan": "Chênh khoảng 3 tỷ, có thể là doanh thu bán hàng trước và sau giảm trừ. Giữ 1.960,89 tỷ."
+  },
+  {
+   "chi_tieu": "Doanh thu thuần Q1 niên độ 2026",
+   "cac_so": [
+    [
+     "451 tỷ",
+     "Báo Pháp luật, SHS",
+     "bpl0826b"
+    ],
+    [
+     "453 tỷ",
+     "Người Quan sát",
+     "nqs0726"
+    ]
+   ],
+   "ket_luan": "Chênh nhỏ; giữ 451 tỷ."
+  },
+  {
+   "chi_tieu": "Hàng tồn kho 31/03/2026",
+   "cac_so": [
+    [
+     "11.832 tỷ",
+     "SHS 05/2026",
+     "shs0526"
+    ],
+    [
+     "hơn 11.604 tỷ (ròng)",
+     "Mekong ASEAN",
+     "mk1026b"
+    ]
+   ],
+   "ket_luan": "Có thể khác nhau giữa giá gốc và giá trị ròng sau dự phòng."
+  }
+ ],
+ "chua_co": [
+  "Tên Tổng Giám đốc TCH hiện tại (nguồn báo chí 2026 không nêu).",
+  "LNTT và LNST cổ đông công ty mẹ quý II niên độ 2026 (07–09/2026).",
+  "Vốn chủ sở hữu công bố tại 30/09/2026 (đang dùng số suy ra 15.280 tỷ).",
+  "Tỷ lệ sở hữu cập nhật 2026 của TCH tại HHS và tại các công ty con khác (Đại Lộc, Hoàng Huy Commerce...), theo thuyết minh BCTC.",
+  "Danh sách cổ đông lớn sau đợt thưởng cổ phiếu (sau 09/2026).",
+  "Tình trạng trái phiếu (nếu có)."
+ ],
+ "rui_ro": [
+  {
+   "muc": "Phụ thuộc tiến độ bàn giao",
+   "noi_dung": "Lợi nhuận dồn vào các quý bàn giao New City II, Green River; niên độ 2025 lãi giảm 77% vì chưa đến kỳ bàn giao.",
+   "nguon": [
+    "mk1026b",
+    "bpl0626"
+   ]
+  },
+  {
+   "muc": "Tập trung tại Hải Phòng",
+   "noi_dung": "Hầu hết dự án ở Hải Phòng, Thủy Nguyên; SHS nêu giá bán khu vực suy yếu và độ nhạy với lãi suất vay mua nhà.",
+   "nguon": [
+    "shs0826"
+   ]
+  },
+  {
+   "muc": "Tiền mặt giảm do mua đất",
+   "noi_dung": "Tiền và đầu tư ngắn hạn giảm mạnh do chi hơn 3.000 tỷ cho lô I.14 và 150 Tô Hiệu, hai dự án chưa tạo doanh thu; 150 Tô Hiệu còn chờ nghĩa vụ tài chính, giấy phép xây dựng.",
+   "nguon": [
+    "mk1026",
+    "shs0826"
+   ]
+  },
+  {
+   "muc": "Bán hàng chậm lại",
+   "noi_dung": "SHS ghi nhận mức tăng tiền người mua trả trước giảm liên tục ba quý; dòng tiền kinh doanh Q1 âm gần 1.600 tỷ.",
+   "nguon": [
+    "shs0826"
+   ]
+  },
+  {
+   "muc": "Tuân thủ thuế",
+   "noi_dung": "Thuế TP Hải Phòng phạt và truy thu hơn 20 tỷ (quyết định 03/04/2026) do kê khai sai căn cứ tính thuế TNDN.",
+   "nguon": [
+    "24h0426"
+   ]
+  }
+ ],
+ "gioi_thieu": "Tập đoàn Hoàng Huy (Hải Phòng) do ông Đỗ Hữu Hạ sáng lập, hoạt động bất động sản nhà ở tại Hải Phòng (Green River, New City II, Hoàng Huy Commerce H2, 150 Tô Hiệu, lô I.14 Bắc sông Cấm) và phân phối ô tô tải, đầu kéo, linh kiện. Niên độ tài chính chạy từ 01/04 đến 31/03 năm sau. Nửa đầu niên độ 2026 (04–09/2026) lãi sau thuế hợp nhất khoảng 914 tỷ nhờ bắt đầu bàn giao New City II và Green River; công ty không có nợ vay tài chính. Chủ tịch Đỗ Hữu Hạ nắm khoảng 30,17% vốn.",
+ "kiem_soat": {
+  "nhom": [
+   "dhh",
+   "hhf"
+  ],
+  "ten_nhom": "Ông Đỗ Hữu Hạ và CTCP HH Finance",
+  "chu_thich_co_dong": "Tỷ lệ của ông Hạ và HH Finance theo danh sách trước đợt thưởng 10:1 (08/2026); Dragon Capital theo thông báo 16/11/2026.",
+  "nguon_co_dong": [
+   "bpl0826",
+   "mk1126"
+  ],
+  "ghi_chu": "Ông Đỗ Hữu Hạ nắm trực tiếp khoảng 30,17% và là Chủ tịch kiêm Tổng Giám đốc HH Finance (5,81%), tổng khoảng 36%. TCH là công ty mẹ của HHS (58,31% từ 06/2025), HHS nắm 51,03% CRV, chủ đầu tư New City II.",
+  "nguon": [
+   "bpl0826",
+   "mk0625",
+   "ndt0625"
+  ]
+ },
+ "no_vay": {
+  "tieu_de": "Nợ vay và trái phiếu",
+  "chu_thich": "Tập đoàn không có dư nợ vay và nợ thuê tài chính tại 31/03, 30/06 và 30/09/2026; nhu cầu vốn cho dự án mới được tài trợ bằng tiền gửi và tiền người mua trả trước.",
+  "co_cau": {
+   "ky": "30/09/2026",
+   "chu_thich": "Theo BCTC hợp nhất do báo chí và SHS thuật lại.",
+   "nguon": [
+    "mk1026",
+    "bpl0826b",
+    "shs0526",
+    "shs0826"
+   ],
+   "dong": [
+    [
+     "Nợ vay tài chính 30/09/2026",
+     "0 (không có vay nợ tài chính)",
+     [
+      "mk1026"
+     ],
+     "cao",
+     false
+    ],
+    [
+     "Nợ vay và thuê tài chính 30/06/2026",
+     "0",
+     [
+      "bpl0826b",
+      "shs0826"
+     ],
+     "cao",
+     false
+    ],
+    [
+     "Nợ vay và thuê tài chính 31/03/2026",
+     "0",
+     [
+      "shs0526"
+     ],
+     "cao",
+     false
+    ],
+    [
+     "Tiền và đầu tư ngắn hạn 30/09/2026",
+     "khoảng 3.238 tỷ (giảm từ khoảng 5.922 tỷ đầu niên độ)",
+     [
+      "mk1026"
+     ],
+     "trung_binh",
+     true
+    ],
+    [
+     "Lưu chuyển tiền kinh doanh Q1 NĐ2026",
+     "âm 1.596 tỷ",
+     [
+      "shs0826"
+     ],
+     "cao",
+     true
+    ]
+   ]
+  },
+  "chu_thich_tp": "Các nguồn đã đọc không nêu dư nợ trái phiếu của TCH.",
+  "nguon_tp": [
+   "mk1026"
+  ],
+  "trai_phieu": []
+ }
+}

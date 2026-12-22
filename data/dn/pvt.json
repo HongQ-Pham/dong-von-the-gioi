@@ -1,0 +1,1604 @@
+{
+ "phien_ban": "2026-12-22",
+ "ten": "Tổng Công ty Cổ phần Vận tải Dầu khí",
+ "ma": "PVT",
+ "san": "HOSE",
+ "luu_y": "Chỉ dùng thông tin đã công bố công khai. Không phải khuyến nghị đầu tư.",
+ "nguon": {
+  "cafef1026": {
+   "ten": "CafeF — Lợi nhuận quý 3/2026 tăng 40%, cổ phiếu PVTrans vẫn giảm sàn",
+   "ngay": "29/10/2026",
+   "url": "https://cafef.vn/loi-nhuan-quy-3-2026-tang-40-co-phieu-pvtrans-van-giam-san-von-hoa-mat-hon-800-ty-dong-188261029144743214.chn",
+   "loai": "Báo chí"
+  },
+  "ktck1026": {
+   "ten": "Kinh tế Chứng khoán — PVTrans (PVT) \"về đích\" sớm, công nợ và chi phí lãi vay vẫn là điểm đáng chú ý",
+   "ngay": "31/10/2026",
+   "url": "https://kinhtechungkhoan.vn/pvtrans-pvt-ve-dich-som-cong-no-va-chi-phi-lai-vay-van-la-diem-dang-chu-y",
+   "loai": "Báo chí"
+  },
+  "dtud1026": {
+   "ten": "Điện tử Ứng dụng — PVTrans lãi hơn 1.581 tỷ đồng (tóm tắt BCTC hợp nhất Q3/2026)",
+   "ngay": "30/10/2026",
+   "url": "https://dientuungdung.vn/pvtrans-lai-hon-1581-ty-dong-phan-mem-mua-moi-327-ty-dong-19243.html",
+   "loai": "Báo chí"
+  },
+  "tl1126": {
+   "ten": "The Leader — Lợi nhuận kỷ lục, PVTrans vẫn chưa \"mặn mà\" mua thêm tàu",
+   "ngay": "07/11/2026",
+   "url": "https://theleader.vn/loi-nhuan-ky-luc-pvtrans-van-chua-man-ma-mua-them-tau-d48451.html",
+   "loai": "Báo chí"
+  },
+  "cafef1226": {
+   "ten": "CafeF — Doanh nghiệp Việt sở hữu 69 con tàu với tổng sức chở hơn 2,1 triệu tấn",
+   "ngay": "16/12/2026",
+   "url": "https://cafef.vn/doanh-nghiep-viet-so-huu-69-con-tau-voi-tong-suc-cho-hon-21-trieu-tan-vua-nhan-them-tan-binh-dong-tai-nhat-ban-188261216134047597.chn",
+   "loai": "Báo chí"
+  },
+  "nqs0726": {
+   "ten": "Người Quan sát — PVTrans (PVT) báo lãi kỷ lục sau nửa năm 2026",
+   "ngay": "30/07/2026",
+   "url": "https://nguoiquansat.vn/pvtrans-pvt-bao-lai-ky-luc-sau-nua-nam-2026-nha-dau-tu-xep-hang-cho-mua-co-phieu-gia-tran-307273.html",
+   "loai": "Báo chí"
+  },
+  "nqs0726b": {
+   "ten": "Người Quan sát — Hai doanh nghiệp dầu khí cùng lãi hơn 500 tỷ đồng trong quý II",
+   "ngay": "31/07/2026",
+   "url": "https://nguoiquansat.vn/hai-doanh-nghiep-dau-khi-cung-lai-hon-500-ty-dong-trong-quy-ii-pvs-dan-doanh-thu-pvt-vuot-loi-nhuan-307676.html",
+   "loai": "Báo chí"
+  },
+  "vcap0726": {
+   "ten": "Vietcap — PVT: Core H1 2026 NPAT-MI up 64% YoY (Earnings Flash)",
+   "ngay": "29/07/2026",
+   "url": "https://www.vietcap.com.vn/en/research-center/pvt-core-h1-2026-npat-mi-up-64-yoy-on-stronger-tanker-rates-fleet-expansion-slightly-above-expectations-earnings-flash",
+   "loai": "Công ty chứng khoán"
+  },
+  "vcap0826": {
+   "ten": "Vietcap — PVT: Hormuz-driven tailwinds support 2026 earnings (Analyst Meeting Note)",
+   "ngay": "03/08/2026",
+   "url": "https://www.vietcap.com.vn/en/research-center/pvt-hormuz-driven-tailwinds-firmly-support-2026-earnings-growth-2027-rate-normalization-expected-analyst-meeting-note",
+   "loai": "Công ty chứng khoán"
+  },
+  "tnck0826": {
+   "ten": "Tin nhanh Chứng khoán — PVTrans (PVT): Tình hình eo biển Hormuz tiếp tục hỗ trợ lợi nhuận nửa cuối 2026",
+   "ngay": "04/08/2026",
+   "url": "https://www.tinnhanhchungkhoan.vn/pvtrans-pvt-tinh-hinh-eo-bien-hormuz-tiep-tuc-ho-tro-da-tang-truong-loi-nhuan-nua-cuoi-nam-2026-post395230.html",
+   "loai": "Báo chí"
+  },
+  "nqs0826": {
+   "ten": "Người Quan sát — Ông lớn vận tải dầu khí quy mô tài sản 23.000 tỷ vừa có Tổng Giám đốc mới",
+   "ngay": "04/08/2026",
+   "url": "https://nguoiquansat.vn/ong-lon-van-tai-dau-khi-quy-mo-tai-san-23-000-ty-vua-co-tong-giam-doc-moi-sau-1-thang-de-ghe-trong-308424.html",
+   "loai": "Báo chí"
+  },
+  "bpl0826": {
+   "ten": "Báo Pháp luật — PVTrans (PVT) có tân Tổng Giám đốc",
+   "ngay": "05/08/2026",
+   "url": "https://doanhnhan.baophapluat.vn/pvtrans-pvt-co-tan-tong-giam-doc.html",
+   "loai": "Báo chí"
+  },
+  "dnse0826": {
+   "ten": "DNSE — PVTrans bầu bổ sung tân Tổng giám đốc vào HĐQT",
+   "ngay": "20/08/2026",
+   "url": "https://www.dnse.com.vn/senses/tin-tuc/pvtrans-bau-bo-sung-tan-tong-giam-doc-vao-hdqt-35273151",
+   "loai": "Tổng hợp thị trường"
+  },
+  "bpl0726": {
+   "ten": "Báo Pháp luật — Tổng Giám đốc PVTrans (PVT) xin từ nhiệm sau hơn 2 tháng giữ chức",
+   "ngay": "03/07/2026",
+   "url": "https://doanhnhan.baophapluat.vn/tong-giam-doc-pvtrans-pvt-xin-tu-nhiem-sau-hon-2-thang-giu-chuc.html",
+   "loai": "Báo chí"
+  },
+  "bpl0626": {
+   "ten": "Báo Pháp luật — PVTrans (PVT) phát hành thành công gần 47 triệu cổ phiếu, vốn điều lệ lên hơn 5.100 tỷ",
+   "ngay": "18/06/2026",
+   "url": "https://doanhnhan.baophapluat.vn/pvtrans-pvt-phat-hanh-thanh-cong-gan-47-trieu-co-phieu-tang-von-dieu-le-len-hon-5-100-ty-dong.html",
+   "loai": "Báo chí"
+  },
+  "bpl0426": {
+   "ten": "Báo Pháp luật — ĐHĐCĐ PVTrans (PVT) 2026: ước lãi quý 1 đạt 470 tỷ, chốt chia cổ tức 10%",
+   "ngay": "21/04/2026",
+   "url": "https://doanhnhan.baophapluat.vn/dhdcd-pvtrans-pvt-2026-uoc-lai-quy-1-dat-470-ty-chot-chia-co-tuc-10-va-duy-tri-chuoi-loi-nhuan-nghin-ty.html",
+   "loai": "Báo chí"
+  },
+  "bpl0226": {
+   "ten": "Báo Pháp luật — PVT chốt mục tiêu lợi nhuận 1.200 tỷ năm 2026, chi gần 4.000 tỷ mở rộng đội tàu",
+   "ngay": "23/02/2026",
+   "url": "https://doanhnhan.baophapluat.vn/tong-cong-ty-van-tai-dau-khi-pvt-chot-muc-tieu-loi-nhuan-1-200-ty-dong-nam-2026-chi-gan-4-000-ty-dong-mo-rong-doi-tau.html",
+   "loai": "Báo chí"
+  },
+  "bpl0126": {
+   "ten": "Báo Pháp luật — PVTrans (PVT): đội tàu vượt 2 triệu tấn trọng tải, mục tiêu doanh thu 16.500 tỷ",
+   "ngay": "16/01/2026",
+   "url": "https://doanhnhan.baophapluat.vn/pvtrans-pvt-doi-tau-vuot-2-trieu-tan-trong-tai-dat-muc-tieu-doanh-thu-16-500-ty-dong.html",
+   "loai": "Báo chí"
+  },
+  "vs1226": {
+   "ten": "Vietstock — Hồ sơ doanh nghiệp PVT (cổ đông lớn, công ty con, ban lãnh đạo)",
+   "ngay": "12/2026",
+   "url": "https://finance.vietstock.vn/PVT/ho-so-doanh-nghiep.htm",
+   "loai": "Tổng hợp thị trường"
+  },
+  "pvp0426": {
+   "ten": "PVP — Báo cáo thường niên 2025 (CTCP Vận tải Dầu khí Thái Bình Dương)",
+   "ngay": "07/04/2026",
+   "url": "https://static2.vietstock.vn/vietstock/2026/4/7/20260407___pvp___bao_cao_thuong_nien_nam_2025_signed.pdf",
+   "loai": "Doanh nghiệp tự công bố"
+  },
+  "gsp0426": {
+   "ten": "GSP — Báo cáo thường niên 2025 (CTCP Vận tải Sản phẩm Khí Quốc tế)",
+   "ngay": "04/04/2026",
+   "url": "https://static2.vietstock.vn/vietstock/2026/4/6/20260404___gsp___bao_cao_thuong_nien_2025.pdf",
+   "loai": "Doanh nghiệp tự công bố"
+  },
+  "inv0726": {
+   "ten": "The Investor — PVTrans arm Gas Shipping incurs 46% drop in Q2 profit on weak market",
+   "ngay": "17/07/2026",
+   "url": "https://theinvestor.vn/pvtrans-arm-gas-shipping-incurs-46-drop-in-q2-profit-on-weak-market-d19554.html",
+   "loai": "Báo chí"
+  },
+  "tlcl1025": {
+   "ten": "Thương hiệu & Công luận — HoSE chấp thuận niêm yết cho công ty con của PVTrans (PDV)",
+   "ngay": "26/10/2025",
+   "url": "https://thuonghieucongluan.com.vn/hose-chap-thuan-niem-yet-cho-cong-ty-con-cua-pvtrans-a287303.html",
+   "loai": "Báo chí"
+  }
+ },
+ "thuc_the": [
+  {
+   "id": "pvt",
+   "ten": "Tổng Công ty Cổ phần Vận tải Dầu khí",
+   "loai": "holding",
+   "ma": "PVT",
+   "san": "HOSE",
+   "nganh": "Vận tải biển dầu khí",
+   "ngan": "PVTrans",
+   "trungtam": true,
+   "mo_ta": "Vốn điều lệ 5.169,18 tỷ đồng (516.918.938 cổ phiếu) sau đợt trả cổ tức cổ phiếu 10% kết thúc 08/06/2026; thành lập 2002, cổ phần hóa 2007."
+  },
+  {
+   "id": "pvn",
+   "ten": "Tập đoàn Công nghiệp – Năng lượng Quốc gia Việt Nam (Petrovietnam, PVN)",
+   "loai": "nha_nuoc",
+   "ngan": "Petrovietnam",
+   "vai": "Cổ đông chi phối"
+  },
+  {
+   "id": "pva",
+   "ten": "Phạm Việt Anh",
+   "loai": "ca_nhan",
+   "vai": "Chủ tịch HĐQT"
+  },
+  {
+   "id": "ntb",
+   "ten": "Nguyễn Thanh Bình",
+   "loai": "ca_nhan",
+   "vai": "Tổng Giám đốc (từ 03/08/2026)"
+  },
+  {
+   "id": "tnn",
+   "ten": "Trần Ngọc Nguyên",
+   "loai": "ca_nhan",
+   "vai": "Nguyên Tổng Giám đốc (đến 01/07/2026)",
+   "an_vai": true
+  },
+  {
+   "id": "ndh",
+   "ten": "Nguyễn Duyên Hiếu",
+   "loai": "ca_nhan",
+   "vai": "Nguyên Tổng Giám đốc",
+   "an_vai": true
+  },
+  {
+   "id": "pvp",
+   "ten": "CTCP Vận tải Dầu khí Thái Bình Dương",
+   "loai": "cong_ty",
+   "ma": "PVP",
+   "san": "HOSE",
+   "ngan": "PVTrans Pacific",
+   "mo_ta": "Vốn điều lệ 1.037 tỷ; 3 tàu (hơn 206.000 DWT) và kho nổi FSO Dai Hung Queen."
+  },
+  {
+   "id": "gsp",
+   "ten": "CTCP Vận tải Sản phẩm Khí Quốc tế",
+   "loai": "cong_ty",
+   "ma": "GSP",
+   "san": "HOSE",
+   "ngan": "Gas Shipping",
+   "mo_ta": "Vốn điều lệ 675,17 tỷ; 11 tàu (9 LPG, 2 dầu/hóa chất) khoảng 73.000 DWT cuối 2025."
+  },
+  {
+   "id": "pdv",
+   "ten": "CTCP Vận tải và Tiếp vận Phương Đông Việt",
+   "loai": "cong_ty",
+   "ma": "PDV",
+   "san": "HOSE",
+   "ngan": "PVT Logistics",
+   "mo_ta": "Vốn điều lệ 660 tỷ (10/2025); tàu hàng rời, kho cảng."
+  },
+  {
+   "id": "ptt",
+   "ten": "CTCP Vận tải Dầu khí Đông Dương",
+   "loai": "cong_ty",
+   "ma": "PTT",
+   "san": "UPCoM",
+   "ngan": "Đông Dương (PTT)"
+  },
+  {
+   "id": "nvtrans",
+   "ten": "CTCP Vận tải Nhật Việt",
+   "loai": "cong_ty",
+   "ngan": "NVTrans"
+  },
+  {
+   "id": "qngai",
+   "ten": "CTCP Vận tải Dầu khí Quảng Ngãi",
+   "loai": "cong_ty",
+   "ngan": "PVTrans Quảng Ngãi"
+  },
+  {
+   "id": "thanglong",
+   "ten": "CTCP Hàng hải Thăng Long",
+   "loai": "cong_ty",
+   "ngan": "Hàng hải Thăng Long"
+  },
+  {
+   "id": "evn",
+   "ten": "Các đơn vị thuộc Tập đoàn Điện lực Việt Nam (EVN)",
+   "loai": "nha_nuoc",
+   "ngan": "Nhóm EVN",
+   "vai": "Khách hàng thương mại, dịch vụ"
+  }
+ ],
+ "quan_he": [
+  {
+   "tu": "pvn",
+   "den": "pvt",
+   "loai": "so_huu",
+   "ty_le": 51,
+   "ngay": "30/06/2026",
+   "nguon": [
+    "nqs0826",
+    "bpl0826",
+    "vs1226"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Hơn 263,9 triệu cp (Vietstock ghi 263.644.200 cp tại 30/06/2026). Ông Nguyễn Thanh Bình đại diện khoảng 72,4 triệu cp (14%)."
+  },
+  {
+   "tu": "ntb",
+   "den": "pvn",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "03/08/2026",
+   "nguon": [
+    "nqs0826",
+    "bpl0826"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Người đại diện phần vốn Petrovietnam tại PVTrans (14% vốn PVT)"
+  },
+  {
+   "tu": "pva",
+   "den": "pvt",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "21/04/2026",
+   "nguon": [
+    "bpl0426",
+    "bpl0126",
+    "vs1226"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Chủ tịch HĐQT"
+  },
+  {
+   "tu": "ntb",
+   "den": "pvt",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "03/08/2026",
+   "nguon": [
+    "bpl0826",
+    "nqs0826",
+    "dnse0826"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Tổng Giám đốc nhiệm kỳ 2026–2031; bầu bổ sung vào HĐQT bằng lấy ý kiến cổ đông (hạn 28/08/2026)"
+  },
+  {
+   "tu": "tnn",
+   "den": "pvt",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "01/07/2026",
+   "nguon": [
+    "bpl0726",
+    "bpl0826",
+    "dnse0826"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Tổng Giám đốc khoảng 2 tháng, thôi từ 01/07/2026 theo đơn từ nhiệm; được bầu HĐQT 04/2026, sau đó miễn nhiệm HĐQT"
+  },
+  {
+   "tu": "ndh",
+   "den": "pvt",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "21/04/2026",
+   "nguon": [
+    "bpl0426"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Tổng Giám đốc đến khoảng 04/2026; thôi HĐQT khi hết nhiệm kỳ tại ĐHĐCĐ 2026"
+  },
+  {
+   "tu": "pvt",
+   "den": "pvp",
+   "loai": "so_huu",
+   "ty_le": 64.92,
+   "ngay": "23/03/2026",
+   "nguon": [
+    "pvp0426"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Giá trị theo mệnh giá 673,2 tỷ; vốn điều lệ PVP 1.037 tỷ."
+  },
+  {
+   "tu": "pvt",
+   "den": "gsp",
+   "loai": "so_huu",
+   "ty_le": 67.98,
+   "ngay": "14/08/2025",
+   "nguon": [
+    "gsp0426",
+    "inv0726"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "45.898.139 cp; The Investor 07/2026 vẫn ghi gần 68%."
+  },
+  {
+   "tu": "pvt",
+   "den": "pdv",
+   "loai": "so_huu",
+   "ty_le": 51.87,
+   "ngay": "26/10/2025",
+   "nguon": [
+    "tlcl1025"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Kế hoạch 2026 góp thêm 296 tỷ vào PDV; tỷ lệ sau góp vốn chưa có số."
+  },
+  {
+   "tu": "pvt",
+   "den": "ptt",
+   "loai": "so_huu",
+   "ty_le": null,
+   "ngay": "12/2026",
+   "nguon": [
+    "vs1226"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Vietstock liệt kê là công ty con/liên kết; tỷ lệ chưa có số."
+  },
+  {
+   "tu": "pvt",
+   "den": "nvtrans",
+   "loai": "so_huu",
+   "ty_le": null,
+   "ngay": "12/2026",
+   "nguon": [
+    "vs1226",
+    "cafef1226"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Vietstock liệt kê là công ty con/liên kết; sở hữu tàu LPG Morning Diana nhận năm 2026. Tỷ lệ chưa có số."
+  },
+  {
+   "tu": "pvt",
+   "den": "qngai",
+   "loai": "so_huu",
+   "ty_le": null,
+   "ngay": "02/2026",
+   "nguon": [
+    "vs1226",
+    "bpl0226"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Kế hoạch 2026 góp thêm 71 tỷ; tỷ lệ chưa có số."
+  },
+  {
+   "tu": "pvt",
+   "den": "thanglong",
+   "loai": "so_huu",
+   "ty_le": null,
+   "ngay": "02/2026",
+   "nguon": [
+    "vs1226",
+    "bpl0226"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Kế hoạch 2026 góp thêm 15 tỷ; tỷ lệ chưa có số."
+  },
+  {
+   "tu": "pvt",
+   "den": "evn",
+   "loai": "kinh_doanh",
+   "ty_le": null,
+   "ngay": "30/09/2026",
+   "nguon": [
+    "ktck1026"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Doanh thu dịch vụ, thương mại với nhóm EVN Q3/2026 khoảng 1.781 tỷ (gần gấp đôi); phải thu từ nhóm EVN 1.144,7 tỷ, gần 60% phải thu khách hàng."
+  }
+ ],
+ "tai_chinh": {
+  "chinh": [
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 15525.1,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "cafef1026",
+     "ktck1026",
+     "cafef1226"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+34,2%; khoảng 94% kế hoạch năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế hợp nhất",
+    "gia_tri": 1581.8,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "cafef1026",
+     "ktck1026",
+     "cafef1226"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+60,6%; vượt 32% kế hoạch 1.200 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 23681,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "cafef1026",
+     "ktck1026",
+     "dtud1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+6,2% so với đầu năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vay và nợ thuê tài chính",
+    "gia_tri": 6964.5,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "cafef1026",
+     "ktck1026",
+     "dtud1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−675 tỷ (−9%) so với đầu năm",
+    "cach_tinh": ""
+   }
+  ],
+  "quy": [
+   {
+    "ky": "Q1/2026",
+    "gia_tri": 4177,
+    "nguon": [
+     "bpl0626",
+     "bpl0826",
+     "vcap0726"
+    ],
+    "ghi": "+50%"
+   },
+   {
+    "ky": "Q2/2026",
+    "gia_tri": 5714,
+    "nguon": [
+     "nqs0726",
+     "nqs0726b",
+     "vcap0726"
+    ],
+    "ghi": "+32,5%"
+   },
+   {
+    "ky": "Q3/2026",
+    "gia_tri": 5610.1,
+    "nguon": [
+     "ktck1026",
+     "cafef1026"
+    ],
+    "ghi": "+26,9%"
+   }
+  ],
+  "kqkd": [
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 5610.1,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "cafef1026",
+     "ktck1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+26,9%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận gộp",
+    "gia_tri": 793.2,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "cafef1026",
+     "ktck1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+35,9%; biên gộp 14,1% (cùng kỳ 13,2%)",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chi phí lãi vay",
+    "gia_tri": 117,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "cafef1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 613,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "cafef1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+41%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 489.4,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "cafef1026",
+     "ktck1026",
+     "dtud1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+40,2%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "LNST cổ đông công ty mẹ",
+    "gia_tri": 375.1,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "ktck1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Tăng hơn 42%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu mảng vận tải",
+    "gia_tri": 3515,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "ktck1026",
+     "tl1126"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"; +40,4%; The Leader ghi 3.532 tỷ (+44%)",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận gộp mảng vận tải",
+    "gia_tri": 728.2,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "ktck1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+37,6%; khoảng 92% lợi nhuận gộp",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 1979.96,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "dtud1026",
+     "tl1126"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "Theo BCTC do trang tóm tắt; Kinh tế Chứng khoán ghi khoảng 2.023 tỷ; xem đối chiếu",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 1581.8,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "cafef1026",
+     "ktck1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+60,6%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "LNST cổ đông công ty mẹ",
+    "gia_tri": 1272.3,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "ktck1026",
+     "dtud1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Gần +65%; cổ đông không kiểm soát 309,5 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lãi cơ bản trên cổ phiếu",
+    "gia_tri": 2461,
+    "don_vi": "đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "dtud1026"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "Cùng kỳ 1.643 đồng",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chi phí lãi vay",
+    "gia_tri": 345.6,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "ktck1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Khoảng +8%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 5714,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "nqs0726",
+     "nqs0726b",
+     "vcap0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+32,5%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận gộp",
+    "gia_tri": 957,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "nqs0726b",
+     "vcap0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+60,6%; biên gộp 16,8%; Vietcap ghi 959 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 678,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "nqs0726",
+     "nqs0726b",
+     "vcap0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+88%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "LNST cổ đông công ty mẹ",
+    "gia_tri": 553,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "nqs0726b",
+     "vcap0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+87,6%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 1334,
+    "don_vi": "tỷ đồng",
+    "ky": "6T/2026",
+    "nguon": [
+     "nqs0726b"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 1066,
+    "don_vi": "tỷ đồng",
+    "ky": "6T/2026",
+    "nguon": [
+     "nqs0726",
+     "nqs0726b",
+     "vcap0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+67%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "LNST cổ đông công ty mẹ",
+    "gia_tri": 872,
+    "don_vi": "tỷ đồng",
+    "ky": "6T/2026",
+    "nguon": [
+     "tnck0826",
+     "vcap0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+72%; cốt lõi 804 tỷ (+64%)",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Thu nhập khác",
+    "gia_tri": 85,
+    "don_vi": "tỷ đồng",
+    "ky": "6T/2026",
+    "nguon": [
+     "tnck0826"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Chủ yếu bồi thường cho tàu bị ảnh hưởng gián đoạn Hormuz",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 4177,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1/2026",
+    "nguon": [
+     "bpl0626",
+     "bpl0826"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+50%; bán hàng 1.158 tỷ (+318%), dịch vụ 3.018 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 387,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1/2026",
+    "nguon": [
+     "bpl0626",
+     "bpl0726"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn\"; khoảng +40%; 32% kế hoạch năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "LNST cổ đông công ty mẹ",
+    "gia_tri": 319,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1/2026",
+    "nguon": [
+     "vcap0726"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "Suy từ 6T 872 − Q2 553 theo số Vietcap",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu hợp nhất",
+    "gia_tri": 16000,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "bpl0126"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "Số ước tháng 01/2026; +30%, vượt 55% kế hoạch; xem đối chiếu",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 1550,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "bpl0126"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "Số ước; vượt 29% kế hoạch",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 1300,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "bpl0226"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn\"; kế hoạch 2026 thấp hơn khoảng 10%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Kế hoạch doanh thu",
+    "gia_tri": 16500,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2026",
+    "nguon": [
+     "bpl0426",
+     "bpl0226",
+     "bpl0626"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Kế hoạch lợi nhuận trước thuế",
+    "gia_tri": 1500,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2026",
+    "nguon": [
+     "bpl0426",
+     "bpl0626"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Kế hoạch lợi nhuận sau thuế",
+    "gia_tri": 1200,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2026",
+    "nguon": [
+     "bpl0426",
+     "bpl0226",
+     "bpl0626"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Cổ tức cổ phiếu năm 2025",
+    "gia_tri": 10,
+    "don_vi": "%",
+    "ky": "Năm 2025",
+    "nguon": [
+     "bpl0626",
+     "bpl0426"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Gần 47 triệu cp, kết thúc 08/06/2026",
+    "cach_tinh": ""
+   }
+  ],
+  "can_doi": [
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 23681.07,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "cafef1026",
+     "ktck1026",
+     "dtud1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vốn chủ sở hữu",
+    "gia_tri": 12863,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "cafef1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+1.373 tỷ so với đầu năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Nợ phải trả",
+    "gia_tri": 10818,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "cafef1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Gần như không đổi",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tiền và tương đương tiền",
+    "gia_tri": 2060.2,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "ktck1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+8,3%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Đầu tư nắm giữ đến ngày đáo hạn ngắn hạn",
+    "gia_tri": 4285,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "ktck1026"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"; +40,8%; cộng tiền là 6.345 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Phải thu khách hàng",
+    "gia_tri": 1913.2,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "ktck1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+26%; gần 60% từ nhóm EVN",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vay và nợ thuê tài chính",
+    "gia_tri": 6964.5,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "cafef1026",
+     "ktck1026",
+     "dtud1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 23000,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "nqs0826",
+     "nqs0726"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn\"",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Nợ phải trả",
+    "gia_tri": 10840,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "nqs0826"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Khoảng 47% tổng nguồn vốn",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tiền, tương đương tiền và tiền gửi",
+    "gia_tri": 5812,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "nqs0726b",
+     "nqs0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Khoảng 25% tổng tài sản",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tài sản cố định hữu hình",
+    "gia_tri": 12664,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "nqs0726b"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 22500,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "bpl0126"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn\"; số ước",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vốn chủ sở hữu hợp nhất",
+    "gia_tri": 11400,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "bpl0126"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"; số ước",
+    "cach_tinh": ""
+   }
+  ],
+  "tinh_ra": [
+   {
+    "chi_tieu": "Nợ vay / vốn chủ sở hữu",
+    "gia_tri": 0.54,
+    "don_vi": "lần",
+    "ky": "30/09/2026",
+    "nguon": [
+     "cafef1026"
+    ],
+    "tin_cay": "trung_binh",
+    "cong_thuc": "6.964,5 / 12.863"
+   },
+   {
+    "chi_tieu": "Tỷ lệ hoàn thành kế hoạch LNST",
+    "gia_tri": 131.8,
+    "don_vi": "%",
+    "ky": "9T/2026",
+    "nguon": [
+     "cafef1026",
+     "bpl0426"
+    ],
+    "tin_cay": "cao",
+    "cong_thuc": "1.581,8 / 1.200"
+   },
+   {
+    "chi_tieu": "Tỷ lệ hoàn thành kế hoạch doanh thu",
+    "gia_tri": 94.1,
+    "don_vi": "%",
+    "ky": "9T/2026",
+    "nguon": [
+     "cafef1026",
+     "bpl0426"
+    ],
+    "tin_cay": "cao",
+    "cong_thuc": "15.525,1 / 16.500"
+   },
+   {
+    "chi_tieu": "Tổng tài sản đầu năm suy ra",
+    "gia_tri": 22309,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "cafef1026"
+    ],
+    "tin_cay": "trung_binh",
+    "cong_thuc": "23.681 − 1.372"
+   },
+   {
+    "chi_tieu": "Vay và nợ thuê tài chính đầu năm suy ra",
+    "gia_tri": 7640,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "cafef1026",
+     "ktck1026"
+    ],
+    "tin_cay": "trung_binh",
+    "cong_thuc": "6.964,5 + 675"
+   },
+   {
+    "chi_tieu": "Biên lợi nhuận ròng",
+    "gia_tri": 8.7,
+    "don_vi": "%",
+    "ky": "Q3/2026",
+    "nguon": [
+     "cafef1026"
+    ],
+    "tin_cay": "trung_binh",
+    "cong_thuc": "489,4 / 5.610,1"
+   }
+  ]
+ },
+ "hoat_dong": [
+  {
+   "chi_tieu": "Số tàu",
+   "gia_tri": 69,
+   "don_vi": "chiếc",
+   "ky": "16/12/2026",
+   "nguon": [
+    "cafef1226"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Tổng trọng tải hơn 2,1 triệu DWT; 4 tàu bổ sung năm 2026",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Số tàu",
+   "gia_tri": 68,
+   "don_vi": "chiếc",
+   "ky": "11/2026",
+   "nguon": [
+    "tl1126",
+    "cafef1226"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "59 tàu quốc tế: 21 LPG, 19 hóa chất, 15 hàng rời, 8 dầu sản phẩm, 4 dầu thô, 1 FSO",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Số tàu",
+   "gia_tri": 65,
+   "don_vi": "chiếc",
+   "ky": "31/12/2025",
+   "nguon": [
+    "bpl0126",
+    "bpl0426"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Hơn 2 triệu DWT; 7 tàu nhận năm 2025, khoảng 137–138 triệu USD",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Tàu hoạt động tại khu vực eo biển Hormuz",
+   "gia_tri": 1,
+   "don_vi": "chiếc",
+   "ky": "08/2026",
+   "nguon": [
+    "vcap0826",
+    "tnck0826"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "7 tàu cuối 02/2026, 3 tàu cuối 04/2026",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Kế hoạch giải ngân đầu tư",
+   "gia_tri": 3858,
+   "don_vi": "tỷ đồng",
+   "ky": "Năm 2026",
+   "nguon": [
+    "bpl0226",
+    "bpl0426"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Khoảng 3.445 tỷ mua tàu 19.000–140.000 DWT; 2.411 tỷ vốn vay",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Chi đầu tư XDCB lũy kế",
+   "gia_tri": 406,
+   "don_vi": "tỷ đồng",
+   "ky": "6T/2026",
+   "nguon": [
+    "vcap0826",
+    "tnck0826"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Chủ yếu hai tàu LPG do công ty con mua",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Mục tiêu đội tàu",
+   "gia_tri": 100,
+   "don_vi": "chiếc",
+   "ky": "2026–2030",
+   "nguon": [
+    "bpl0426"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Kế hoạch LNST hợp nhất",
+   "gia_tri": 7000,
+   "don_vi": "tỷ đồng",
+   "ky": "2026–2030",
+   "nguon": [
+    "bpl0626"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Khoảng 6.500–7.000 tỷ; doanh thu 92.000–98.000 tỷ",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Lưu chuyển tiền thuần từ HĐKD",
+   "gia_tri": 2733.4,
+   "don_vi": "tỷ đồng",
+   "ky": "9T/2026",
+   "nguon": [
+    "ktck1026"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "+22,3%",
+   "cach_tinh": ""
+  }
+ ],
+ "su_kien": [
+  {
+   "ngay": "2026-01-16",
+   "noi_dung": "Công bố ước KQKD 2025: doanh thu khoảng 16.000 tỷ, LNTT khoảng 1.550 tỷ; đội tàu 65 chiếc",
+   "loai": "ket_qua",
+   "nguon": [
+    "bpl0126"
+   ]
+  },
+  {
+   "ngay": "2026-02-13",
+   "noi_dung": "HĐQT duyệt kế hoạch 2026: doanh thu 16.500 tỷ, LNST 1.200 tỷ, đầu tư 3.858 tỷ",
+   "loai": "quan_tri",
+   "nguon": [
+    "bpl0226"
+   ]
+  },
+  {
+   "ngay": "2026-04-21",
+   "noi_dung": "ĐHĐCĐ 2026: thông qua kế hoạch, cổ tức cổ phiếu 10%; ông Trần Ngọc Nguyên vào HĐQT nhiệm kỳ 2026–2031",
+   "loai": "quan_tri",
+   "nguon": [
+    "bpl0426"
+   ]
+  },
+  {
+   "ngay": "2026-06-08",
+   "noi_dung": "Kết thúc phát hành gần 47 triệu cp trả cổ tức, vốn điều lệ lên 5.169 tỷ",
+   "loai": "von",
+   "nguon": [
+    "bpl0626"
+   ]
+  },
+  {
+   "ngay": "2026-07-01",
+   "noi_dung": "Ông Trần Ngọc Nguyên thôi Tổng Giám đốc theo đơn từ nhiệm",
+   "loai": "quan_tri",
+   "nguon": [
+    "bpl0726"
+   ]
+  },
+  {
+   "ngay": "2026-07-29",
+   "noi_dung": "KQKD Q2/2026: doanh thu 5.714 tỷ (+32,5%), LNST 678 tỷ (+88%)",
+   "loai": "ket_qua",
+   "nguon": [
+    "nqs0726",
+    "vcap0726"
+   ]
+  },
+  {
+   "ngay": "2026-08-03",
+   "noi_dung": "Ông Nguyễn Thanh Bình, đại diện vốn Petrovietnam, nhậm chức Tổng Giám đốc",
+   "loai": "quan_tri",
+   "nguon": [
+    "bpl0826",
+    "nqs0826"
+   ]
+  },
+  {
+   "ngay": "2026-08-14",
+   "noi_dung": "PVT Logistics nhận tàu hàng rời Ultramax PVT Opal (61.456 DWT)",
+   "loai": "mo_rong",
+   "nguon": [
+    "cafef1226"
+   ]
+  },
+  {
+   "ngay": "2026-08-28",
+   "noi_dung": "Hạn lấy ý kiến cổ đông bằng văn bản: miễn nhiệm ông Trần Ngọc Nguyên, bầu ông Nguyễn Thanh Bình vào HĐQT",
+   "loai": "quan_tri",
+   "nguon": [
+    "dnse0826"
+   ]
+  },
+  {
+   "ngay": "2026-10-29",
+   "noi_dung": "KQKD 9T/2026: doanh thu 15.525 tỷ (+34%), LNST 1.582 tỷ (+61%), vượt kế hoạch lợi nhuận năm",
+   "loai": "ket_qua",
+   "nguon": [
+    "cafef1026",
+    "ktck1026"
+   ]
+  },
+  {
+   "ngay": "2026-12-10",
+   "noi_dung": "Nhận tàu dầu hóa chất PVT Honoria (22.354 DWT), đội tàu lên 69 chiếc",
+   "loai": "mo_rong",
+   "nguon": [
+    "cafef1226"
+   ]
+  }
+ ],
+ "doi_chieu": [
+  {
+   "chi_tieu": "LNTT 9T/2026",
+   "cac_so": [
+    [
+     "1.979,96 tỷ (báo cáo KQKD)",
+     "Điện tử Ứng dụng",
+     "dtud1026"
+    ],
+    [
+     "khoảng 2.023 tỷ",
+     "Kinh tế Chứng khoán",
+     "ktck1026"
+    ],
+    [
+     "1.980 tỷ (ghi là 10 tháng)",
+     "The Leader",
+     "tl1126"
+    ]
+   ],
+   "ket_luan": "Dùng 1.979,96 tỷ; The Leader có thể đã ghi nhầm kỳ 9 tháng thành 10 tháng vì LNST 1.582 tỷ trùng số 9 tháng."
+  },
+  {
+   "chi_tieu": "Cộng ba quý so với lũy kế 9T/2026",
+   "cac_so": [
+    [
+     "LNST Q1 387 + Q2 678 + Q3 489,4 = khoảng 1.554 tỷ (tự tính)",
+     "Báo Pháp luật, Vietcap, CafeF",
+     "vcap0726"
+    ],
+    [
+     "LNST 9T 1.581,8 tỷ",
+     "CafeF, Kinh tế Chứng khoán",
+     "cafef1026"
+    ]
+   ],
+   "ket_luan": "Chênh khoảng 28 tỷ (doanh thu chênh khoảng 24 tỷ); có thể do số 6 tháng được điều chỉnh khi soát xét BCTC bán niên. Cần BCTC để xác nhận."
+  },
+  {
+   "chi_tieu": "Kết quả Q1/2026",
+   "cac_so": [
+    [
+     "ước doanh thu 4.700 tỷ, lãi 460–470 tỷ",
+     "ĐHĐCĐ (Báo Pháp luật 21/04)",
+     "bpl0426"
+    ],
+    [
+     "doanh thu 4.177 tỷ, LNST hơn 387 tỷ",
+     "BCTC (Báo Pháp luật 18/06)",
+     "bpl0626"
+    ]
+   ],
+   "ket_luan": "Số ĐHĐCĐ là ước tính trước BCTC; dùng số BCTC."
+  },
+  {
+   "chi_tieu": "Doanh thu năm 2025",
+   "cac_so": [
+    [
+     "khoảng 16.000 tỷ (ước)",
+     "Báo Pháp luật 16/01",
+     "bpl0126"
+    ],
+    [
+     "khoảng 16.500 tỷ",
+     "Báo Pháp luật 23/02",
+     "bpl0226"
+    ]
+   ],
+   "ket_luan": "Chưa có BCTC kiểm toán 2025 trong nguồn đã đọc; giữ số ước 16.000 tỷ, độ tin trung bình."
+  },
+  {
+   "chi_tieu": "Số cổ phiếu Petrovietnam nắm",
+   "cac_so": [
+    [
+     "263.644.200 cp (30/06/2026)",
+     "Vietstock",
+     "vs1226"
+    ],
+    [
+     "263,94 triệu cp (51%)",
+     "Người Quan sát",
+     "nqs0826"
+    ]
+   ],
+   "ket_luan": "Chênh nhỏ, đều tương ứng khoảng 51% vốn; giữ 51%."
+  }
+ ],
+ "chua_co": [
+  "Danh sách cổ đông lớn ngoài Petrovietnam (từ 5% trở lên) và tỷ lệ sở hữu nước ngoài.",
+  "Tỷ lệ sở hữu tại PVT Logistics (PDV) sau đợt góp vốn 2026, và tại Đông Dương (PTT), Nhật Việt, Quảng Ngãi, Thăng Long, Phương Nam; chưa xác nhận PVTrans có nắm vốn CTCP Vận tải Khí và Hóa chất Việt Nam (PCT) hay không.",
+  "BCTC kiểm toán năm 2025 (doanh thu, LNST, LNST cổ đông mẹ, cân đối 31/12/2025).",
+  "Lợi nhuận trước thuế Q1, Q2/2026 công bố riêng; số 6 tháng sau soát xét.",
+  "Danh sách đầy đủ thành viên HĐQT sau đợt lấy ý kiến 08/2026.",
+  "Kết quả các thương vụ đầu tư tàu dầu thô và VLCC phục vụ Nghi Sơn."
+ ],
+ "rui_ro": [
+  {
+   "muc": "Cước tàu phụ thuộc địa chính trị",
+   "noi_dung": "Lợi nhuận 2026 tăng nhờ cước tàu dầu cao do gián đoạn ở eo biển Hormuz; ban lãnh đạo dẫn nghiên cứu cho rằng cước có thể giảm khoảng 30% nếu tuyến này bình thường trở lại, và coi 2027 là năm khó đoán hơn.",
+   "nguon": [
+    "vcap0826",
+    "tl1126"
+   ]
+  },
+  {
+   "muc": "Nguồn cung tàu mới",
+   "noi_dung": "Đơn đóng tàu mới tháng 8/2026 tăng khoảng gấp đôi năm 2025, tàu giao từ 2028–2029 có thể gây áp lực giảm cước.",
+   "nguon": [
+    "tl1126",
+    "vcap0826"
+   ]
+  },
+  {
+   "muc": "Giá tàu cũ cao, đầu tư chậm",
+   "noi_dung": "Kế hoạch mua 4 tàu năm 2026 chậm vì giá tàu cũ tăng mạnh (có tàu hóa chất tăng gần gấp đôi), làm tăng vốn đầu tư ban đầu.",
+   "nguon": [
+    "tnck0826",
+    "tl1126"
+   ]
+  },
+  {
+   "muc": "Phải thu bên liên quan và mảng thương mại",
+   "noi_dung": "Phải thu từ nhóm EVN 1.144,7 tỷ, gấp khoảng 2,3 lần đầu năm; mảng thương mại doanh thu lớn nhưng biên gộp chỉ khoảng 0,3%.",
+   "nguon": [
+    "ktck1026"
+   ]
+  },
+  {
+   "muc": "Thay đổi nhân sự điều hành",
+   "noi_dung": "Năm 2026 ghế Tổng Giám đốc đổi ba lần: Tổng Giám đốc Trần Ngọc Nguyên từ nhiệm sau hơn 2 tháng, ghế trống khoảng một tháng trước khi bổ nhiệm ông Nguyễn Thanh Bình.",
+   "nguon": [
+    "bpl0726",
+    "nqs0826"
+   ]
+  }
+ ],
+ "gioi_thieu": "Doanh nghiệp vận tải biển lớn nhất ngành dầu khí Việt Nam, do Petrovietnam nắm 51%. Đội tàu 69 chiếc, tổng trọng tải hơn 2,1 triệu DWT (12/2026), gồm tàu LPG, dầu hóa chất, hàng rời, dầu sản phẩm, dầu thô và kho nổi FSO; khoảng 90% chạy tuyến quốc tế. Vận hành qua nhiều công ty con niêm yết: PVTrans Pacific (PVP), Gas Shipping (GSP), PVT Logistics (PDV). Năm 2026 cước tàu dầu tăng mạnh do gián đoạn ở eo biển Hormuz; 9 tháng đầu năm LNST hợp nhất 1.582 tỷ (+61%), vượt kế hoạch cả năm.",
+ "kiem_soat": {
+  "nhom": [
+   "pvn"
+  ],
+  "ten_nhom": "Petrovietnam (Nhà nước)",
+  "chu_thich_co_dong": "Tỷ lệ Petrovietnam theo báo chí 08/2026 và Vietstock (30/06/2026).",
+  "nguon_co_dong": [
+   "nqs0826",
+   "bpl0826",
+   "vs1226"
+  ],
+  "ghi_chu": "Petrovietnam nắm 51% nên chi phối PVTrans; Tổng Giám đốc Nguyễn Thanh Bình là người đại diện 14% vốn của Petrovietnam. Danh sách các cổ đông khác từ 5% trở lên chưa có nguồn công khai đã đọc.",
+  "nguon": [
+   "nqs0826",
+   "bpl0826"
+  ]
+ },
+ "no_vay": {
+  "tieu_de": "Nợ vay và trái phiếu",
+  "chu_thich": "Nợ vay chủ yếu là vay dài hạn tài trợ mua tàu; dư nợ giảm từ khoảng 7.640 tỷ đầu năm xuống 6.964,5 tỷ tại 30/09/2026 nhờ trả gốc, trong khi tiền và tiền gửi ngắn hạn lên khoảng 6.345 tỷ.",
+  "co_cau": {
+   "ky": "30/09/2026",
+   "chu_thich": "Theo BCTC hợp nhất Q3/2026 do báo chí thuật lại.",
+   "nguon": [
+    "ktck1026",
+    "cafef1026",
+    "nqs0826"
+   ],
+   "dong": [
+    [
+     "Vay và nợ thuê tài chính",
+     "6.964,5 tỷ (−675 tỷ từ đầu năm)",
+     [
+      "cafef1026",
+      "ktck1026"
+     ],
+     "cao",
+     false
+    ],
+    [
+     "Vay dài hạn",
+     "5.544 tỷ (giảm hơn 701 tỷ)",
+     [
+      "ktck1026"
+     ],
+     "cao",
+     false
+    ],
+    [
+     "Vay ngắn hạn",
+     "khoảng 1.421 tỷ (tăng nhẹ)",
+     [
+      "ktck1026"
+     ],
+     "trung_binh",
+     false
+    ],
+    [
+     "Nợ vay / vốn chủ sở hữu (tự tính)",
+     "khoảng 0,54 lần",
+     [
+      "cafef1026"
+     ],
+     "trung_binh",
+     false
+    ],
+    [
+     "Chi phí lãi vay 9T/2026",
+     "345,6 tỷ (khoảng +8% dù dư nợ giảm)",
+     [
+      "ktck1026"
+     ],
+     "cao",
+     true
+    ],
+    [
+     "Vay tại 30/06/2026",
+     "hơn 7.000 tỷ, khoảng 58% vốn chủ",
+     [
+      "nqs0826",
+      "nqs0726"
+     ],
+     "trung_binh",
+     false
+    ]
+   ]
+  },
+  "chu_thich_tp": "Các nguồn đã đọc không nêu trái phiếu doanh nghiệp đang lưu hành của PVTrans; kế hoạch 2026–2030 có nhắc khả năng huy động qua trái phiếu nhưng chưa có lô cụ thể.",
+  "nguon_tp": [
+   "bpl0626"
+  ],
+  "trai_phieu": []
+ }
+}

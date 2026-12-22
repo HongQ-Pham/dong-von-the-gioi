@@ -1,0 +1,1354 @@
+{
+ "phien_ban": "2026-12-22",
+ "ten": "CTCP SJ Group",
+ "ma": "SJS",
+ "san": "HOSE",
+ "luu_y": "Chỉ dùng thông tin đã công bố công khai. Không phải khuyến nghị đầu tư.",
+ "nguon": {
+  "bpl1226": {
+   "ten": "Báo Pháp luật — SJ Group (SJS) kéo dài thời gian mua 200 triệu cổ phiếu, dự kiến thu về 2.000 tỷ đồng",
+   "ngay": "22/12/2026",
+   "url": "https://doanhnhan.baophapluat.vn/sj-group-sjs-keo-dai-thoi-gian-mua-200-trieu-co-phieu-du-kien-thu-ve-2-000-ty-dong.html",
+   "loai": "Báo chí"
+  },
+  "bpl1126c": {
+   "ten": "Báo Pháp luật — SJ Group (SJS) chốt quyền chia cổ tức và chào bán cổ phiếu giá 10.000 đồng",
+   "ngay": "23/11/2026",
+   "url": "https://doanhnhan.baophapluat.vn/sj-group-sjs-chot-quyen-chia-co-tuc-va-chao-ban-co-phieu-gia-10-000-dong-don-vi.md",
+   "loai": "Báo chí"
+  },
+  "bpl1126b": {
+   "ten": "Báo Pháp luật — SJ Group (SJS) phát hành cổ phiếu huy động 2.000 tỷ đồng",
+   "ngay": "17/11/2026",
+   "url": "https://doanhnhan.baophapluat.vn/sj-group-sjs-phat-hanh-co-phieu-huy-dong-2-000-ty-dong.html",
+   "loai": "Báo chí"
+  },
+  "bpl1126a": {
+   "ten": "Báo Pháp luật — SJ Group (SJS): Cổ đông tổ chức liên tục thoái vốn trước thềm huy động 2.000 tỷ",
+   "ngay": "08/11/2026",
+   "url": "https://doanhnhan.baophapluat.vn/sj-group-sjs-co-dong-to-chuc-lien-tuc-thoai-von-truoc-them-huy-dong-2-000-ty-dong.html",
+   "loai": "Báo chí"
+  },
+  "bpl1026": {
+   "ten": "Báo Pháp luật — SJ Group (SJS) báo lãi quý 3 kỷ lục nhờ khoản thu nghìn tỷ từ Nam An Khánh",
+   "ngay": "16/10/2026",
+   "url": "https://doanhnhan.baophapluat.vn/sj-group-sjs-bao-lai-quy-3-ky-luc-khoan-thu-nghin-ty-tu-du-an-nam-an-khanh-giup-vuot-chi-tieu-nam.html",
+   "loai": "Báo chí"
+  },
+  "bpl0926": {
+   "ten": "Báo Pháp luật — SJ Group (SJS) có tân Phó Tổng Giám đốc",
+   "ngay": "15/09/2026",
+   "url": "https://doanhnhan.baophapluat.vn/sj-group-sjs-co-tan-pho-tong-giam-doc.html",
+   "loai": "Báo chí"
+  },
+  "bpl0726": {
+   "ten": "Báo Pháp luật — Thêm cổ đông tổ chức muốn bán cổ phiếu SJ Group (SJS)",
+   "ngay": "24/07/2026",
+   "url": "https://doanhnhan.baophapluat.vn/them-co-dong-to-chuc-muon-ban-co-phieu-sj-group-sjs-giua-luc-doanh-nghiep-dat-ke-hoach-lai-ky-luc.html",
+   "loai": "Báo chí"
+  },
+  "bpl0526": {
+   "ten": "Báo Pháp luật — Đầu tư An Phát liên tục bán lượng lớn cổ phiếu SJS",
+   "ngay": "19/05/2026",
+   "url": "https://doanhnhan.baophapluat.vn/dau-tu-an-phat-lien-tuc-ban-luong-lon-co-phieu-sjs-sj-group-chuan-bi-ke-hoach-huy-dong-2-000-ty-dong.html",
+   "loai": "Báo chí"
+  },
+  "idx0426": {
+   "ten": "Index.vn (theo CafeF) — SJ Group targets trillion-dong profit, raises charter capital",
+   "ngay": "25/04/2026",
+   "url": "https://index.vn/en/news/sj-group-sjs-targets-trillion-dong-profit-raises-charter-capital-and-concentrates-resources-on-major-projects",
+   "loai": "Báo chí"
+  },
+  "bpl0426b": {
+   "ten": "Báo Pháp luật — Cổ đông vui mừng trước những tín hiệu khởi sắc của SJ Group (ĐHĐCĐ 2026)",
+   "ngay": "23/04/2026",
+   "url": "https://doanhnhan.baophapluat.vn/co-dong-vui-mung-truoc-nhung-tin-hieu-khoi-sac-cua-sj-group.html",
+   "loai": "Báo chí"
+  },
+  "bpl0426": {
+   "ten": "Báo Pháp luật — SJ Group (SJS): Lợi nhuận quý I cao nhất 15 năm, dự kiến phát hành 200 triệu cổ phiếu",
+   "ngay": "22/04/2026",
+   "url": "https://doanhnhan.baophapluat.vn/sj-group-sjs-loi-nhuan-quy-i-dat-muc-cao-nhat-15-nam-du-kien-phat-hanh-200-trieu-co-phieu-gia-10-000-dong.html",
+   "loai": "Báo chí"
+  },
+  "idx0426b": {
+   "ten": "Index.vn — SJ Group posts pre-tax profit of VND 453 billion in 2025",
+   "ngay": "21/04/2026",
+   "url": "https://index.vn/en/news/sj-group-posts-pre-tax-profit-of-vnd-453-billion-in-2025",
+   "loai": "Báo chí"
+  },
+  "ttt0326": {
+   "ten": "Thị trường Tài chính Tiền tệ — Cổ đông lớn liên tục bán ra, giảm hơn 13% vốn tại SJ Group",
+   "ngay": "12/03/2026",
+   "url": "https://thitruongtaichinhtiente.vn/co-dong-lon-lien-tuc-ban-ra-co-phieu-giam-hon-13-von-tai-sj-group-80279.html",
+   "loai": "Báo chí"
+  },
+  "nqs0326": {
+   "ten": "Người Quan sát — Cổ đông lớn ồ ạt thoái vốn tại SJ Group",
+   "ngay": "10/03/2026",
+   "url": "https://nguoiquansat.vn/co-dong-lon-o-at-thoai-von-tai-sj-group-278267.html",
+   "loai": "Báo chí"
+  },
+  "bpl0226": {
+   "ten": "Báo Pháp luật — SJ Group (SJS) muốn vay ngân hàng để đầu tư dự án Khu nhà ở Văn La",
+   "ngay": "22/02/2026",
+   "url": "https://doanhnhan.baophapluat.vn/sj-group-sjs-muon-vay-ngan-hang-de-dau-tu-du-an-khu-nha-o-van-la.html",
+   "loai": "Báo chí"
+  },
+  "bpl1025": {
+   "ten": "Báo Pháp luật — SJ Group (SJS): Lãi quý III/2025 sụt giảm tới 94%, vay nợ tài chính tăng cao",
+   "ngay": "26/10/2025",
+   "url": "https://doanhnhan.baophapluat.vn/sj-group-sjs-lai-quy-iii2025-sut-giam-toi-94-vay-no-tai-chinh-tang-cao-88039.html",
+   "loai": "Báo chí"
+  },
+  "ndt0424": {
+   "ten": "Nhà Đầu tư — Sudico đổi tên thành SJ Group",
+   "ngay": "12/04/2024",
+   "url": "https://nhadautu.vn/sudico-doi-ten-thanh-sj-group-d85062.html",
+   "loai": "Báo chí"
+  }
+ },
+ "thuc_the": [
+  {
+   "id": "sjs",
+   "ten": "CTCP SJ Group",
+   "loai": "holding",
+   "ma": "SJS",
+   "san": "HOSE",
+   "nganh": "Bất động sản khu đô thị",
+   "ngan": "SJ Group (Sudico)",
+   "trungtam": true,
+   "mo_ta": "Vốn điều lệ 3.272,2 tỷ đồng sau đợt cổ tức cổ phiếu 10% (chốt 07/12/2026); lên 5.272,2 tỷ nếu bán hết 200 triệu cp chào bán cho cổ đông hiện hữu."
+  },
+  {
+   "id": "anphat",
+   "ten": "CTCP Thương mại Dịch vụ Đầu tư An Phát",
+   "loai": "holding",
+   "ngan": "Đầu tư An Phát",
+   "mo_ta": "Cổ đông lớn từ 04/2022 sau khi mua 41,7 triệu cp SJS từ Tổng Công ty Sông Đà."
+  },
+  {
+   "id": "nsi",
+   "ten": "CTCP Chứng khoán Quốc gia (NSI)",
+   "loai": "cong_ty",
+   "ngan": "Chứng khoán Quốc gia"
+  },
+  {
+   "id": "sam",
+   "ten": "CTCP SAM Holdings",
+   "loai": "holding",
+   "ma": "SAM",
+   "ngan": "SAM Holdings"
+  },
+  {
+   "id": "bqb",
+   "ten": "Bùi Quang Bách",
+   "loai": "ca_nhan",
+   "vai": "Chủ tịch HĐQT"
+  },
+  {
+   "id": "tnt",
+   "ten": "Trần Như Trung",
+   "loai": "ca_nhan",
+   "vai": "Tổng Giám đốc"
+  },
+  {
+   "id": "phh",
+   "ten": "Phạm Hồng Hà",
+   "loai": "ca_nhan",
+   "vai": "Phó Tổng Giám đốc",
+   "an_vai": true
+  },
+  {
+   "id": "vab",
+   "ten": "Ngân hàng TMCP Việt Á (VietABank)",
+   "loai": "ngan_hang",
+   "ngan": "VietABank"
+  },
+  {
+   "id": "nak",
+   "ten": "Dự án Khu đô thị Vista Nam An Khánh (Hà Nội)",
+   "loai": "cong_ty",
+   "ngan": "Nam An Khánh"
+  },
+  {
+   "id": "vanla",
+   "ten": "Dự án Khu nhà ở Văn La – Văn Khê (Hà Nội)",
+   "loai": "cong_ty",
+   "ngan": "Văn La – Văn Khê"
+  },
+  {
+   "id": "tienxuan",
+   "ten": "Dự án Khu đô thị Tiến Xuân (Hà Nội)",
+   "loai": "cong_ty",
+   "ngan": "Tiến Xuân"
+  },
+  {
+   "id": "hoahai",
+   "ten": "Dự án Hòa Hải (Đà Nẵng)",
+   "loai": "cong_ty",
+   "ngan": "Hòa Hải"
+  },
+  {
+   "id": "ngocvung",
+   "ten": "Dự án Khu du lịch sinh thái Sông Đà – Ngọc Vừng (Quảng Ninh)",
+   "loai": "cong_ty",
+   "ngan": "Ngọc Vừng"
+  },
+  {
+   "id": "thinhlang",
+   "ten": "Dự án Thịnh Lang (Hòa Bình)",
+   "loai": "cong_ty",
+   "ngan": "Thịnh Lang"
+  }
+ ],
+ "quan_he": [
+  {
+   "tu": "anphat",
+   "den": "sjs",
+   "loai": "so_huu",
+   "ty_le": 21.33,
+   "ngay": "13/05/2026",
+   "nguon": [
+    "bpl0526",
+    "bpl0726"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "63,45 triệu cp sau khi bán 5 triệu cp ngày 13/05/2026; đầu 2026 khoảng 36,1%, đã bán khoảng 44 triệu cp từ 27/02 đến 13/05/2026. Tỷ lệ % không đổi sau cổ tức cổ phiếu nếu không giao dịch thêm."
+  },
+  {
+   "tu": "nsi",
+   "den": "sjs",
+   "loai": "so_huu",
+   "ty_le": 0.999,
+   "ngay": "11/11/2026",
+   "nguon": [
+    "bpl1126b",
+    "bpl1126a"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Gần 3 triệu cp sau khi bán 500.000 cp; trước đó 1,84% (5,5 triệu cp) → 1,17% sau khi bán 2 triệu cp ngày 27/07/2026."
+  },
+  {
+   "tu": "bqb",
+   "den": "sjs",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "23/04/2026",
+   "nguon": [
+    "bpl0426b",
+    "idx0426",
+    "bpl1126b"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Báo cáo quản trị ghi ông không trực tiếp sở hữu cổ phiếu SJS.",
+   "chuc": "Chủ tịch HĐQT"
+  },
+  {
+   "tu": "tnt",
+   "den": "sjs",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "23/04/2026",
+   "nguon": [
+    "bpl0426b",
+    "idx0426"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Tổng Giám đốc"
+  },
+  {
+   "tu": "phh",
+   "den": "sjs",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "16/09/2026",
+   "nguon": [
+    "bpl0926"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Bổ nhiệm theo nghị quyết HĐQT, hiệu lực từ 16/09/2026.",
+   "chuc": "Phó Tổng Giám đốc"
+  },
+  {
+   "tu": "bqb",
+   "den": "nsi",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "11/2026",
+   "nguon": [
+    "bpl1126a",
+    "bpl0726"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Thành viên HĐQT"
+  },
+  {
+   "tu": "bqb",
+   "den": "sam",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "03/2026",
+   "nguon": [
+    "nqs0326"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Báo nêu ông Bách và ông Phương Xuân Thụy vừa điều hành SJ Group vừa là lãnh đạo SAM Holdings; chức danh cụ thể chưa nêu."
+  },
+  {
+   "tu": "vab",
+   "den": "sjs",
+   "loai": "kinh_doanh",
+   "ty_le": null,
+   "ngay": "26/01/2026",
+   "nguon": [
+    "bpl0226"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "HĐQT thông qua phương án vay VietABank chi nhánh Hà Nội để đầu tư dự án Văn La; hạn mức, kỳ hạn và tài sản bảo đảm chưa công bố."
+  },
+  {
+   "tu": "sjs",
+   "den": "nak",
+   "loai": "kinh_doanh",
+   "ty_le": null,
+   "ngay": "10/2026",
+   "nguon": [
+    "bpl1026",
+    "idx0426"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Chủ đầu tư; hơn 234 ha. Tồn kho dự án hơn 4.000 tỷ (30/09/2026); Q3/2026 ghi nhận hơn 1.760 tỷ doanh thu chuyển nhượng BĐS."
+  },
+  {
+   "tu": "sjs",
+   "den": "vanla",
+   "loai": "kinh_doanh",
+   "ty_le": null,
+   "ngay": "04/2026",
+   "nguon": [
+    "idx0426",
+    "bpl1126c",
+    "bpl0526"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Chủ đầu tư; 12 ha, gần ga metro Cát Linh – Hà Đông; nhận toàn bộ 2.000 tỷ dự kiến thu từ đợt chào bán."
+  },
+  {
+   "tu": "sjs",
+   "den": "tienxuan",
+   "loai": "kinh_doanh",
+   "ty_le": null,
+   "ngay": "04/2026",
+   "nguon": [
+    "idx0426",
+    "bpl0426b"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Hơn 1.200 ha, gần Khu Công nghệ cao Hòa Lạc; đối tác thiết kế Perkins Eastman."
+  },
+  {
+   "tu": "sjs",
+   "den": "hoahai",
+   "loai": "kinh_doanh",
+   "ty_le": null,
+   "ngay": "04/2026",
+   "nguon": [
+    "idx0426",
+    "bpl0426"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Quy hoạch 1/500 đã duyệt; chi phí dở dang dài hạn 1.244 tỷ."
+  },
+  {
+   "tu": "sjs",
+   "den": "ngocvung",
+   "loai": "kinh_doanh",
+   "ty_le": null,
+   "ngay": "04/2026",
+   "nguon": [
+    "idx0426",
+    "bpl0726"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Quy hoạch 1/500 đã duyệt."
+  },
+  {
+   "tu": "sjs",
+   "den": "thinhlang",
+   "loai": "kinh_doanh",
+   "ty_le": null,
+   "ngay": "04/2026",
+   "nguon": [
+    "idx0426"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Đã hoàn tất giải phóng mặt bằng và bàn giao đất."
+  }
+ ],
+ "tai_chinh": {
+  "chinh": [
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 2543,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1026",
+     "bpl1126c",
+     "bpl1226"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+586%; 103% kế hoạch 2.450 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 1432,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1026",
+     "bpl1126c",
+     "bpl1226"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+720%; vượt khoảng 20% kế hoạch 1.195 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 8656,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1026",
+     "bpl1126c"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Gần\"; +10% so với đầu năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Dư nợ vay tài chính",
+    "gia_tri": 1482,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "39% nợ phải trả; xem đối chiếu",
+    "cach_tinh": ""
+   }
+  ],
+  "quy": [
+   {
+    "ky": "Q3/2025",
+    "gia_tri": 3,
+    "nguon": [
+     "bpl1025"
+    ],
+    "ghi": "−94%"
+   },
+   {
+    "ky": "Q4/2025",
+    "gia_tri": 183,
+    "nguon": [
+     "bpl0226",
+     "ttt0326"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi": "\"Hơn 183 tỷ\"; +50%"
+   },
+   {
+    "ky": "Q1/2026",
+    "gia_tri": 176,
+    "nguon": [
+     "bpl0426",
+     "bpl0526"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi": "\"Gần 176 tỷ\"; gấp 2,6 lần"
+   },
+   {
+    "ky": "Q2/2026",
+    "gia_tri": 244,
+    "nguon": [
+     "bpl1026",
+     "bpl0426"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi": "Tự tính: 9T 1.432 − Q3 1.012 − Q1 176"
+   },
+   {
+    "ky": "Q3/2026",
+    "gia_tri": 1012,
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi": "\"Hơn 1.012 tỷ\"; gấp 349 lần"
+   }
+  ],
+  "kqkd": [
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 1785,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Gấp 67 lần; chuyển nhượng BĐS hơn 1.760 tỷ (cùng kỳ không có)",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận gộp",
+    "gia_tri": 1286,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn\"; biên gộp 72% (cùng kỳ 26%)",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chi phí tài chính, bán hàng và quản lý",
+    "gia_tri": 22,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"; +468%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 1012,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn\"; gấp 349 lần; lớn hơn tổng lãi 6 năm 2020–2025 (1.031 tỷ)",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 441,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "bpl1026",
+     "bpl0426"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "Suy ra",
+    "cach_tinh": "9T 2.543 − Q3 1.785 − Q1 317"
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 317,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1/2026",
+    "nguon": [
+     "bpl0426",
+     "bpl0526"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Gần\"; +121%; chuyển nhượng BĐS hơn 290 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận gộp",
+    "gia_tri": 229,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1/2026",
+    "nguon": [
+     "bpl0426",
+     "bpl0526"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+141%; biên gộp 72% (cùng kỳ 66%)",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 176,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1/2026",
+    "nguon": [
+     "bpl0426",
+     "bpl0526"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Gần\"; gấp 2,6 lần",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 381.2,
+    "don_vi": "tỷ đồng",
+    "ky": "Q4/2025",
+    "nguon": [
+     "bpl0226"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+37%; lợi nhuận gộp hơn 268 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 753,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "idx0426b"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "BCTC kiểm toán (EY); báo khác ghi gần 752 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 453,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "idx0426b"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "BCTC kiểm toán (EY)",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 363,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "idx0426b"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "BCTC kiểm toán; xem đối chiếu",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 370.7,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2025",
+    "nguon": [
+     "bpl1025"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+2%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 174,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2025",
+    "nguon": [
+     "bpl1025"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+21%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Kế hoạch doanh thu",
+    "gia_tri": 2450,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2026",
+    "nguon": [
+     "idx0426",
+     "bpl0526"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Kế hoạch lợi nhuận sau thuế",
+    "gia_tri": 1195,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2026",
+    "nguon": [
+     "idx0426",
+     "bpl0526"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Kế hoạch giá trị sản xuất",
+    "gia_tri": 1925,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2026",
+    "nguon": [
+     "idx0426"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Cổ tức cổ phiếu năm 2025",
+    "gia_tri": 10,
+    "don_vi": "%",
+    "ky": "Năm 2025",
+    "nguon": [
+     "bpl1226",
+     "bpl1126b"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Khoảng 29,7 triệu cp, mệnh giá khoảng 297,5 tỷ; chốt 07/12/2026",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Kế hoạch cổ tức năm 2026",
+    "gia_tri": "10–15",
+    "don_vi": "%",
+    "ky": "Năm 2026",
+    "nguon": [
+     "idx0426",
+     "bpl0426b"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   }
+  ],
+  "can_doi": [
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 8656,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Gần\"; +10%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Hàng tồn kho",
+    "gia_tri": 4769,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1026",
+     "bpl1226"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Nam An Khánh hơn 4.000 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chi phí sản xuất kinh doanh dở dang dài hạn",
+    "gia_tri": 1876,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Chủ yếu Hòa Hải (1.244 tỷ)",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng nợ phải trả",
+    "gia_tri": 3785,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Gần\"; −14% so với đầu năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Dư nợ vay tài chính",
+    "gia_tri": 1482,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Phải thu khách hàng dự án Nam An Khánh",
+    "gia_tri": 328,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 8000,
+    "don_vi": "tỷ đồng",
+    "ky": "31/03/2026",
+    "nguon": [
+     "bpl0426"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Gần\"",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Hàng tồn kho",
+    "gia_tri": 4300,
+    "don_vi": "tỷ đồng",
+    "ky": "31/03/2026",
+    "nguon": [
+     "bpl0426"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn\"; Nam An Khánh hơn 4.250 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng nợ phải trả",
+    "gia_tri": 4375,
+    "don_vi": "tỷ đồng",
+    "ky": "31/03/2026",
+    "nguon": [
+     "bpl0426"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Gần\"",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Dư nợ vay tài chính",
+    "gia_tri": 1170,
+    "don_vi": "tỷ đồng",
+    "ky": "31/03/2026",
+    "nguon": [
+     "bpl0426"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+10% so với đầu năm; 27% nợ phải trả",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 7883,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "bpl0226"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tiền và tương đương tiền",
+    "gia_tri": 153,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "bpl0226"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Hàng tồn kho",
+    "gia_tri": 4249,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "bpl0226"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng nợ phải trả",
+    "gia_tri": 4443,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "bpl0226"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vay ngắn và dài hạn",
+    "gia_tri": 1064,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "bpl0226"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế chưa phân phối",
+    "gia_tri": 365.3,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "idx0426b",
+     "idx0426"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Hợp nhất kiểm toán; nguồn trả cổ tức cổ phiếu 10%",
+    "cach_tinh": ""
+   }
+  ],
+  "tinh_ra": [
+   {
+    "chi_tieu": "Vốn chủ sở hữu suy ra",
+    "gia_tri": 4871,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "trung_binh",
+    "cong_thuc": "8.656 − 3.785 (cả hai số \"gần\")"
+   },
+   {
+    "chi_tieu": "Vốn chủ sở hữu suy ra",
+    "gia_tri": 3440,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "bpl0226"
+    ],
+    "tin_cay": "trung_binh",
+    "cong_thuc": "7.883 − 4.443"
+   },
+   {
+    "chi_tieu": "Nợ vay / vốn chủ sở hữu",
+    "gia_tri": 0.3,
+    "don_vi": "lần",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "trung_binh",
+    "cong_thuc": "1.482 / 4.871"
+   },
+   {
+    "chi_tieu": "LNST Q2/2026 suy ra",
+    "gia_tri": 244,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "bpl1026",
+     "bpl0426"
+    ],
+    "tin_cay": "trung_binh",
+    "cong_thuc": "9T 1.432 − Q3 1.012 − Q1 176"
+   },
+   {
+    "chi_tieu": "Tỷ lệ hoàn thành kế hoạch LNST 9T/2026",
+    "gia_tri": 119.8,
+    "don_vi": "%",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1026",
+     "idx0426"
+    ],
+    "tin_cay": "cao",
+    "cong_thuc": "1.432 / 1.195"
+   },
+   {
+    "chi_tieu": "Tỷ lệ An Phát bán ra trong 02–05/2026",
+    "gia_tri": 14.8,
+    "don_vi": "điểm %",
+    "ky": "27/02–13/05/2026",
+    "nguon": [
+     "ttt0326",
+     "bpl0526"
+    ],
+    "tin_cay": "trung_binh",
+    "cong_thuc": "khoảng 36,12% − 21,33%"
+   }
+  ],
+  "ten_quy": "Lợi nhuận sau thuế"
+ },
+ "hoat_dong": [
+  {
+   "chi_tieu": "Diện tích dự án Nam An Khánh",
+   "gia_tri": 234,
+   "don_vi": "ha",
+   "ky": "10/2026",
+   "nguon": [
+    "bpl1026"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "\"Hơn 234 ha\"",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Diện tích dự án Văn La – Văn Khê",
+   "gia_tri": 12,
+   "don_vi": "ha",
+   "ky": "04/2026",
+   "nguon": [
+    "idx0426",
+    "bpl0526"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Diện tích dự án Tiến Xuân",
+   "gia_tri": 1200,
+   "don_vi": "ha",
+   "ky": "04/2026",
+   "nguon": [
+    "idx0426",
+    "bpl0426b"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "\"Hơn 1.200 ha\"",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Giá trị giao dịch thỏa thuận SJS 25/02–11/03/2026",
+   "gia_tri": 2400,
+   "don_vi": "tỷ đồng",
+   "ky": "03/2026",
+   "nguon": [
+    "ttt0326"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "\"Trên 2.400 tỷ\", gần 44,9 triệu cp, bình quân khoảng 53.700 đồng/cp",
+   "cach_tinh": ""
+  }
+ ],
+ "su_kien": [
+  {
+   "ngay": "2022-04",
+   "noi_dung": "Tổng Công ty Sông Đà thoái hết vốn; An Phát mua 41,7 triệu cp và trở thành cổ đông lớn",
+   "loai": "co_dong",
+   "nguon": [
+    "nqs0326",
+    "ndt0424"
+   ]
+  },
+  {
+   "ngay": "2024-04-11",
+   "noi_dung": "Đổi tên từ Sudico thành CTCP SJ Group, giữ mã SJS",
+   "loai": "quan_tri",
+   "nguon": [
+    "ndt0424"
+   ]
+  },
+  {
+   "ngay": "2026-01-26",
+   "noi_dung": "HĐQT thông qua phương án vay VietABank đầu tư dự án Văn La",
+   "loai": "no",
+   "nguon": [
+    "bpl0226"
+   ]
+  },
+  {
+   "ngay": "2026-03-06",
+   "noi_dung": "An Phát hoàn tất loạt bán từ 27/02, sở hữu giảm từ khoảng 36,1% xuống 23,01%",
+   "loai": "co_dong",
+   "nguon": [
+    "ttt0326",
+    "nqs0326"
+   ]
+  },
+  {
+   "ngay": "2026-04-23",
+   "noi_dung": "ĐHĐCĐ 2026: kế hoạch doanh thu 2.450 tỷ, LNST 1.195 tỷ; cổ tức cổ phiếu 10% và chào bán 200 triệu cp",
+   "loai": "quan_tri",
+   "nguon": [
+    "idx0426",
+    "bpl0426b"
+   ]
+  },
+  {
+   "ngay": "2026-05-13",
+   "noi_dung": "An Phát bán 5 triệu cp, còn 21,33%",
+   "loai": "co_dong",
+   "nguon": [
+    "bpl0526"
+   ]
+  },
+  {
+   "ngay": "2026-07-27",
+   "noi_dung": "NSI bán 2 triệu cp, từ 1,84% xuống 1,17%",
+   "loai": "co_dong",
+   "nguon": [
+    "bpl0726",
+    "bpl1126a"
+   ]
+  },
+  {
+   "ngay": "2026-09-16",
+   "noi_dung": "Ông Phạm Hồng Hà nhận chức Phó Tổng Giám đốc",
+   "loai": "quan_tri",
+   "nguon": [
+    "bpl0926"
+   ]
+  },
+  {
+   "ngay": "2026-10-16",
+   "noi_dung": "KQKD Q3/2026: doanh thu 1.785 tỷ, LNST hơn 1.012 tỷ; 9 tháng vượt kế hoạch lợi nhuận năm",
+   "loai": "ket_qua",
+   "nguon": [
+    "bpl1026"
+   ]
+  },
+  {
+   "ngay": "2026-11-11",
+   "noi_dung": "NSI bán 500.000 cp, còn 0,999%",
+   "loai": "co_dong",
+   "nguon": [
+    "bpl1126b"
+   ]
+  },
+  {
+   "ngay": "2026-12-07",
+   "noi_dung": "Chốt quyền cổ tức cổ phiếu 10% và quyền mua 200 triệu cp; vốn điều lệ lên 3.272,2 tỷ",
+   "loai": "von",
+   "nguon": [
+    "bpl1226",
+    "bpl1126c"
+   ]
+  },
+  {
+   "ngay": "2026-12-22",
+   "noi_dung": "Kéo dài hạn chuyển nhượng quyền mua đến 22/01/2027 và nộp tiền đến 01/02/2027",
+   "loai": "von",
+   "nguon": [
+    "bpl1226"
+   ]
+  }
+ ],
+ "doi_chieu": [
+  {
+   "chi_tieu": "LNST năm 2025",
+   "cac_so": [
+    [
+     "gần 358 tỷ (+33%)",
+     "Thị trường Tài chính Tiền tệ 12/03/2026, Báo Pháp luật 22/02/2026",
+     "ttt0326"
+    ],
+    [
+     "363 tỷ (kiểm toán EY)",
+     "Index.vn 21/04/2026",
+     "idx0426b"
+    ]
+   ],
+   "ket_luan": "358 tỷ là số BCTC quý IV tự lập (9T 174 + Q4 183), 363 tỷ là số sau kiểm toán; dùng 363 tỷ."
+  },
+  {
+   "chi_tieu": "Dư nợ vay tài chính 30/09/2026",
+   "cac_so": [
+    [
+     "1.482 tỷ, \"giảm 40%\"",
+     "Báo Pháp luật 16/10/2026",
+     "bpl1026"
+    ],
+    [
+     "1.064 tỷ đầu năm; 1.170 tỷ 31/03/2026",
+     "Báo Pháp luật 22/02 và 22/04/2026",
+     "bpl0226"
+    ]
+   ],
+   "ket_luan": "1.482 tỷ cao hơn số đầu năm nên mức \"giảm 40%\" có lẽ so với 30/06/2026 (chưa có số); cần BCTC để xác nhận."
+  },
+  {
+   "chi_tieu": "Doanh thu thuần năm 2025",
+   "cac_so": [
+    [
+     "gần 752 tỷ",
+     "Báo Pháp luật 22/02/2026",
+     "bpl0226"
+    ],
+    [
+     "753 tỷ",
+     "Index.vn 21/04/2026",
+     "idx0426b"
+    ]
+   ],
+   "ket_luan": "Chênh do làm tròn hoặc số trước/sau kiểm toán; dùng 753 tỷ."
+  }
+ ],
+ "chua_co": [
+  "Danh sách cổ đông lớn chốt cùng một ngày (BCTN 2025, báo cáo quản trị 2026) và bên nhận chuyển nhượng khoảng 44 triệu cp từ An Phát.",
+  "Chủ sở hữu của CTCP Thương mại Dịch vụ Đầu tư An Phát; quan hệ (nếu có) với SAM Holdings hoặc nhóm Gelex.",
+  "KQKD công bố riêng Q2/2026 và 6T/2026 (đang dùng số suy ra), LNTT Q3 và 9T/2026.",
+  "Vốn chủ sở hữu, tiền mặt và dư nợ vay tại 30/06 và 30/09/2026 theo BCTC (đang dùng số suy ra).",
+  "Dư nợ trái phiếu (nếu có) và hạn mức khoản vay VietABank.",
+  "Danh sách công ty con, liên kết kèm tỷ lệ theo thuyết minh BCTC.",
+  "Kết quả đợt chào bán 200 triệu cp (hạn nộp tiền 01/02/2027)."
+ ],
+ "rui_ro": [
+  {
+   "muc": "Lợi nhuận tập trung vào một dự án",
+   "noi_dung": "Lãi 2026 đến chủ yếu từ chuyển nhượng BĐS tại Nam An Khánh (hơn 1.760 tỷ doanh thu Q3); quý III/2025 khi chưa bàn giao, lãi chỉ khoảng 3 tỷ.",
+   "nguon": [
+    "bpl1026",
+    "bpl1025"
+   ]
+  },
+  {
+   "muc": "Pha loãng và rủi ro chào bán",
+   "noi_dung": "Chào bán 200 triệu cp giá 10.000 đồng (thấp hơn khoảng 80% thị giá) để lấy 2.000 tỷ cho Văn La; hạn đăng ký mua đã phải kéo dài đến 01/02/2027, phần không bán hết sẽ chào cho đối tượng khác hoặc hủy.",
+   "nguon": [
+    "bpl1126c",
+    "bpl1226"
+   ]
+  },
+  {
+   "muc": "Cổ đông lớn thoái vốn",
+   "noi_dung": "An Phát bán khoảng 14,8 điểm % vốn trong 02–05/2026 và NSI liên tục giảm sở hữu; bên mua chưa công bố.",
+   "nguon": [
+    "ttt0326",
+    "bpl0526",
+    "bpl1126a"
+   ]
+  },
+  {
+   "muc": "Vốn đọng ở dự án dở dang",
+   "noi_dung": "Tồn kho 4.769 tỷ và chi phí dở dang dài hạn 1.876 tỷ (Hòa Hải 1.244 tỷ) chiếm phần lớn tổng tài sản tại 30/09/2026.",
+   "nguon": [
+    "bpl1026"
+   ]
+  }
+ ],
+ "gioi_thieu": "Tiền thân là CTCP Đầu tư Phát triển Đô thị và Khu công nghiệp Sông Đà (Sudico), hoạt động từ 2001, đổi tên thành CTCP SJ Group tháng 4/2024; Tổng Công ty Sông Đà đã thoái hết vốn năm 2022. Công ty làm chủ đầu tư khu đô thị ở phía Tây Hà Nội (Vista Nam An Khánh hơn 234 ha, Văn La – Văn Khê 12 ha, Tiến Xuân hơn 1.200 ha) và các dự án Hòa Hải (Đà Nẵng), Ngọc Vừng (Quảng Ninh), Thịnh Lang (Hòa Bình). Năm 2026 lợi nhuận tăng vọt nhờ bàn giao Nam An Khánh: 9 tháng lãi khoảng 1.432 tỷ, vượt kế hoạch năm. Cổ đông lớn nhất được công bố là CTCP Thương mại Dịch vụ Đầu tư An Phát (21,33% tháng 5/2026, giảm từ khoảng 36% đầu năm).",
+ "kiem_soat": {
+  "nhom": [
+   "anphat"
+  ],
+  "ten_nhom": "CTCP Thương mại Dịch vụ Đầu tư An Phát",
+  "chu_thich_co_dong": "Tỷ lệ theo thông báo giao dịch gần nhất của từng cổ đông (05/2026 và 11/2026), không phải danh sách chốt cùng ngày.",
+  "nguon_co_dong": [
+   "bpl0526",
+   "bpl1126b"
+  ],
+  "ghi_chu": "An Phát là cổ đông lớn nhất được công bố nhưng đã giảm từ khoảng 36,1% xuống 21,33% trong 02–05/2026; bên nhận chuyển nhượng chưa công bố. Nguồn công khai không nêu chủ sở hữu của An Phát và không nêu cổ đông lớn nào khác từ 5% trở lên. Chủ tịch Bùi Quang Bách không trực tiếp sở hữu cổ phiếu SJS. Chưa có nguồn nào gắn SJS với nhóm Gelex.",
+  "nguon": [
+   "bpl0526",
+   "ttt0326",
+   "nqs0326",
+   "bpl1126b"
+  ]
+ },
+ "no_vay": {
+  "tieu_de": "Nợ vay và huy động vốn",
+  "chu_thich": "Dư nợ vay tài chính tăng từ khoảng 955 tỷ (30/09/2025) lên 1.482 tỷ (30/09/2026), vẫn thấp so với vốn chủ suy ra; công ty dựa vào đợt chào bán 200 triệu cp (2.000 tỷ) và vay VietABank cho dự án Văn La.",
+  "co_cau": {
+   "ky": "30/09/2026",
+   "chu_thich": "Theo BCTC hợp nhất do báo chí thuật lại.",
+   "nguon": [
+    "bpl1026",
+    "bpl0426",
+    "bpl0226",
+    "bpl1025"
+   ],
+   "dong": [
+    [
+     "Vay tài chính 30/09/2026",
+     "1.482 tỷ, 39% nợ phải trả",
+     [
+      "bpl1026"
+     ],
+     "cao",
+     false
+    ],
+    [
+     "Vay tài chính 31/03/2026",
+     "1.170 tỷ (+10% từ đầu năm), 27% nợ phải trả",
+     [
+      "bpl0426"
+     ],
+     "cao",
+     false
+    ],
+    [
+     "Vay ngắn và dài hạn 31/12/2025",
+     "1.064 tỷ",
+     [
+      "bpl0226"
+     ],
+     "cao",
+     false
+    ],
+    [
+     "Vay tài chính 30/09/2025",
+     "hơn 955,4 tỷ (+58%), 20% nợ phải trả",
+     [
+      "bpl1025"
+     ],
+     "cao",
+     false
+    ],
+    [
+     "Nợ vay / vốn chủ (tự tính)",
+     "khoảng 0,30 lần",
+     [
+      "bpl1026"
+     ],
+     "trung_binh",
+     false
+    ],
+    [
+     "Khoản vay VietABank cho Văn La",
+     "HĐQT thông qua 26/01/2026; hạn mức chưa công bố",
+     [
+      "bpl0226"
+     ],
+     "trung_binh",
+     false
+    ],
+    [
+     "Chào bán 200 triệu cp giá 10.000 đồng",
+     "Hạn nộp tiền lùi đến 01/02/2027; kết quả chưa có",
+     [
+      "bpl1226"
+     ],
+     "cao",
+     false
+    ]
+   ]
+  },
+  "chu_thich_tp": "Chưa có nguồn công khai về dư nợ trái phiếu của SJ Group.",
+  "nguon_tp": [
+   "bpl1026"
+  ],
+  "trai_phieu": []
+ }
+}

@@ -1,0 +1,1477 @@
+{
+ "phien_ban": "2026-12-22",
+ "ten": "CTCP Vĩnh Hoàn",
+ "ma": "VHC",
+ "san": "HOSE",
+ "luu_y": "Chỉ dùng thông tin đã công bố công khai. Không phải khuyến nghị đầu tư.",
+ "nguon": {
+  "bpl1226": {
+   "ten": "Báo Pháp luật — Doanh thu tháng 11 của Vĩnh Hoàn (VHC) tăng tốc, thị trường Trung Quốc và Mỹ cùng bứt phá",
+   "ngay": "16/12/2026",
+   "url": "https://doanhnhan.baophapluat.vn/doanh-thu-thang-11-cua-vinh-hoan-vhc-tang-toc-thi-truong-trung-quoc-va-my-cung-but-pha.html",
+   "loai": "Báo chí"
+  },
+  "nqs1126": {
+   "ten": "Người Quan sát — Vĩnh Hoàn (VHC) đón tin vui từ Trung Quốc",
+   "ngay": "18/11/2026",
+   "url": "https://nguoiquansat.vn/vinh-hoan-vhc-don-tin-vui-tu-trung-quoc-328815.html",
+   "loai": "Báo chí"
+  },
+  "bpl1126": {
+   "ten": "Báo Pháp luật — Vĩnh Hoàn (VHC) chi hơn 638 tỷ đồng trả cổ tức, lợi nhuận 9 tháng giảm 16%",
+   "ngay": "17/11/2026",
+   "url": "https://doanhnhan.baophapluat.vn/vinh-hoan-vhc-chi-hon-638-ty-dong-tra-co-tuc-loi-nhuan-9-thang-giam-16.html",
+   "loai": "Báo chí"
+  },
+  "bpl1126q3": {
+   "ten": "Báo Pháp luật — Vĩnh Hoàn (VHC) báo lợi nhuận quý III/2026 giảm 50%, nợ vay tăng mạnh",
+   "ngay": "01/11/2026",
+   "url": "https://doanhnhan.baophapluat.vn/vinh-hoan-vhc-bao-loi-nhuan-quy-iii-2026-giam-50-no-vay-tang-manh.html",
+   "loai": "Báo chí"
+  },
+  "vb1026": {
+   "ten": "Việt Báo — \"Nữ hoàng\" cá tra Vĩnh Hoàn lãi quý III/2026 giảm một nửa so với cùng kỳ",
+   "ngay": "31/10/2026",
+   "url": "https://vietbao.vn/nu-hoang-ca-tra-vinh-hoan-lai-quy-iii2026-giam-mot-nua-so-voi-cung-ky-2025-613931.html",
+   "loai": "Báo chí"
+  },
+  "bpl0926": {
+   "ten": "Báo Pháp luật — Công ty con của Vĩnh Hoàn (VHC) góp 13,26 tỷ đồng lập pháp nhân mới",
+   "ngay": "22/09/2026",
+   "url": "https://doanhnhan.baophapluat.vn/cong-ty-con-cua-vinh-hoan-vhc-gop-13-26-ty-dong-lap-phap-nhan-moi.html",
+   "loai": "Báo chí"
+  },
+  "bpl0926b": {
+   "ten": "Báo Pháp luật — Vĩnh Hoàn (VHC) lấy lại đà tăng trưởng, doanh thu cá tra vẫn chịu sức ép",
+   "ngay": "15/09/2026",
+   "url": "https://doanhnhan.baophapluat.vn/vinh-hoan-vhc-lay-lai-da-tang-truong-doanh-thu-ca-tra-van-chiu-suc-ep.html",
+   "loai": "Báo chí"
+  },
+  "dnse0826": {
+   "ten": "DNSE — Vĩnh Hoàn có tháng giảm doanh thu đầu tiên trong năm 2026",
+   "ngay": "18/08/2026",
+   "url": "https://www.dnse.com.vn/senses/tin-tuc/vinh-hoan-co-thang-giam-doanh-thu-dau-tien-trong-nam-2026-35271633",
+   "loai": "Báo chí"
+  },
+  "vnb0726": {
+   "ten": "VnBusiness — Vĩnh Hoàn báo lãi quý II \"đi lùi\", khoản phải thu tăng mạnh",
+   "ngay": "31/07/2026",
+   "url": "https://vnbusiness.vn/vinh-hoan-bao-lai-quy-ii-di-lui-khoan-phai-thu-tang-manh-co-phieu-van-loay-hoay-vung-day.html",
+   "loai": "Báo chí"
+  },
+  "bpl0726": {
+   "ten": "Báo Pháp luật — Vĩnh Hoàn (VHC) ghi nhận gần 7.000 tỷ đồng doanh thu sau nửa năm",
+   "ngay": "23/07/2026",
+   "url": "https://doanhnhan.baophapluat.vn/vinh-hoan-vhc-ghi-nhan-gan-7-000-ty-dong-doanh-thu-sau-nua-nam-ca-tra-van-la-dau-tau.html",
+   "loai": "Báo chí"
+  },
+  "dnse0626": {
+   "ten": "DNSE — Vĩnh Hoàn thu gần 2.000 tỷ trong tháng 5, thị trường Mỹ tăng trưởng 46%",
+   "ngay": "24/06/2026",
+   "url": "https://www.dnse.com.vn/senses/tin-tuc/vinh-hoan-thu-gan-2000-ty-trong-thang-5-thi-truong-my-tang-truong-46-35239983",
+   "loai": "Báo chí"
+  },
+  "kbsv0626": {
+   "ten": "KBSV — Báo cáo cập nhật VHC (PDF công khai)",
+   "ngay": "15/06/2026",
+   "url": "https://static1.vietstock.vn/edocs/20942/KBSV_VHC_Baocaocapnhat_20260615.pdf",
+   "loai": "Công ty chứng khoán"
+  },
+  "bpl0526b": {
+   "ten": "Báo Pháp luật — Vĩnh Hoàn (VHC) hoàn tất mua 15 triệu cổ phiếu quỹ, chi 1.520 tỷ đồng mở rộng chuỗi nhà máy",
+   "ngay": "19/05/2026",
+   "url": "https://doanhnhan.baophapluat.vn/vinh-hoan-vhc-hoan-tat-mua-15-trieu-co-phieu-quy-chi-1-520-ty-dong-mo-rong-chuoi-nha-may.html",
+   "loai": "Báo chí"
+  },
+  "bpl0526": {
+   "ten": "Báo Pháp luật — ĐHĐCĐ Vĩnh Hoàn (VHC) 2026: cá tra đón cơ hội thay thế cá thịt trắng tại châu Âu",
+   "ngay": "05/05/2026",
+   "url": "https://doanhnhan.baophapluat.vn/dhdcd-vinh-hoan-vhc-2026-ca-tra-don-co-hoi-thay-the-ca-thit-trang-tai-chau-au-don-hon-1-100-ty-dong-mo-rong-chuoi-san-xuat.html",
+   "loai": "Báo chí"
+  },
+  "bdt0426": {
+   "ten": "Báo Đầu tư — Vĩnh Hoàn ghi nhận lãi 285,96 tỷ đồng trong quý đầu năm 2026, tăng 35,3%",
+   "ngay": "29/04/2026",
+   "url": "https://baodautu.vn/vinh-hoan-ghi-nhan-lai-28596-ty-dong-trong-quy-dau-nam-2026-tang-353-d580827.html",
+   "loai": "Báo chí"
+  },
+  "bpl0326": {
+   "ten": "Báo Pháp luật — Vĩnh Hoàn (VHC) lùi lịch họp cổ đông 2026, lợi nhuận quý IV lao dốc, cả năm vẫn vượt kế hoạch",
+   "ngay": "08/03/2026",
+   "url": "https://doanhnhan.baophapluat.vn/vinh-hoan-vhc-lui-lich-hop-co-dong-2026-loi-nhuan-quy-iv-lao-doc-ca-nam-van-vuot-ke-hoach.html",
+   "loai": "Báo chí"
+  },
+  "bpl0226": {
+   "ten": "Báo Pháp luật — Vĩnh Hoàn (VHC) báo doanh thu tháng đầu năm 2026 tăng 13%",
+   "ngay": "26/02/2026",
+   "url": "https://doanhnhan.baophapluat.vn/vinh-hoan-vhc-bao-doanh-thu-thang-dau-nam-2026-tang-13.html",
+   "loai": "Báo chí"
+  },
+  "sgc0126": {
+   "ten": "Sa Giang (SGC) — Báo cáo tình hình quản trị năm 2025",
+   "ngay": "28/01/2026",
+   "url": "https://static2.vietstock.vn/data/HNX/2025/BCTHQT/VN/NAM/SGC_Baocaoquantri_2025.pdf",
+   "loai": "Doanh nghiệp tự công bố"
+  },
+  "bpl0126": {
+   "ten": "Báo Pháp luật — Vĩnh Hoàn (VHC): con gái Chủ tịch chi hơn 320 tỷ đồng gom cổ phiếu",
+   "ngay": "17/01/2026",
+   "url": "https://doanhnhan.baophapluat.vn/vinh-hoan-vhc-con-gai-chu-tich-chi-hon-320-ty-dong-gom-co-phieu-chuan-bi-phuong-an-mua-lai-co-phieu-quy.html",
+   "loai": "Báo chí"
+  }
+ },
+ "thuc_the": [
+  {
+   "id": "vhc",
+   "ten": "CTCP Vĩnh Hoàn",
+   "loai": "holding",
+   "ma": "VHC",
+   "san": "HOSE",
+   "nganh": "Thủy sản (cá tra)",
+   "ngan": "Vĩnh Hoàn",
+   "trungtam": true,
+   "mo_ta": "Khoảng 224,4 triệu cp phát hành (suy ra từ tỷ lệ sở hữu công bố), khoảng 209,5 triệu cp lưu hành sau khi mua 15 triệu cp quỹ (04–05/2026)."
+  },
+  {
+   "id": "ltlk",
+   "ten": "Trương Thị Lệ Khanh",
+   "loai": "ca_nhan",
+   "vai": "Chủ tịch HĐQT, cổ đông lớn nhất"
+  },
+  {
+   "id": "lnt",
+   "ten": "Lê Ngọc Tiên",
+   "loai": "ca_nhan",
+   "vai": "Cổ đông, con gái Chủ tịch HĐQT"
+  },
+  {
+   "id": "nnvt",
+   "ten": "Nguyễn Ngô Vi Tâm",
+   "loai": "ca_nhan",
+   "vai": "Tổng Giám đốc"
+  },
+  {
+   "id": "sgc",
+   "ten": "CTCP Xuất nhập khẩu Sa Giang",
+   "loai": "cong_ty",
+   "ma": "SGC",
+   "san": "HNX",
+   "ngan": "Sa Giang",
+   "mo_ta": "Bánh phồng tôm, sản phẩm từ gạo; Chủ tịch HĐQT ông Nguyễn Văn Kiệm."
+  },
+  {
+   "id": "vhcol",
+   "ten": "Công ty TNHH MTV Vĩnh Hoàn Collagen",
+   "loai": "cong_ty",
+   "ngan": "Vĩnh Hoàn Collagen"
+  },
+  {
+   "id": "vinos",
+   "ten": "Công ty TNHH Vinos",
+   "loai": "cong_ty",
+   "ngan": "Vinos"
+  },
+  {
+   "id": "thanhngoc",
+   "ten": "Công ty Thành Ngọc (rau quả sấy)",
+   "loai": "cong_ty",
+   "ngan": "Thành Ngọc",
+   "mo_ta": "Sấy lạnh trái cây, phát triển vùng trồng khóm."
+  }
+ ],
+ "quan_he": [
+  {
+   "tu": "ltlk",
+   "den": "vhc",
+   "loai": "so_huu",
+   "ty_le": 45.35,
+   "ngay": "17/11/2026",
+   "nguon": [
+    "bpl1126"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Gần 95 triệu cp (94,98 triệu), tính trên số cp lưu hành sau khi mua cổ phiếu quỹ; 01/2026 là 42,32% trên số cp phát hành. Dự kiến nhận khoảng 285 tỷ cổ tức đợt 12/2026."
+  },
+  {
+   "tu": "lnt",
+   "den": "vhc",
+   "loai": "so_huu",
+   "ty_le": 2.54,
+   "ngay": "12/01/2026",
+   "nguon": [
+    "bpl0126"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Mua 5,7 triệu cp (07–12/01/2026), trước đó không sở hữu; khoảng 324,9 tỷ theo giá đóng cửa 07/01. Tính theo cp lưu hành sau mua cổ phiếu quỹ khoảng 2,7% (tự tính)."
+  },
+  {
+   "tu": "ltlk",
+   "den": "vhc",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "17/11/2026",
+   "nguon": [
+    "bpl1126",
+    "bpl0126"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Chủ tịch HĐQT"
+  },
+  {
+   "tu": "nnvt",
+   "den": "vhc",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "05/05/2026",
+   "nguon": [
+    "bpl0526"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Tổng Giám đốc"
+  },
+  {
+   "tu": "ltlk",
+   "den": "lnt",
+   "loai": "gia_dinh",
+   "ty_le": null,
+   "ngay": "01/2026",
+   "nguon": [
+    "bpl0126"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Con gái bà Trương Thị Lệ Khanh."
+  },
+  {
+   "tu": "vhc",
+   "den": "sgc",
+   "loai": "so_huu",
+   "ty_le": 76.72,
+   "ngay": "06/10/2025",
+   "nguon": [
+    "sgc0126"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "5.483.327 cp; mua 49,89% vốn nhà nước đầu 2021 rồi mua thêm từ cá nhân. Nhà máy sản phẩm từ gạo hơn 600 tỷ đang triển khai."
+  },
+  {
+   "tu": "vhc",
+   "den": "vhcol",
+   "loai": "so_huu",
+   "ty_le": 100,
+   "ngay": "30/06/2026",
+   "nguon": [
+    "bpl0926"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "vhcol",
+   "den": "vinos",
+   "loai": "so_huu",
+   "ty_le": 51,
+   "ngay": "22/09/2026",
+   "nguon": [
+    "bpl0926"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Góp 13,26 tỷ lập mới; ngành nghề chưa được nêu."
+  },
+  {
+   "tu": "vhc",
+   "den": "thanhngoc",
+   "loai": "so_huu",
+   "ty_le": null,
+   "ngay": "05/2026",
+   "nguon": [
+    "bpl0526",
+    "bpl0526b"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Nguồn gọi là công ty con, chưa nêu tỷ lệ sở hữu."
+  }
+ ],
+ "tai_chinh": {
+  "chinh": [
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 9665.3,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1126q3",
+     "bpl1126",
+     "vb1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+3,8%; khoảng 69% kế hoạch 14.000 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "LNST cổ đông công ty mẹ",
+    "gia_tri": 954.46,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1126q3"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−16,3%; khoảng 59,7% kế hoạch 1.600 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 14378.1,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1126",
+     "bpl1126q3",
+     "vb1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+7,2% so với đầu năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng vay ngắn và dài hạn",
+    "gia_tri": 3169.2,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1126q3",
+     "bpl1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+54,9% so với đầu năm; 73,1% nợ phải trả",
+    "cach_tinh": ""
+   }
+  ],
+  "quy": [
+   {
+    "ky": "Q4/2025",
+    "gia_tri": 244.96,
+    "nguon": [
+     "bpl0326"
+    ],
+    "ghi": "−43,4%"
+   },
+   {
+    "ky": "Q1/2026",
+    "gia_tri": 285.96,
+    "nguon": [
+     "bdt0426"
+    ],
+    "ghi": "+35,3%"
+   },
+   {
+    "ky": "Q2/2026",
+    "gia_tri": 493.3,
+    "nguon": [
+     "vnb0726"
+    ],
+    "ghi": "−8,5%"
+   },
+   {
+    "ky": "Q3/2026",
+    "gia_tri": 229.3,
+    "nguon": [
+     "bpl1126q3",
+     "bpl1126",
+     "vb1026"
+    ],
+    "ghi": "−49,6%"
+   }
+  ],
+  "kqkd": [
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 3316.7,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1126",
+     "bpl1126q3"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−4,4%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận gộp",
+    "gia_tri": 479.4,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1126",
+     "bpl1126q3"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−17,9%; biên gộp 16,8% → 14,5%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu tài chính",
+    "gia_tri": 34.02,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1126q3",
+     "vb1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−70,7% (cùng kỳ khoảng 116 tỷ)",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chi phí tài chính",
+    "gia_tri": 80.76,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1126q3",
+     "vb1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+266,4%; lãi vay tăng khoảng 36 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chi phí bán hàng và quản lý",
+    "gia_tri": 172.55,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1126q3"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Tăng 26,27 tỷ; bán hàng khoảng 74, quản lý khoảng 98",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận thuần từ kinh doanh",
+    "gia_tri": 260,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "vb1026"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "Số làm tròn; −51%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 229.3,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1126",
+     "vb1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−49,6% (cùng kỳ khoảng 455 tỷ)",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "LNST cổ đông công ty mẹ",
+    "gia_tri": 219.22,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1126q3",
+     "vnb0726"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "",
+    "cach_tinh": "9T 954,46 − 6T 735,24"
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 1013,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1126",
+     "vb1026"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn\"; −16%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 3444.38,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "vnb0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+7,9%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận gộp",
+    "gia_tri": 709.6,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "vnb0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+12,1%; biên gộp 20,6%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chi phí tài chính",
+    "gia_tri": 34.37,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "vnb0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Gấp hơn 7 lần; lãi vay 29,38 tỷ (cùng kỳ 14,12)",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "LNST cổ đông công ty mẹ",
+    "gia_tri": 469.07,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "vnb0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−8,9%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 6398.98,
+    "don_vi": "tỷ đồng",
+    "ky": "6T/2026",
+    "nguon": [
+     "vnb0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+9,6%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 779.26,
+    "don_vi": "tỷ đồng",
+    "ky": "6T/2026",
+    "nguon": [
+     "vnb0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+3,8%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "LNST cổ đông công ty mẹ",
+    "gia_tri": 735.24,
+    "don_vi": "tỷ đồng",
+    "ky": "6T/2026",
+    "nguon": [
+     "vnb0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+4%; khoảng 46% kế hoạch",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 2954.6,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1/2026",
+    "nguon": [
+     "bdt0426"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+11,6%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận gộp",
+    "gia_tri": 431.45,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1/2026",
+    "nguon": [
+     "bdt0426"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+27,9%; biên gộp 12,7% → 14,6%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "LNST cổ đông công ty mẹ",
+    "gia_tri": 266,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1/2026",
+    "nguon": [
+     "kbsv0626"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+38%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 12026.24,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "bpl0326"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−3,9%; xem đối chiếu",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 1451.08,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "bpl0326"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+11,4%; vượt phương án cao 1.300 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Kế hoạch doanh thu thuần",
+    "gia_tri": 14000,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2026",
+    "nguon": [
+     "bpl0526",
+     "bpl1126q3"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+16%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Kế hoạch lợi nhuận sau thuế",
+    "gia_tri": 1600,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2026",
+    "nguon": [
+     "bpl0526",
+     "bpl1126q3"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+13%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Cổ tức tiền mặt",
+    "gia_tri": 30,
+    "don_vi": "%",
+    "ky": "12/2026",
+    "nguon": [
+     "bpl1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "3.000 đồng/cp, khoảng 638,4 tỷ; chốt 10/12, trả 22/12/2026",
+    "cach_tinh": ""
+   }
+  ],
+  "can_doi": [
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 14378.1,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1126",
+     "vb1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vốn chủ sở hữu",
+    "gia_tri": 10043,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vb1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Gần như đi ngang; LNST chưa phân phối 8.023 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng nợ phải trả",
+    "gia_tri": 4334.7,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1126",
+     "vb1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+28,9%; ngắn hạn 3.969 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tiền và tương đương tiền",
+    "gia_tri": 2028,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vb1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Đầu tư tài chính ngắn hạn khoảng 1.900 tỷ (đầu năm 2.401)",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tiền và đầu tư tài chính ngắn hạn",
+    "gia_tri": 3928,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1126q3"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "27,3% tổng tài sản",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Hàng tồn kho",
+    "gia_tri": 2149.4,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1126q3",
+     "vb1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Sau dự phòng 164 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Phải thu ngắn hạn",
+    "gia_tri": 2623.7,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1126q3"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tài sản cố định",
+    "gia_tri": 3171,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1126q3"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 13577.79,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "vnb0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vốn chủ sở hữu",
+    "gia_tri": 9817.41,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "vnb0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Đầu năm 10.044,87 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng nợ phải trả",
+    "gia_tri": 3760.39,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "vnb0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Phải thu ngắn hạn",
+    "gia_tri": 2875.21,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "vnb0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+45% từ 1.984,67 tỷ đầu năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Hàng tồn kho",
+    "gia_tri": 2124.4,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "vnb0726"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "Khoảng +8%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tiền và tương đương tiền",
+    "gia_tri": 1502.12,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "vnb0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Đầu năm 2.008,26 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 13755.9,
+    "don_vi": "tỷ đồng",
+    "ky": "31/03/2026",
+    "nguon": [
+     "bdt0426"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+2,6%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Hàng tồn kho",
+    "gia_tri": 2883.4,
+    "don_vi": "tỷ đồng",
+    "ky": "31/03/2026",
+    "nguon": [
+     "bdt0426"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vốn chủ sở hữu",
+    "gia_tri": 10044.87,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "vnb0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   }
+  ],
+  "tinh_ra": [
+   {
+    "chi_tieu": "Nợ vay / vốn chủ sở hữu",
+    "gia_tri": 0.32,
+    "don_vi": "lần",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1126q3",
+     "vb1026"
+    ],
+    "tin_cay": "trung_binh",
+    "cong_thuc": "3.169,2 / 10.043"
+   },
+   {
+    "chi_tieu": "Tổng vay đầu năm suy ra",
+    "gia_tri": 2046,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "bpl1126q3"
+    ],
+    "tin_cay": "trung_binh",
+    "cong_thuc": "3.169,2 / 1,549"
+   },
+   {
+    "chi_tieu": "Biên lợi nhuận gộp",
+    "gia_tri": 14.5,
+    "don_vi": "%",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1126"
+    ],
+    "tin_cay": "cao",
+    "cong_thuc": "479,4 / 3.316,7"
+   },
+   {
+    "chi_tieu": "Tỷ lệ hoàn thành kế hoạch LNST",
+    "gia_tri": 59.7,
+    "don_vi": "%",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1126q3"
+    ],
+    "tin_cay": "cao",
+    "cong_thuc": "954,46 / 1.600"
+   },
+   {
+    "chi_tieu": "Chi mua 15 triệu cổ phiếu quỹ",
+    "gia_tri": 929.8,
+    "don_vi": "tỷ đồng",
+    "ky": "04–05/2026",
+    "nguon": [
+     "bpl0526b"
+    ],
+    "tin_cay": "trung_binh",
+    "cong_thuc": "15 triệu cp × 61.988 đồng (giá bình quân)"
+   }
+  ],
+  "ten_quy": "Lợi nhuận sau thuế hợp nhất"
+ },
+ "hoat_dong": [
+  {
+   "chi_tieu": "Doanh thu tháng 1/2026",
+   "gia_tri": 958,
+   "don_vi": "tỷ đồng",
+   "ky": "01/2026",
+   "nguon": [
+    "bpl0226"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "+13%; Mỹ 246, EU 219, Trung Quốc 81 tỷ",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Doanh thu tháng 5/2026",
+   "gia_tri": 1737,
+   "don_vi": "tỷ đồng",
+   "ky": "05/2026",
+   "nguon": [
+    "dnse0626"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "+44%; Mỹ 633 (+46%), nội địa 401, EU 268, Trung Quốc 163 tỷ",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Doanh thu lũy kế 5 tháng",
+   "gia_tri": 5900,
+   "don_vi": "tỷ đồng",
+   "ky": "5T/2026",
+   "nguon": [
+    "dnse0626"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "\"Khoảng\"; +22%",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Doanh thu tháng 6/2026",
+   "gia_tri": 1014,
+   "don_vi": "tỷ đồng",
+   "ky": "06/2026",
+   "nguon": [
+    "bpl0726"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "+5%; Mỹ 341 (−2%), EU 215 (+38%), Trung Quốc 24 tỷ (−28%)",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Doanh thu lũy kế 6 tháng (báo cáo tháng)",
+   "gia_tri": 6944,
+   "don_vi": "tỷ đồng",
+   "ky": "6T/2026",
+   "nguon": [
+    "bpl0726"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Mỹ 2.463, nội địa 1.745, EU 1.240, Trung Quốc 455 tỷ; cao hơn doanh thu thuần BCTC",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Doanh thu tháng 7/2026",
+   "gia_tri": 1148,
+   "don_vi": "tỷ đồng",
+   "ky": "07/2026",
+   "nguon": [
+    "dnse0826",
+    "bpl0926b"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "−10%, tháng giảm đầu tiên của 2026; Mỹ 323 tỷ (−36%)",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Doanh thu tháng 8/2026",
+   "gia_tri": 1099,
+   "don_vi": "tỷ đồng",
+   "ky": "08/2026",
+   "nguon": [
+    "bpl0926b"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "+2%; Mỹ 231 (−15%), EU 267 (+10%), Trung Quốc 113 tỷ (+56%)",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Doanh thu tháng 10/2026",
+   "gia_tri": 1300,
+   "don_vi": "tỷ đồng",
+   "ky": "10/2026",
+   "nguon": [
+    "nqs1126"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Số làm tròn; +17% so với cùng kỳ, +22% so với tháng 9",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Doanh thu lũy kế 10 tháng",
+   "gia_tri": 10900,
+   "don_vi": "tỷ đồng",
+   "ky": "10T/2026",
+   "nguon": [
+    "nqs1126"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "+7%; xem đối chiếu",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Doanh thu tháng 11/2026",
+   "gia_tri": 1407,
+   "don_vi": "tỷ đồng",
+   "ky": "11/2026",
+   "nguon": [
+    "bpl1226"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "+46%; Mỹ 505 (+87%), nội địa 335, EU 222 (+37%), Trung Quốc 153 tỷ (+97%)",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Doanh thu cá tra tháng 11/2026",
+   "gia_tri": 705,
+   "don_vi": "tỷ đồng",
+   "ky": "11/2026",
+   "nguon": [
+    "bpl1226"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Khoảng +50%; phụ phẩm 255, sản phẩm chăm sóc sức khỏe 35 tỷ (−51%)",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Sản lượng cá tra bán ra",
+   "gia_tri": 87676,
+   "don_vi": "tấn",
+   "ky": "Năm 2025",
+   "nguon": [
+    "kbsv0626"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Mỹ 45.667; châu Âu 18.723; Trung Quốc 7.641; khác 15.645 tấn",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Tỷ trọng phi lê cá tra trong doanh thu",
+   "gia_tri": 53,
+   "don_vi": "%",
+   "ky": "Năm 2025",
+   "nguon": [
+    "kbsv0626"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Phụ phẩm 16%, collagen – gelatin 6%, bánh phồng 3%, sản phẩm gạo 3%",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Vốn đầu tư dự kiến năm 2026",
+   "gia_tri": 1520,
+   "don_vi": "tỷ đồng",
+   "ky": "Năm 2026",
+   "nguon": [
+    "bpl0526b"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Collagen, Thành Ngọc, dây chuyền thức ăn Feed One, Sa Giang, vùng nuôi",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Nhà máy thức ăn thủy sản số 2 (Feed One)",
+   "gia_tri": 300,
+   "don_vi": "tỷ đồng",
+   "ky": "Năm 2026",
+   "nguon": [
+    "bpl0526"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Nâng công suất thức ăn lên 550.000 tấn",
+   "cach_tinh": ""
+  }
+ ],
+ "su_kien": [
+  {
+   "ngay": "2026-01-12",
+   "noi_dung": "Bà Lê Ngọc Tiên (con gái Chủ tịch) hoàn tất mua 5,7 triệu cp VHC, sở hữu 2,54%",
+   "loai": "co_dong",
+   "nguon": [
+    "bpl0126"
+   ]
+  },
+  {
+   "ngay": "2026-01-22",
+   "noi_dung": "Chốt danh sách lấy ý kiến cổ đông bằng văn bản về phương án mua cổ phiếu quỹ",
+   "loai": "quan_tri",
+   "nguon": [
+    "bpl0126"
+   ]
+  },
+  {
+   "ngay": "2026-03-08",
+   "noi_dung": "Công bố KQKD 2025: doanh thu 12.026 tỷ, LNST 1.451 tỷ (+11,4%); lùi ĐHĐCĐ 2026 sang 05/05",
+   "loai": "ket_qua",
+   "nguon": [
+    "bpl0326"
+   ]
+  },
+  {
+   "ngay": "2026-05-05",
+   "noi_dung": "ĐHĐCĐ 2026: kế hoạch doanh thu 14.000 tỷ, LNST 1.600 tỷ; đầu tư hơn 1.100 tỷ mở rộng chuỗi sản xuất",
+   "loai": "quan_tri",
+   "nguon": [
+    "bpl0526"
+   ]
+  },
+  {
+   "ngay": "2026-05-15",
+   "noi_dung": "Hoàn tất mua 15 triệu cổ phiếu quỹ (20/04–15/05), giá bình quân 61.988 đồng/cp",
+   "loai": "von",
+   "nguon": [
+    "bpl0526b"
+   ]
+  },
+  {
+   "ngay": "2026-07-31",
+   "noi_dung": "KQKD Q2/2026: LNST 493,3 tỷ (−8,5%), phải thu tăng mạnh",
+   "loai": "ket_qua",
+   "nguon": [
+    "vnb0726"
+   ]
+  },
+  {
+   "ngay": "2026-09-22",
+   "noi_dung": "Vĩnh Hoàn Collagen góp 13,26 tỷ lập Công ty TNHH Vinos (51%)",
+   "loai": "mo_rong",
+   "nguon": [
+    "bpl0926"
+   ]
+  },
+  {
+   "ngay": "2026-11-01",
+   "noi_dung": "KQKD Q3/2026: LNST 229,3 tỷ (−49,6%); vay tăng lên 3.169 tỷ",
+   "loai": "ket_qua",
+   "nguon": [
+    "bpl1126q3",
+    "vb1026"
+   ]
+  },
+  {
+   "ngay": "2026-12-10",
+   "noi_dung": "Chốt quyền cổ tức tiền mặt 30% (3.000 đồng/cp)",
+   "loai": "co_tuc",
+   "nguon": [
+    "bpl1126"
+   ]
+  },
+  {
+   "ngay": "2026-12-16",
+   "noi_dung": "Công bố doanh thu tháng 11/2026: 1.407 tỷ (+46%), Mỹ +87%, Trung Quốc +97%",
+   "loai": "ket_qua",
+   "nguon": [
+    "bpl1226"
+   ]
+  },
+  {
+   "ngay": "2026-12-22",
+   "noi_dung": "Thanh toán cổ tức 30%, tổng khoảng 638,4 tỷ đồng",
+   "loai": "co_tuc",
+   "nguon": [
+    "bpl1126"
+   ]
+  }
+ ],
+ "doi_chieu": [
+  {
+   "chi_tieu": "Doanh thu năm 2025",
+   "cac_so": [
+    [
+     "12.026,24 tỷ, −3,9%",
+     "Báo Pháp luật 08/03/2026",
+     "bpl0326"
+    ],
+    [
+     "12.021 tỷ, −11%",
+     "Báo Pháp luật 05/05/2026 (ĐHĐCĐ)",
+     "bpl0526"
+    ]
+   ],
+   "ket_luan": "Số tuyệt đối gần khớp; mức −11% có thể so với kỳ khác. Dùng 12.026,24 tỷ theo BCTC quý IV."
+  },
+  {
+   "chi_tieu": "Lợi nhuận năm 2025",
+   "cac_so": [
+    [
+     "LNST 1.451,08 tỷ, +11,4%",
+     "Báo Pháp luật 08/03/2026",
+     "bpl0326"
+    ],
+    [
+     "lợi nhuận ròng 1.418 tỷ, +15,7%",
+     "Báo Pháp luật 05/05/2026",
+     "bpl0526"
+    ]
+   ],
+   "ket_luan": "1.451 tỷ có thể là LNST hợp nhất, 1.418 tỷ là phần cổ đông công ty mẹ; chưa có BCTC kiểm toán để xác nhận."
+  },
+  {
+   "chi_tieu": "Doanh thu lũy kế",
+   "cac_so": [
+    [
+     "10T/2026 khoảng 10.900 tỷ, +7%",
+     "Người Quan sát 18/11/2026",
+     "nqs1126"
+    ],
+    [
+     "11T/2026 khoảng 10.900 tỷ, +11%",
+     "Báo Pháp luật 16/12/2026",
+     "bpl1226"
+    ]
+   ],
+   "ket_luan": "Hai bài nêu cùng 10.900 tỷ cho hai kỳ khác nhau; 9T doanh thu thuần 9.665 + tháng 10 khoảng 1.300 tỷ cho thấy 10.900 tỷ khớp với 10 tháng hơn. Không dùng số 11 tháng."
+  },
+  {
+   "chi_tieu": "Doanh thu 6T/2026",
+   "cac_so": [
+    [
+     "6.944 tỷ (cộng báo cáo tháng)",
+     "Báo Pháp luật 23/07/2026",
+     "bpl0726"
+    ],
+    [
+     "6.398,98 tỷ (doanh thu thuần BCTC)",
+     "VnBusiness 31/07/2026",
+     "vnb0726"
+    ]
+   ],
+   "ket_luan": "Báo cáo doanh thu tháng có thể gồm doanh thu nội bộ hoặc trước giảm trừ; dùng số BCTC cho tài chính."
+  },
+  {
+   "chi_tieu": "LNST 9T/2026",
+   "cac_so": [
+    [
+     "hơn 1.013 tỷ",
+     "Báo Pháp luật 17/11/2026",
+     "bpl1126"
+    ],
+    [
+     "1.008,56 tỷ (tự cộng 6T 779,26 + Q3 229,3)",
+     "VnBusiness, Báo Pháp luật",
+     "vnb0726"
+    ]
+   ],
+   "ket_luan": "Lệch khoảng 4 tỷ, có thể do điều chỉnh số 6T sau soát xét; dùng 1.013 tỷ (trung bình)."
+  },
+  {
+   "chi_tieu": "Tỷ lệ sở hữu bà Trương Thị Lệ Khanh",
+   "cac_so": [
+    [
+     "42,32% (94,98 triệu cp)",
+     "Báo Pháp luật 17/01/2026",
+     "bpl0126"
+    ],
+    [
+     "45,35% (gần 95 triệu cp)",
+     "Báo Pháp luật 17/11/2026",
+     "bpl1126"
+    ]
+   ],
+   "ket_luan": "Số cp gần như không đổi; tỷ lệ tăng do mẫu số chuyển sang cp lưu hành sau khi mua 15 triệu cp quỹ."
+  }
+ ],
+ "chua_co": [
+  "Danh sách cổ đông lớn chốt cùng ngày (BCTN 2025, báo cáo quản trị 2026) và cổ đông tổ chức khác (nếu có).",
+  "Lợi nhuận trước thuế Q3 và 9T/2026; LNST cổ đông công ty mẹ Q4/2025.",
+  "Tỷ lệ sở hữu tại Thành Ngọc, Feed One và danh sách đầy đủ công ty con.",
+  "Doanh thu tháng 2, 3, 4, 9/2026 kèm số tuyệt đối.",
+  "Dư nợ trái phiếu (nếu có) và tổng tài sản, tồn kho, tiền tại 31/12/2025 theo BCTC kiểm toán."
+ ],
+ "rui_ro": [
+  {
+   "muc": "Giá cá nguyên liệu cao",
+   "noi_dung": "Giá cá giống và cá nguyên liệu mua ngoài lập đỉnh đầu 2026 (khoảng 33.000–35.000 đồng/kg), kéo biên gộp Q3/2026 xuống 14,5%.",
+   "nguon": [
+    "kbsv0626",
+    "bpl1126"
+   ]
+  },
+  {
+   "muc": "Thuế quan và nhu cầu tại Mỹ",
+   "noi_dung": "Mỹ là thị trường lớn nhất; thuế đối ứng áp từ 08/2025, công ty kỳ vọng ổn định ở 10%. Doanh thu Mỹ có tháng giảm 36% (07/2026).",
+   "nguon": [
+    "bpl0526",
+    "dnse0826"
+   ]
+  },
+  {
+   "muc": "Chi phí tài chính tăng",
+   "noi_dung": "Vay tăng 55% trong 9 tháng; chi phí tài chính Q3/2026 gấp gần 3,7 lần cùng kỳ trong khi doanh thu tài chính giảm 71%.",
+   "nguon": [
+    "bpl1126q3"
+   ]
+  },
+  {
+   "muc": "Cạnh tranh collagen – gelatin",
+   "noi_dung": "Nhà sản xuất Ấn Độ cạnh tranh làm giá collagen – gelatin giảm 8–10%; doanh thu sản phẩm chăm sóc sức khỏe tháng 11/2026 giảm 51%.",
+   "nguon": [
+    "kbsv0626",
+    "bpl1226"
+   ]
+  },
+  {
+   "muc": "Phải thu tăng",
+   "noi_dung": "Phải thu ngắn hạn 30/06/2026 tăng khoảng 45% so với đầu năm; dòng tiền kinh doanh Q1/2026 âm.",
+   "nguon": [
+    "vnb0726",
+    "bdt0426"
+   ]
+  }
+ ],
+ "gioi_thieu": "Doanh nghiệp xuất khẩu cá tra lớn nhất Việt Nam, trụ sở Đồng Tháp; chuỗi khép kín từ giống, thức ăn, nuôi đến chế biến phi lê, phụ phẩm, collagen – gelatin, kèm mảng bánh phồng tôm và sản phẩm từ gạo (Sa Giang) và rau quả sấy (Thành Ngọc). Thị trường chính là Mỹ, châu Âu, Trung Quốc và nội địa. Năm 2026 doanh thu 9 tháng tăng nhẹ 3,8% nhưng lợi nhuận giảm 16% do giá cá nguyên liệu cao và chi phí tài chính tăng; doanh thu tháng 10–11 tăng lại mạnh. Bà Trương Thị Lệ Khanh (Chủ tịch HĐQT) nắm khoảng 45% vốn.",
+ "kiem_soat": {
+  "nhom": [
+   "ltlk",
+   "lnt"
+  ],
+  "ten_nhom": "Gia đình bà Trương Thị Lệ Khanh",
+  "chu_thich_co_dong": "Tỷ lệ bà Khanh theo tin 17/11/2026, bà Tiên theo giao dịch 01/2026; không phải danh sách chốt cùng ngày.",
+  "nguon_co_dong": [
+   "bpl1126",
+   "bpl0126"
+  ],
+  "ghi_chu": "Bà Trương Thị Lệ Khanh nắm khoảng 45,35% số cp lưu hành; tháng 01/2026 nhóm gia đình nắm khoảng 100,68 triệu cp, 44,86% quyền biểu quyết. Sau khi công ty mua 15 triệu cp quỹ, tỷ lệ biểu quyết của nhóm tăng lên khoảng 48% (tự tính 100,68/209,5). Nguồn công khai không nêu cổ đông lớn khác.",
+  "nguon": [
+   "bpl1126",
+   "bpl0126",
+   "bpl0526b"
+  ]
+ },
+ "no_vay": {
+  "tieu_de": "Nợ vay",
+  "chu_thich": "Vay chủ yếu ngắn hạn ngân hàng phục vụ vốn lưu động; vay tăng mạnh năm 2026 trong khi công ty chi khoảng 930 tỷ mua cổ phiếu quỹ và 638 tỷ trả cổ tức.",
+  "co_cau": {
+   "ky": "30/09/2026",
+   "chu_thich": "Theo BCTC hợp nhất do báo chí thuật lại.",
+   "nguon": [
+    "bpl1126q3",
+    "bdt0426",
+    "vnb0726"
+   ],
+   "dong": [
+    [
+     "Tổng vay 30/09/2026",
+     "3.169,2 tỷ (+54,9% từ đầu năm)",
+     [
+      "bpl1126q3"
+     ],
+     "cao",
+     false
+    ],
+    [
+     "Vay ngắn hạn 30/09/2026",
+     "2.863,4 tỷ",
+     [
+      "bpl1126q3"
+     ],
+     "cao",
+     false
+    ],
+    [
+     "Vay dài hạn 30/09/2026",
+     "305,8 tỷ",
+     [
+      "bpl1126q3"
+     ],
+     "cao",
+     false
+    ],
+    [
+     "Nợ vay / vốn chủ sở hữu (tự tính)",
+     "khoảng 0,32 lần",
+     [
+      "bpl1126q3",
+      "vb1026"
+     ],
+     "trung_binh",
+     false
+    ],
+    [
+     "Vay ngắn hạn 31/03/2026",
+     "2.300 tỷ (+12,4%), bằng 22,3% vốn chủ",
+     [
+      "bdt0426"
+     ],
+     "cao",
+     false
+    ],
+    [
+     "Chi phí lãi vay Q2/2026",
+     "29,38 tỷ (cùng kỳ 14,12 tỷ)",
+     [
+      "vnb0726"
+     ],
+     "cao",
+     true
+    ],
+    [
+     "Lưu chuyển tiền kinh doanh Q1/2026",
+     "âm 388,99 tỷ",
+     [
+      "bdt0426"
+     ],
+     "cao",
+     true
+    ]
+   ]
+  },
+  "chu_thich_tp": "Không tìm thấy nguồn nêu dư nợ trái phiếu doanh nghiệp của Vĩnh Hoàn năm 2026.",
+  "nguon_tp": [],
+  "trai_phieu": []
+ }
+}
