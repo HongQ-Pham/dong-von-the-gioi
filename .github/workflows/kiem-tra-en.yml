@@ -1,0 +1,31 @@
+name: Kiểm tra chế độ tiếng Anh
+
+# Mỗi PR sửa mã giao diện hoặc bản dịch: mở index, danh mục, phuong-phap và mọi hồ sơ doanh nghiệp ở ?lang=en
+# bằng Playwright, chặn PR nếu còn chuỗi tiếng Việt chưa dịch hoặc lỗi JavaScript (tools/i18n/quet_en.js).
+# Mục đích: bắt lỗi kiểu "dn.js đổi định dạng số làm bản dịch không khớp" trước khi gộp, không phải sau.
+on:
+  pull_request:
+    paths: ['*.js', '*.html', 'i18n/**', 'tools/i18n/**', 'data/dn/**', '.github/workflows/kiem-tra-en.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  quet-en:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Cài Playwright
+        run: |
+          npm i --no-save --no-package-lock playwright@1
+          npx playwright install --with-deps chromium
+      - name: Quét chế độ tiếng Anh
+        run: |
+          python3 -m http.server 8765 >/dev/null 2>&1 &
+          sleep 2
+          node tools/i18n/quet_en.js http://localhost:8765

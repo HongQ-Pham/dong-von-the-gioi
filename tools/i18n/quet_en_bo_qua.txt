@@ -1,0 +1,1 @@
+# Chuỗi tiếng Việt được phép còn lại ở chế độ Anh (tên riêng không dịch...). Mỗi dòng một chuỗi, đúng từng ký tự.
