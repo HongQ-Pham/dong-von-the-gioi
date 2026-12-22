@@ -6,8 +6,8 @@
 <title>Phương pháp và độ chính xác của ba mô hình — Capveyn</title>
 <link rel="icon" type="image/svg+xml" href="assets/logo-capveyn-mark.svg">
 <link rel="alternate icon" href="favicon.ico">
-<meta name="theme-color" content="#090b0f">
-<script>try{if(localStorage.getItem('dv_theme')==='ivory'){document.documentElement.dataset.theme='ivory';document.querySelector('meta[name=theme-color]').content='#f6f1e7'}}catch(e){}</script>
+<meta name="theme-color" content="#070b12">
+<script>try{if(localStorage.getItem('dv_theme')==='ivory'){document.documentElement.dataset.theme='ivory';document.querySelector('meta[name=theme-color]').content='#f6f8fc'}}catch(e){}</script>
 <script src="i18n.js"></script>
 <meta name="description" content="Capveyn — Phương pháp, kiểm định ngoài mẫu và mức độ tin cậy của ba mô hình định lượng.">
 <meta property="og:type" content="article">
@@ -128,12 +128,43 @@ html[data-theme=ivory] #lang-btn{background:#fffdf8;color:var(--mute)}
  #lang-btn{height:38px;padding:0 7px;margin-left:2px;font-size:10.5px}
  #theme-btn{display:inline-flex!important;height:38px;padding:0 8px;margin-left:0;font-size:11px}
 }
-#gnav .brand span{letter-spacing:.1em;font-size:15px}
+#gnav .brand span{letter-spacing:-.02em;font-family:"Be Vietnam Pro",system-ui,sans-serif;font-size:16.5px;font-weight:700}
+/* ===== Capveyn Quant Blue Design System (Issue #56 — Jane Street Aesthetic) ===== */
+:root{--bg:#070b12;--panel:#0d1420;--raise:#131d2e;--line:rgba(148,184,232,.14);--line-hi:rgba(148,184,232,.26);--ink:#f1f5f9;--mute:#93a4ba;--faint:#64748b;--acc:#38bdf8;--gold:#38bdf8;--up:#2dd4bf;--dn:#f87171}
+body{background:radial-gradient(ellipse 85% 42% at 50% 0%,#111e33 0%,#070b12 58%);background-color:var(--bg)}
+a{color:#60a5fa}
+#gnav{background:rgba(7,11,18,.92);box-shadow:0 6px 24px rgba(0,0,0,.44)}
+#gnav .nav-items>a:hover{background:rgba(148,184,232,.09)}
+#gnav .nav-items>a.primary{background:rgba(56,189,248,.12);border-color:rgba(56,189,248,.38);color:#bae6fd}
+#gnav .nav-items>a.primary:hover{background:rgba(56,189,248,.22);border-color:rgba(56,189,248,.65);color:#fff}
+#gnav .nav-items>a[aria-current=page]{color:#fff;background:rgba(56,189,248,.18)}
+.rel-tag.trung_binh{background:rgba(56,189,248,.14);border-color:rgba(56,189,248,.38);color:#bae6fd}
+.rel-tag.tham_khao{background:rgba(45,212,191,.13);border-color:rgba(45,212,191,.35);color:#99f6e4}
+.act a{background:rgba(56,189,248,.14);border-color:rgba(56,189,248,.42);color:#bae6fd}
+.act a:hover{background:rgba(56,189,248,.24);color:#fff}
+@media(max-width:760px){#gnav{background:rgba(7,11,18,.97)}}
+html[data-theme=ivory]{color-scheme:light;--bg:#f6f8fc;--panel:#ffffff;--raise:#ebf0f8;--line:rgba(11,31,58,.11);--line-hi:rgba(11,31,58,.22);--ink:#0b1f3a;--mute:#4b5d78;--faint:#73859e;--acc:#1d5fd1;--gold:#1d5fd1;--up:#0d7a5a;--dn:#c4322b}
+html[data-theme=ivory] body{background:linear-gradient(180deg,#fafcff 0%,#f6f8fc 48%)}
+html[data-theme=ivory] a{color:#1d5fd1}
+html[data-theme=ivory] #gnav{background:rgba(255,255,255,.94);box-shadow:0 4px 18px rgba(11,31,58,.06)}
+html[data-theme=ivory] #gnav .nav-items>a:hover{background:rgba(11,31,58,.05)}
+html[data-theme=ivory] #gnav .nav-items>a.primary{background:rgba(29,95,209,.09);border-color:rgba(29,95,209,.32);color:#1449a8}
+html[data-theme=ivory] #gnav .nav-items>a[aria-current=page]{color:#1449a8;background:rgba(29,95,209,.11)}
+html[data-theme=ivory] #theme-btn,html[data-theme=ivory] #lang-btn{background:#ffffff;color:var(--ink)}
+html[data-theme=ivory] .meta code,html[data-theme=ivory] code{color:#1e3a5f;background:rgba(11,31,58,.06)}
+html[data-theme=ivory] li{color:#22344d}
+html[data-theme=ivory] .rel-tag.thu_nghiem{background:rgba(11,31,58,.05);border-color:rgba(11,31,58,.18);color:#4b5d78}
+html[data-theme=ivory] .rel-tag.trung_binh{background:rgba(29,95,209,.09);border-color:rgba(29,95,209,.3);color:#1449a8}
+html[data-theme=ivory] .rel-tag.tham_khao{background:rgba(13,122,90,.09);border-color:rgba(13,122,90,.3);color:#0d7a5a}
+html[data-theme=ivory] .act a{background:rgba(29,95,209,.09);border-color:rgba(29,95,209,.34);color:#1449a8}
+html[data-theme=ivory] .act a:hover{background:rgba(29,95,209,.16);color:#0b1f3a}
+html[data-theme=ivory] .act a.sec{background:#f1f5fb;color:var(--ink)}
+@media(max-width:760px){html[data-theme=ivory] #gnav{background:rgba(255,255,255,.97);box-shadow:0 -8px 20px rgba(11,31,58,.08)}}
 </style>
 </head>
 <body>
 <nav id="gnav" aria-label="Điều hướng chính">
-  <a class="brand" href="./" title="Capveyn — Dòng vốn thế giới"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M25 18.5C17 20 13.5 25 13.5 32s3.5 12 11.5 13.5" fill="none" stroke="currentColor" stroke-width="4.2"/><path d="M33.5 13.5c6.5 1.2 12 4.4 16 9l-5.2 4.8c-3.1-3.3-7.1-5.4-12.1-6.1" fill="none" stroke="currentColor" stroke-width="3.8"/><path d="M33.5 50.5c6.5-1.2 12-4.4 16-9l-5.2-4.8c-3.1 3.3-7.1 5.4-12.1 6.1" fill="none" stroke="currentColor" stroke-width="3.8"/><path d="M38.5 7.5C21 15 21 49 38.5 56.5" fill="none" stroke="var(--gold,#d9b061)" stroke-width="5.2"/></svg><span data-i18n-html="brand.html">CAPVEYN</span></a>
+  <a class="brand" href="./" title="Capveyn — Dòng vốn thế giới"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="10" y="10" width="9" height="44" fill="currentColor"/><rect x="25" y="10" width="29" height="9" fill="currentColor"/><rect x="25" y="45" width="29" height="9" fill="currentColor"/><polygon points="25,26 33.5,26 39,34.5 47.5,22 55.5,22 42,41.5 36,41.5" fill="var(--gold,#38bdf8)"/></svg><span data-i18n-html="brand.html">Capveyn</span></a>
   <div class="nav-items">
     <a href="./#lenh=dong-von"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8h15l-4-4M21 16H6l4 4"/></svg><span data-i18n="nav.flows">Dòng vốn</span></a>
     <a class="primary" href="doanh-nghiep.html"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="6" r="2.5"/><circle cx="6" cy="18" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="M10.8 8.2 7.2 15.8M13.2 8.2l3.6 7.6"/></svg><span data-i18n="nav.companies">Doanh nghiệp</span></a>
