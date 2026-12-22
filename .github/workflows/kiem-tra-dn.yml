@@ -2,10 +2,12 @@ name: Kiểm tra hồ sơ doanh nghiệp
 
 # 1) Mỗi PR sửa data/dn/: chặn PR nếu hồ sơ vi phạm quy tắc dữ liệu (số không nguồn, nguồn không URL,
 #    tổng sở hữu > 100%, tham chiếu hỏng). Cảnh báo (dữ liệu cũ, thiếu lãnh đạo...) chỉ in ra, không chặn.
+#    Chặn luôn PR nếu hồ sơ có chuỗi tiếng Việt chưa có bản tiếng Anh trong tools/i18n/dn.tsv,
+#    hoặc quên chạy tools/i18n/dung.py (gói i18n/ lệch với nguồn).
 # 2) Thứ Hai hằng tuần: thử mọi link nguồn; nếu có link chết (404/410) thì mở hoặc cập nhật Issue nhãn `claude`.
 on:
   pull_request:
-    paths: ['data/dn/**', 'tools/dn/**', 'scripts/kiem_tra_dn.py']
+    paths: ['data/dn/**', 'tools/dn/**', 'scripts/kiem_tra_dn.py', 'tools/i18n/**', 'i18n/**']
   schedule:
     - cron: '17 2 * * 1'   # 09:17 giờ Việt Nam, thứ Hai
   workflow_dispatch:
@@ -22,6 +24,11 @@ jobs:
       - uses: actions/checkout@v4
       - name: Kiểm tra quy tắc dữ liệu
         run: python3 scripts/kiem_tra_dn.py --chat
+      - name: Đủ bản tiếng Anh, gói i18n đã dựng lại
+        run: |
+          python3 tools/i18n/trich_dn.py /tmp/thieu.txt
+          python3 tools/i18n/dung.py --chat || { echo "::error::Còn chuỗi chưa dịch, xem danh sách dưới đây; thêm vào tools/i18n/dn.tsv"; head -50 /tmp/thieu.txt; exit 1; }
+          git diff --exit-code --stat -- i18n/ || { echo "::error::Chạy python3 tools/i18n/dung.py rồi commit thư mục i18n/"; exit 1; }
 
   link-nguon:
     if: github.event_name != 'pull_request'

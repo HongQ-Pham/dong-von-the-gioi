@@ -91,14 +91,14 @@ if(!rawMa&&$('#dir-view')){
 const want=rawMa||'VIC';
 const foundInList=LIST.find(c=>c.ma===want);
 const item=(foundInList&&foundInList.tep)?foundInList:(!foundInList?(LIST.find(c=>c.ma==='VIC')||{ma:'VIC',tep:'vingroup.json'}):null);
-if($('#prof-cov'))$('#prof-cov').textContent=isEn()?`Coverage: ${covHave}/${covTotal} profiles`:`Đã có ${covHave}/${covTotal} hồ sơ`;
+if($('#prof-cov'))$('#prof-cov').textContent=`Đã có ${covHave}/${covTotal} hồ sơ`;
 if(!item){
  hide('#secnav',true);
  $('#nm').textContent=`${foundInList.ma} — ${foundInList.ten}`;
  $('#tk').textContent=foundInList.ro||'HOSE';
- $('#lede').textContent=isEn()?'This company profile is currently being collected from public filings.':'Hồ sơ doanh nghiệp này đang được thu thập từ báo cáo công bố công khai.';
+ $('#lede').textContent='Hồ sơ doanh nghiệp này đang được thu thập từ báo cáo công bố công khai.';
  $('#kpis').innerHTML='';
- $('#warn').innerHTML=`<a class="back-dir" href="doanh-nghiep.html">${isEn()?'← Back to HOSE Directory':'← Quay lại Danh mục toàn HOSE'}</a>`;
+ $('#warn').innerHTML=`<a class="back-dir" href="doanh-nghiep.html">← Quay lại Danh mục toàn HOSE</a>`;
  document.querySelectorAll('#prof-view section').forEach(s=>hide(s,true));
  return;
 }

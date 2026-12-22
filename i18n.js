@@ -247,6 +247,112 @@
    b.title=cur==='en'?'Switch to Vietnamese (Tiếng Việt)':'Switch to English';
   }
  }
+
+ /* ===== Bộ dịch nội dung (EN) =====
+  Dịch mọi chữ tiếng Việt còn lại trên trang khi ở chế độ EN, kể cả phần do JS vẽ ra sau:
+  1) tra nguyên câu trong từ điển (i18n/en.json + các gói dữ liệu),
+  2) áp mẫu regex (ngày tháng, đơn vị, cụm lặp),
+  3) tách theo dấu phân cách (" · ", " — ", ": ", "; ") rồi tra từng đoạn.
+  Giữ bản gốc để chuyển lại VI không cần tải lại trang. Chuỗi chưa có bản dịch ghi vào DVLang.missing. */
+ const VI_RE=/[ăâđêôơưạảấầẩẫậắằẳẵặẹẻẽếềểễệỉịọỏốồổỗộớờởỡợụủứừửữựỳỵỷỹàáèéìíòóùúýãĩõũ]/i;
+ const CVC=new Map();
+ const VN_ONLY=/[ăâđêôơưạảấầẩẫậắằẳẵặẹẻẽếềểễệỉịọỏốồổỗộớờởỡợụủứừửữựỳỵỷỹ]/i;
+ // Tên riêng nước ngoài có dấu (San José, São Paulo, Timișoara) giữ nguyên, không coi là thiếu bản dịch
+ const isName=x=>!VN_ONLY.test(x)&&(/[șțçñüöäøåłćęńśźżčřšžőű]/i.test(x)||(x.match(/(^|[\s(])\p{Lu}/gu)||[]).length>=2);
+ const EN={}; const PAT=[]; const missing=new Set();
+ const ORIG=new WeakMap(), SET=new WeakMap(), AORIG=new WeakMap();
+ const ATTRS=['title','placeholder','aria-label','alt'];
+ const SKIP=new Set(['SCRIPT','STYLE','TEXTAREA','NOSCRIPT','CODE','PRE']);
+ const PACKS=['i18n/en.json'];           // tải ngay khi vào EN
+ const LAZY=['i18n/en-du-lieu.json','i18n/en-dia-danh.json']; // tải khi gặp chuỗi chưa có
+ let lazyState=0, loading=null, busy=false;
+ const norm=s=>s.replace(/\s+/g,' ').trim();
+ const numConv=v=>v.replace(/\d{1,3}(?:\.\d{3})+(?:,\d+)?|\d+,\d+/g,m=>m.replace(/\./g,'\u0001').replace(/,/g,'.').replace(/\u0001/g,','));
+ const KEPT=new Set(), NAME_RE=/^\p{Lu}\p{L}*(?: \p{Lu}\p{L}*){0,4}$/u;
+ function mkRep(rep){return function(){const g=[].slice.call(arguments,1,-2);return rep.replace(/\$(\d)/g,(_,i)=>{const v=g[i-1]||'';if(!VI_RE.test(v))return numConv(v);const t=trCore(v);if((t==null||t===v)&&NAME_RE.test(v))KEPT.add(v);return t??v})}}
+ function unName(x){for(const n of KEPT)if(x.includes(n))x=x.split(n).join('');return x}
+ function addDict(o){if(!o)return;if(o.dict||o.pat){Object.assign(EN,o.dict||{});for(const[r,f]of(o.pat||[]))PAT.push([new RegExp(r,'gu'),mkRep(f)])}else Object.assign(EN,o);CVC.clear();if(cur==='en')sweep()}
+ function addPat(re,rep){PAT.push([re,typeof rep==='string'?mkRep(rep):rep])}
+ function look(k){const e=EN[k];return e!=null?e:null}
+ const SEPS=[' · ',' — ',' – ',' → ',' ← ','; ',': ',' | ',' / ',' = ',', ',' và '];
+ function trCore(k,d=0){
+  if(d>6)return null;
+  let e=look(k); if(e!=null)return e;
+  if(isName(k))return k;
+  if(k.length>4&&k.endsWith('…')){const pre=k.slice(0,-1);for(const kk in EN)if(kk.startsWith(pre)){const v=EN[kk];return v.length>pre.length+2?v.slice(0,pre.length+2).trimEnd()+'…':v}}
+  const m=k.match(/^(.*?)([.:;,!?…]+)$/); if(m&&m[1]){e=look(m[1]);if(e!=null)return e+m[2]}
+  let x=k; for(const[re,f]of PAT){re.lastIndex=0;x=x.replace(re,f)} if(!VI_RE.test(x)||(x!==k&&!VN_ONLY.test(unName(x))))return x;
+  if(x!==k){e=look(x); if(e!=null)return e}
+  for(const y of (x===k?[k]:[k,x])){const pm=y.match(/^(.*\S)\s*\(([^()]*)\)([.:;,]?)$/);   // "X (Y)"
+  if(pm){const a=VI_RE.test(pm[1])?trCore(pm[1],d+1):pm[1],b=VI_RE.test(pm[2])?trCore(pm[2],d+1):numConv(pm[2]);if(a!=null&&b!=null)return a+' ('+b+')'+pm[3]}}
+  if(m&&m[1]){const t2=trCore(m[1],d+1);if(t2!=null)return t2+m[2]}
+  for(const y of (x===k?[k]:[k,x]))for(const sep of SEPS){
+   if(y.includes(sep)){const out=y.split(sep).map(p=>{const q=p.trim();if(!q)return p;if(!VI_RE.test(q))return p.replace(q,numConv(q));const t2=trCore(q,d+1);return t2==null?null:p.replace(q,t2)});if(out.every(v=>v!=null))return out.join(sep===' và '?' and ':sep)}
+  }
+  const ss=k.split(/(?<=[.!?…"])\s+(?=[A-ZÀ-ỸĐ"(])/u);   // tách theo câu
+  if(ss.length>1){const out=ss.map(q=>VI_RE.test(q)?trCore(q,d+1):numConv(q));if(out.every(v=>v!=null))return out.join(' ')}
+  return null;
+ }
+ function trStr(s){
+  const k=norm(s); if(!k||!VI_RE.test(k))return null;
+  const e=trCore(k); if(e==null){missing.add(k);if(!lazyState)loadLazy();return null}
+  const lead=s.match(/^\s*/)[0], tail=s.match(/\s*$/)[0]; return lead+e+tail;
+ }
+ function doText(n){
+  const v=n.nodeValue;
+  if(SET.get(n)!==v){ORIG.set(n,v)}               // JS đã ghi nội dung mới -> đó là bản gốc mới
+  const o=ORIG.get(n); if(o==null)return;
+  if(cur==='en'){const t2=trStr(o); const nv=t2==null?o:t2; if(nv!==v){n.nodeValue=nv} SET.set(n,nv)}
+  else if(v!==o){n.nodeValue=o;SET.set(n,o)}
+ }
+ function doAttrs(el){
+  let rec=AORIG.get(el);
+  for(const a of ATTRS){const v=el.getAttribute(a);if(v==null)continue;
+   if(!rec){rec={};AORIG.set(el,rec)}
+   if(!rec[a]||(rec[a].set!==v))rec[a]={o:v,set:v};
+   const o=rec[a].o;
+   if(cur==='en'){const t2=trStr(o);const nv=t2==null?o:t2;if(nv!==v)el.setAttribute(a,nv);rec[a].set=nv}
+   else if(v!==o){el.setAttribute(a,o);rec[a].set=o}}
+ }
+ function walk(root){
+  if(!root)return;
+  if(root.nodeType===3){const p=root.parentElement;if(p&&!SKIP.has(p.tagName)&&!p.closest('[data-no-tr]'))doText(root);return}
+  if(root.nodeType!==1&&root.nodeType!==9&&root.nodeType!==11)return;
+  if(root.nodeType===1){if(SKIP.has(root.tagName)||root.hasAttribute('data-no-tr'))return;doAttrs(root)}
+  const w=document.createTreeWalker(root,NodeFilter.SHOW_ELEMENT|NodeFilter.SHOW_TEXT,{acceptNode:n=>{
+   if(n.nodeType===1)return(SKIP.has(n.tagName)||n.hasAttribute('data-no-tr'))?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT;
+   return NodeFilter.FILTER_ACCEPT}});
+  let n;while(n=w.nextNode()){if(n.nodeType===3)doText(n);else doAttrs(n)}
+ }
+ function sweep(){if(!document.body)return;busy=true;try{walk(document.body);const tt=document.title;if(cur==='en'&&VI_RE.test(tt)){const t2=trStr(tt);if(t2)document.title=t2}}finally{busy=false}}
+ let q=new Set(),qT=0;
+ function flush(){qT=0;busy=true;try{for(const n of q)if(n.isConnected)walk(n)}finally{busy=false;q.clear()}}
+ const mo=new MutationObserver(ms=>{if(busy)return;for(const m of ms){
+  if(m.type==='characterData')q.add(m.target);
+  else if(m.type==='attributes')q.add(m.target);
+  else for(const n of m.addedNodes)q.add(n)}
+  if(q.size&&!qT)qT=requestAnimationFrame(flush)});
+ function getJ(u){return fetch(u,{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null)}
+ function loadPacks(){if(loading)return loading;loading=Promise.all(PACKS.map(getJ)).then(a=>{a.forEach(addDict)});return loading}
+ function loadLazy(){lazyState=1;Promise.all(LAZY.map(getJ)).then(a=>{a.forEach(addDict);lazyState=2;if(cur==='en'){missing.clear();sweep()}})}
+
+ /* Gói dịch đi kèm dữ liệu: khi trang tải data/X.json (trong danh sách dưới), ở chế độ EN tự tải data/X.en.json
+    (do script dựng dữ liệu ghi ra, dạng {"dict":{vi:en}}). Người dùng tiếng Việt không tải thêm gì. */
+ const SIB_RE=/(?:^|\/)(?:data|live)\/(?:ket-luan|phuong-phap|von-ngoai|tim-kiem|countries|dn\/[\w-]+|von-ngoai\/[\w-]+)\.json(?:\?|$)/;
+ const sibSeen=new Set(), sibDone=new Set();
+ const ofetch=window.fetch?window.fetch.bind(window):null;
+ function sibUrl(b){const m=b.match(/^(.*?)(?:data|live)\/dn\/([\w-]+\.json)$/);return m?m[1]+'i18n/dn/'+m[2]:b.replace(/\.json$/,'.en.json')}
+ function sibLoad(base){if(sibDone.has(base)||!ofetch)return;sibDone.add(base);const u=sibUrl(base);if(/i18n\/dn\/[\w-]+\.json$/.test(u)&&!/_chung/.test(u))sibLoad(u.replace(/[\w-]+\.json$/,'_chung.json'));ofetch(/_chung\.json$/.test(base)?base:u,{cache:'no-cache'}).then(r=>r.ok?r.json():null).then(j=>{if(j)addDict(j)}).catch(()=>{})}
+ if(ofetch)window.fetch=function(u,o){try{const s=typeof u==='string'?u:(u&&u.url)||'';if(SIB_RE.test(s)&&!/\.en\.json/.test(s)){const base=s.split('?')[0];sibSeen.add(base);if(cur==='en')sibLoad(base)}}catch(e){}return ofetch(u,o)};
+
+ // chữ vẽ lên canvas (ảnh chia sẻ, nhãn) không nằm trong DOM: dịch ngay lúc vẽ
+ if(window.CanvasRenderingContext2D){for(const fn of ['fillText','strokeText']){const o=CanvasRenderingContext2D.prototype[fn];CanvasRenderingContext2D.prototype[fn]=function(t,...a){if(cur==='en'&&typeof t==='string'&&(VI_RE.test(t)||/\d[.,]\d/.test(t))){let r=CVC.get(t);if(r===undefined){r=VI_RE.test(t)?trCore(t.replace(/\s+/g,' ').trim()):null;if(r==null)r=VI_RE.test(t)||/[a-z]{3,}/i.test(t)?t:numConv(t);if(CVC.size>5000)CVC.clear();CVC.set(t,r)}t=r}return o.call(this,t,...a)}}}
+ function startTr(){
+  if(cur==='en'){loadPacks().then(sweep);for(const b of sibSeen)sibLoad(b);sweep()}
+  else sweep();
+  if(!startTr.on&&document.body){mo.observe(document.body,{subtree:true,childList:true,characterData:true,attributes:true,attributeFilter:ATTRS});startTr.on=1}
+ }
+
  function set(lang){
   const next=lang==='en'?'en':'vi';
   cur=next;
@@ -257,12 +363,14 @@
   }catch(e){}
   applyDom();
   window.dispatchEvent(new CustomEvent('dv:lang',{detail:{lang:next}}));
+  startTr();
  }
  function toggle(){set(cur==='en'?'vi':'en')}
 
- window.DVLang={get:()=>cur,isEn:()=>cur==='en',t,set,toggle,applyDom};
+ window.DVLang={get:()=>cur,isEn:()=>cur==='en',t,set,toggle,applyDom,addDict,addPat,tr:s=>{const r=trStr(s);return r==null?s:r},missing,sweep,ready:()=>loading||Promise.resolve()};
  document.addEventListener('DOMContentLoaded',()=>{
   applyDom();
   for(const b of document.querySelectorAll('#lang-btn,[data-lang-tog]'))b.addEventListener('click',toggle);
+  startTr();
  });
 })();

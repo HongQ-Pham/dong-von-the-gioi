@@ -1290,7 +1290,8 @@ function vnBriefText(){
  const miss=Object.keys(d.chua_co||{});
  if(miss.length)lines.push('',`Chưa có số tự động (${miss.length} mục): ${miss.map(k=>VN_CHUA_CO_LBL[k]||k).join(', ')}.`);
  lines.push('https://hongq-pham.github.io/dong-von-the-gioi/');
- return lines.join('\n');
+ const en=window.DVLang&&DVLang.get()==='en';
+ return (en?lines.map(l=>l.replace(/^(\s*)(.*)$/,(m,a,b)=>a+(b?DVLang.tr(b):''))):lines).join('\n');
 }
 function vnExportPng(){
  const d=VN_DATA;if(!d)return;
@@ -1366,7 +1367,8 @@ function vnExportPng(){
  g.fillStyle='#d9b061';g.fillRect(klX,420,5,156);
  g.fillStyle='#d9b061';g.font='700 12px "Be Vietnam Pro",sans-serif';g.fillText('TÓM TẮT PHIÊN',klX+20,446);
  g.fillStyle='#f2ede4';g.font='400 17px "Be Vietnam Pro",sans-serif';
- const words=(d.ket_luan||'').split(/\s+/);let line='',yy=476;
+ const klT=window.DVLang&&DVLang.get()==='en'&&d.ket_luan?DVLang.tr(d.ket_luan):(d.ket_luan||'');
+ const words=klT.split(/\s+/);let line='',yy=476;
  for(const w of words){
   const test=line?line+' '+w:w;
   if(g.measureText(test).width>klW-40){g.fillText(line,klX+20,yy);line=w;yy+=26;if(yy>560)break}else line=test;
@@ -2236,7 +2238,7 @@ function updLabels(){let used=0;if(icoTo&&!opt.labels)icoTo.fill(0);
   for(const c of cands){if(!opt.full&&c.t!=='co'&&c.t!=='fe'&&!(c.t==='mu'&&opt.must)&&!(c.t==='ci'&&z>=4.2))continue;if((c.z0??c.z)>z)continue;if(c.fy!=null&&!(year<=1925&&year>=c.fy&&year<=Math.max(c.fy,1880)+6))continue;
    fv2.copy(cp).sub(c.v);if(c.v.dot(fv2)/fv2.length()<(c.t==='ci'||c.t==='fe'?.1:.2))continue;pv.copy(c.v).project(camera);if(pv.z>1)continue;
    const x=(pv.x+1)/2*W,y=(1-pv.y)/2*H;if(x<-50||x>W+50||y<-20||y>H+20)continue;
-   const s=txt(c.n,c.vi)+(c.t==='pk'&&c.e?` ${c.e.toLocaleString('vi-VN')} m`:'');
+   const s=txt(c.n,c.vi)+(c.t==='pk'&&c.e?` ${c.e.toLocaleString(opt.lang==='en'?'en-US':'vi-VN')} m`:'');
    mctx.font=fonts[c.t]||fonts.ci;const w=mctx.measureText(s).width*(c.t==='co'?(c.big?1.28:1.18):1)+(c.t==='ci'||c.t==='fe'?10:4),h=c.t==='co'?16:15;
    const cx=c.t==='ci'||c.t==='fe'?x-4:x-w/2,cy=c.t==='ci'?y-h/2:y-h/2;const bx=[cx-3,cy-2,cx+w+3,cy+h+2];
    const hit=q=>boxes.some(b=>q[0]<b[2]&&q[2]>b[0]&&q[1]<b[3]&&q[3]>b[1]);let X=cx,Y=cy;
