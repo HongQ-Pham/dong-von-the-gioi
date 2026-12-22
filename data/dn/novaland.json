@@ -1,0 +1,1302 @@
+{
+ "phien_ban": "2026-12-22",
+ "ten": "CTCP Tập đoàn Đầu tư Địa ốc No Va",
+ "ma": "NVL",
+ "san": "HOSE",
+ "luu_y": "Chỉ dùng thông tin đã công bố công khai. Không phải khuyến nghị đầu tư.",
+ "nguon": {
+  "vnb1126": {
+   "ten": "VnBusiness — Novaland còn hơn 72.400 tỷ đồng dư nợ vay tài chính, ai là chủ nợ lớn nhất?",
+   "ngay": "02/11/2026",
+   "url": "https://vnbusiness.vn/novaland-con-hon-72400-ty-dong-du-no-vay-tai-chinh-ai-la-chu-no-lon-nhat.html",
+   "loai": "Báo chí"
+  },
+  "vnf1126": {
+   "ten": "VietnamFinance — Novaland từ lỗ nghìn tỷ sang lãi nghìn tỷ, vẫn còn hơn 5.200 tỷ đồng lãi vay quá hạn",
+   "ngay": "03/11/2026",
+   "url": "https://vietnamfinance.vn/novaland-tu-lo-nghin-ty-sang-lai-nghin-ty-van-con-hon-5200-ty-dong-lai-vay-qua-han-d153119.html",
+   "loai": "Báo chí"
+  },
+  "tttc1026": {
+   "ten": "Thị trường Tài chính Tiền tệ — Novaland công bố kết quả kinh doanh quý III/2026",
+   "ngay": "30/10/2026",
+   "url": "https://thitruongtaichinhtiente.vn/novaland-cong-bo-ket-qua-kinh-doanh-quy-iii-2026-86703.html",
+   "loai": "Báo chí"
+  },
+  "24h1126": {
+   "ten": "24HMoney — Novaland (NVL) đang xoay xở thế nào với gần 15.000 tỷ đồng nợ quá hạn?",
+   "ngay": "11/11/2026",
+   "url": "https://24hmoney.vn/news/novaland-nvl-dang-xoay-xo-the-nao-voi-gan-15-000-ty-dong-no-qua-han-c1a2857014.html",
+   "loai": "Tổng hợp thị trường"
+  },
+  "24h1026": {
+   "ten": "24HMoney — NVL báo tin vui: lãi 9 tháng vượt 155% kế hoạch",
+   "ngay": "31/10/2026",
+   "url": "https://24hmoney.vn/news/nvl-bao-tin-vui-lai-9-thang-vuot-155-ke-hoach-c1a2852481.html",
+   "loai": "Tổng hợp thị trường"
+  },
+  "cafef1126": {
+   "ten": "CafeF — Novaland phát thông báo nóng (gia hạn chào bán, chuyển đổi trái phiếu quốc tế)",
+   "ngay": "21/11/2026",
+   "url": "https://cafef.vn/novaland-phat-thong-bao-nong-188261120230501543.chn",
+   "loai": "Báo chí"
+  },
+  "bpl_cd": {
+   "ten": "Báo Pháp luật — Novaland (NVL) phát hành cổ phiếu cao gấp 3,4 lần thị giá để chuyển đổi trái phiếu quốc tế, gia hạn đợt chào bán",
+   "ngay": "21/11/2026",
+   "url": "https://doanhnhan.baophapluat.vn/novaland-nvl-phat-hanh-co-phieu-cao-gap-3-4-lan-thi-gia-de-chuyen-doi-trai-phieu-quoc-te-gia-han-dot-chao-ban-hon-800-trieu-co-phieu.html",
+   "loai": "Báo chí"
+  },
+  "vt1126": {
+   "ten": "VietTimes — Những chủ nợ của Novaland",
+   "ngay": "06/11/2026",
+   "url": "https://viettimes.vn/nhung-chu-no-cua-novaland-post208021.html",
+   "loai": "Báo chí"
+  },
+  "vt0926": {
+   "ten": "VietTimes — Bức tranh tài chính của công ty con mà Novaland muốn giải cứu",
+   "ngay": "29/09/2026",
+   "url": "https://viettimes.vn/buc-tranh-tai-chinh-cua-cong-ty-con-ma-novaland-muon-giai-cuu-post206412.html",
+   "loai": "Báo chí"
+  },
+  "nqs0926": {
+   "ten": "Người Quan sát — Chủ đầu tư dự án Saigon Royal Residence chậm trả trái phiếu hơn 900 tỷ đồng",
+   "ngay": "20/09/2026",
+   "url": "https://nguoiquansat.vn/chu-dau-tu-du-an-saigon-royal-residence-ben-van-don-cham-tra-trai-phieu-hon-900-ty-dong-317409.html",
+   "loai": "Báo chí"
+  },
+  "cafef0926": {
+   "ten": "CafeF — Novaland bất ngờ được \"giải cứu\" đúng ngày quan trọng",
+   "ngay": "30/09/2026",
+   "url": "https://cafef.vn/novaland-bat-ngo-duoc-giai-cuu-dung-ngay-quan-trong-188260930093253651.chn",
+   "loai": "Báo chí"
+  },
+  "bpl0726": {
+   "ten": "Báo Pháp luật — Lãi ròng Novaland (NVL) đạt gần 970 tỷ đồng trong quý II",
+   "ngay": "31/07/2026",
+   "url": "https://doanhnhan.baophapluat.vn/lai-rong-novaland-nvl-dat-gan-970-ty-dong-trong-quy-ii-nho-suc-keo-tu-doanh-thu-tai-chinh.html",
+   "loai": "Báo chí"
+  },
+  "bpl0707": {
+   "ten": "Báo Pháp luật — Cổ đông Novaland (NVL) thông qua phương án phát hành 1,7 tỷ cổ phiếu, ưu tiên thanh toán nợ",
+   "ngay": "07/07/2026",
+   "url": "https://doanhnhan.baophapluat.vn/co-dong-novaland-nvl-thong-qua-phuong-an-phat-hanh-1-7-ty-co-phieu-uu-tien-thanh-toan-no.html",
+   "loai": "Báo chí"
+  },
+  "bpl0426": {
+   "ten": "Báo Pháp luật — ĐHĐCĐ Novaland 2026: tân Chủ tịch Bùi Cao Nhật Quân nhậm chức, chốt bán 800 triệu cổ phiếu",
+   "ngay": "23/04/2026",
+   "url": "https://doanhnhan.baophapluat.vn/dhdcd-novaland-nvl-2026-tan-chu-tich-bui-cao-nhat-quan-nham-chuc-chot-ban-800-trieu-co-phieu-va-don-luc-ban-giao-2-600-can-nha.html",
+   "loai": "Báo chí"
+  },
+  "bdt0426": {
+   "ten": "Báo Đầu tư — Novaland đặt mục tiêu năm nay lãi 1.852 tỷ đồng",
+   "ngay": "03/04/2026",
+   "url": "https://baodautu.vn/novaland-dat-muc-tieu-nam-nay-lai-1852-ty-dong-d559449.html",
+   "loai": "Báo chí"
+  },
+  "ndt0326": {
+   "ten": "Nhà đầu tư — Chuyển động khối nợ vay hàng tỷ USD của Novaland (BCTC kiểm toán 2025)",
+   "ngay": "26/03/2026",
+   "url": "https://nhadautu.vn/chuyen-dong-khoi-no-vay-hang-ty-usd-cua-novaland-d103823.html",
+   "loai": "Báo chí"
+  },
+  "bpl1126": {
+   "ten": "Báo Pháp luật — Novaland (NVL) tái cơ cấu sở hữu, tổ chức liên quan Chủ tịch gom mạnh 7 triệu cổ phiếu",
+   "ngay": "11/11/2026",
+   "url": "https://doanhnhan.baophapluat.vn/novaland-nvl-tai-co-cau-so-huu-to-chuc-lien-quan-chu-tich-gom-manh-7-trieu-co-phieu.html",
+   "loai": "Báo chí"
+  },
+  "nqs1126": {
+   "ten": "Người Quan sát — Novaland: hơn 32,5 triệu cổ phiếu NVL đổi chủ, loạt giao dịch của lãnh đạo và người liên quan",
+   "ngay": "17/11/2026",
+   "url": "https://nguoiquansat.vn/novaland-hon-32-5-trieu-co-phieu-nvl-doi-chu-loat-giao-dich-dang-chu-y-tu-lanh-dao-va-nguoi-lien-quan-328674.html",
+   "loai": "Báo chí"
+  },
+  "vnb1026": {
+   "ten": "VnBusiness — Gia đình ông Bùi Thành Nhơn về sát ngưỡng mất quyền phủ quyết tại Novaland",
+   "ngay": "13/10/2026",
+   "url": "https://vnbusiness.vn/gia-dinh-ong-bui-thanh-nhon-ve-sat-nguong-mat-quyen-phu-quyet-tai-novaland.html",
+   "loai": "Báo chí"
+  },
+  "kt0326": {
+   "ten": "Kinh tế Chứng khoán — Áp lực margin chưa dứt, Novagroup bị bán giải chấp cổ phiếu NVL",
+   "ngay": "25/03/2026",
+   "url": "https://kinhtechungkhoan.vn/ap-luc-margin-chua-dut-novagroup-bi-ban-giai-chap-co-phieu-nvl-1436327.html",
+   "loai": "Báo chí"
+  },
+  "dnhn1124": {
+   "ten": "Doanh nghiệp và Hội nhập — Novaland bổ nhiệm ông Dương Văn Bắc làm Tổng Giám đốc",
+   "ngay": "01/11/2024",
+   "url": "https://doanhnghiephoinhap.vn/novaland-bo-nhiem-ong-duong-van-bac-lam-tong-giam-doc-86733.html",
+   "loai": "Báo chí"
+  }
+ },
+ "thuc_the": [
+  {
+   "id": "nvl",
+   "ten": "CTCP Tập đoàn Đầu tư Địa ốc No Va",
+   "loai": "holding",
+   "ma": "NVL",
+   "san": "HOSE",
+   "nganh": "Bất động sản",
+   "ngan": "Novaland",
+   "trungtam": true,
+   "mo_ta": "Vốn điều lệ khoảng 24.065,8 tỷ đồng, hơn 2,406 tỷ cổ phiếu sau đợt chuyển đổi trái phiếu quốc tế 11/2026."
+  },
+  {
+   "id": "novagroup",
+   "ten": "CTCP NovaGroup",
+   "loai": "holding",
+   "ngan": "NovaGroup",
+   "mo_ta": "Cổ đông lớn nhất, liên quan gia đình Chủ tịch."
+  },
+  {
+   "id": "diamond",
+   "ten": "CTCP Diamond Properties",
+   "loai": "holding",
+   "ngan": "Diamond Properties",
+   "mo_ta": "Ông Bùi Cao Nhật Quân là thành viên HĐQT."
+  },
+  {
+   "id": "btn",
+   "ten": "Bùi Thành Nhơn",
+   "loai": "ca_nhan",
+   "vai": "Nhà sáng lập; Chủ tịch Ủy ban Chiến lược – ESG"
+  },
+  {
+   "id": "bcnq",
+   "ten": "Bùi Cao Nhật Quân",
+   "loai": "ca_nhan",
+   "vai": "Chủ tịch HĐQT (từ 04/2026)"
+  },
+  {
+   "id": "ctns",
+   "ten": "Cao Thị Ngọc Sương",
+   "loai": "ca_nhan",
+   "vai": "Cổ đông, mẹ Chủ tịch HĐQT"
+  },
+  {
+   "id": "bcnqy",
+   "ten": "Bùi Cao Ngọc Quỳnh",
+   "loai": "ca_nhan",
+   "vai": "Cổ đông, em gái Chủ tịch HĐQT",
+   "an_vai": true
+  },
+  {
+   "id": "dvb",
+   "ten": "Dương Văn Bắc",
+   "loai": "ca_nhan",
+   "vai": "Tổng Giám đốc, thành viên HĐQT"
+  },
+  {
+   "id": "ntd",
+   "ten": "Công ty TNHH No Va Thảo Điền",
+   "loai": "cong_ty",
+   "ngan": "No Va Thảo Điền"
+  },
+  {
+   "id": "nsr",
+   "ten": "Công ty TNHH Đầu tư Địa ốc Nova Saigon Royal",
+   "loai": "cong_ty",
+   "ngan": "Nova Saigon Royal",
+   "mo_ta": "Chủ đầu tư Saigon Royal Residence (34–35 Bến Vân Đồn)."
+  }
+ ],
+ "quan_he": [
+  {
+   "tu": "novagroup",
+   "den": "nvl",
+   "loai": "so_huu",
+   "ty_le": 21.92,
+   "ngay": "30/10/2026",
+   "nguon": [
+    "bpl1126"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Sau khi bị bán giải chấp 780.000 cp; đăng ký bán thêm 3,1 triệu cp đến 04/12/2026, còn hơn 524 triệu cp (gần 21,8%) nếu xong (Người Quan sát 17/11 ghi đã bán hơn 3,1 triệu cp ngày 5–6/11)."
+  },
+  {
+   "tu": "diamond",
+   "den": "nvl",
+   "loai": "so_huu",
+   "ty_le": 7.71,
+   "ngay": "30/10/2026",
+   "nguon": [
+    "bpl1126",
+    "vnb1026"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Mua thỏa thuận 7 triệu cp, từ 178,44 lên 185,44 triệu cp."
+  },
+  {
+   "tu": "ctns",
+   "den": "nvl",
+   "loai": "so_huu",
+   "ty_le": 2.15,
+   "ngay": "11/11/2026",
+   "nguon": [
+    "bpl1126",
+    "nqs1126"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Hơn 51,8 triệu cp; sau đó bán gần 5,94 triệu trong 6,3 triệu cp đăng ký, ước còn khoảng 1,9%."
+  },
+  {
+   "tu": "bcnqy",
+   "den": "nvl",
+   "loai": "so_huu",
+   "ty_le": 1.5,
+   "ngay": "17/11/2026",
+   "nguon": [
+    "nqs1126"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Mua gần 27,72 triệu cp, từ 8,31 lên 36,03 triệu cp (\"khoảng 1,5%\")."
+  },
+  {
+   "tu": "dvb",
+   "den": "nvl",
+   "loai": "so_huu",
+   "ty_le": 0.215,
+   "ngay": "03/11/2026",
+   "nguon": [
+    "bpl1126",
+    "nqs1126"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Bán hơn 10,6 triệu cp ngày 2–3/11/2026, còn gần 5,2 triệu cp."
+  },
+  {
+   "tu": "bcnq",
+   "den": "nvl",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "23/04/2026",
+   "nguon": [
+    "bpl0426"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Chủ tịch HĐQT nhiệm kỳ 2026–2031"
+  },
+  {
+   "tu": "btn",
+   "den": "nvl",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "23/04/2026",
+   "nguon": [
+    "bpl0426"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Chủ tịch Ủy ban Chiến lược – ESG (thôi Chủ tịch HĐQT)"
+  },
+  {
+   "tu": "dvb",
+   "den": "nvl",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "11/2026",
+   "nguon": [
+    "dnhn1124",
+    "bpl1126"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Tổng Giám đốc (từ 11/2024), thành viên HĐQT"
+  },
+  {
+   "tu": "bcnq",
+   "den": "diamond",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "10/2026",
+   "nguon": [
+    "vnb1026",
+    "bpl1126"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Thành viên HĐQT"
+  },
+  {
+   "tu": "ctns",
+   "den": "bcnq",
+   "loai": "gia_dinh",
+   "ty_le": null,
+   "ngay": "11/2026",
+   "nguon": [
+    "bpl1126"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Mẹ – con, theo báo chí."
+  },
+  {
+   "tu": "btn",
+   "den": "bcnqy",
+   "loai": "gia_dinh",
+   "ty_le": null,
+   "ngay": "11/2026",
+   "nguon": [
+    "nqs1126"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Cha – con gái, theo báo chí."
+  },
+  {
+   "tu": "bcnq",
+   "den": "bcnqy",
+   "loai": "gia_dinh",
+   "ty_le": null,
+   "ngay": "11/2026",
+   "nguon": [
+    "nqs1126"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Anh – em gái, theo báo chí."
+  },
+  {
+   "tu": "nvl",
+   "den": "ntd",
+   "loai": "so_huu",
+   "ty_le": 99.99,
+   "ngay": "09/2026",
+   "nguon": [
+    "vt0926"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Dự kiến góp thêm 1.137 tỷ từ đợt chào bán để xử lý nợ quá hạn."
+  },
+  {
+   "tu": "nvl",
+   "den": "nsr",
+   "loai": "so_huu",
+   "ty_le": null,
+   "ngay": "09/2026",
+   "nguon": [
+    "nqs0926",
+    "cafef0926"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Công ty con; nguồn chưa nêu tỷ lệ. Dự kiến góp thêm hơn 916 tỷ từ đợt chào bán."
+  }
+ ],
+ "tai_chinh": {
+  "chinh": [
+   {
+    "chi_tieu": "Doanh thu thuần hợp nhất",
+    "gia_tri": 10215,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "vnf1126",
+     "24h1026",
+     "cafef1126"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn 10.215 tỷ\"; tăng gần 90%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế hợp nhất",
+    "gia_tri": 2874,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "vnf1126",
+     "24h1126",
+     "cafef1126"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Gần 2.874 tỷ\"; cùng kỳ lỗ hơn 1.819 tỷ; khoảng 155% kế hoạch năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 258814,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnf1126",
+     "tttc1026"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng/gần 258.815 tỷ\"",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng dư nợ vay tài chính",
+    "gia_tri": 72412.8,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnb1126",
+     "vt1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Khoảng 28% tổng tài sản; gốc quá hạn 14.975 tỷ",
+    "cach_tinh": ""
+   }
+  ],
+  "quy": [
+   {
+    "ky": "Q1/2026",
+    "gia_tri": 3587,
+    "nguon": [
+     "bpl0726"
+    ],
+    "cach_tinh": "= 6T (5.096) − Q2 (1.509)",
+    "tin_cay": "trung_binh"
+   },
+   {
+    "ky": "Q2/2026",
+    "gia_tri": 1509,
+    "nguon": [
+     "bpl0726"
+    ],
+    "ghi": "−22%"
+   },
+   {
+    "ky": "Q3/2026",
+    "gia_tri": 5120.1,
+    "nguon": [
+     "vnb1126",
+     "tttc1026"
+    ],
+    "ghi": "+204,2%"
+   }
+  ],
+  "kqkd": [
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 5120.1,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "vnb1126",
+     "tttc1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+204,2%; chuyển nhượng BĐS hơn 5.038 tỷ, dịch vụ hơn 82 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận gộp",
+    "gia_tri": 1760,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "vnf1126"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn 1.760 tỷ\"; cùng kỳ 596 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu tài chính",
+    "gia_tri": 990,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "vnf1126"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"; cùng kỳ 456 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chi phí tài chính",
+    "gia_tri": 789,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "vnf1126"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Gần\"; cùng kỳ hơn 1.448 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 1601,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "vnf1126"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn 1.601 tỷ\"",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 1102.3,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "vnb1126",
+     "tttc1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Cùng kỳ lỗ 1.153,2 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 1509,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "bpl0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−22%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 969,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "bpl0726"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Gần 969 tỷ\"; cùng kỳ lỗ 160 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 10215,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "vnf1126",
+     "24h1026"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn\"; +gần 90%. Chuyển nhượng BĐS khoảng 9.831 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu tài chính",
+    "gia_tri": 3547,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "vnf1126"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn\"",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chi phí tài chính",
+    "gia_tri": 2220,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "vnf1126"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"; cùng kỳ hơn 3.217 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 2874,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "vnf1126",
+     "24h1126"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Gần\"; cùng kỳ lỗ hơn 1.819 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lưu chuyển tiền thuần từ kinh doanh",
+    "gia_tri": -5364,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "vnf1126",
+     "cafef1126"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "Cùng kỳ âm hơn 9.081 tỷ; bài ghi 5.363–5.364",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lưu chuyển tiền thuần từ đầu tư",
+    "gia_tri": 5015,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "vnf1126"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn\"",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lãi vay đã trả",
+    "gia_tri": 3740,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "24h1126"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần kế hoạch",
+    "gia_tri": 22715,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2026",
+    "nguon": [
+     "bpl0426",
+     "bdt0426"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Gấp 3,26 lần năm 2025",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế kế hoạch",
+    "gia_tri": 1852,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2026",
+    "nguon": [
+     "bpl0426",
+     "bdt0426"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 1861.4,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "ndt0326"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "Theo BCTC kiểm toán 2025 do báo thuật lại; năm 2024 lỗ 4.394,6 tỷ",
+    "cach_tinh": ""
+   }
+  ],
+  "can_doi": [
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 258814,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnf1126",
+     "tttc1026"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "Tăng gần 8.907 tỷ so với đầu năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Hàng tồn kho",
+    "gia_tri": 157246,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "tttc1026",
+     "vnf1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "60,8% tổng tài sản; quỹ đất và BĐS đang xây chiếm 94,5%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Hàng tồn kho dùng làm tài sản bảo đảm",
+    "gia_tri": 67250,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnf1126"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"; đầu năm 63.399 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tiền và tương đương tiền",
+    "gia_tri": 3752,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnf1126"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"; đầu năm 4.352 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng nợ phải trả",
+    "gia_tri": 192485,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnf1126"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn\"; nợ ngắn hạn gần 99.850, dài hạn hơn 92.635",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Người mua trả tiền trước ngắn hạn",
+    "gia_tri": 23446,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnf1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Đầu năm 20.353 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lãi vay và lãi hợp tác đầu tư phải trả ngắn hạn",
+    "gia_tri": 14398,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnf1126"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"; tăng gần 1.857 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vay ngắn hạn",
+    "gia_tri": 29749.6,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnb1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vay dài hạn",
+    "gia_tri": 42663.2,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnb1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vốn chủ sở hữu",
+    "gia_tri": 65200,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "bpl0726"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn 65.200 tỷ\"",
+    "cach_tinh": ""
+   }
+  ],
+  "tinh_ra": [
+   {
+    "chi_tieu": "Vốn chủ sở hữu suy ra",
+    "cong_thuc": "258.814 − 192.485",
+    "ket_qua": 66329,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "tin_cay": "trung_binh",
+    "ghi_chu": "Gồm cả lợi ích cổ đông không kiểm soát."
+   },
+   {
+    "chi_tieu": "Nợ vay / vốn chủ sở hữu",
+    "cong_thuc": "72.412,8 / 66.329",
+    "ket_qua": 1.09,
+    "don_vi": "lần",
+    "ky": "30/09/2026",
+    "tin_cay": "trung_binh"
+   },
+   {
+    "chi_tieu": "Tỷ lệ hoàn thành kế hoạch LNST năm",
+    "cong_thuc": "2.874 / 1.852",
+    "ket_qua": 155.2,
+    "don_vi": "%",
+    "ky": "9T/2026"
+   },
+   {
+    "chi_tieu": "Vay dài hạn khác (ngoài ngân hàng và trái phiếu)",
+    "cong_thuc": "42.663,2 − 24.930,4 − 9.565,1",
+    "ket_qua": 8167.7,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "tin_cay": "trung_binh"
+   }
+  ],
+  "ten_quy": "Doanh thu thuần"
+ },
+ "hoat_dong": [
+  {
+   "chi_tieu": "Sản phẩm bàn giao",
+   "gia_tri": 1318,
+   "don_vi": "sản phẩm",
+   "ky": "9T/2026",
+   "nguon": [
+    "tttc1026",
+    "24h1026"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Sổ hồng đã cấp",
+   "gia_tri": 1387,
+   "don_vi": "giấy",
+   "ky": "9T/2026",
+   "nguon": [
+    "tttc1026",
+    "24h1026"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Kế hoạch bàn giao",
+   "gia_tri": 2600,
+   "don_vi": "sản phẩm",
+   "ky": "Năm 2026",
+   "nguon": [
+    "bpl0426"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "\"Hơn 2.600\"",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Kế hoạch cấp sổ hồng",
+   "gia_tri": 4300,
+   "don_vi": "giấy",
+   "ky": "Năm 2026",
+   "nguon": [
+    "bpl0426"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "\"Hơn 4.300\"",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Quỹ đất chưa khai thác",
+   "gia_tri": 2400,
+   "don_vi": "ha",
+   "ky": "04/2026",
+   "nguon": [
+    "bpl0426"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "\"Hơn 2.400 ha\"",
+   "cach_tinh": ""
+  }
+ ],
+ "su_kien": [
+  {
+   "ngay": "2024-11-01",
+   "noi_dung": "Bổ nhiệm ông Dương Văn Bắc làm Tổng Giám đốc thay ông Dennis Ng Teck Yow",
+   "loai": "quan_tri",
+   "nguon": [
+    "dnhn1124"
+   ]
+  },
+  {
+   "ngay": "2025-07-30",
+   "noi_dung": "Hoàn tất tái cấu trúc trái phiếu quốc tế, dư gốc lên 335,2 triệu USD",
+   "loai": "no",
+   "nguon": [
+    "ndt0326"
+   ]
+  },
+  {
+   "ngay": "2026-03-20",
+   "noi_dung": "NovaGroup bị bán giải chấp, còn 22,035% vốn",
+   "loai": "von",
+   "nguon": [
+    "kt0326"
+   ]
+  },
+  {
+   "ngay": "2026-04-23",
+   "noi_dung": "ĐHĐCĐ 2026: ông Bùi Cao Nhật Quân làm Chủ tịch HĐQT; kế hoạch doanh thu 22.715 tỷ, LNST 1.852 tỷ; gia hạn trái phiếu quốc tế đến 16/07/2028",
+   "loai": "quan_tri",
+   "nguon": [
+    "bpl0426"
+   ]
+  },
+  {
+   "ngay": "2026-07-07",
+   "noi_dung": "Cổ đông thông qua chào bán 800,7 triệu cp cho cổ đông hiện hữu, riêng lẻ tối đa 800 triệu cp và ESOP 111,7 triệu cp",
+   "loai": "von",
+   "nguon": [
+    "bpl0707"
+   ]
+  },
+  {
+   "ngay": "2026-09-14",
+   "noi_dung": "UBCK cấp giấy chứng nhận chào bán 800,7 triệu cp giá 10.000 đ",
+   "loai": "von",
+   "nguon": [
+    "tttc1026"
+   ]
+  },
+  {
+   "ngay": "2026-09-17",
+   "noi_dung": "Nova Saigon Royal chưa trả được hơn 916 tỷ gốc trái phiếu NSRCH2223001",
+   "loai": "no",
+   "nguon": [
+    "nqs0926"
+   ]
+  },
+  {
+   "ngay": "2026-10-30",
+   "noi_dung": "KQKD Q3/2026: doanh thu 5.120 tỷ, LNST 1.102 tỷ",
+   "loai": "ket_qua",
+   "nguon": [
+    "tttc1026",
+    "vnb1126"
+   ]
+  },
+  {
+   "ngay": "2026-10-30",
+   "noi_dung": "Diamond Properties mua 7 triệu cp, nâng sở hữu lên 7,71%",
+   "loai": "von",
+   "nguon": [
+    "bpl1126"
+   ]
+  },
+  {
+   "ngay": "2026-11-16",
+   "noi_dung": "Chuyển đổi 16 trái phiếu quốc tế thành gần 2,78 triệu cp giá 34.000 đ",
+   "loai": "no",
+   "nguon": [
+    "bpl_cd",
+    "cafef1126"
+   ]
+  },
+  {
+   "ngay": "2026-11-20",
+   "noi_dung": "Gia hạn lần hai đợt chào bán: hạn nộp tiền 28/12/2026; giấy chứng nhận chào bán gia hạn đến 11/01/2027",
+   "loai": "von",
+   "nguon": [
+    "cafef1126"
+   ]
+  }
+ ],
+ "doi_chieu": [
+  {
+   "chi_tieu": "Dư nợ vay đầu năm 2026",
+   "cac_so": [
+    [
+     "67.390 tỷ (31/12/2025, BCTC kiểm toán)",
+     "Nhà đầu tư 26/03/2026",
+     "ndt0326"
+    ],
+    [
+     "72.412,8 tỷ, \"giảm 0,21% so với đầu năm\" (ngụ ý khoảng 72.565 tỷ đầu năm)",
+     "VnBusiness 02/11/2026",
+     "vnb1126"
+    ]
+   ],
+   "ket_luan": "Lệch khoảng 5.000 tỷ, có thể do cách gộp vay bên thứ ba hoặc phân loại lại. Cần thuyết minh BCTC Q3/2026 để xác nhận."
+  },
+  {
+   "chi_tieu": "Vay ngân hàng 30/09/2026",
+   "cac_so": [
+    [
+     "32.888,9 tỷ (cộng 7.958,5 ngắn hạn + 24.930,4 dài hạn)",
+     "VnBusiness",
+     "vnb1126"
+    ],
+    [
+     "khoảng 32.555 tỷ",
+     "VietTimes",
+     "vt1126"
+    ]
+   ],
+   "ket_luan": "Chênh khoảng 334 tỷ; dùng số chi tiết của VnBusiness trong cơ cấu, ghi cả hai."
+  },
+  {
+   "chi_tieu": "Nợ gốc quá hạn",
+   "cac_so": [
+    [
+     "16.716 tỷ (30/06/2026)",
+     "VietTimes",
+     "vt0926"
+    ],
+    [
+     "14.975 tỷ (30/09/2026)",
+     "24HMoney, CafeF",
+     "24h1126"
+    ]
+   ],
+   "ket_luan": "Hai kỳ khác nhau; nợ quá hạn giảm khoảng 1.741 tỷ trong Q3."
+  }
+ ],
+ "chua_co": [
+  "LNST thuộc cổ đông công ty mẹ Q3/2026 và 9T/2026.",
+  "Vốn chủ sở hữu 30/09/2026 (hiện là số suy ra).",
+  "Kết quả đợt chào bán 800,7 triệu cp (hạn nộp tiền 28/12/2026).",
+  "Danh sách 13 lô trái phiếu sẽ trả bằng tiền chào bán.",
+  "Dư gốc trái phiếu quốc tế NVLD2126009 sau các đợt chuyển đổi 2026.",
+  "Tỷ lệ sở hữu trực tiếp của ông Bùi Thành Nhơn và ông Bùi Cao Nhật Quân năm 2026.",
+  "Tỷ lệ sở hữu tại Nova Saigon Royal và các công ty con dự án khác (Aqua City, NovaWorld)."
+ ],
+ "rui_ro": [
+  {
+   "muc": "Nợ quá hạn",
+   "noi_dung": "Gần 14.975 tỷ nợ gốc vay và trái phiếu cùng 5.241 tỷ lãi vay đã quá hạn tại 30/09/2026; mới có 2.884 tỷ được đồng ý gia hạn.",
+   "nguon": [
+    "24h1126",
+    "vnf1126"
+   ]
+  },
+  {
+   "muc": "Dòng tiền kinh doanh âm",
+   "noi_dung": "Lưu chuyển tiền kinh doanh 9 tháng âm khoảng 5.364 tỷ; tiền mặt còn khoảng 3.752 tỷ.",
+   "nguon": [
+    "vnf1126"
+   ]
+  },
+  {
+   "muc": "Phụ thuộc đợt chào bán",
+   "noi_dung": "Kế hoạch trả gốc 13 lô trái phiếu dựa vào đợt chào bán 8.007 tỷ, đã hai lần gia hạn, hạn nộp tiền 28/12/2026.",
+   "nguon": [
+    "cafef1126",
+    "cafef0926"
+   ]
+  },
+  {
+   "muc": "Khả năng hoạt động liên tục của công ty con",
+   "noi_dung": "Kiểm toán No Va Thảo Điền nêu yếu tố không chắc chắn trọng yếu về khả năng hoạt động liên tục (BCTC 2025).",
+   "nguon": [
+    "vt0926"
+   ]
+  },
+  {
+   "muc": "Lợi nhuận dựa vào thu nhập tài chính",
+   "noi_dung": "Doanh thu tài chính 9 tháng hơn 3.547 tỷ, lớn hơn lợi nhuận sau thuế.",
+   "nguon": [
+    "vnf1126"
+   ]
+  },
+  {
+   "muc": "Cổ đông lớn bị giải chấp",
+   "noi_dung": "NovaGroup liên tục bị công ty chứng khoán bán giải chấp cổ phiếu cầm cố trong năm 2026.",
+   "nguon": [
+    "kt0326",
+    "bpl1126"
+   ]
+  }
+ ],
+ "gioi_thieu": "Tập đoàn bất động sản tư nhân lớn tại TP.HCM, chủ các dự án Aqua City, NovaWorld Phan Thiet, NovaWorld Ho Tram, The Grand Manhattan. Gia đình nhà sáng lập Bùi Thành Nhơn cùng NovaGroup và Diamond Properties nắm khoảng 40% vốn. Đang tái cấu trúc khoảng 72.400 tỷ đồng nợ vay, trong đó gần 15.000 tỷ nợ gốc quá hạn; năm 2026 có lãi trở lại nhờ bàn giao dự án và thu nhập tài chính.",
+ "kiem_soat": {
+  "nhom": [
+   "novagroup",
+   "diamond",
+   "ctns",
+   "bcnqy"
+  ],
+  "ten_nhom": "Gia đình ông Bùi Thành Nhơn và tổ chức liên quan",
+  "chu_thich_co_dong": "Tỷ lệ theo các báo cáo giao dịch cổ đông lớn, nội bộ từ 30/10 đến 17/11/2026.",
+  "nguon_co_dong": [
+   "bpl1126",
+   "nqs1126"
+  ],
+  "ghi_chu": "VnBusiness (13/10/2026) ghi cả nhóm gia đình nắm khoảng 39,75%, sát ngưỡng 36% (quyền phủ quyết). Bốn cổ đông liệt kê cộng lại khoảng 33,3%; phần chênh là sở hữu trực tiếp của ông Nhơn, ông Quân và người liên quan khác mà nguồn không nêu riêng. Tỷ lệ sẽ thay đổi sau đợt chào bán 800,7 triệu cp (hạn nộp tiền 28/12/2026).",
+  "nguon": [
+   "vnb1026"
+  ]
+ },
+ "no_vay": {
+  "tieu_de": "Nợ vay, trái phiếu và tái cấu trúc",
+  "chu_thich": "Dư nợ vay gần như không đổi trong năm 2026; gần 15.000 tỷ nợ gốc và 5.241 tỷ lãi quá hạn đang đàm phán gia hạn. Nguồn trả nợ chính là đợt chào bán 800,7 triệu cổ phiếu, hoán đổi nợ thành cổ phần và bán tài sản.",
+  "co_cau": {
+   "ky": "30/09/2026",
+   "chu_thich": "Theo BCTC hợp nhất Q3/2026 do báo chí thuật lại.",
+   "nguon": [
+    "vnb1126",
+    "vt1126",
+    "cafef1126",
+    "24h1126"
+   ],
+   "dong": [
+    [
+     "Tổng dư nợ vay tài chính",
+     "72.412,8 tỷ",
+     [
+      "vnb1126",
+      "vt1126"
+     ],
+     "cao",
+     false
+    ],
+    [
+     "Vay ngắn hạn",
+     "29.749,6 tỷ (trái phiếu 12.503,4; bên thứ ba 9.259,3; ngân hàng 7.958,5)",
+     [
+      "vnb1126"
+     ],
+     "cao",
+     false
+    ],
+    [
+     "Vay dài hạn",
+     "42.663,2 tỷ (ngân hàng 24.930,4; trái phiếu 9.565,1)",
+     [
+      "vnb1126"
+     ],
+     "cao",
+     false
+    ],
+    [
+     "Trái phiếu trong nước và quốc tế",
+     "khoảng 22.069 tỷ",
+     [
+      "cafef1126",
+      "vt1126"
+     ],
+     "trung_binh",
+     false
+    ],
+    [
+     "Vay ngân hàng",
+     "khoảng 32.555 tỷ (MB hơn 9.900; VPBank hơn 8.900; TPBank 4.525; VietinBank 2.551; PVcomBank 2.407; MSB 1.843)",
+     [
+      "vt1126"
+     ],
+     "trung_binh",
+     false
+    ],
+    [
+     "Nợ gốc vay và trái phiếu quá hạn",
+     "14.975 tỷ (30/06/2026: 16.716 tỷ)",
+     [
+      "24h1126",
+      "cafef1126",
+      "vt0926"
+     ],
+     "cao",
+     true
+    ],
+    [
+     "Lãi vay quá hạn",
+     "5.241 tỷ",
+     [
+      "vnf1126",
+      "24h1126",
+      "vt1126"
+     ],
+     "cao",
+     true
+    ],
+    [
+     "Nợ gốc được đồng ý gia hạn",
+     "2.884 tỷ",
+     [
+      "24h1126"
+     ],
+     "cao",
+     false
+    ],
+    [
+     "Dư nợ vay 31/12/2025 (BCTC kiểm toán)",
+     "67.390 tỷ; trái phiếu trong nước 25.041 tỷ; vay ngân hàng 27.181 tỷ",
+     [
+      "ndt0326"
+     ],
+     "trung_binh",
+     false
+    ]
+   ],
+   "ghi": "Hai cách cộng vay ngân hàng (VnBusiness 32.888,9 và VietTimes 32.555) lệch nhau; xem đối chiếu."
+  },
+  "chu_thich_tp": "Các lô trái phiếu và khoản vay chuyển đổi do báo chí nêu năm 2026. Danh sách 13 lô trái phiếu sẽ trả bằng tiền chào bán chưa được công bố chi tiết.",
+  "nguon_tp": [
+   "bpl_cd",
+   "cafef1126",
+   "vt0926",
+   "nqs0926"
+  ],
+  "trai_phieu": [
+   {
+    "ma": "NVLD2126009",
+    "loai": "Trái phiếu chuyển đổi quốc tế",
+    "quy_mo": "300 triệu USD (1.500 TP × 200.000 USD); dư gốc 305,4 triệu USD cuối 2025 sau tái cấu trúc",
+    "lai": "5,25%/năm",
+    "dao_han": "16/07/2028 (gia hạn)",
+    "bao_dam": "—",
+    "trang_thai": "Đang lưu hành; chuyển đổi dần sang cổ phiếu giá 34.000 đ/cp (tỷ giá cố định 24.960 đ/USD): 15 TP ngày 31/03/2026, 10 TP ngày 06/10/2026, 16 TP (3,79 triệu USD) ngày 16/11/2026",
+    "nguon": [
+     "bpl_cd",
+     "cafef1126",
+     "ndt0326",
+     "bdt0426",
+     "bpl0426"
+    ]
+   },
+   {
+    "ma": "NTDCH2227001",
+    "loai": "Riêng lẻ, No Va Thảo Điền phát hành 05/09/2022",
+    "quy_mo": "2.300 tỷ",
+    "lai": "—",
+    "dao_han": "05/09/2027",
+    "bao_dam": "—",
+    "trang_thai": "Chậm trả: đến 25/09/2026 còn nợ 1.020 tỷ gốc và hơn 86 tỷ lãi; đại diện trái chủ yêu cầu mua lại trước hạn",
+    "nguon": [
+     "vt0926"
+    ]
+   },
+   {
+    "ma": "NSRCH2223001",
+    "loai": "Riêng lẻ, Nova Saigon Royal phát hành 17/03/2022",
+    "quy_mo": "1.000 tỷ",
+    "lai": "—",
+    "dao_han": "17/09/2023 (gốc ban đầu)",
+    "bao_dam": "—",
+    "trang_thai": "Chậm trả: hơn 916 tỷ gốc còn lại đến hạn 17/09/2026 chưa thu xếp được, đang đàm phán",
+    "nguon": [
+     "nqs0926"
+    ]
+   },
+   {
+    "ma": "—",
+    "loai": "Khoản vay chuyển đổi (huy động 2025)",
+    "quy_mo": "2.500 tỷ",
+    "lai": "—",
+    "dao_han": "3 năm",
+    "bao_dam": "—",
+    "trang_thai": "Đang lưu hành",
+    "nguon": [
+     "bdt0426"
+    ]
+   }
+  ]
+ }
+}

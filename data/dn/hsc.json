@@ -1,0 +1,850 @@
+{
+ "phien_ban": "2026-12-22",
+ "ten": "CTCP Chứng khoán Thành phố Hồ Chí Minh",
+ "ma": "HCM",
+ "san": "HOSE",
+ "luu_y": "Chỉ dùng thông tin đã công bố công khai. Không phải khuyến nghị đầu tư.",
+ "nguon": {
+  "vnf1026": {
+   "ten": "VietnamFinance — Lợi nhuận quý III suy giảm, HSC còn cách xa mục tiêu năm 2026",
+   "ngay": "21/10/2026",
+   "url": "https://vietnamfinance.vn/loi-nhuan-quy-iii-lao-doc-hsc-con-cach-xa-muc-tieu-nam-2026-d152364.html",
+   "loai": "Báo chí"
+  },
+  "bpl1026": {
+   "ten": "Báo Pháp luật — Chứng khoán HSC (HCM) giảm lãi quý 3, mảng cho vay ký quỹ giữ vai trò chủ lực",
+   "ngay": "21/10/2026",
+   "url": "https://doanhnhan.baophapluat.vn/chung-khoan-hsc-hcm-giam-lai-quy-3-mang-cho-vay-ky-quy-giu-vai-tro-chu-luc.html",
+   "loai": "Báo chí"
+  },
+  "bpl1126": {
+   "ten": "Báo Pháp luật — Chứng khoán HSC (HCM) đổ thêm 2.700 tỷ vào cho vay margin, lợi nhuận quý 3 giảm sâu",
+   "ngay": "06/11/2026",
+   "url": "https://doanhnhan.baophapluat.vn/chung-khoan-hsc-hcm-do-them-2-700-ty-dong-vao-cho-vay-margin-loi-nhuan-quy-3-bat-ngo-giam-sau.html",
+   "loai": "Báo chí"
+  },
+  "cafef1126": {
+   "ten": "CafeF — HSC đã giải ngân xong gần 2.700 tỷ huy động từ cổ phiếu",
+   "ngay": "06/11/2026",
+   "url": "https://cafef.vn/hsc-da-giai-ngan-xong-gan-2700-ty-dong-huy-dong-tu-co-phieu-188261106154804445.chn",
+   "loai": "Báo chí"
+  },
+  "bpl0826": {
+   "ten": "Báo Pháp luật — Chứng khoán HSC (HCM) lãi bán niên tăng 35%, Tổng Giám đốc nhận lương 800 triệu mỗi tháng",
+   "ngay": "18/08/2026",
+   "url": "https://doanhnhan.baophapluat.vn/chung-khoan-hsc-hcm-lai-ban-nien-tang-35-tong-giam-doc-nhan-luong-800-trieu-dong-moi-thang.html",
+   "loai": "Báo chí"
+  },
+  "bpl0726": {
+   "ten": "Báo Pháp luật — Lãi sau thuế quý II/2026 tăng 40%, Chứng khoán HSC (HCM) đẩy mạnh rót vốn vào cổ phiếu FPT",
+   "ngay": "21/07/2026",
+   "url": "https://doanhnhan.baophapluat.vn/lai-sau-thue-quy-ii-2026-tang-40-chung-khoan-hsc-hcm-day-manh-rot-von-vao-co-phieu-fpt.html",
+   "loai": "Báo chí"
+  },
+  "tttc0426": {
+   "ten": "Thị trường Tài chính Tiền tệ — Quý I, HSC báo lãi 363 tỷ đồng, tăng 28% so với cùng kỳ",
+   "ngay": "20/04/2026",
+   "url": "https://thitruongtaichinhtiente.vn/quy-i-hsc-bao-lai-363-ty-dong-tang-28-so-voi-cung-ky-nam-2025-82288.html",
+   "loai": "Báo chí"
+  },
+  "hsc0426": {
+   "ten": "HSC — HSC tổ chức thành công Đại hội cổ đông năm 2026",
+   "ngay": "23/04/2026",
+   "url": "https://www.hsc.com.vn/en/hsc-to-chuc-thanh-cong-dai-hoi-co-dong-nam-2026",
+   "loai": "Doanh nghiệp tự công bố"
+  },
+  "bpl0426": {
+   "ten": "Báo Pháp luật — Chứng khoán HSC (HCM) chốt mục tiêu lãi 2.302 tỷ, tăng vốn và lập công ty con tại VIFC-HCMC",
+   "ngay": "04/04/2026",
+   "url": "https://doanhnhan.baophapluat.vn/chung-khoan-hsc-hcm-chot-muc-tieu-lai-2-302-ty-dong-don-luc-tang-von-va-lap-cong-ty-con-tai-vifc-hcmc.html",
+   "loai": "Báo chí"
+  },
+  "bctn25": {
+   "ten": "HSC — Báo cáo thường niên năm 2025 (bản lưu Vietstock)",
+   "ngay": "03/04/2026",
+   "url": "https://static2.vietstock.vn/vietstock/2026/4/3/20260403___hcm___bao_cao_thuong_nien_nam_2025.pdf",
+   "loai": "Doanh nghiệp tự công bố"
+  },
+  "ma0626": {
+   "ten": "Mekong ASEAN — Chuyển dịch sở hữu tại Chứng khoán HSC",
+   "ngay": "03/06/2026",
+   "url": "https://mekongasean.vn/chuyen-dich-so-huu-tai-chung-khoan-hsc-55883.html",
+   "loai": "Báo chí"
+  },
+  "vnb0626": {
+   "ten": "VnBusiness — 224 triệu cổ phiếu HCM sang tay, dấu hiệu tái cơ cấu cổ đông trước đợt tăng vốn lớn?",
+   "ngay": "04/06/2026",
+   "url": "https://vnbusiness.vn/224-trieu-co-phieu-hcm-sang-tay-dau-hieu-tai-co-cau-co-dong-truoc-dot-tang-von-lon.html",
+   "loai": "Báo chí"
+  },
+  "sb0826": {
+   "ten": "Stockbiz (theo Nhịp sống thị trường) — Dragon Capital dự chi hơn 850 tỷ mua thêm 85 triệu cổ phiếu HCM",
+   "ngay": "18/08/2026",
+   "url": "https://stockbiz.vn/tin-tuc/hcm-dragon-capital-du-chi-hon-850-ty-dong-mua-them-85-trieu-co-phieu-hcm/41473390",
+   "loai": "Tổng hợp thị trường"
+  },
+  "vne0826": {
+   "ten": "VnEconomy — HFIC dự chi 304 tỷ mua cổ phiếu của HCM",
+   "ngay": "13/08/2026",
+   "url": "https://vneconomy.vn/hifc-du-chi-304-ty-mua-co-phieu-esop-cua-hcm.htm",
+   "loai": "Báo chí"
+  },
+  "dnse0926": {
+   "ten": "DNSE (tổng hợp) — HSC hé lộ 9 nhà đầu tư trong đợt chào bán 200 triệu cổ phiếu riêng lẻ",
+   "ngay": "24/09/2026",
+   "url": "https://www.dnse.com.vn/senses/tin-tuc/hsc-he-lo-9-nha-dau-tu-trong-dot-chao-ban-200-trieu-co-phieu-rieng-le-35287166",
+   "loai": "Tổng hợp thị trường"
+  },
+  "dnse0926b": {
+   "ten": "DNSE (tổng hợp) — Chứng khoán HSC huy động thêm 4.600 tỷ cho vay margin, ông Trần Quí Thanh góp 920 tỷ",
+   "ngay": "27/09/2026",
+   "url": "https://www.dnse.com.vn/senses/tin-tuc/chung-khoan-hsc-huy-dong-them-4600-ty-cho-vay-margin-ong-tran-qui-thanh-gop-920-ty-35287317",
+   "loai": "Tổng hợp thị trường"
+  },
+  "vt0926": {
+   "ten": "VietTimes — Ông Trần Quí Thanh xuất hiện tại Chứng khoán HSC, dự kiến chi 920 tỷ mua cổ phiếu",
+   "ngay": "26/09/2026",
+   "url": "https://viettimes.vn/ong-tran-qui-thanh-xuat-hien-tai-chung-khoan-hsc-du-kien-chi-920-ty-mua-co-phieu-post206289.html",
+   "loai": "Báo chí"
+  },
+  "dnse1025": {
+   "ten": "DNSE (tổng hợp) — Biến động cơ cấu cổ đông tại HSC sau đợt chào bán cổ phiếu",
+   "ngay": "04/10/2025",
+   "url": "https://www.dnse.com.vn/senses/tin-tuc/bien-dong-co-cau-co-dong-tai-hsc-sau-dot-chao-ban-co-phieu-35137900",
+   "loai": "Tổng hợp thị trường"
+  },
+  "tbtc1026": {
+   "ten": "Thời báo Tài chính — Thị phần môi giới quý III: VPS giữ ngôi đầu, SSI và TCBS bám sát",
+   "ngay": "05/10/2026",
+   "url": "https://thoibaotaichinhvietnam.vn/thi-phan-moi-gioi-quy-iii-vps-giu-ngoi-dau-ssi-va-tcbs-bam-sat-204889.html",
+   "loai": "Báo chí"
+  }
+ },
+ "thuc_the": [
+  {
+   "id": "hcm",
+   "ten": "CTCP Chứng khoán Thành phố Hồ Chí Minh",
+   "loai": "cong_ty",
+   "ma": "HCM",
+   "san": "HOSE",
+   "nganh": "Chứng khoán",
+   "ngan": "HSC",
+   "trungtam": true,
+   "mo_ta": "Vốn điều lệ 13.729 tỷ đồng (09/2026, sau chào bán 270 triệu cổ phiếu cho cổ đông và ESOP); cuối 2025 là 10.808 tỷ."
+  },
+  {
+   "id": "dcm",
+   "ten": "Dragon Capital Markets Limited",
+   "loai": "holding",
+   "ngan": "Dragon Capital Markets",
+   "nuoc_ngoai": true,
+   "mo_ta": "Thành viên nhóm Dragon Capital; cổ đông chiến lược có người đại diện trong HĐQT."
+  },
+  {
+   "id": "hfic",
+   "ten": "Công ty Đầu tư Tài chính Nhà nước TP.HCM (HFIC)",
+   "loai": "nha_nuoc",
+   "ngan": "HFIC",
+   "mo_ta": "Cổ đông Nhà nước có người đại diện trong HĐQT."
+  },
+  {
+   "id": "jny",
+   "ten": "Johan Nyvene",
+   "loai": "ca_nhan",
+   "vai": "Chủ tịch HĐQT"
+  },
+  {
+   "id": "lam",
+   "ten": "Lê Anh Minh",
+   "loai": "ca_nhan",
+   "vai": "Phó Chủ tịch HĐQT"
+  },
+  {
+   "id": "thg",
+   "ten": "Trịnh Hoài Giang",
+   "loai": "ca_nhan",
+   "vai": "Tổng Giám đốc"
+  }
+ ],
+ "quan_he": [
+  {
+   "tu": "dcm",
+   "den": "hcm",
+   "loai": "so_huu",
+   "ty_le": 31.48,
+   "ngay": "25/03/2026",
+   "nguon": [
+    "ma0626",
+    "vnb0626"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Hơn 340,2 triệu cổ phiếu theo danh sách chốt 25/03/2026. Đăng ký mua thêm khoảng 85 triệu cổ phiếu quyền mua 09/2026, dự kiến giữ 31,51% (Stockbiz 18/08/2026)."
+  },
+  {
+   "tu": "hfic",
+   "den": "hcm",
+   "loai": "so_huu",
+   "ty_le": 11.25,
+   "ngay": "25/03/2026",
+   "nguon": [
+    "ma0626",
+    "vnb0626",
+    "vne0826",
+    "dnse0926"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "121,6 triệu cổ phiếu; trước đợt chào bán 10/2025 là 16,88%. Đăng ký mua 30,4 triệu cổ phiếu quyền mua 2026 (≈152 triệu cp) và 23 triệu cổ phiếu riêng lẻ, dự kiến nắm 11,13% sau đợt riêng lẻ."
+  },
+  {
+   "tu": "thg",
+   "den": "hcm",
+   "loai": "so_huu",
+   "ty_le": 0.56,
+   "ngay": "06/2026",
+   "nguon": [
+    "bpl0826"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "6 triệu cổ phiếu sở hữu trực tiếp."
+  },
+  {
+   "tu": "jny",
+   "den": "hcm",
+   "loai": "so_huu",
+   "ty_le": 0.27,
+   "ngay": "06/2026",
+   "nguon": [
+    "bpl0826"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Khoảng 2,9 triệu cổ phiếu."
+  },
+  {
+   "tu": "jny",
+   "den": "hcm",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "04/2026",
+   "nguon": [
+    "ma0626",
+    "bctn25"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Giữ chức từ 2021; HĐQT nhiệm kỳ 2026–2030 bầu tại ĐHĐCĐ 23/04/2026.",
+   "chuc": "Chủ tịch HĐQT"
+  },
+  {
+   "tu": "lam",
+   "den": "hcm",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "2025",
+   "nguon": [
+    "bctn25"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Theo báo cáo thường niên 2025; chưa có xác nhận chức danh trong nhiệm kỳ 2026–2030.",
+   "chuc": "Phó Chủ tịch HĐQT"
+  },
+  {
+   "tu": "thg",
+   "den": "hcm",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "10/01/2025",
+   "nguon": [
+    "bctn25",
+    "hsc0426"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Tái bổ nhiệm 10/01/2025.",
+   "chuc": "Tổng Giám đốc"
+  }
+ ],
+ "tai_chinh": {
+  "chinh": [
+   {
+    "chi_tieu": "Doanh thu hoạt động",
+    "gia_tri": 3945.4,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1126"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Gần 3.945,4 tỷ\", +5,6%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 1075,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "vnf1026"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\", +4,6%; 46,7% kế hoạch",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Dư nợ cho vay ký quỹ",
+    "gia_tri": 29170,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnf1026",
+     "bpl1026"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"; 67,8% tổng tài sản",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Thị phần môi giới HOSE",
+    "gia_tri": 6.1,
+    "don_vi": "%",
+    "ky": "Q3/2026",
+    "nguon": [
+     "tbtc1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Hạng 5",
+    "cach_tinh": ""
+   }
+  ],
+  "quy": [
+   {
+    "ky": "Q1/2026",
+    "gia_tri": 363,
+    "nguon": [
+     "tttc0426"
+    ],
+    "ghi": "+28%"
+   },
+   {
+    "ky": "Q2/2026",
+    "gia_tri": 341,
+    "nguon": [
+     "bpl0826",
+     "tttc0426"
+    ],
+    "cach_tinh": "= 6T (704) − Q1 (363)",
+    "tin_cay": "trung_binh"
+   },
+   {
+    "ky": "Q3/2026",
+    "gia_tri": 371,
+    "nguon": [
+     "vnf1026"
+    ],
+    "ghi": "−32,5%"
+   }
+  ],
+  "kqkd": [
+   {
+    "chi_tieu": "Doanh thu hoạt động",
+    "gia_tri": 1243.6,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1126"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Gần 1.243,6 tỷ\", −25,3%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 371,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "vnf1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−32,5%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 297.2,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1126",
+     "bpl1026",
+     "vnf1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−32,5%; +9% so với Q2",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu cho vay và phải thu",
+    "gia_tri": 757.7,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1126",
+     "vnf1026"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "+18,1%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chi phí đi vay",
+    "gia_tri": 508.1,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1126",
+     "vnf1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Cùng kỳ ≈391,3 tỷ; +30%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu môi giới",
+    "gia_tri": 152,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1026",
+     "bpl1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−70% (cùng kỳ 507 tỷ); lãi thuần môi giới ≈6,7 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lãi thuần tự doanh",
+    "gia_tri": 58,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1026",
+     "bpl1126"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "−12%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 861.1,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1126",
+     "bpl1026",
+     "vnf1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Xấp xỉ cùng kỳ; 46,8% kế hoạch LNST",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu cho vay",
+    "gia_tri": 2289,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+38%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lãi từ tài sản FVTPL",
+    "gia_tri": 746,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−21%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu môi giới",
+    "gia_tri": 673,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−26%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 704,
+    "don_vi": "tỷ đồng",
+    "ky": "6T/2026",
+    "nguon": [
+     "bpl0826"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+35%; LNST 564 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu hoạt động",
+    "gia_tri": 1280,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1/2026",
+    "nguon": [
+     "tttc0426"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+48%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Kế hoạch lợi nhuận trước thuế",
+    "gia_tri": 2302,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2026",
+    "nguon": [
+     "hsc0426",
+     "bpl0426"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+56%; doanh thu kế hoạch 6.570 tỷ (+50%); LNST kế hoạch 1.841 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 1474,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "bpl0426"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+14%; doanh thu 4.366 tỷ",
+    "cach_tinh": ""
+   }
+  ],
+  "can_doi": [
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 43044.4,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1126",
+     "vnf1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−7,4% từ đầu năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vốn chủ sở hữu",
+    "gia_tri": 14505,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnf1026"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "Gần như không đổi; gần 2.919 tỷ tiền mua cổ phiếu chào bán còn ghi ở phải trả khác",
+    "cach_tinh": "Khớp với tổng tài sản − nợ phải trả = 43.044,4 − 28.539,3 = 14.505,1"
+   },
+   {
+    "chi_tieu": "Nợ phải trả",
+    "gia_tri": 28539.3,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1126",
+     "vnf1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−10,7%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tài sản FVTPL",
+    "gia_tri": 9363,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnf1026",
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Cuối 2025 ≈13.766 tỷ; trong đó trái phiếu 8.162 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tiền và tương đương tiền",
+    "gia_tri": 2134,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnf1026",
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Cuối 2025: 1.329 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Đầu tư nắm giữ đến ngày đáo hạn",
+    "gia_tri": 2058,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnf1026"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "Chủ yếu tiền gửi có kỳ hạn",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vốn điều lệ",
+    "gia_tri": 13729,
+    "don_vi": "tỷ đồng",
+    "ky": "09/2026",
+    "nguon": [
+     "dnse0926b"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Trước đợt riêng lẻ 200 triệu cp; cuối 2025: 10.808 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 40467,
+    "don_vi": "tỷ đồng",
+    "ky": "31/03/2026",
+    "nguon": [
+     "tttc0426"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Vốn chủ sở hữu 14.402 tỷ",
+    "cach_tinh": ""
+   }
+  ],
+  "tinh_ra": [],
+  "ten_quy": "Lợi nhuận trước thuế"
+ },
+ "hoat_dong": [],
+ "su_kien": [
+  {
+   "ngay": "2025-09-30",
+   "noi_dung": "Kết thúc chào bán cho cổ đông, phân phối gần 360 triệu cổ phiếu; HFIC không mua, tỷ lệ giảm từ 16,88% xuống 11,25%",
+   "loai": "von",
+   "nguon": [
+    "dnse1025"
+   ]
+  },
+  {
+   "ngay": "2026-03-25",
+   "noi_dung": "Chốt danh sách cổ đông: Dragon Capital Markets 31,48%, HFIC 11,25%",
+   "loai": "co_dong",
+   "nguon": [
+    "ma0626"
+   ]
+  },
+  {
+   "ngay": "2026-04-20",
+   "noi_dung": "KQKD quý I: LNTT 363 tỷ, +28%",
+   "loai": "ket_qua",
+   "nguon": [
+    "tttc0426"
+   ]
+  },
+  {
+   "ngay": "2026-04-23",
+   "noi_dung": "ĐHĐCĐ 2026: kế hoạch LNTT 2.302 tỷ, tăng vốn khoảng 5.000 tỷ, bầu HĐQT 2026–2030, lập công ty con 100% vốn (dự kiến 800 tỷ) tại Trung tâm tài chính quốc tế TP.HCM",
+   "loai": "quan_tri",
+   "nguon": [
+    "hsc0426",
+    "bpl0426"
+   ]
+  },
+  {
+   "ngay": "2026-06-03",
+   "noi_dung": "Gần 21 triệu cổ phiếu sang tay qua thỏa thuận; từ đầu quý II khoảng 224 triệu cổ phiếu (≈20,7% vốn) được thỏa thuận",
+   "loai": "co_dong",
+   "nguon": [
+    "ma0626",
+    "vnb0626"
+   ]
+  },
+  {
+   "ngay": "2026-07-17",
+   "noi_dung": "Chốt danh sách quyền mua cổ phiếu tỷ lệ 4:1, giá 10.000 đồng",
+   "loai": "von",
+   "nguon": [
+    "sb0826"
+   ]
+  },
+  {
+   "ngay": "2026-09-22",
+   "noi_dung": "Hoàn tất bán gần 270 triệu cổ phiếu cho cổ đông, thu ròng khoảng 2.699,8 tỷ; HĐQT duyệt chào bán riêng lẻ 200 triệu cổ phiếu giá 23.000 đồng cho 9 nhà đầu tư",
+   "loai": "von",
+   "nguon": [
+    "bpl1126",
+    "vt0926",
+    "dnse0926"
+   ]
+  },
+  {
+   "ngay": "2026-10-21",
+   "noi_dung": "KQKD 9 tháng: LNTT khoảng 1.075 tỷ, quý III giảm 32,5%",
+   "loai": "ket_qua",
+   "nguon": [
+    "vnf1026",
+    "bpl1026"
+   ]
+  },
+  {
+   "ngay": "2026-11-06",
+   "noi_dung": "Báo cáo đã giải ngân xong tiền chào bán vào cho vay ký quỹ (30/09–30/10/2026)",
+   "loai": "von",
+   "nguon": [
+    "cafef1126",
+    "bpl1126"
+   ]
+  }
+ ],
+ "doi_chieu": [
+  {
+   "chi_tieu": "Tăng trưởng LNST quý II/2026",
+   "cac_so": [
+    [
+     "hơn 40%",
+     "Báo Pháp luật 21/07/2026",
+     "bpl0726"
+    ],
+    [
+     "42%",
+     "Báo Pháp luật 18/08/2026",
+     "bpl0826"
+    ]
+   ],
+   "ket_luan": "Cùng số LNST 273 tỷ; khác cách làm tròn. Dùng 42% là số cụ thể hơn."
+  },
+  {
+   "chi_tieu": "Kế hoạch doanh thu 2026",
+   "cac_so": [
+    [
+     "6.570 tỷ",
+     "HSC (thông cáo ĐHĐCĐ)",
+     "hsc0426"
+    ],
+    [
+     "6.567 tỷ",
+     "Báo Pháp luật (tài liệu trước ĐHĐCĐ)",
+     "bpl0426"
+    ]
+   ],
+   "ket_luan": "Chênh do làm tròn; dùng số của HSC."
+  }
+ ],
+ "chua_co": [
+  "Kết quả đợt chào bán riêng lẻ 200 triệu cổ phiếu (HFIC, ông Trần Quí Thanh và 7 cá nhân khác) và vốn điều lệ sau đợt này.",
+  "Danh sách cổ đông lớn sau các đợt phát hành 09/2026 (tỷ lệ chính thức của Dragon Capital Markets, HFIC).",
+  "Danh sách HĐQT nhiệm kỳ 2026–2030.",
+  "Tên và tình trạng thành lập công ty con tại Trung tâm tài chính quốc tế TP.HCM.",
+  "LNTT riêng quý II/2026 do công ty công bố (hiện là số tự tính).",
+  "Lưu chuyển tiền tệ 9T/2026."
+ ],
+ "rui_ro": [
+  {
+   "muc": "Môi giới gần như hòa vốn",
+   "noi_dung": "Doanh thu môi giới quý III giảm khoảng 70% theo thanh khoản thị trường, chi phí nghiệp vụ giảm chậm hơn; lãi thuần môi giới chỉ còn khoảng 7 tỷ.",
+   "nguon": [
+    "vnf1026",
+    "bpl1026"
+   ]
+  },
+  {
+   "muc": "Chi phí vốn tăng",
+   "noi_dung": "Chi phí đi vay quý III tăng 30% lên khoảng 508 tỷ, nhanh hơn mức tăng 18% của doanh thu cho vay, thu hẹp chênh lệch lãi.",
+   "nguon": [
+    "vnf1026",
+    "bpl1126"
+   ]
+  },
+  {
+   "muc": "Tập trung vào cho vay ký quỹ",
+   "noi_dung": "Dư nợ ký quỹ khoảng 29.170 tỷ, bằng 67,8% tổng tài sản.",
+   "nguon": [
+    "vnf1026"
+   ]
+  },
+  {
+   "muc": "Áp lực kế hoạch năm",
+   "noi_dung": "Sau 9 tháng mới đạt khoảng 46,7% kế hoạch LNTT; quý IV cần khoảng 1.227 tỷ, gấp hơn 3,3 lần quý III.",
+   "nguon": [
+    "vnf1026"
+   ]
+  }
+ ],
+ "gioi_thieu": "Một trong những công ty chứng khoán lâu đời nhất Việt Nam, đứng thứ 5 thị phần môi giới HOSE quý III/2026. Dragon Capital Markets Limited (cổ đông chiến lược) nắm khoảng 31,5% và HFIC (cổ đông Nhà nước của TP.HCM) khoảng 11%. Năm 2026 công ty tăng vốn mạnh để mở rộng cho vay ký quỹ, mảng đang tạo phần lớn doanh thu.",
+ "kiem_soat": {
+  "nhom": [
+   "dcm",
+   "hfic"
+  ],
+  "ten_nhom": "Dragon Capital Markets và HFIC",
+  "chu_thich_co_dong": "Danh sách chốt 25/03/2026.",
+  "nguon_co_dong": [
+   "ma0626",
+   "vnb0626"
+  ],
+  "ghi_chu": "Hai cổ đông lớn cộng lại khoảng 42,7%. Đây là hai bên độc lập (cổ đông chiến lược nước ngoài và cổ đông Nhà nước), cùng có người đại diện trong HĐQT; nguồn không nêu thỏa thuận chung.",
+  "nguon": [
+   "bctn25"
+  ]
+ },
+ "no_vay": {
+  "chu_thich": "Nợ vay chủ yếu là vay ngắn hạn để tài trợ cho vay ký quỹ; các nguồn đã đọc không nêu trái phiếu do HSC phát hành.",
+  "co_cau": {
+   "ky": "30/09/2026",
+   "chu_thich": "Theo báo chí dẫn BCTC quý III/2026.",
+   "nguon": [
+    "bpl1026",
+    "vnf1026"
+   ],
+   "dong": [
+    [
+     "Vay ngắn hạn",
+     "22.456 tỷ",
+     [
+      "bpl1026",
+      "vnf1026"
+     ]
+    ],
+    [
+     "Vay ngắn hạn 30/06/2026",
+     "Khoảng 26.000 tỷ (cuối 2025 khoảng 30.000 tỷ)",
+     [
+      "bpl0726"
+     ],
+     "trung_binh"
+    ],
+    [
+     "Tổng nợ phải trả",
+     "28.539,3 tỷ",
+     [
+      "bpl1126",
+      "vnf1026"
+     ]
+    ]
+   ]
+  },
+  "trai_phieu": []
+ }
+}

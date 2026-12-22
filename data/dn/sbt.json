@@ -1,0 +1,1381 @@
+{
+ "phien_ban": "2026-12-22",
+ "ten": "CTCP Thành Thành Công – Biên Hòa",
+ "ma": "SBT",
+ "san": "HOSE",
+ "luu_y": "Chỉ dùng thông tin đã công bố công khai. Không phải khuyến nghị đầu tư.",
+ "nguon": {
+  "cf1126": {
+   "ten": "CafeF — Doanh thu tăng trưởng trong quý I, AgriS củng cố nền tảng cho mục tiêu tăng trưởng đến niên độ 2030–2031",
+   "ngay": "03/11/2026",
+   "url": "https://cafef.vn/doanh-thu-tang-truong-truong-trong-quy-i-agris-cung-co-nen-tang-cho-muc-tieu-tang-truong-den-nien-do-20302031-188261103095451745.chn",
+   "loai": "Báo chí"
+  },
+  "vs1126": {
+   "ten": "Vietstock — ĐHĐCĐ AgriS (SBT): Mở rộng hệ sinh thái nông nghiệp, mục tiêu tăng trưởng dài hạn",
+   "ngay": "03/11/2026",
+   "url": "https://vietstock.vn/2026/11/dhdcd-agris-sbt-mo-rong-he-sinh-thai-nong-nghiep-muc-tieu-tang-truong-dai-han-737-1510716.htm",
+   "loai": "Báo chí"
+  },
+  "tnck1126": {
+   "ten": "Tin nhanh Chứng khoán — AgriS (SBT) đặt mục tiêu doanh thu 28.000 tỷ đồng trong niên độ 2026-2027",
+   "ngay": "04/11/2026",
+   "url": "https://www.tinnhanhchungkhoan.vn/agris-sbt-dat-muc-tieu-doanh-thu-28000-ty-dong-trong-nien-do-2026-2027-post400752.html",
+   "loai": "Báo chí"
+  },
+  "mka1226": {
+   "ten": "Mekong ASEAN — AgriS huy động 1.000 tỷ đồng trái phiếu để trả nợ",
+   "ngay": "02/12/2026",
+   "url": "https://mekongasean.vn/agris-huy-dong-1000-ty-dong-trai-phieu-de-tra-no-62479.html",
+   "loai": "Báo chí"
+  },
+  "cf0826": {
+   "ten": "CafeF — AgriS (SBT) vượt kế hoạch doanh thu, đẩy mạnh đầu tư cho chu kỳ tăng trưởng mới",
+   "ngay": "03/08/2026",
+   "url": "https://cafef.vn/agris-sbt-vuot-ke-hoach-doanh-thu-day-manh-dau-tu-cho-chu-ky-tang-truong-moi-188260731214552884.chn",
+   "loai": "Báo chí"
+  },
+  "vnb1126": {
+   "ten": "VnBusiness — Lợi nhuận 846 tỷ đồng của AgriS đến từ đâu khi bán hàng không đủ trả lãi vay",
+   "ngay": "05/11/2026",
+   "url": "https://vnbusiness.vn/loi-nhuan-846-ty-dong-cua-agris-den-tu-dau-khi-ban-hang-khong-du-tra-lai-vay.html",
+   "loai": "Báo chí"
+  },
+  "bpl0526": {
+   "ten": "Báo Pháp luật — Thành Thành Công – Biên Hòa (SBT) báo lãi quý 3 tăng 14%, mảng gạo lần đầu vượt nghìn tỷ",
+   "ngay": "07/05/2026",
+   "url": "https://doanhnhan.baophapluat.vn/thanh-thanh-cong-bien-hoa-sbt-bao-lai-quy-3-tang-14-mang-gao-lan-dau-vuot-nghin-ty-dong.html",
+   "loai": "Báo chí"
+  },
+  "bpl0126": {
+   "ten": "Báo Pháp luật — AgriS (SBT) lãi bán niên xấp xỉ 400 tỷ đồng",
+   "ngay": "30/01/2026",
+   "url": "https://doanhnhan.baophapluat.vn/agris-sbt-lai-ban-nien-xap-xi-400-ty-dong-mang-f-b-tang-truong-bang-lan.html",
+   "loai": "Báo chí"
+  },
+  "nqs1226": {
+   "ten": "Người Quan sát — Quỹ Singapore tạm lãi hơn 90% sau 2 năm đầu tư vào AgriS",
+   "ngay": "21/12/2026",
+   "url": "https://nguoiquansat.vn/quy-singapore-tam-lai-hon-90-sau-2-nam-dau-tu-vao-agris-co-phieu-sbt-co-thuc-su-hap-dan-334447.html",
+   "loai": "Báo chí"
+  },
+  "cf1226": {
+   "ten": "CafeF — Hơn 5 năm đồng hành cùng AgriS, quỹ Singapore ghi nhận hiệu quả đầu tư nổi bật",
+   "ngay": "18/12/2026",
+   "url": "https://cafef.vn/hon-5-nam-dong-hanh-cung-agris-quy-singapore-ghi-nhan-hieu-qua-dau-tu-noi-bat-188261217191109292.chn",
+   "loai": "Báo chí"
+  },
+  "vs1126b": {
+   "ten": "Vietstock — Bà Huỳnh Bích Ngọc và TTCI hoàn tất bán hơn 19 triệu cp SBT",
+   "ngay": "17/11/2026",
+   "url": "https://vietstock.vn/2026/11/ba-huynh-bich-ngoc-va-ttci-hoan-tat-ban-hon-19-trieu-cp-sbt-tiep-noi-viec-chuyen-giao-tai-agris-739-1515298.htm",
+   "loai": "Báo chí"
+  },
+  "cf1126b": {
+   "ten": "CafeF — AgriS chuyển giao thế hệ, mở rộng nền tảng cổ đông và kết nối nguồn lực quốc tế",
+   "ngay": "17/11/2026",
+   "url": "https://cafef.vn/agris-chuyen-giao-the-he-mo-rong-nen-tang-co-dong-va-ket-noi-nguon-luc-quoc-te-188261117113653719.chn",
+   "loai": "Báo chí"
+  },
+  "bpl0926": {
+   "ten": "Báo Pháp luật — Chủ tịch Đặng Huỳnh Ức My gom 11 triệu cổ phiếu AgriS (SBT), tái cấu trúc loạt công ty con",
+   "ngay": "28/09/2026",
+   "url": "https://doanhnhan.baophapluat.vn/chu-tich-dang-huynh-uc-my-chi-lon-gom-11-trieu-co-phieu-agris-sbt-tai-cau-truc-loat-cong-ty-con.html",
+   "loai": "Báo chí"
+  },
+  "bpl0926b": {
+   "ten": "Báo Pháp luật — TTC AgriS (SBT): nhóm cổ đông lớn thoái hơn 200 triệu cổ phiếu, rót 99 tỷ lập công ty năng lượng",
+   "ngay": "04/09/2026",
+   "url": "https://doanhnhan.baophapluat.vn/ttc-agris-sbt-nhom-co-dong-lon-thoai-hon-200-trieu-co-phieu-rot-99-ty-lap-cong-ty-nang-luong.html",
+   "loai": "Báo chí"
+  },
+  "bpl0926c": {
+   "ten": "Báo Pháp luật — Chủ tịch và Tổng Giám đốc AgriS (SBT) đồng loạt gom lượng lớn cổ phiếu",
+   "ngay": "01/09/2026",
+   "url": "https://doanhnhan.baophapluat.vn/chu-tich-va-tong-giam-doc-agris-sbt-dong-loat-gom-luong-lon-co-phieu-von-hoa-ap-sat-22-000-ty-dong.html",
+   "loai": "Báo chí"
+  },
+  "sb0626": {
+   "ten": "Stockbiz (Nhịp sống thị trường) — Chủ tịch TTC AgriS Đặng Huỳnh Ức My gom thành công 42,76 triệu cổ phiếu SBT",
+   "ngay": "16/06/2026",
+   "url": "https://stockbiz.vn/tin-tuc/sbt-chu-tich-ttc-agris-dang-huynh-uc-my-gom-thanh-cong-4276-trieu-co-phieu-sbt-nang-so-huu-len-gan-12/40464810",
+   "loai": "Tổng hợp thị trường"
+  },
+  "vnf0926": {
+   "ten": "VietnamFinance — Chủ tịch AgriS tăng sở hữu giữa cuộc dịch chuyển hơn 200 triệu cổ phiếu SBT",
+   "ngay": "11/09/2026",
+   "url": "https://vietnamfinance.vn/chu-tich-agris-tang-so-huu-giua-cuoc-dich-chuyen-hon-200-trieu-co-phieu-sbt-d150411.html",
+   "loai": "Báo chí"
+  },
+  "cf0926": {
+   "ten": "CafeF — AgriS đang dần \"rời xa\" mái nhà Thành Thành Công?",
+   "ngay": "05/09/2026",
+   "url": "https://cafef.vn/agris-dang-dan-roi-xa-mai-nha-thanh-thanh-cong-188260905103555522.chn",
+   "loai": "Báo chí"
+  },
+  "cf0926b": {
+   "ten": "CafeF — AgriS giảm sở hữu tại nhiều công ty con, công ty liên kết",
+   "ngay": "11/09/2026",
+   "url": "https://cafef.vn/agris-giam-so-huu-tai-nhieu-cong-ty-con-cong-ty-lien-ket-188260911090441875.chn",
+   "loai": "Báo chí"
+  },
+  "cf1026": {
+   "ten": "CafeF — AgriS giảm sở hữu tại Điện Gia Lai",
+   "ngay": "02/10/2026",
+   "url": "https://cafef.vn/agris-giam-so-huu-tai-dien-gia-lai-188261002093451962.chn",
+   "loai": "Báo chí"
+  },
+  "bpl0626": {
+   "ten": "Báo Pháp luật — AgriS (SBT) vừa hút về hơn 997,1 tỷ đồng qua kênh trái phiếu",
+   "ngay": "15/06/2026",
+   "url": "https://doanhnhan.baophapluat.vn/agris-sbt-vua-hut-ve-hon-997-1-ty-dong-qua-kenh-trai-phieu.html",
+   "loai": "Báo chí"
+  },
+  "dd0726": {
+   "ten": "Diễn đàn Doanh nghiệp — SBT sẽ chuyển đổi cổ phiếu, tăng vốn điều lệ lên hơn 9.400 tỷ đồng",
+   "ngay": "27/07/2026",
+   "url": "https://diendandoanhnghiep.vn/sbt-se-chuyen-doi-co-phieu-tang-von-dieu-le-len-hon-9-400-ty-dong-10182490.html",
+   "loai": "Báo chí"
+  }
+ },
+ "thuc_the": [
+  {
+   "id": "sbt",
+   "ten": "CTCP Thành Thành Công – Biên Hòa",
+   "loai": "holding",
+   "ma": "SBT",
+   "san": "HOSE",
+   "nganh": "Mía đường, nông nghiệp, thực phẩm",
+   "ngan": "AgriS",
+   "trungtam": true,
+   "mo_ta": "Vốn điều lệ khoảng 9.410 tỷ đồng sau chuyển đổi cổ phần ưu đãi (07/2026); tiếp tục pha loãng do chuyển đổi trái phiếu và cổ tức cổ phiếu 6%."
+  },
+  {
+   "id": "uml",
+   "ten": "Đặng Huỳnh Ức My",
+   "loai": "ca_nhan",
+   "vai": "Chủ tịch HĐQT"
+  },
+  {
+   "id": "tvc",
+   "ten": "Thái Văn Chuyện",
+   "loai": "ca_nhan",
+   "vai": "Thành viên HĐQT, Tổng Giám đốc"
+  },
+  {
+   "id": "hbn",
+   "ten": "Huỳnh Bích Ngọc",
+   "loai": "ca_nhan",
+   "vai": "Thành viên HĐQT, nhà sáng lập",
+   "mo_ta": "Mẹ của bà Ức My; Phó Chủ tịch Thường trực kiêm Tổng Giám đốc TTCI."
+  },
+  {
+   "id": "hmt",
+   "ten": "Hoàng Mạnh Tiến",
+   "loai": "ca_nhan",
+   "vai": "Chủ tịch Ủy ban Quản trị rủi ro",
+   "an_vai": true
+  },
+  {
+   "id": "ttci",
+   "ten": "CTCP Đầu tư Thành Thành Công (TTCI)",
+   "loai": "holding",
+   "ngan": "TTC Investment",
+   "mo_ta": "Công ty cốt lõi của TTC Group."
+  },
+  {
+   "id": "lvf1",
+   "ten": "Legendary Venture Fund 1 (Nech Capital quản lý)",
+   "loai": "holding",
+   "ngan": "LVF1",
+   "nuoc_ngoai": true,
+   "mo_ta": "Quỹ Singapore, cổ đông lớn từ 11/2022."
+  },
+  {
+   "id": "gme",
+   "ten": "CTCP Green Mind Energy",
+   "loai": "cong_ty",
+   "ngan": "Green Mind Energy",
+   "mo_ta": "Vốn điều lệ 100 tỷ; điện sinh khối và điện mặt trời."
+  },
+  {
+   "id": "agl",
+   "ten": "Công ty TNHH MTV Phát triển nông nghiệp AgriS Gia Lai",
+   "loai": "cong_ty",
+   "ngan": "AgriS Gia Lai",
+   "mo_ta": "Dự kiến thành công ty con từ 10/2026 sau khi AgriS góp thêm vốn."
+  },
+  {
+   "id": "geg",
+   "ten": "CTCP Điện Gia Lai",
+   "loai": "cong_ty",
+   "ma": "GEG",
+   "ngan": "Điện Gia Lai"
+  },
+  {
+   "id": "thv",
+   "ten": "CTCP Toàn Hải Vân",
+   "loai": "cong_ty",
+   "ngan": "Toàn Hải Vân",
+   "mo_ta": "Không còn là công ty liên kết từ 09/09/2026."
+  },
+  {
+   "id": "gfn",
+   "ten": "CTCP Đầu tư Growfin",
+   "loai": "cong_ty",
+   "ngan": "Growfin",
+   "mo_ta": "Không còn là công ty con gián tiếp từ 09/09/2026."
+  }
+ ],
+ "quan_he": [
+  {
+   "tu": "lvf1",
+   "den": "sbt",
+   "loai": "so_huu",
+   "ty_le": 15.3,
+   "ngay": "30/11/2026",
+   "nguon": [
+    "cf1226",
+    "nqs1226"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "146,5 triệu cổ phiếu; cổ đông lớn nhất."
+  },
+  {
+   "tu": "uml",
+   "den": "sbt",
+   "loai": "so_huu",
+   "ty_le": 12.92,
+   "ngay": "21/09/2026",
+   "nguon": [
+    "bpl0926"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Gần 120,8 triệu cổ phiếu sau khi mua 11 triệu cổ phiếu từ bà Ngọc (08–21/09/2026) và nhận cổ phiếu chuyển đổi trái phiếu SBT425026."
+  },
+  {
+   "tu": "ttci",
+   "den": "sbt",
+   "loai": "so_huu",
+   "ty_le": 6.46,
+   "ngay": "12/11/2026",
+   "nguon": [
+    "vs1126b",
+    "cf1126b"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Từ 18,26% (05/2026) xuống 15,2% (06/2026), rồi bán tiếp trong 09–11/2026."
+  },
+  {
+   "tu": "hbn",
+   "den": "sbt",
+   "loai": "so_huu",
+   "ty_le": 1.28,
+   "ngay": "12/11/2026",
+   "nguon": [
+    "vs1126b",
+    "cf1126b"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Hơn 11 triệu cổ phiếu; không còn là cổ đông lớn."
+  },
+  {
+   "tu": "tvc",
+   "den": "sbt",
+   "loai": "so_huu",
+   "ty_le": 1.79,
+   "ngay": "09/2026",
+   "nguon": [
+    "bpl0926c",
+    "bpl0926b"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Tỷ lệ dự kiến sau khi đăng ký mua 15,5 triệu cổ phiếu; chưa thấy báo cáo kết quả giao dịch."
+  },
+  {
+   "tu": "hbn",
+   "den": "uml",
+   "loai": "gia_dinh",
+   "ty_le": null,
+   "ngay": "2026",
+   "nguon": [
+    "sb0626",
+    "cf0926"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Mẹ – con"
+  },
+  {
+   "tu": "hbn",
+   "den": "ttci",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "2026",
+   "nguon": [
+    "sb0626",
+    "cf0926"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Tổng Giám đốc TTCI"
+  },
+  {
+   "tu": "uml",
+   "den": "sbt",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "17/11/2026",
+   "nguon": [
+    "cf1126b",
+    "vs1126b"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Chủ tịch HĐQT"
+  },
+  {
+   "tu": "tvc",
+   "den": "sbt",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "02/11/2026",
+   "nguon": [
+    "vs1126",
+    "bpl0926c"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Thành viên HĐQT, Tổng Giám đốc"
+  },
+  {
+   "tu": "hbn",
+   "den": "sbt",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "17/11/2026",
+   "nguon": [
+    "cf1126b"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Thành viên HĐQT"
+  },
+  {
+   "tu": "hmt",
+   "den": "sbt",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "02/11/2026",
+   "nguon": [
+    "vs1126"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Chủ tịch Ủy ban Quản trị rủi ro"
+  },
+  {
+   "tu": "sbt",
+   "den": "gme",
+   "loai": "so_huu",
+   "ty_le": 99,
+   "ngay": "09/2026",
+   "nguon": [
+    "bpl0926b"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Góp 99 tỷ đồng."
+  },
+  {
+   "tu": "sbt",
+   "den": "agl",
+   "loai": "so_huu",
+   "ty_le": null,
+   "ngay": "10/2026",
+   "nguon": [
+    "bpl0926",
+    "cf1026"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Góp thêm vốn để thành công ty con; tỷ lệ chưa công bố trong nguồn đã đọc."
+  },
+  {
+   "tu": "sbt",
+   "den": "geg",
+   "loai": "so_huu",
+   "ty_le": 6.85,
+   "ngay": "28/09/2026",
+   "nguon": [
+    "cf1026"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Bán 8 triệu cổ phiếu, từ 8,98% xuống 6,85% (khoảng 25,8 triệu cổ phiếu)."
+  },
+  {
+   "tu": "sbt",
+   "den": "thv",
+   "loai": "gop_von",
+   "ty_le": null,
+   "ngay": "09/09/2026",
+   "nguon": [
+    "cf0926b",
+    "bpl0926"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Tại 30/06/2026: 30,87% lợi ích, 39,88% biểu quyết, giá trị ghi sổ hơn 2.562 tỷ. Từ 09/09/2026 không còn là liên kết; tỷ lệ sau chưa công bố."
+  },
+  {
+   "tu": "sbt",
+   "den": "gfn",
+   "loai": "gop_von",
+   "ty_le": null,
+   "ngay": "09/09/2026",
+   "nguon": [
+    "cf0926b",
+    "bpl0926"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Tại 30/06/2026: 77,38% biểu quyết (gián tiếp). Từ 09/09/2026 không còn là công ty con; tỷ lệ sau chưa công bố."
+  }
+ ],
+ "tai_chinh": {
+  "chinh": [
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 7616,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1 NĐ 2026-2027 (07–09/2026)",
+    "nguon": [
+     "cf1126",
+     "tnck1126",
+     "vs1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+42%; 27% kế hoạch niên độ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 204,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1 NĐ 2026-2027 (07–09/2026)",
+    "nguon": [
+     "cf1126",
+     "tnck1126"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn 204 tỷ\"; +0,45%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 155.6,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1 NĐ 2026-2027 (07–09/2026)",
+    "nguon": [
+     "vs1126",
+     "mka1226"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−22,6%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 40802,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "mka1226"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+gần 8% so với 30/06/2026",
+    "cach_tinh": ""
+   }
+  ],
+  "quy": [
+   {
+    "ky": "Q1 NĐ25-26",
+    "gia_tri": 5371,
+    "nguon": [
+     "bpl0126"
+    ],
+    "cach_tinh": "= 6T NĐ (12.105) − Q2 (6.734)",
+    "tin_cay": "trung_binh"
+   },
+   {
+    "ky": "Q2 NĐ25-26",
+    "gia_tri": 6734,
+    "nguon": [
+     "bpl0126"
+    ]
+   },
+   {
+    "ky": "Q3 NĐ25-26",
+    "gia_tri": 8231,
+    "nguon": [
+     "bpl0526"
+    ],
+    "ghi": "+13%"
+   },
+   {
+    "ky": "Q4 NĐ25-26",
+    "gia_tri": 6397,
+    "nguon": [
+     "tnck1126",
+     "bpl0526"
+    ],
+    "cach_tinh": "= cả niên độ (26.733) − 9T NĐ (20.336)",
+    "tin_cay": "trung_binh"
+   },
+   {
+    "ky": "Q1 NĐ26-27",
+    "gia_tri": 7616,
+    "nguon": [
+     "cf1126"
+    ],
+    "ghi": "+42%"
+   }
+  ],
+  "kqkd": [
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 7616,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1 NĐ 2026-2027",
+    "nguon": [
+     "cf1126",
+     "tnck1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+gần 42%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận thuần từ hoạt động kinh doanh",
+    "gia_tri": 196,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1 NĐ 2026-2027",
+    "nguon": [
+     "cf1126",
+     "tnck1126"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Gần 196 tỷ\"; +5,4%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 204,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1 NĐ 2026-2027",
+    "nguon": [
+     "cf1126",
+     "tnck1126"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn 204 tỷ\"; +0,45%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 155.6,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1 NĐ 2026-2027",
+    "nguon": [
+     "vs1126",
+     "mka1226"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−22,6%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 26733,
+    "don_vi": "tỷ đồng",
+    "ky": "NĐ 2025-2026",
+    "nguon": [
+     "tnck1126",
+     "vnb1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "101% kế hoạch; −6,1%. Xem đối chiếu",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận gộp",
+    "gia_tri": 2673.9,
+    "don_vi": "tỷ đồng",
+    "ky": "NĐ 2025-2026",
+    "nguon": [
+     "vnb1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−10,4%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chi phí lãi vay",
+    "gia_tri": 1552.7,
+    "don_vi": "tỷ đồng",
+    "ky": "NĐ 2025-2026",
+    "nguon": [
+     "vnb1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu tài chính",
+    "gia_tri": 1482.4,
+    "don_vi": "tỷ đồng",
+    "ky": "NĐ 2025-2026",
+    "nguon": [
+     "vnb1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lãi từ công ty liên kết",
+    "gia_tri": 300.2,
+    "don_vi": "tỷ đồng",
+    "ky": "NĐ 2025-2026",
+    "nguon": [
+     "vnb1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 911,
+    "don_vi": "tỷ đồng",
+    "ky": "NĐ 2025-2026",
+    "nguon": [
+     "vnb1126"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "96% kế hoạch; các nguồn lệch nhau, xem đối chiếu",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 846,
+    "don_vi": "tỷ đồng",
+    "ky": "NĐ 2025-2026",
+    "nguon": [
+     "tnck1126",
+     "vnb1126"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn 846 tỷ\"; +1,43%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "LNST cổ đông công ty mẹ",
+    "gia_tri": 460,
+    "don_vi": "tỷ đồng",
+    "ky": "NĐ 2025-2026",
+    "nguon": [
+     "vnb1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−43,7%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận gộp",
+    "gia_tri": 888,
+    "don_vi": "tỷ đồng",
+    "ky": "Q4 NĐ 2025-2026 (04–06/2026)",
+    "nguon": [
+     "cf0826"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+55,8%; biên gộp 13,5%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 228,
+    "don_vi": "tỷ đồng",
+    "ky": "Q4 NĐ 2025-2026 (04–06/2026)",
+    "nguon": [
+     "cf0826"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn 228 tỷ\"; +48%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 245,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3 NĐ 2025-2026 (01–03/2026)",
+    "nguon": [
+     "bpl0526"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+14%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 205,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2 NĐ 2025-2026 (10–12/2025)",
+    "nguon": [
+     "bpl0126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 192,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2 NĐ 2025-2026 (10–12/2025)",
+    "nguon": [
+     "bpl0126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu kế hoạch",
+    "gia_tri": 28000,
+    "don_vi": "tỷ đồng",
+    "ky": "NĐ 2026-2027",
+    "nguon": [
+     "vs1126",
+     "tnck1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+5%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế kế hoạch",
+    "gia_tri": 956,
+    "don_vi": "tỷ đồng",
+    "ky": "NĐ 2026-2027",
+    "nguon": [
+     "vs1126",
+     "tnck1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+5%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Mục tiêu doanh thu",
+    "gia_tri": 60000,
+    "don_vi": "tỷ đồng",
+    "ky": "NĐ 2030-2031",
+    "nguon": [
+     "vs1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Mục tiêu dài hạn",
+    "cach_tinh": ""
+   }
+  ],
+  "can_doi": [
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 40802,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "mka1226"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+gần 8% so với 30/06/2026",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Nợ phải trả",
+    "gia_tri": 28198,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "mka1226"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vốn chủ sở hữu",
+    "gia_tri": 12604,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "mka1226"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Nợ tài chính ngắn hạn",
+    "gia_tri": 13971,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "mka1226"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Nợ tài chính dài hạn",
+    "gia_tri": 4599,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "mka1226"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vay và nợ thuê tài chính",
+    "gia_tri": 17851.4,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "vnb1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+5,5%; gồm trái phiếu chuyển đổi",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Phải trả ngân hàng do chiết khấu bộ chứng từ",
+    "gia_tri": 3976.8,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "vnb1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Không tính vào nợ vay",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tiền và tiền gửi ngắn hạn",
+    "gia_tri": 8306.2,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "vnb1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Một phần làm tài sản bảo đảm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 38672,
+    "don_vi": "tỷ đồng",
+    "ky": "31/03/2026",
+    "nguon": [
+     "bpl0526"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   }
+  ],
+  "tinh_ra": [
+   {
+    "chi_tieu": "Tổng nợ tài chính",
+    "cong_thuc": "13.971 + 4.599",
+    "ket_qua": 18570,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "tin_cay": "trung_binh"
+   },
+   {
+    "chi_tieu": "Nợ phải trả / vốn chủ",
+    "cong_thuc": "28.198 / 12.604",
+    "ket_qua": 2.24,
+    "don_vi": "lần",
+    "ky": "30/09/2026",
+    "tin_cay": "cao"
+   },
+   {
+    "chi_tieu": "Nợ tài chính / vốn chủ",
+    "cong_thuc": "18.570 / 12.604",
+    "ket_qua": 1.47,
+    "don_vi": "lần",
+    "ky": "30/09/2026",
+    "tin_cay": "trung_binh"
+   },
+   {
+    "chi_tieu": "Tiến độ doanh thu so với kế hoạch NĐ 2026-2027",
+    "cong_thuc": "7.616 / 28.000",
+    "ket_qua": 27.2,
+    "don_vi": "%",
+    "ky": "Q1 NĐ 2026-2027",
+    "tin_cay": "cao"
+   }
+  ],
+  "ten_quy": "Doanh thu thuần",
+  "chu_thich_quy": "Quý theo niên độ 01/07–30/06 (Q1 = 07–09).",
+  "mang": {
+   "ky": "Q1 NĐ 2026-2027",
+   "ten_loi": "Lãi gộp",
+   "chu_thich": "Nguồn chỉ nêu doanh thu từng mảng, chưa có lãi gộp.",
+   "nguon": [
+    "cf1126"
+   ],
+   "ghi": "Số \"hơn/gần\" theo bài báo.",
+   "rows": [
+    {
+     "mang": "Đường",
+     "doanh_thu": 6600,
+     "lai_gop": null,
+     "bien": null,
+     "tang": 36.5
+    },
+    {
+     "mang": "Nông sản (gạo, chuối, khác)",
+     "doanh_thu": 583,
+     "lai_gop": null,
+     "bien": null,
+     "tang": null
+    },
+    {
+     "mang": "Khác (dịch vụ nông nghiệp, F&B, điện, rỉ đường)",
+     "doanh_thu": 400,
+     "lai_gop": null,
+     "bien": null,
+     "tang": 9
+    }
+   ]
+  }
+ },
+ "hoat_dong": [
+  {
+   "chi_tieu": "Thị phần đường trong nước",
+   "gia_tri": 46,
+   "don_vi": "%",
+   "ky": "09/2026",
+   "nguon": [
+    "cf0926"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Theo bài báo, không nêu kỳ đo",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Vùng nguyên liệu",
+   "gia_tri": 80000,
+   "don_vi": "ha",
+   "ky": "09/2026",
+   "nguon": [
+    "cf0926"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "\"Gần 80.000 ha\"",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Doanh thu mảng đường",
+   "gia_tri": 6600,
+   "don_vi": "tỷ đồng",
+   "ky": "Q1 NĐ 2026-2027",
+   "nguon": [
+    "cf1126"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "\"Hơn 6.600 tỷ\"; +36,5%; sản lượng tiêu thụ +55%",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Tỷ trọng nông sản ngoài đường trong doanh thu",
+   "gia_tri": 7.7,
+   "don_vi": "%",
+   "ky": "Q1 NĐ 2026-2027",
+   "nguon": [
+    "cf1126"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Cùng kỳ 2,7%",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Doanh thu mảng gạo",
+   "gia_tri": 2600,
+   "don_vi": "tỷ đồng",
+   "ky": "NĐ 2025-2026",
+   "nguon": [
+    "cf0826"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "\"Hơn 2.600 tỷ\"; sản lượng hơn 210 nghìn tấn",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Tỷ trọng đường trong doanh thu",
+   "gia_tri": 81,
+   "don_vi": "%",
+   "ky": "NĐ 2025-2026",
+   "nguon": [
+    "cf0826"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "\"Khoảng 81%\"",
+   "cach_tinh": ""
+  }
+ ],
+ "su_kien": [
+  {
+   "ngay": "2026-06-10",
+   "noi_dung": "Bà Ức My mua gần 42,8 triệu cổ phiếu từ bà Ngọc và TTCI, lên 11,89%; hoàn tất chào bán trái phiếu chuyển đổi SBT426001 (997,1 tỷ)",
+   "loai": "von",
+   "nguon": [
+    "sb0626",
+    "bpl0626"
+   ]
+  },
+  {
+   "ngay": "2026-07-24",
+   "noi_dung": "Ký khoản vay hợp vốn 195 triệu USD với 14 bên cho vay",
+   "loai": "no_vay",
+   "nguon": [
+    "mka1226"
+   ]
+  },
+  {
+   "ngay": "2026-07-30",
+   "noi_dung": "Công bố KQKD niên độ 2025-2026: doanh thu 26.733 tỷ, LNST hơn 846 tỷ",
+   "loai": "ket_qua",
+   "nguon": [
+    "cf0826",
+    "tnck1126"
+   ]
+  },
+  {
+   "ngay": "2026-08-28",
+   "noi_dung": "Chuyển đổi trái phiếu SBT425026 thành cổ phiếu",
+   "loai": "von",
+   "nguon": [
+    "vnf0926"
+   ]
+  },
+  {
+   "ngay": "2026-09-09",
+   "noi_dung": "Growfin thôi là công ty con gián tiếp, Toàn Hải Vân thôi là công ty liên kết",
+   "loai": "tai_cau_truc",
+   "nguon": [
+    "cf0926b"
+   ]
+  },
+  {
+   "ngay": "2026-09-21",
+   "noi_dung": "Bà Ức My hoàn tất mua 11 triệu cổ phiếu, lên 12,92%",
+   "loai": "von",
+   "nguon": [
+    "bpl0926"
+   ]
+  },
+  {
+   "ngay": "2026-09-28",
+   "noi_dung": "Bán 8 triệu cổ phiếu Điện Gia Lai (GEG), còn 6,85%",
+   "loai": "tai_cau_truc",
+   "nguon": [
+    "cf1026"
+   ]
+  },
+  {
+   "ngay": "2026-10-30",
+   "noi_dung": "Công bố KQKD Q1 NĐ 2026-2027: doanh thu 7.616 tỷ (+42%)",
+   "loai": "ket_qua",
+   "nguon": [
+    "cf1126"
+   ]
+  },
+  {
+   "ngay": "2026-11-02",
+   "noi_dung": "ĐHĐCĐ niên độ 2025-2026: kế hoạch doanh thu 28.000 tỷ, LNTT 956 tỷ; cổ tức cổ phiếu 6%; HĐQT lên 8 người",
+   "loai": "quan_tri",
+   "nguon": [
+    "vs1126",
+    "tnck1126"
+   ]
+  },
+  {
+   "ngay": "2026-11-12",
+   "noi_dung": "Bà Ngọc còn 1,28% (thôi là cổ đông lớn); TTCI còn 6,46%",
+   "loai": "von",
+   "nguon": [
+    "vs1126b"
+   ]
+  },
+  {
+   "ngay": "2026-12-01",
+   "noi_dung": "HĐQT duyệt hồ sơ chào bán 1.000 tỷ trái phiếu ra công chúng để trả nợ",
+   "loai": "no_vay",
+   "nguon": [
+    "mka1226"
+   ]
+  }
+ ],
+ "doi_chieu": [
+  {
+   "chi_tieu": "Doanh thu và LNTT niên độ 2025-2026",
+   "cac_so": [
+    [
+     "26.892 tỷ; LNTT gần 908 tỷ",
+     "CafeF 03/08/2026 (BCTC Q4)",
+     "cf0826"
+    ],
+    [
+     "26.733 tỷ; LNTT 956 tỷ",
+     "Tin nhanh Chứng khoán 04/11/2026",
+     "tnck1126"
+    ],
+    [
+     "26.733 tỷ; LNTT 911 tỷ",
+     "VnBusiness 05/11/2026 (BCTC kiểm toán)",
+     "vnb1126"
+    ]
+   ],
+   "ket_luan": "Dùng 26.733 tỷ doanh thu (hai nguồn sau, có thể đã kiểm toán). LNTT: 911 tỷ (VnBusiness) và 956 tỷ (TNCK) lệch nhau; 956 tỷ trùng với kế hoạch NĐ 2026-2027 nên có thể nhầm. Cần BCTC kiểm toán gốc."
+  },
+  {
+   "chi_tieu": "Tỷ lệ TTCI tại SBT",
+   "cac_so": [
+    [
+     "15,2% (sau 10/06/2026)",
+     "Stockbiz",
+     "sb0626"
+    ],
+    [
+     "6,46% (sau 12/11/2026)",
+     "Vietstock",
+     "vs1126b"
+    ]
+   ],
+   "ket_luan": "Dùng 6,46% mới nhất. TTCI đăng ký bán hết 137,7 triệu cổ phiếu (08–10/2026) nhưng thực tế chỉ bán một phần."
+  }
+ ],
+ "chua_co": [
+  "Danh sách cổ đông lớn chính thức sau 30/11/2026 (tỷ lệ mới của bà Ức My sau cổ tức cổ phiếu 6%).",
+  "Kết quả giao dịch 15,5 triệu cổ phiếu của ông Thái Văn Chuyện.",
+  "Người mua phần cổ phiếu TTCI bán ra.",
+  "Tỷ lệ tại các công ty con mía đường (Biên Hòa – Ninh Hòa, Tây Ninh, Attapeu…) và AgriS Gia Lai.",
+  "Lãi gộp, chi phí tài chính, tiền mặt Q1 NĐ 2026-2027.",
+  "Quy mô và dư nợ trái phiếu SBT425026.",
+  "BCTC kiểm toán gốc niên độ 2025-2026 để chốt LNTT."
+ ],
+ "rui_ro": [
+  {
+   "muc": "Đòn bẩy và nợ ngắn hạn",
+   "noi_dung": "Nợ phải trả gấp 2,24 lần vốn chủ tại 30/09/2026; gần 14.000 tỷ nợ tài chính ngắn hạn và khoản vay hợp vốn 195 triệu USD kỳ hạn 360 ngày phải đảo nợ.",
+   "nguon": [
+    "mka1226"
+   ]
+  },
+  {
+   "muc": "Lợi nhuận phụ thuộc hoạt động tài chính",
+   "noi_dung": "Niên độ 2025-2026 lợi nhuận từ kinh doanh chính không đủ bù lãi vay; LNTT đến nhiều từ doanh thu tài chính, thoái vốn, cổ tức và lãi liên kết. Lãi phải thu tăng lên 803,2 tỷ.",
+   "nguon": [
+    "vnb1126"
+   ]
+  },
+  {
+   "muc": "Dòng tiền kinh doanh âm",
+   "noi_dung": "Dòng tiền kinh doanh hợp nhất âm 134,5 tỷ (năm thứ hai liên tiếp), công ty mẹ âm 2.514,1 tỷ trong niên độ 2025-2026.",
+   "nguon": [
+    "vnb1126"
+   ]
+  },
+  {
+   "muc": "Giao dịch trả trước lớn",
+   "noi_dung": "Trả trước 1.105 tỷ cho Hàm Luông và 400,4 tỷ cho AgriS Tây Ninh, đồng thời nhận ứng trước từ chính các đối tác này; báo cáo không giải thích.",
+   "nguon": [
+    "vnb1126"
+   ]
+  },
+  {
+   "muc": "Pha loãng cổ phiếu",
+   "noi_dung": "Phát hành cho người lao động, cổ tức cổ phiếu 6% và chuyển đổi trái phiếu, cổ phần ưu đãi làm tăng số cổ phiếu.",
+   "nguon": [
+    "vnb1126",
+    "dd0726"
+   ]
+  },
+  {
+   "muc": "Lợi nhuận sau thuế quý giảm",
+   "noi_dung": "Q1 NĐ 2026-2027 doanh thu tăng 42% nhưng LNST giảm 22,6%.",
+   "nguon": [
+    "vs1126"
+   ]
+  }
+ ],
+ "gioi_thieu": "AgriS (tên giao dịch mới của TTC AgriS) là doanh nghiệp mía đường lớn nhất Việt Nam, khoảng 46% thị phần đường trong nước, mở rộng sang gạo, chuối, dứa, dịch vụ nông nghiệp và thực phẩm – đồ uống. Niên độ tài chính chạy từ 01/07 đến 30/06. Năm 2026 nhóm gia đình sáng lập (TTC Group, bà Huỳnh Bích Ngọc) chuyển phần lớn cổ phần sang Chủ tịch Đặng Huỳnh Ức My và rút dần; quỹ Singapore LVF1 là cổ đông lớn nhất.",
+ "kiem_soat": {
+  "nhom": [
+   "uml",
+   "ttci",
+   "hbn"
+  ],
+  "ten_nhom": "Gia đình sáng lập (bà Ức My, bà Ngọc, TTCI)",
+  "chu_thich_co_dong": "Tỷ lệ ở các mốc khác nhau 09–11/2026; vốn điều lệ thay đổi liên tục do chuyển đổi.",
+  "nguon_co_dong": [
+   "cf1226",
+   "bpl0926",
+   "vs1126b",
+   "bpl0926c"
+  ],
+  "ghi_chu": "Nhóm liên quan (gồm cả ông Đặng Huỳnh Thái Sơn) nắm 34,01% sau chuyển đổi trái phiếu 28/08/2026; sau đó TTCI và bà Ngọc bán phần lớn, nên tỷ lệ nhóm hiện thấp hơn nhiều. Khối ngoại gần 20% (cuối 07/2026).",
+  "nguon": [
+   "vnf0926",
+   "vs1126b",
+   "bpl0926c"
+  ]
+ },
+ "no_vay": {
+  "tieu_de": "Nợ vay và trái phiếu",
+  "chu_thich": "Đòn bẩy cao: nợ tài chính khoảng 18.570 tỷ, phần lớn ngắn hạn; chi phí lãi vay niên độ 2025-2026 hơn 1.550 tỷ.",
+  "co_cau": {
+   "ky": "30/09/2026",
+   "chu_thich": "Theo BCTC hợp nhất Q1 NĐ 2026-2027 do báo chí thuật lại; số 30/06/2026 theo BCTC niên độ.",
+   "nguon": [
+    "mka1226",
+    "vnb1126"
+   ],
+   "dong": [
+    [
+     "Nợ tài chính ngắn hạn, 30/09/2026",
+     "13.971 tỷ",
+     [
+      "mka1226"
+     ],
+     "cao",
+     true
+    ],
+    [
+     "Nợ tài chính dài hạn, 30/09/2026",
+     "4.599 tỷ",
+     [
+      "mka1226"
+     ],
+     "cao",
+     false
+    ],
+    [
+     "Vay và nợ thuê tài chính, 30/06/2026",
+     "17.851,4 tỷ (+5,5%)",
+     [
+      "vnb1126"
+     ],
+     "cao",
+     false
+    ],
+    [
+     "Phải trả ngân hàng (chiết khấu bộ chứng từ), 30/06/2026",
+     "3.976,8 tỷ",
+     [
+      "vnb1126"
+     ],
+     "cao",
+     false
+    ],
+    [
+     "Khoản vay hợp vốn 14 bên cho vay (ký 24/07/2026)",
+     "195 triệu USD (hơn 5.000 tỷ), kỳ hạn 360 ngày",
+     [
+      "mka1226"
+     ],
+     "cao",
+     true
+    ],
+    [
+     "Dư nợ gốc BVBank, 30/10/2026",
+     "khoảng 587,9 tỷ",
+     [
+      "mka1226"
+     ],
+     "trung_binh",
+     false
+    ],
+    [
+     "Dư nợ gốc MB (CN TP.HCM), 30/10/2026",
+     "khoảng 829,1 tỷ",
+     [
+      "mka1226"
+     ],
+     "trung_binh",
+     false
+    ]
+   ],
+   "ghi": "Hai năm qua huy động hơn 400 triệu USD từ các định chế tài chính quốc tế (CafeF 09/2026)."
+  },
+  "chu_thich_tp": "Trái phiếu chuyển đổi đã phát hành ra công chúng và đợt trái phiếu thường mới được HĐQT duyệt 01/12/2026.",
+  "nguon_tp": [
+   "bpl0626",
+   "mka1226",
+   "vnf0926"
+  ],
+  "trai_phieu": [
+   {
+    "ma": "SBT426001",
+    "quy_mo": "997,1 tỷ đồng (hơn 9,97 triệu trái phiếu)",
+    "lai": "9,5%/năm cố định",
+    "dao_han": "2 năm từ 06/2026",
+    "bao_dam": "Không bảo đảm; chuyển đổi 30% sau 1 năm, phần còn lại khi đáo hạn",
+    "trang_thai": "Đang lưu hành; chào bán xong 10/06/2026",
+    "nguon": [
+     "bpl0626"
+    ]
+   },
+   {
+    "ma": "SBT425026",
+    "quy_mo": "chưa có số",
+    "lai": "chưa có số",
+    "dao_han": "chưa có số",
+    "bao_dam": "Trái phiếu chuyển đổi chào bán ra công chúng",
+    "trang_thai": "Đã chuyển đổi một phần ngày 28/08/2026 (1 trái phiếu : 5,9345 cổ phiếu)",
+    "nguon": [
+     "vnf0926",
+     "bpl0926"
+    ]
+   },
+   {
+    "ma": "SBTC12701",
+    "quy_mo": "tối đa 600 tỷ đồng",
+    "lai": "11,8%/năm 2 kỳ đầu; sau đó tham chiếu + 4,3%, sàn 11%",
+    "dao_han": "4 năm",
+    "bao_dam": "Không bảo đảm, không chuyển đổi",
+    "trang_thai": "Dự kiến phát hành Q1–Q2/2027; trả nợ BVBank và MB",
+    "nguon": [
+     "mka1226"
+    ]
+   },
+   {
+    "ma": "SBTC12702",
+    "quy_mo": "tối đa 400 tỷ đồng",
+    "lai": "11,8%/năm 2 kỳ đầu; sau đó tham chiếu + 4,3%, sàn 11%",
+    "dao_han": "4 năm",
+    "bao_dam": "Không bảo đảm, không chuyển đổi",
+    "trang_thai": "Dự kiến phát hành Q2–Q3/2027; trả một phần khoản vay hợp vốn",
+    "nguon": [
+     "mka1226"
+    ]
+   }
+  ]
+ }
+}

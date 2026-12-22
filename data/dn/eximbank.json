@@ -1,0 +1,999 @@
+{
+ "phien_ban": "2026-12-22",
+ "ten": "Ngân hàng TMCP Xuất Nhập khẩu Việt Nam",
+ "ma": "EIB",
+ "san": "HOSE",
+ "luu_y": "Chỉ dùng thông tin đã công bố công khai. Không phải khuyến nghị đầu tư.",
+ "nguon": {
+  "bpl_cd": {
+   "ten": "Báo Pháp luật — Eximbank duy trì cơ cấu 6 cổ đông nắm từ 1% vốn cùng các định chế lớn",
+   "ngay": "10/12/2026",
+   "url": "https://doanhnhan.baophapluat.vn/eximbank-eib-duy-tri-co-cau-6-co-dong-nam-tu-1-von-cung-cac-dinh-che-lon.html",
+   "loai": "Báo chí"
+  },
+  "antd1126": {
+   "ten": "An ninh Thủ đô — Eximbank: lợi nhuận hụt hơi, cho vay khách hàng giảm hơn 32.000 tỷ đồng",
+   "ngay": "05/11/2026",
+   "url": "https://anninhthudo.vn/eximbank-loi-nhuan-hut-hoi-cho-vay-khach-hang-giam-hon-32000-ty-dong-post674588.antd",
+   "loai": "Báo chí"
+  },
+  "inv1126": {
+   "ten": "The Investor — Eximbank posts contrasting results in Q3",
+   "ngay": "04/11/2026",
+   "url": "https://theinvestor.vn/eximbank-posts-contrasting-results-in-q3-d20359.html",
+   "loai": "Báo chí"
+  },
+  "bpl1026": {
+   "ten": "Báo Pháp luật — Eximbank lợi nhuận 9 tháng đạt 864 tỷ đồng, tiếp tục định hướng phát triển thận trọng và bền vững",
+   "ngay": "31/10/2026",
+   "url": "https://doanhnhan.baophapluat.vn/eximbank-eib-loi-nhuan-9-thang-dat-864-ty-dong-tiep-tuc-dinh-huong-phat-trien-than-trong-va-ben-vung.html",
+   "loai": "Báo chí"
+  },
+  "tbtc1026": {
+   "ten": "Thời báo Tài chính — Eximbank công bố kết quả kinh doanh quý III",
+   "ngay": "31/10/2026",
+   "url": "https://thoibaotaichinhvietnam.vn/eximbank-cong-bo-ket-qua-kinh-doanh-quy-iii-tiep-tuc-dinh-huong-phat-trien-than-trong-va-ben-vung-206208.html",
+   "loai": "Báo chí"
+  },
+  "vt1026": {
+   "ten": "VietTimes — ĐHĐCĐ bất thường Eximbank: đưa CEO vào HĐQT, bỏ trần 6% cho khối ngoại",
+   "ngay": "14/10/2026",
+   "url": "https://viettimes.vn/dhdcd-bat-thuong-eximbank-dua-ceo-vao-hdqt-do-tran-6-cho-khoi-ngoai-post206986.html",
+   "loai": "Báo chí"
+  },
+  "vt0926": {
+   "ten": "VietTimes — Nợ xấu tăng, dự phòng mỏng và thách thức tiềm ẩn của Eximbank",
+   "ngay": "28/09/2026",
+   "url": "https://viettimes.vn/no-xau-tang-du-phong-mong-va-thach-thuc-tiem-an-cua-eximbank-post206355.html",
+   "loai": "Báo chí"
+  },
+  "nqs0926": {
+   "ten": "Người Quan sát — Eximbank trước thềm ĐHĐCĐ bất thường: lợi nhuận 6 tháng giảm 55%, nợ xấu vượt ngưỡng 3%",
+   "ngay": "17/09/2026",
+   "url": "https://nguoiquansat.vn/eximbank-truoc-them-dhdcd-bat-thuong-loi-nhuan-6-thang-giam-55-no-xau-vuot-nguong-3-316733.html",
+   "loai": "Báo chí"
+  },
+  "bdt0826": {
+   "ten": "Báo Đầu tư — Eximbank có Tổng giám đốc mới là bà Phạm Thị Huyền Trang",
+   "ngay": "01/08/2026",
+   "url": "https://baodautu.vn/eximbank-co-tong-giam-doc-moi-la-ba-pham-thi-huyen-trang-d659747.html",
+   "loai": "Báo chí"
+  },
+  "antd0726": {
+   "ten": "An ninh Thủ đô — Eximbank thay Chủ tịch Hội đồng quản trị",
+   "ngay": "25/07/2026",
+   "url": "https://anninhthudo.vn/eximbank-thay-chu-tich-hoi-dong-quan-tri-post660824.antd",
+   "loai": "Báo chí"
+  },
+  "bpl0426": {
+   "ten": "Báo Pháp luật — ĐHĐCĐ Eximbank 2026: giữ lại gần 3.400 tỷ đồng lợi nhuận để củng cố nền tảng",
+   "ngay": "28/04/2026",
+   "url": "https://doanhnhan.baophapluat.vn/dhdcd-eximbank-eib-2026-giu-lai-gan-3-400-ty-dong-loi-nhuan-de-cung-co-nen-tang-cuu-chu-tich-gelex-gia-nhap-hdqt.html",
+   "loai": "Báo chí"
+  },
+  "bdt0426": {
+   "ten": "Báo Đầu tư — ĐHĐCĐ Eximbank: những điểm đáng chú ý trong kế hoạch kinh doanh và phương án nhân sự cấp cao",
+   "ngay": "13/04/2026",
+   "url": "https://baodautu.vn/dhdcd-eximbank-nhung-diem-dang-chu-y-trong-ke-hoach-kinh-doanh-va-phuong-an-nhan-su-cap-cao-d567196.html",
+   "loai": "Báo chí"
+  },
+  "bpl0126": {
+   "ten": "Báo Pháp luật — Eximbank báo lãi hơn 1.500 tỷ đồng, ưu tiên dự phòng rủi ro trong giai đoạn chuyển đổi",
+   "ngay": "30/01/2026",
+   "url": "https://doanhnhan.baophapluat.vn/eximbank-eib-bao-lai-hon-1-500-ty-dong-uu-tien-du-phong-rui-ro-trong-giai-doan-chuyen-doi.html",
+   "loai": "Báo chí"
+  },
+  "vnba1124": {
+   "ten": "Hiệp hội Ngân hàng — Eximbank được Ngân hàng Nhà nước chấp thuận tăng vốn điều lệ",
+   "ngay": "27/11/2024",
+   "url": "https://vnba.org.vn/vi/eximbank-duoc-ngan-hang-nha-nuoc-chap-thuan-tang-von-dieu-le-16089.htm",
+   "loai": "Báo chí"
+  },
+  "eib_amc": {
+   "ten": "Eximbank — Trang Eximbank AMC (website)",
+   "ngay": "12/2026",
+   "url": "https://eximbank.com.vn/en/eximbank-amc",
+   "loai": "Doanh nghiệp tự công bố"
+  }
+ },
+ "thuc_the": [
+  {
+   "id": "eib",
+   "ten": "Ngân hàng TMCP Xuất Nhập khẩu Việt Nam",
+   "loai": "ngan_hang",
+   "ma": "EIB",
+   "san": "HOSE",
+   "ngan": "Eximbank",
+   "trungtam": true,
+   "mo_ta": "Vốn điều lệ 18.688,1 tỷ đồng từ 25/11/2024 (QĐ 2570/QĐ-NHNN). Mạng lưới 215 chi nhánh và phòng giao dịch."
+  },
+  {
+   "id": "gex",
+   "ten": "CTCP Tập đoàn GELEX",
+   "loai": "holding",
+   "ma": "GEX",
+   "ngan": "GELEX"
+  },
+  {
+   "id": "vix",
+   "ten": "CTCP Chứng khoán VIX",
+   "loai": "cong_ty",
+   "ma": "VIX",
+   "ngan": "Chứng khoán VIX"
+  },
+  {
+   "id": "vcb",
+   "ten": "Ngân hàng TMCP Ngoại thương Việt Nam (Vietcombank)",
+   "loai": "ngan_hang",
+   "ma": "VCB",
+   "ngan": "Vietcombank"
+  },
+  {
+   "id": "nbh",
+   "ten": "Nguyễn Bích Huyền",
+   "loai": "ca_nhan",
+   "vai": "Cổ đông"
+  },
+  {
+   "id": "ltct",
+   "ten": "Lương Thị Cẩm Tú",
+   "loai": "ca_nhan",
+   "vai": "Cổ đông"
+  },
+  {
+   "id": "ltml",
+   "ten": "Lê Thị Mai Loan",
+   "loai": "ca_nhan",
+   "vai": "Cổ đông"
+  },
+  {
+   "id": "hfic",
+   "ten": "Công ty Đầu tư Tài chính Nhà nước TP.HCM (HFIC)",
+   "loai": "nha_nuoc",
+   "ngan": "HFIC"
+  },
+  {
+   "id": "nlqa",
+   "ten": "Nguyễn Lê Quốc Anh",
+   "loai": "ca_nhan",
+   "vai": "Chủ tịch HĐQT"
+  },
+  {
+   "id": "ptht",
+   "ten": "Phạm Thị Huyền Trang",
+   "loai": "ca_nhan",
+   "vai": "Tổng Giám đốc, thành viên HĐQT"
+  },
+  {
+   "id": "amc",
+   "ten": "Công ty TNHH Quản lý nợ và Khai thác tài sản Ngân hàng TMCP Xuất Nhập khẩu Việt Nam (Eximbank AMC)",
+   "loai": "cong_ty",
+   "ngan": "Eximbank AMC"
+  }
+ ],
+ "quan_he": [
+  {
+   "tu": "gex",
+   "den": "eib",
+   "loai": "so_huu",
+   "ty_le": 10,
+   "ngay": "08/12/2026",
+   "nguon": [
+    "bpl_cd"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "\"Khoảng 187 triệu cổ phiếu\"."
+  },
+  {
+   "tu": "vix",
+   "den": "eib",
+   "loai": "so_huu",
+   "ty_le": 4.83,
+   "ngay": "08/12/2026",
+   "nguon": [
+    "bpl_cd"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "90 triệu cổ phiếu."
+  },
+  {
+   "tu": "vcb",
+   "den": "eib",
+   "loai": "so_huu",
+   "ty_le": 4.51,
+   "ngay": "08/12/2026",
+   "nguon": [
+    "bpl_cd"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "\"Khoảng 78,9 triệu cổ phiếu\"; số cổ phiếu và tỷ lệ chưa khớp nhau (xem đối chiếu)."
+  },
+  {
+   "tu": "nbh",
+   "den": "eib",
+   "loai": "so_huu",
+   "ty_le": 2.9,
+   "ngay": "08/12/2026",
+   "nguon": [
+    "bpl_cd"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "54 triệu cổ phiếu; người có liên quan thêm 36 triệu (1,94%)."
+  },
+  {
+   "tu": "ltct",
+   "den": "eib",
+   "loai": "so_huu",
+   "ty_le": 1.12,
+   "ngay": "08/12/2026",
+   "nguon": [
+    "bpl_cd"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "\"Hơn 19,5 triệu cổ phiếu\"."
+  },
+  {
+   "tu": "ltml",
+   "den": "eib",
+   "loai": "so_huu",
+   "ty_le": 1.03,
+   "ngay": "08/12/2026",
+   "nguon": [
+    "bpl_cd"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "\"Gần 18 triệu cổ phiếu\"; người có liên quan 19.540 cổ phiếu."
+  },
+  {
+   "tu": "hfic",
+   "den": "eib",
+   "loai": "so_huu",
+   "ty_le": 0.45,
+   "ngay": "03/11/2026",
+   "nguon": [
+    "bpl_cd"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Gần 8,49 triệu cổ phiếu; đăng ký bán toàn bộ, giá khởi điểm 17.393 đồng, hạn chót 22/03/2027."
+  },
+  {
+   "tu": "nlqa",
+   "den": "eib",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "24/07/2026",
+   "nguon": [
+    "antd0726",
+    "inv1126",
+    "vt1026"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Cựu Tổng Giám đốc Techcombank (2016–2020); được bầu sau ĐHĐCĐ bất thường 24/07/2026.",
+   "chuc": "Chủ tịch HĐQT"
+  },
+  {
+   "tu": "ptht",
+   "den": "eib",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "01/08/2026",
+   "nguon": [
+    "bdt0826",
+    "inv1126",
+    "vt1026"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Chủ tịch HĐQT từ 04/2026 đến 07/2026; vào lại HĐQT tại ĐHĐCĐ bất thường 14/10/2026.",
+   "chuc": "Tổng Giám đốc, thành viên HĐQT"
+  },
+  {
+   "tu": "eib",
+   "den": "amc",
+   "loai": "so_huu",
+   "ty_le": null,
+   "ngay": "12/2026",
+   "nguon": [
+    "eib_amc"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Công ty quản lý nợ mang tên ngân hàng; nguồn chưa nêu tỷ lệ sở hữu."
+  }
+ ],
+ "tai_chinh": {
+  "chinh": [
+   {
+    "chi_tieu": "Lợi nhuận trước thuế hợp nhất",
+    "gia_tri": 864,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1026",
+     "antd1126",
+     "inv1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−57,8%; ≈57% kế hoạch năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 241495,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "antd1126",
+     "inv1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−11,6% so với đầu năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Cho vay khách hàng",
+    "gia_tri": 151866,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "antd1126",
+     "inv1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−17,6% so với đầu năm (184.216 tỷ)",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tỷ lệ nợ xấu",
+    "gia_tri": 2.62,
+    "don_vi": "%",
+    "ky": "30/09/2026",
+    "nguon": [
+     "inv1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "30/06/2026: 3,08%",
+    "cach_tinh": ""
+   }
+  ],
+  "quy": [
+   {
+    "ky": "Q1/2026",
+    "gia_tri": 338,
+    "nguon": [
+     "bpl0426"
+    ],
+    "ghi": "22,3% kế hoạch năm"
+   },
+   {
+    "ky": "Q2/2026",
+    "gia_tri": 341,
+    "nguon": [
+     "bdt0826",
+     "nqs0926"
+    ],
+    "ghi": "−48,2%"
+   },
+   {
+    "ky": "Q3/2026",
+    "gia_tri": 185.8,
+    "nguon": [
+     "antd1126",
+     "inv1126"
+    ],
+    "ghi": "−66,8%"
+   }
+  ],
+  "kqkd": [
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 185.8,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "antd1126",
+     "inv1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−66,8%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 144,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "antd1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Chưa bằng một phần ba cùng kỳ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Thu nhập lãi thuần",
+    "gia_tri": 1090,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "antd1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−25,6% (cùng kỳ 1.465 tỷ)",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chi phí lãi",
+    "gia_tri": 3418,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "antd1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+42,8%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế hợp nhất",
+    "gia_tri": 864,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1026",
+     "antd1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Cùng kỳ 2.049 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng thu nhập hoạt động thuần",
+    "gia_tri": 4692,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1026",
+     "tbtc1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Thu nhập lãi thuần",
+    "gia_tri": 3866,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "antd1126"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng 3.866 tỷ\"; giảm gần 10%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chi phí hoạt động",
+    "gia_tri": 2831,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1026",
+     "tbtc1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−1,9%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chi phí dự phòng rủi ro tín dụng",
+    "gia_tri": 997,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1026",
+     "antd1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+93,4% (cùng kỳ 516 tỷ)",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 678,
+    "don_vi": "tỷ đồng",
+    "ky": "6T/2026",
+    "nguon": [
+     "bdt0826",
+     "nqs0926"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−54,5%; LNST 520 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 1511.7,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "bpl0126",
+     "bdt0426"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "29,12% kế hoạch 5.188 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Kế hoạch lợi nhuận trước thuế",
+    "gia_tri": 1515,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2026",
+    "nguon": [
+     "bpl0426",
+     "bdt0426",
+     "inv1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "HĐQT từng đặt 4.066 tỷ (17/03/2026) trước khi hạ",
+    "cach_tinh": ""
+   }
+  ],
+  "can_doi": [
+   {
+    "chi_tieu": "Tiền gửi khách hàng",
+    "gia_tri": 158299,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "antd1126",
+     "inv1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−10,7% so với đầu năm (177.304 tỷ)",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tiền gửi và vay các TCTD khác",
+    "gia_tri": 26702,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "antd1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−34,7% so với đầu năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Nợ xấu (nhóm 3–5)",
+    "gia_tri": 3973,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "inv1126"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng 3.973 tỷ\"; −31,4% so với 30/06/2026",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tỷ lệ an toàn vốn (CAR)",
+    "gia_tri": 13,
+    "don_vi": "%",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1026",
+     "tbtc1026"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "Nguồn ghi \"trên 13%\"",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tỷ lệ cho vay/huy động (LDR)",
+    "gia_tri": 73,
+    "don_vi": "%",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1026",
+     "tbtc1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Nợ xấu (nhóm 3–5)",
+    "gia_tri": 5794,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "vt0926",
+     "nqs0926"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+9,9% so với đầu năm; tỷ lệ 3,08%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Nợ nhóm 2",
+    "gia_tri": 3061,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "vt0926"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+≈40% so với đầu năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tỷ lệ bao phủ nợ xấu",
+    "gia_tri": 31.7,
+    "don_vi": "%",
+    "ky": "30/06/2026",
+    "nguon": [
+     "bdt0826",
+     "vt0926"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Cuối 2025: 43,8%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Nợ đã xử lý theo dõi ngoại bảng",
+    "gia_tri": 14471,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "vt0926"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+hơn 10%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 273270,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "bpl0126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+13,97%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng huy động",
+    "gia_tri": 242669,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "bpl0126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+15,52%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Dư nợ tín dụng",
+    "gia_tri": 196077,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "bpl0126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+16,55%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tỷ lệ nợ xấu",
+    "gia_tri": 2.86,
+    "don_vi": "%",
+    "ky": "31/12/2025",
+    "nguon": [
+     "vt0926",
+     "bdt0826"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận chưa phân phối lũy kế",
+    "gia_tri": 3397,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "bdt0426",
+     "bpl0426"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Không chia cổ tức năm 2025",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vốn điều lệ",
+    "gia_tri": 18688.1,
+    "don_vi": "tỷ đồng",
+    "ky": "25/11/2024",
+    "nguon": [
+     "vnba1124"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "18.688.106.070.000 đồng",
+    "cach_tinh": ""
+   }
+  ],
+  "tinh_ra": [
+   {
+    "chi_tieu": "LNTT 9T so với kế hoạch năm",
+    "gia_tri": 57,
+    "don_vi": "%",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1026",
+     "bpl0426"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": "= 864 / 1.515"
+   },
+   {
+    "chi_tieu": "LNTT 9T cộng từ ba quý",
+    "gia_tri": 864.8,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl0426",
+     "bdt0826",
+     "antd1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": "= 338 + 341 + 185,8; khớp số 9T công bố 864 tỷ"
+   }
+  ],
+  "ten_quy": "Lợi nhuận trước thuế"
+ },
+ "hoat_dong": [
+  {
+   "chi_tieu": "Chi nhánh và phòng giao dịch",
+   "gia_tri": 215,
+   "don_vi": "điểm",
+   "ky": "10/2026",
+   "nguon": [
+    "bpl1026"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Ngân hàng đại lý",
+   "gia_tri": 600,
+   "don_vi": "ngân hàng",
+   "ky": "10/2026",
+   "nguon": [
+    "bpl1026"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "\"Khoảng 600\"",
+   "cach_tinh": ""
+  }
+ ],
+ "su_kien": [
+  {
+   "ngay": "2024-11-25",
+   "noi_dung": "NHNN chấp thuận tăng vốn điều lệ lên 18.688,1 tỷ đồng qua trả cổ tức bằng cổ phiếu",
+   "loai": "von",
+   "nguon": [
+    "vnba1124"
+   ]
+  },
+  {
+   "ngay": "2026-01-30",
+   "noi_dung": "KQKD 2025: LNTT 1.511,7 tỷ, chỉ đạt 29,12% kế hoạch",
+   "loai": "ket_qua",
+   "nguon": [
+    "bpl0126"
+   ]
+  },
+  {
+   "ngay": "2026-04-28",
+   "noi_dung": "ĐHĐCĐ thường niên: kế hoạch LNTT 1.515 tỷ, không chia cổ tức 2025; bầu ông Nguyễn Trọng Hiền (cựu Chủ tịch Gelex) vào HĐQT",
+   "loai": "quan_tri",
+   "nguon": [
+    "bpl0426",
+    "bdt0426"
+   ]
+  },
+  {
+   "ngay": "2026-07-24",
+   "noi_dung": "ĐHĐCĐ bất thường lần 1: bầu 5 thành viên HĐQT; ông Nguyễn Lê Quốc Anh làm Chủ tịch",
+   "loai": "quan_tri",
+   "nguon": [
+    "antd0726"
+   ]
+  },
+  {
+   "ngay": "2026-08-01",
+   "noi_dung": "Bà Phạm Thị Huyền Trang nhận chức Tổng Giám đốc, thay Quyền TGĐ Trần Tấn Lộc",
+   "loai": "quan_tri",
+   "nguon": [
+    "bdt0826"
+   ]
+  },
+  {
+   "ngay": "2026-10-14",
+   "noi_dung": "ĐHĐCĐ bất thường lần 2: HĐQT lên 8 người, bỏ trần 6% sở hữu nước ngoài",
+   "loai": "quan_tri",
+   "nguon": [
+    "vt1026"
+   ]
+  },
+  {
+   "ngay": "2026-10-31",
+   "noi_dung": "KQKD 9 tháng: LNTT 864 tỷ, −57,8%",
+   "loai": "ket_qua",
+   "nguon": [
+    "bpl1026",
+    "tbtc1026"
+   ]
+  },
+  {
+   "ngay": "2026-11-03",
+   "noi_dung": "HFIC công bố kế hoạch bán toàn bộ 0,45% vốn tại Eximbank",
+   "loai": "von",
+   "nguon": [
+    "bpl_cd"
+   ]
+  },
+  {
+   "ngay": "2026-12-04",
+   "noi_dung": "Viconship (VSC) ra khỏi danh sách cổ đông từ 1%",
+   "loai": "von",
+   "nguon": [
+    "bpl_cd"
+   ]
+  }
+ ],
+ "doi_chieu": [
+  {
+   "chi_tieu": "Lợi nhuận trước thuế 6T/2026",
+   "cac_so": [
+    [
+     "khoảng 730 tỷ (ước, công bố tại ĐHĐCĐ bất thường 24/07)",
+     "An ninh Thủ đô",
+     "antd0726"
+    ],
+    [
+     "678 tỷ (BCTC)",
+     "Báo Đầu tư, Người Quan sát",
+     "bdt0826"
+    ]
+   ],
+   "ket_luan": "Số ước trước BCTC; trang dùng 678 tỷ, khớp Q1 338 + Q2 341."
+  },
+  {
+   "chi_tieu": "Tỷ lệ nợ xấu 30/06/2026",
+   "cac_so": [
+    [
+     "≈2,88%",
+     "An ninh Thủ đô (số ước)",
+     "antd0726"
+    ],
+    [
+     "3,08%",
+     "Báo Đầu tư, VietTimes (BCTC soát xét)",
+     "vt0926"
+    ]
+   ],
+   "ket_luan": "Dùng 3,08% theo BCTC."
+  },
+  {
+   "chi_tieu": "Sở hữu của Vietcombank",
+   "cac_so": [
+    [
+     "4,51%",
+     "Báo Pháp luật",
+     "bpl_cd"
+    ],
+    [
+     "≈4,22% nếu tính 78,9 triệu cổ phiếu / 1.868,8 triệu",
+     "tự tính từ Báo Pháp luật và VNBA",
+     "vnba1124"
+    ]
+   ],
+   "ket_luan": "Số cổ phiếu và tỷ lệ trong bài không khớp; giữ 4,51% (tỷ lệ được nêu ở cả bài 07/2026), cần bản công bố gốc."
+  },
+  {
+   "chi_tieu": "Dư nợ đầu năm 2026",
+   "cac_so": [
+    [
+     "196.077 tỷ (dư nợ tín dụng)",
+     "Báo Pháp luật 01/2026",
+     "bpl0126"
+    ],
+    [
+     "184.216 tỷ (cho vay khách hàng)",
+     "An ninh Thủ đô",
+     "antd1126"
+    ]
+   ],
+   "ket_luan": "Hai chỉ tiêu khác nhau (tín dụng gồm cả trái phiếu doanh nghiệp); không gộp."
+  }
+ ],
+ "chua_co": [
+  "CASA và NIM 2026 do Eximbank công bố.",
+  "Tỷ lệ bao phủ nợ xấu tại 30/09/2026.",
+  "LNST 9T/2026 và vốn chủ sở hữu 30/09/2026.",
+  "Tỷ lệ sở hữu và vốn điều lệ của Eximbank AMC.",
+  "Danh sách đầy đủ 8 thành viên HĐQT sau 14/10/2026."
+ ],
+ "rui_ro": [
+  {
+   "muc": "Bộ đệm dự phòng mỏng",
+   "noi_dung": "Tỷ lệ bao phủ nợ xấu giảm từ 43,8% cuối 2025 xuống 31,7% tại 30/06/2026, thấp xa mức trung bình ngành 78,8% do TCBS tính.",
+   "nguon": [
+    "vt0926",
+    "bdt0826"
+   ]
+  },
+  {
+   "muc": "Nợ nhóm 2 tăng",
+   "noi_dung": "Nợ cần chú ý tăng khoảng 40% lên 3.061 tỷ nửa đầu năm; TCBS cảnh báo một phần có thể chuyển thành nợ xấu trong 1–2 quý.",
+   "nguon": [
+    "vt0926"
+   ]
+  },
+  {
+   "muc": "Biên lãi thu hẹp",
+   "noi_dung": "Chi phí lãi quý III tăng 42,8% trong khi thu nhập lãi chỉ tăng khoảng 16,8%; thu nhập lãi thuần quý giảm 25,6%.",
+   "nguon": [
+    "antd1126"
+   ]
+  },
+  {
+   "muc": "Quy mô co lại",
+   "noi_dung": "9 tháng 2026 cho vay khách hàng giảm 17,6%, tiền gửi khách hàng giảm 10,7%, tổng tài sản giảm 11,6%.",
+   "nguon": [
+    "antd1126"
+   ]
+  },
+  {
+   "muc": "Lợi nhuận dựa vào thu hồi nợ",
+   "noi_dung": "Nửa đầu năm khoảng 322 tỷ lợi nhuận khác đến từ thu hồi nợ đã xử lý, nguồn thu khó duy trì đều.",
+   "nguon": [
+    "vt0926"
+   ]
+  },
+  {
+   "muc": "Biến động nhân sự cấp cao",
+   "noi_dung": "Trong năm 2026 thay Chủ tịch HĐQT hai lần, Tổng Giám đốc một lần và nhiều thành viên HĐQT, Ban Kiểm soát.",
+   "nguon": [
+    "antd0726",
+    "bdt0826",
+    "bdt0426"
+   ]
+  }
+ ],
+ "gioi_thieu": "Ngân hàng thương mại cổ phần tư nhân, cổ đông phân tán: Gelex nắm 10%, Chứng khoán VIX 4,83% và Vietcombank 4,51% (danh sách 08/12/2026). Năm 2026 thay gần hết HĐQT và ban điều hành, bỏ trần 6% sở hữu nước ngoài. Lợi nhuận 9 tháng 2026 giảm 57,8% vì chi phí lãi và dự phòng tăng; cho vay khách hàng thu hẹp 17,6%.",
+ "kiem_soat": {
+  "nhom": [
+   "gex"
+  ],
+  "ten_nhom": "Không có cổ đông chi phối",
+  "chu_thich_co_dong": "Danh sách cổ đông từ 1% công bố ngày 08/12/2026 (Báo Pháp luật thuật lại).",
+  "nguon_co_dong": [
+   "bpl_cd"
+  ],
+  "ghi_chu": "Gelex là cổ đông lớn nhất với 10%; 6 cổ đông từ 1% cộng khoảng 24,4%. Từ 14/10/2026 bỏ trần 6% sở hữu nước ngoài, áp trần chung 30% theo Luật Các tổ chức tín dụng.",
+  "nguon": [
+   "bpl_cd",
+   "vt1026"
+  ]
+ },
+ "no_vay": null
+}

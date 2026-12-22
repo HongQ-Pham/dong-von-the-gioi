@@ -1,0 +1,795 @@
+{
+ "phien_ban": "2026-12-22",
+ "ten": "Ngân hàng TMCP Nam Á",
+ "ma": "NAB",
+ "san": "HOSE",
+ "luu_y": "Chỉ dùng thông tin đã công bố công khai. Không phải khuyến nghị đầu tư.",
+ "nguon": {
+  "zn1226": {
+   "ten": "Znews — Nam A Bank hé lộ khối cổ phiếu lớn của Á hậu Dương Trương Thiên Lý",
+   "ngay": "18/12/2026",
+   "url": "https://znews.vn/znews-post1704224.html",
+   "loai": "Báo chí"
+  },
+  "zn1026": {
+   "ten": "Znews — Ngân hàng đầu tiên báo lãi lớn sau 9 tháng",
+   "ngay": "03/10/2026",
+   "url": "https://znews.vn/ngan-hang-dau-tien-bao-lai-lon-sau-9-thang-post1687095.html",
+   "loai": "Báo chí"
+  },
+  "bpl1026": {
+   "ten": "Báo Pháp luật — Nam A Bank bứt phá 9 tháng 2026: LNTT hơn 4.700 tỷ, tăng 25%, tổng tài sản tiệm cận 465.000 tỷ",
+   "ngay": "02/10/2026",
+   "url": "https://doanhnhan.baophapluat.vn/nam-a-bank-nab-but-pha-9-thang-nam-2026-loi-nhuan-truoc-thue-dat-hon-4-700-ty-dong-tang-25-tong-tai-san-tiem-can-465-000-ty-dong.html",
+   "loai": "Báo chí"
+  },
+  "vt1026": {
+   "ten": "VietTimes — Nam A Bank đạt 80% kế hoạch lợi nhuận, ROE tiệm cận 20% sau 9 tháng 2026",
+   "ngay": "02/10/2026",
+   "url": "https://viettimes.vn/nam-a-bank-dat-80-loi-nhuan-roe-tiem-can-20-trong-9-thang-dau-nam-2026-post206557.html",
+   "loai": "Báo chí"
+  },
+  "bpl_rl": {
+   "ten": "Báo Pháp luật — Nam A Bank huy động 1.320 tỷ đồng từ phát hành riêng lẻ, lợi nhuận 9 tháng tăng 25%",
+   "ngay": "24/10/2026",
+   "url": "https://doanhnhan.baophapluat.vn/nam-a-bank-nab-huy-dong-1-320-ty-dong-tu-phat-hanh-rieng-le-loi-nhuan-9-thang-tang-truong-25.html",
+   "loai": "Báo chí"
+  },
+  "bpl_tp": {
+   "ten": "Báo Pháp luật — Nam A Bank huy động liên tiếp các lô trái phiếu, lợi nhuận 9 tháng vượt 4.700 tỷ",
+   "ngay": "14/10/2026",
+   "url": "https://doanhnhan.baophapluat.vn/nam-a-bank-nab-huy-dong-lien-tiep-cac-lo-trai-phieu-loi-nhuan-9-thang-vuot-4-700-ty-dong.html",
+   "loai": "Báo chí"
+  },
+  "ttt_ny": {
+   "ten": "Thị trường Tài chính Tiền tệ — Nam A Bank được chấp thuận niêm yết bổ sung 100 triệu cổ phiếu",
+   "ngay": "19/11/2026",
+   "url": "https://thitruongtaichinhtiente.vn/nam-a-bank-duoc-chap-thuan-niem-yet-bo-sung-100-trieu-co-phieu-87179.html",
+   "loai": "Báo chí"
+  },
+  "nab_vk09": {
+   "ten": "Nam A Bank — Văn kiện ĐHĐCĐ thường niên 2026: tờ trình và phương án tăng vốn điều lệ (phụ lục cổ đông lớn)",
+   "ngay": "27/02/2026",
+   "url": "https://www.namabank.com.vn/Data/Sites/1/userfiles/34/2026/vankien09__27022026.pdf",
+   "loai": "Doanh nghiệp tự công bố"
+  },
+  "bpl_dh": {
+   "ten": "Báo Pháp luật — Nam A Bank tổ chức thành công ĐHĐCĐ 2026",
+   "ngay": "20/03/2026",
+   "url": "https://doanhnhan.baophapluat.vn/nam-a-bank-nab-to-chuc-thanh-cong-dhdcd-2026-san-sang-cho-ky-nguyen-tang-truong-moi.html",
+   "loai": "Báo chí"
+  },
+  "ttt_tgd": {
+   "ten": "Thị trường Tài chính Tiền tệ — Nam A Bank bổ nhiệm ông Trần Khải Hoàn làm Tổng Giám đốc",
+   "ngay": "10/04/2026",
+   "url": "https://thitruongtaichinhtiente.vn/nam-a-bank-bo-nhiem-ong-tran-khai-hoan-lam-tong-giam-doc-82039.html",
+   "loai": "Báo chí"
+  },
+  "vnba1226": {
+   "ten": "Hiệp hội Ngân hàng — Ông Võ Hoàng Hải giữ chức Phó Tổng Giám đốc thường trực Nam A Bank",
+   "ngay": "07/12/2026",
+   "url": "https://vnba.org.vn/vi/ong-vo-hoang-hai-giu-chuc-pho-tong-giam-doc-thuong-truc-nam-a-bank-24569.htm",
+   "loai": "Báo chí"
+  },
+  "ma0924": {
+   "ten": "Mekong ASEAN — Những cổ đông cá nhân đang nắm giữ trên 1% vốn tại Nam A Bank (danh sách 22/08/2024)",
+   "ngay": "02/09/2024",
+   "url": "https://mekongasean.vn/nhung-co-dong-ca-nhan-dang-nam-giu-tren-1-von-tai-nam-a-bank-32973.html",
+   "loai": "Báo chí"
+  }
+ },
+ "thuc_the": [
+  {
+   "id": "nab",
+   "ten": "Ngân hàng TMCP Nam Á",
+   "loai": "ngan_hang",
+   "ma": "NAB",
+   "san": "HOSE",
+   "ngan": "Nam A Bank",
+   "trungtam": true,
+   "mo_ta": "Vốn điều lệ 21.588 tỷ đồng tại 30/09/2026; lên hơn 22.588 tỷ sau đợt chào bán riêng lẻ 100 triệu cổ phiếu (10/2026)."
+  },
+  {
+   "id": "rtbd",
+   "ten": "Công ty TNHH Rồng Thái Bình Dương (Pacific Dragon)",
+   "loai": "holding",
+   "ngan": "Rồng Thái Bình Dương"
+  },
+  {
+   "id": "dttl",
+   "ten": "Dương Trương Thiên Lý",
+   "loai": "ca_nhan",
+   "vai": "Cổ đông lớn"
+  },
+  {
+   "id": "rongngoc",
+   "ten": "CTCP Rồng Ngọc",
+   "loai": "holding",
+   "ngan": "Rồng Ngọc"
+  },
+  {
+   "id": "aqc",
+   "ten": "Công ty TNHH Thiết kế và Thi công Nội thất AQC",
+   "loai": "cong_ty",
+   "ngan": "AQC"
+  },
+  {
+   "id": "hvsg",
+   "ten": "CTCP Hoàn Vũ Sài Gòn",
+   "loai": "holding",
+   "ngan": "Hoàn Vũ Sài Gòn"
+  },
+  {
+   "id": "kim",
+   "ten": "Công ty TNHH Quản lý Quỹ KIM Việt Nam",
+   "loai": "holding",
+   "ngan": "KIM Việt Nam",
+   "nuoc_ngoai": true,
+   "mo_ta": "Nhà đầu tư lớn nhất đợt chào bán riêng lẻ 10/2026."
+  },
+  {
+   "id": "tnpv",
+   "ten": "Trần Ngô Phúc Vũ",
+   "loai": "ca_nhan",
+   "vai": "Chủ tịch HĐQT"
+  },
+  {
+   "id": "tkh",
+   "ten": "Trần Khải Hoàn",
+   "loai": "ca_nhan",
+   "vai": "Tổng Giám đốc"
+  },
+  {
+   "id": "amc",
+   "ten": "Công ty TNHH MTV Quản lý nợ và Khai thác tài sản Nam A Bank (AMC)",
+   "loai": "cong_ty",
+   "ngan": "Nam A Bank AMC"
+  }
+ ],
+ "quan_he": [
+  {
+   "tu": "rtbd",
+   "den": "nab",
+   "loai": "so_huu",
+   "ty_le": 9.092,
+   "ngay": "02/2026",
+   "nguon": [
+    "nab_vk09"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Theo phụ lục cổ đông lớn trong phương án tăng vốn 2026; dự kiến còn 8,671% sau ESOP và 8,287% sau chào bán riêng lẻ. Danh sách 22/08/2024 ghi hơn 9,4%."
+  },
+  {
+   "tu": "dttl",
+   "den": "nab",
+   "loai": "so_huu",
+   "ty_le": 2.936,
+   "ngay": "12/2026",
+   "nguon": [
+    "zn1226"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Hơn 63,38 triệu cổ phiếu sở hữu trực tiếp; cùng người có liên quan (3,193%) là 6,129%. Báo không nêu ngày chốt danh sách."
+  },
+  {
+   "tu": "rongngoc",
+   "den": "nab",
+   "loai": "so_huu",
+   "ty_le": 3.452,
+   "ngay": "15/09/2026",
+   "nguon": [
+    "zn1226"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Theo công bố ngày 15/9 do Znews thuật lại."
+  },
+  {
+   "tu": "aqc",
+   "den": "nab",
+   "loai": "so_huu",
+   "ty_le": 3.197,
+   "ngay": "15/09/2026",
+   "nguon": [
+    "zn1226"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Theo công bố ngày 15/9 do Znews thuật lại."
+  },
+  {
+   "tu": "hvsg",
+   "den": "nab",
+   "loai": "so_huu",
+   "ty_le": 2.819,
+   "ngay": "15/09/2026",
+   "nguon": [
+    "zn1226"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Theo công bố ngày 15/9 do Znews thuật lại; danh sách 22/08/2024 ghi 3,067%."
+  },
+  {
+   "tu": "kim",
+   "den": "nab",
+   "loai": "so_huu",
+   "ty_le": null,
+   "ngay": "10/2026",
+   "nguon": [
+    "bpl_rl"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Mua 44,89 triệu cổ phiếu trong đợt chào bán riêng lẻ (khoảng 2% vốn sau tăng vốn, chưa có tỷ lệ công bố)."
+  },
+  {
+   "tu": "tnpv",
+   "den": "nab",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "20/03/2026",
+   "nguon": [
+    "nab_vk09",
+    "bpl_dh"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "HĐQT nhiệm kỳ IX (2026–2031) gồm 7 thành viên, 2 độc lập.",
+   "chuc": "Chủ tịch HĐQT"
+  },
+  {
+   "tu": "tkh",
+   "den": "nab",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "10/04/2026",
+   "nguon": [
+    "ttt_tgd",
+    "vnba1226"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Quyền Tổng Giám đốc từ 03/2024; chính thức Tổng Giám đốc từ 10/04/2026 sau khi NHNN chấp thuận.",
+   "chuc": "Thành viên HĐQT kiêm Tổng Giám đốc"
+  },
+  {
+   "tu": "nab",
+   "den": "amc",
+   "loai": "so_huu",
+   "ty_le": null,
+   "ngay": "02/2026",
+   "nguon": [
+    "nab_vk09"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Công ty con một thành viên; văn kiện không ghi tỷ lệ."
+  }
+ ],
+ "tai_chinh": {
+  "chinh": [
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 4757,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "zn1226"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+25%; ≈77% kế hoạch năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 462765,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "zn1226"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+11% so với đầu năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Cho vay khách hàng",
+    "gia_tri": 219114,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "zn1226"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Dư nợ tín dụng +10,8% từ đầu năm (bpl1026)",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tỷ lệ nợ xấu",
+    "gia_tri": 1.5,
+    "don_vi": "%",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1026",
+     "vt1026"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Quanh 1,5%\", trước CIC; −1,1 điểm % so với cùng kỳ",
+    "cach_tinh": ""
+   }
+  ],
+  "quy": [
+   {
+    "ky": "Q1/2026",
+    "gia_tri": 1640,
+    "nguon": [
+     "zn1026"
+    ]
+   },
+   {
+    "ky": "Q2/2026",
+    "gia_tri": 1516,
+    "nguon": [
+     "zn1026"
+    ]
+   },
+   {
+    "ky": "Q3/2026",
+    "gia_tri": 1598,
+    "nguon": [
+     "zn1226"
+    ],
+    "ghi": "+24%; xem đối chiếu"
+   }
+  ],
+  "kqkd": [
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 1598,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "zn1226"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+24%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 4757,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "zn1226",
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+25%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Thu nhập lãi thuần",
+    "gia_tri": 6077,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "zn1226"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−3%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lãi thuần từ dịch vụ",
+    "gia_tri": 1627,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "zn1226"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Gấp 3,6 lần cùng kỳ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tỷ trọng thu nhập ngoài lãi",
+    "gia_tri": 26,
+    "don_vi": "%",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1026",
+     "vt1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Trên tổng thu nhập hoạt động; chi phí dự phòng rủi ro tín dụng giảm gần 79% (zn1226)",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "ROE",
+    "gia_tri": 20,
+    "don_vi": "%",
+    "ky": "9T/2026",
+    "nguon": [
+     "vt1026",
+     "bpl1026"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Gần 20%\"",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế hợp nhất",
+    "gia_tri": 5254,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "nab_vk09",
+     "bpl_dh"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Kế hoạch lợi nhuận trước thuế hợp nhất",
+    "gia_tri": 6200,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2026",
+    "nguon": [
+     "nab_vk09",
+     "bpl_dh"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+18%; ROAE kế hoạch 18,43%",
+    "cach_tinh": ""
+   }
+  ],
+  "can_doi": [
+   {
+    "chi_tieu": "Tiền gửi khách hàng",
+    "gia_tri": 207704,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "zn1226"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng huy động (tiền gửi và giấy tờ có giá)",
+    "gia_tri": 254000,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1026",
+     "vt1026"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Gần 254.000 tỷ\"; +gần 20% từ cuối 2025",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chứng khoán đầu tư",
+    "gia_tri": 48700,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1026",
+     "zn1026"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Gần 48.700 tỷ\"; +21,5%; trái phiếu Chính phủ gần 32.600 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tỷ lệ nợ nhóm 2",
+    "gia_tri": 0.6,
+    "don_vi": "%",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1026",
+     "vt1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tỷ lệ an toàn vốn (CAR)",
+    "gia_tri": 11.3,
+    "don_vi": "%",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1026",
+     "vt1026",
+     "ttt_ny"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+0,2 điểm % so với cuối 2025",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tỷ lệ nợ xấu",
+    "gia_tri": 2.15,
+    "don_vi": "%",
+    "ky": "31/12/2025",
+    "nguon": [
+     "nab_vk09"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Kế hoạch 2026: không quá 2,5%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 418333,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "nab_vk09",
+     "bpl_dh"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Kế hoạch 2026: 480.000 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vốn điều lệ",
+    "gia_tri": 21588,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "zn1226",
+     "ttt_ny"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+26% so với cuối 2025 (17.157 tỷ); 2.158.822.282 cổ phiếu niêm yết sau ESOP",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vốn điều lệ sau chào bán riêng lẻ",
+    "gia_tri": 22588,
+    "don_vi": "tỷ đồng",
+    "ky": "10/2026",
+    "nguon": [
+     "bpl_rl"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn 22.588 tỷ\"; 100 triệu cổ phiếu giá 13.200 đồng",
+    "cach_tinh": ""
+   }
+  ],
+  "tinh_ra": [
+   {
+    "chi_tieu": "LNTT 9T so với kế hoạch năm",
+    "gia_tri": 76.7,
+    "don_vi": "%",
+    "ky": "9T/2026",
+    "nguon": [
+     "zn1226",
+     "nab_vk09"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": "= 4.757 / 6.200"
+   },
+   {
+    "chi_tieu": "Cho vay khách hàng / tiền gửi khách hàng",
+    "gia_tri": 105.5,
+    "don_vi": "%",
+    "ky": "30/09/2026",
+    "nguon": [
+     "zn1226"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": "= 219.114 / 207.704 (không phải LDR theo quy định NHNN)"
+   }
+  ],
+  "ten_quy": "Lợi nhuận trước thuế",
+  "chu_thich_quy": "Q1, Q2 theo bảng của Znews 03/10/2026; Q3 theo BCTC do Znews thuật lại 18/12/2026."
+ },
+ "hoat_dong": [
+  {
+   "chi_tieu": "Trái phiếu phát hành năm 2026",
+   "gia_tri": 7,
+   "don_vi": "lô",
+   "ky": "10/2026",
+   "nguon": [
+    "bpl_tp"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "4 lô có chi tiết cộng 1.494 tỷ, kỳ hạn 7 năm; trái phiếu vốn cấp 2 gần 4.150 tỷ (bpl1026)",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Vốn quốc tế huy động",
+   "gia_tri": 350,
+   "don_vi": "triệu USD",
+   "ky": "6T/2026",
+   "nguon": [
+    "bpl1026",
+    "vt1026"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "\"Gần 350 triệu USD\"",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Thành viên Ban điều hành",
+   "gia_tri": 10,
+   "don_vi": "người",
+   "ky": "12/2026",
+   "nguon": [
+    "vnba1226"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "cach_tinh": ""
+  }
+ ],
+ "su_kien": [
+  {
+   "ngay": "2026-03-20",
+   "noi_dung": "ĐHĐCĐ thường niên 2026 tại Đà Lạt: kế hoạch LNTT 6.200 tỷ, tăng vốn lên 22.588 tỷ, bầu HĐQT nhiệm kỳ 2026–2031",
+   "loai": "quan_tri",
+   "nguon": [
+    "bpl_dh",
+    "nab_vk09"
+   ]
+  },
+  {
+   "ngay": "2026-04-10",
+   "noi_dung": "Ông Trần Khải Hoàn chính thức làm Tổng Giám đốc",
+   "loai": "quan_tri",
+   "nguon": [
+    "ttt_tgd"
+   ]
+  },
+  {
+   "ngay": "2026-09-04",
+   "noi_dung": "Phát hành lô trái phiếu NABL12606 100 tỷ, kỳ hạn 7 năm, lãi thả nổi 9,6%",
+   "loai": "von",
+   "nguon": [
+    "bpl_tp"
+   ]
+  },
+  {
+   "ngay": "2026-10-01",
+   "noi_dung": "Hoàn tất lô trái phiếu NABL12607 495 tỷ, kỳ hạn 7 năm, lãi 9,7%",
+   "loai": "von",
+   "nguon": [
+    "bpl_tp"
+   ]
+  },
+  {
+   "ngay": "2026-10-02",
+   "noi_dung": "Công bố KQKD 9 tháng: LNTT hơn 4.700 tỷ, +25%",
+   "loai": "ket_qua",
+   "nguon": [
+    "bpl1026",
+    "vt1026"
+   ]
+  },
+  {
+   "ngay": "2026-10",
+   "noi_dung": "Chào bán riêng lẻ 100 triệu cổ phiếu giá 13.200 đồng cho 7 nhà đầu tư tổ chức, thu 1.320 tỷ",
+   "loai": "von",
+   "nguon": [
+    "bpl_rl"
+   ]
+  },
+  {
+   "ngay": "2026-11-19",
+   "noi_dung": "HOSE chấp thuận niêm yết bổ sung 100 triệu cổ phiếu ESOP",
+   "loai": "von",
+   "nguon": [
+    "ttt_ny"
+   ]
+  },
+  {
+   "ngay": "2026-12-08",
+   "noi_dung": "Bổ nhiệm ông Võ Hoàng Hải làm Phó Tổng Giám đốc thường trực",
+   "loai": "quan_tri",
+   "nguon": [
+    "vnba1226"
+   ]
+  }
+ ],
+ "doi_chieu": [
+  {
+   "chi_tieu": "LNTT Q3/2026",
+   "cac_so": [
+    [
+     "≈1.544 tỷ (\"hơn 1.540 tỷ\")",
+     "Znews 03/10, theo số sơ bộ",
+     "zn1026"
+    ],
+    [
+     "1.598 tỷ",
+     "Znews 18/12, theo BCTC",
+     "zn1226"
+    ]
+   ],
+   "ket_luan": "Dùng số BCTC (1.598 tỷ); 1.640 + 1.516 + 1.598 = 4.754, khớp gần với 9T 4.757."
+  },
+  {
+   "chi_tieu": "Tổng tài sản 30/09/2026",
+   "cac_so": [
+    [
+     "\"Tiệm cận 465.000 tỷ\"",
+     "Báo Pháp luật, VietTimes",
+     "bpl1026"
+    ],
+    [
+     "462.765 tỷ",
+     "Znews theo BCTC",
+     "zn1226"
+    ]
+   ],
+   "ket_luan": "Dùng 462.765 tỷ theo BCTC."
+  },
+  {
+   "chi_tieu": "Tỷ lệ Rồng Thái Bình Dương",
+   "cac_so": [
+    [
+     "Hơn 9,4% (22/08/2024)",
+     "Mekong ASEAN",
+     "ma0924"
+    ],
+    [
+     "9,092% (02/2026)",
+     "Văn kiện ĐHĐCĐ 2026",
+     "nab_vk09"
+    ]
+   ],
+   "ket_luan": "Dùng số doanh nghiệp công bố gần nhất; tỷ lệ bị pha loãng sau ESOP và chào bán riêng lẻ."
+  }
+ ],
+ "chua_co": [
+  "Danh sách cổ đông từ 1% trở lên mới nhất do Nam A Bank công bố (sau chào bán riêng lẻ 10/2026), kèm ngày chốt.",
+  "Tỷ lệ CASA và tỷ lệ bao phủ nợ xấu tuyệt đối tại 30/09/2026.",
+  "Lợi nhuận sau thuế Q3 và 9T/2026.",
+  "Tỷ lệ sở hữu tại AMC Nam A Bank.",
+  "Tổng giá trị 7 lô trái phiếu phát hành năm 2026."
+ ],
+ "rui_ro": [
+  {
+   "muc": "Thu nhập lãi thuần giảm",
+   "noi_dung": "Thu nhập lãi thuần 9 tháng giảm 3%; tăng trưởng lợi nhuận đến chủ yếu từ dịch vụ và chi phí dự phòng giảm gần 79%.",
+   "nguon": [
+    "zn1226"
+   ]
+  },
+  {
+   "muc": "Cho vay vượt tiền gửi",
+   "noi_dung": "Cho vay khách hàng (219.114 tỷ) lớn hơn tiền gửi khách hàng (207.704 tỷ); ngân hàng dựa thêm vào giấy tờ có giá và vốn quốc tế.",
+   "nguon": [
+    "zn1226",
+    "bpl1026"
+   ]
+  },
+  {
+   "muc": "Bộ đệm vốn",
+   "noi_dung": "CAR 11,3%, cao hơn mức tối thiểu 8%; ngân hàng tăng vốn liên tục và phát hành trái phiếu vốn cấp 2.",
+   "nguon": [
+    "bpl1026",
+    "ttt_ny"
+   ]
+  }
+ ],
+ "gioi_thieu": "Ngân hàng tư nhân cỡ vừa, cổ đông phân tán: cuối tháng 6/2026 có 25 cổ đông nắm từ 1% trở lên, cộng lại 71,72% vốn. Cổ đông tổ chức lớn nhất là Công ty TNHH Rồng Thái Bình Dương (khoảng 9%). Tổng tài sản 462.765 tỷ đồng tại 30/09/2026; lợi nhuận trước thuế 9 tháng tăng 25% nhờ chi phí dự phòng giảm mạnh.",
+ "kiem_soat": {
+  "nhom": [],
+  "ten_nhom": "Không có cổ đông chi phối",
+  "chu_thich_co_dong": "Tỷ lệ lấy từ nhiều thời điểm khác nhau (02/2026, 15/09/2026, 12/2026); chưa có danh sách cổ đông từ 1% đầy đủ mới nhất.",
+  "nguon_co_dong": [
+   "nab_vk09",
+   "zn1226"
+  ],
+  "ghi_chu": "Cuối tháng 6/2026 có 25 cổ đông nắm từ 1% vốn trở lên, tổng 71,72% vốn (Thanh tra NHNN, Znews thuật lại). Sở hữu nước ngoài 1,527% đầu 2026, lên 4,068% sau đợt chào bán riêng lẻ.",
+  "nguon": [
+   "zn1226",
+   "nab_vk09",
+   "bpl_rl"
+  ]
+ },
+ "no_vay": null
+}

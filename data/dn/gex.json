@@ -1,0 +1,1318 @@
+{
+ "phien_ban": "2026-12-22",
+ "ten": "Công ty Cổ phần Tập đoàn GELEX",
+ "ma": "GEX",
+ "san": "HOSE",
+ "luu_y": "Chỉ dùng thông tin đã công bố công khai. Không phải khuyến nghị đầu tư.",
+ "nguon": {
+  "bpl1026": {
+   "ten": "Báo Pháp luật — Tập đoàn GELEX (GEX) báo lãi 9 tháng vượt mục tiêu cả năm nhờ mảng thiết bị điện và hạ tầng",
+   "ngay": "28/10/2026",
+   "url": "https://doanhnhan.baophapluat.vn/tap-doan-gelex-gex-bao-lai-9-thang-vuot-muc-tieu-ca-nam-nho-mang-thiet-bi-dien-va-ha-tang.html",
+   "loai": "Báo chí"
+  },
+  "tbtc1026": {
+   "ten": "Thời báo Tài chính Việt Nam — Kết thúc quý III, GELEX vượt 8,8% kế hoạch lợi nhuận năm 2026",
+   "ngay": "27/10/2026",
+   "url": "https://thoibaotaichinhvietnam.vn/ket-thuc-quy-iii-gelex-vuot-8-8-ke-hoach-loi-nhuan-nam-2026-206016.html",
+   "loai": "Báo chí"
+  },
+  "vnb1026": {
+   "ten": "VnBusiness — Nghịch lý GELEX: Doanh thu tăng 42%, lãi cổ đông mẹ giảm 60%",
+   "ngay": "11/2026",
+   "url": "https://vnbusiness.vn/nghich-ly-gelex-doanh-thu-tang-42-lai-co-dong-me-giam-60.html",
+   "loai": "Báo chí"
+  },
+  "antd1126": {
+   "ten": "An ninh Thủ đô — GELEX: Chi phí lãi vay tăng hơn 80%, rót thêm gần 15.000 tỷ vào 8 doanh nghiệp",
+   "ngay": "06/11/2026",
+   "url": "https://anninhthudo.vn/gelex-chi-phi-lai-vay-tang-hon-80-rot-them-gan-15000-ty-vao-8-doanh-nghiep-post674720.antd",
+   "loai": "Báo chí"
+  },
+  "bpl0726": {
+   "ten": "Báo Pháp luật — GELEX (GEX) lãi 2.611 tỷ đồng sau 6 tháng, tiếp tục đầu tư cho chu kỳ tăng trưởng mới",
+   "ngay": "30/07/2026",
+   "url": "https://doanhnhan.baophapluat.vn/gelex-gex-lai-2-611-ty-dong-sau-6-thang-tiep-tuc-dau-tu-cho-chu-ky-tang-truong-moi.html",
+   "loai": "Báo chí"
+  },
+  "tcbs0826": {
+   "ten": "TCBS — Báo cáo cập nhật KQKD Q2/2026 GEX",
+   "ngay": "12/08/2026",
+   "url": "https://finance.vietstock.vn/downloadedoc/21572",
+   "loai": "Công ty chứng khoán"
+  },
+  "kqq1": {
+   "ten": "GELEX — Báo cáo kết quả kinh doanh Q1/2026",
+   "ngay": "05/2026",
+   "url": "https://gelex.vn/wp-content/uploads/2026/05/Bao_cao_KQKD_Q1_2026XX1X.pdf",
+   "loai": "Doanh nghiệp tự công bố"
+  },
+  "vne0426": {
+   "ten": "VnExpress — Gelex lãi hơn 800 tỷ đồng quý I",
+   "ngay": "29/04/2026",
+   "url": "https://vnexpress.net/gelex-lai-hon-800-ty-dong-quy-i-5068213.html",
+   "loai": "Báo chí"
+  },
+  "abs0626": {
+   "ten": "ABS — Ghi chú cập nhật GEX",
+   "ngay": "29/06/2026",
+   "url": "https://www.abs.vn/wp-content/uploads/2026/06/GEX_260629_Note.pdf",
+   "loai": "Công ty chứng khoán"
+  },
+  "bctn25": {
+   "ten": "GELEX — Báo cáo thường niên 2025 (cơ cấu cổ đông 24/02/2026)",
+   "ngay": "2026",
+   "url": "https://new.bsc.com.vn/News/NewsAttachedFile/1302243",
+   "loai": "Doanh nghiệp tự công bố"
+  },
+  "kbsv0226": {
+   "ten": "KBSV — Báo cáo lần đầu GEX",
+   "ngay": "13/02/2026",
+   "url": "https://www.kbsec.com.vn/pic/Service/KBSV_Baocaolandau_GEX_20260213.pdf",
+   "loai": "Công ty chứng khoán"
+  },
+  "bpl0426": {
+   "ten": "Báo Pháp luật — ĐHĐCĐ GELEX 2026: hướng tới doanh thu kỷ lục 44.712 tỷ đồng",
+   "ngay": "01/04/2026",
+   "url": "https://doanhnhan.baophapluat.vn/dai-hoi-dong-co-dong-gelex-2026-san-sang-cho-mot-chu-ky-tang-truong-moi-huong-toi-doanh-thu-ky-luc-44-712-ty-dong.html",
+   "loai": "Báo chí"
+  },
+  "ndt_ct": {
+   "ten": "Nhà Đầu tư — Ông Nguyễn Văn Tuấn trở lại ghế Chủ tịch HĐQT GELEX",
+   "ngay": "02/04/2026",
+   "url": "https://nhadautu.vn/ong-nguyen-van-tuan-tro-lai-ghe-chu-tich-hdqt-gelex-d103975.html",
+   "loai": "Báo chí"
+  },
+  "ndt_tgd": {
+   "ten": "Nhà Đầu tư — Chân dung tân Tổng Giám đốc GELEX",
+   "ngay": "02/04/2026",
+   "url": "https://nhadautu.vn/chan-dung-tan-tong-giam-doc-gelex-d103991.html",
+   "loai": "Báo chí"
+  },
+  "ndt_cm": {
+   "ten": "Nhà Đầu tư — \"Chương mới\" của GELEX",
+   "ngay": "02/04/2026",
+   "url": "https://nhadautu.vn/chuong-moi-cua-gelex-d103981.html",
+   "loai": "Báo chí"
+  },
+  "ndt_ct2": {
+   "ten": "Nhà Đầu tư — GELEX chốt quyền chia cổ tức và cổ phiếu thưởng cho cổ đông",
+   "ngay": "19/04/2026",
+   "url": "https://nhadautu.vn/gelex-chot-quyen-chia-co-tuc-va-co-phieu-thuong-cho-co-dong-d104410.html",
+   "loai": "Báo chí"
+  },
+  "vne1025": {
+   "ten": "VnEconomy — Mẹ ruột Tổng giám đốc GEX đăng ký mua thêm 12 triệu cổ phiếu",
+   "ngay": "01/10/2025",
+   "url": "https://vneconomy.vn/me-ruot-tong-giam-doc-gex-dang-ky-mua-them-12-trieu-co-phieu.htm",
+   "loai": "Báo chí"
+  },
+  "bpl_tp": {
+   "ten": "Báo Pháp luật — Tập đoàn GELEX (GEX) đã tất toán toàn bộ trái phiếu liên quan đến vi phạm công bố thông tin",
+   "ngay": "05/07/2026",
+   "url": "https://doanhnhan.baophapluat.vn/tap-doan-gelex-gex-da-tat-toan-toan-bo-trai-phieu-lien-quan-den-vi-pham-cong-bo-thong-tin.md",
+   "loai": "Báo chí"
+  },
+  "bpl_gel": {
+   "ten": "Báo Pháp luật — Hạ tầng GELEX (GEL) lợi nhuận trước thuế 9 tháng vượt 52% kế hoạch năm",
+   "ngay": "31/10/2026",
+   "url": "https://doanhnhan.baophapluat.vn/ha-tang-gelex-gel-loi-nhuan-truoc-thue-9-thang-vuot-52-ke-hoach-nam-dong-luc-tu-khu-cong-nghiep.html",
+   "loai": "Báo chí"
+  },
+  "cafef_gee": {
+   "ten": "CafeF — GELEX Electric vượt kế hoạch năm, lợi nhuận cốt lõi tăng 32%",
+   "ngay": "29/10/2026",
+   "url": "https://cafef.vn/gelex-electric-vuot-ke-hoach-nam-loi-nhuan-cot-loi-tang-32-18826102907344609.chn",
+   "loai": "Báo chí"
+  },
+  "tbtc0126": {
+   "ten": "Thời báo Tài chính Việt Nam — GELEX lãi trước thuế 4.636 tỷ đồng năm 2025, cao nhất lịch sử hoạt động",
+   "ngay": "30/01/2026",
+   "url": "https://thoibaotaichinhvietnam.vn/gelex-lai-truoc-thue-4636-ty-dong-nam-2025-cao-nhat-lich-su-hoat-dong-191594.html",
+   "loai": "Báo chí"
+  }
+ },
+ "thuc_the": [
+  {
+   "id": "gex",
+   "ten": "Công ty Cổ phần Tập đoàn GELEX",
+   "loai": "holding",
+   "ma": "GEX",
+   "san": "HOSE",
+   "nganh": "Thiết bị điện, hạ tầng, vật liệu xây dựng",
+   "ngan": "GELEX",
+   "trungtam": true,
+   "mo_ta": "Vốn điều lệ 9.024 tỷ đồng cuối 2025 (902,4 triệu cổ phiếu); phương án phát hành 45% (cổ tức 25% + thưởng 20%) đưa vốn dự kiến lên 13.084 tỷ."
+  },
+  {
+   "id": "nvt",
+   "ten": "Nguyễn Văn Tuấn",
+   "loai": "ca_nhan",
+   "vai": "Chủ tịch HĐQT (từ 01/04/2026), cổ đông lớn nhất"
+  },
+  {
+   "id": "dtl",
+   "ten": "Đào Thị Lơ",
+   "loai": "ca_nhan",
+   "vai": "Cổ đông; mẹ ruột ông Nguyễn Văn Tuấn"
+  },
+  {
+   "id": "lta",
+   "ten": "Lê Tuấn Anh",
+   "loai": "ca_nhan",
+   "vai": "Tổng Giám đốc (từ 04/2026); Chủ tịch Hạ tầng GELEX"
+  },
+  {
+   "id": "dragon",
+   "ten": "Dragon Capital (nhóm quỹ)",
+   "loai": "holding",
+   "ngan": "Dragon Capital",
+   "nuoc_ngoai": true
+  },
+  {
+   "id": "vix",
+   "ten": "CTCP Chứng khoán VIX",
+   "loai": "cong_ty",
+   "ma": "VIX",
+   "ngan": "Chứng khoán VIX"
+  },
+  {
+   "id": "gee",
+   "ten": "CTCP Điện lực GELEX",
+   "loai": "cong_ty",
+   "ngan": "GELEX Electric",
+   "ma": "GEE"
+  },
+  {
+   "id": "gel",
+   "ten": "CTCP Hạ tầng GELEX",
+   "loai": "cong_ty",
+   "ngan": "Hạ tầng GELEX",
+   "ma": "GEL"
+  },
+  {
+   "id": "vgc",
+   "ten": "Tổng Công ty Viglacera – CTCP",
+   "loai": "cong_ty",
+   "ngan": "Viglacera",
+   "ma": "VGC"
+  },
+  {
+   "id": "cav",
+   "ten": "CTCP Dây cáp điện Việt Nam",
+   "loai": "cong_ty",
+   "ngan": "CADIVI",
+   "ma": "CAV"
+  },
+  {
+   "id": "thi",
+   "ten": "CTCP Thiết bị điện (THIBIDI)",
+   "loai": "cong_ty",
+   "ngan": "THIBIDI",
+   "ma": "THI"
+  },
+  {
+   "id": "vcw",
+   "ten": "CTCP Đầu tư Nước sạch Sông Đà",
+   "loai": "cong_ty",
+   "ngan": "Nước sạch Sông Đà",
+   "ma": "VCW"
+  },
+  {
+   "id": "masterise",
+   "ten": "CTCP Hạ tầng Hàng không Masterise",
+   "loai": "cong_ty",
+   "ngan": "Hạ tầng Hàng không Masterise (sân bay Gia Bình)"
+  },
+  {
+   "id": "eib",
+   "ten": "Ngân hàng TMCP Xuất Nhập khẩu Việt Nam",
+   "loai": "ngan_hang",
+   "ma": "EIB",
+   "ngan": "Eximbank"
+  }
+ ],
+ "quan_he": [
+  {
+   "tu": "nvt",
+   "den": "gex",
+   "loai": "so_huu",
+   "ty_le": 23.63,
+   "ngay": "24/02/2026",
+   "nguon": [
+    "bctn25"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Danh sách cổ đông cập nhật 24/02/2026, tổng 902.398.948 cổ phiếu. KBSV ghi 23,8%."
+  },
+  {
+   "tu": "dtl",
+   "den": "gex",
+   "loai": "so_huu",
+   "ty_le": 3.04,
+   "ngay": "01/10/2025",
+   "nguon": [
+    "vne1025"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "27.467.998 cổ phiếu; đăng ký mua thêm 12 triệu cổ phiếu (lên 4,374% nếu mua hết), chưa rõ kết quả."
+  },
+  {
+   "tu": "dtl",
+   "den": "nvt",
+   "loai": "gia_dinh",
+   "ty_le": null,
+   "ngay": "01/10/2025",
+   "nguon": [
+    "vne1025"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Mẹ ruột."
+  },
+  {
+   "tu": "dragon",
+   "den": "gex",
+   "loai": "so_huu",
+   "ty_le": 6.1,
+   "ngay": "2025",
+   "nguon": [
+    "kbsv0226"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Theo biểu đồ cơ cấu cổ đông của KBSV, không ghi ngày chốt."
+  },
+  {
+   "tu": "vix",
+   "den": "gex",
+   "loai": "so_huu",
+   "ty_le": 3.5,
+   "ngay": "2025",
+   "nguon": [
+    "kbsv0226"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Theo biểu đồ cơ cấu cổ đông của KBSV, không ghi ngày chốt."
+  },
+  {
+   "tu": "nvt",
+   "den": "gex",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "01/04/2026",
+   "nguon": [
+    "ndt_ct",
+    "bpl0426"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Chủ tịch HĐQT"
+  },
+  {
+   "tu": "lta",
+   "den": "gex",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "04/2026",
+   "nguon": [
+    "ndt_tgd"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Tổng Giám đốc"
+  },
+  {
+   "tu": "lta",
+   "den": "gel",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "04/2026",
+   "nguon": [
+    "ndt_tgd"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Chủ tịch HĐQT"
+  },
+  {
+   "tu": "gex",
+   "den": "gee",
+   "loai": "so_huu",
+   "ty_le": 75.95,
+   "ngay": "2026",
+   "nguon": [
+    "bctn25",
+    "tcbs0826"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Giảm từ 78,69% sau khi chuyển nhượng 10 triệu cổ phiếu."
+  },
+  {
+   "tu": "gex",
+   "den": "gel",
+   "loai": "so_huu",
+   "ty_le": 70.21,
+   "ngay": "2026",
+   "nguon": [
+    "bctn25"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Giảm từ 79,1% sau đợt IPO của GEL."
+  },
+  {
+   "tu": "gel",
+   "den": "vgc",
+   "loai": "so_huu",
+   "ty_le": 50.21,
+   "ngay": "08/2026",
+   "nguon": [
+    "tcbs0826",
+    "kbsv0226"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Sở hữu chi phối qua Hạ tầng GELEX (BCTN 2025 ghi 50,2%)."
+  },
+  {
+   "tu": "gee",
+   "den": "cav",
+   "loai": "so_huu",
+   "ty_le": null,
+   "ngay": "2026",
+   "nguon": [
+    "kbsv0226",
+    "cafef_gee"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Công ty con của GELEX Electric; chưa có tỷ lệ trực tiếp đã công bố (bảng định giá KBSV ghi 74%)."
+  },
+  {
+   "tu": "gee",
+   "den": "thi",
+   "loai": "so_huu",
+   "ty_le": null,
+   "ngay": "2026",
+   "nguon": [
+    "kbsv0226",
+    "cafef_gee"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Công ty con của GELEX Electric; chưa có tỷ lệ trực tiếp đã công bố (bảng định giá KBSV ghi 74%)."
+  },
+  {
+   "tu": "gex",
+   "den": "vcw",
+   "loai": "so_huu",
+   "ty_le": 62.5,
+   "ngay": "2025",
+   "nguon": [
+    "kbsv0226"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "KBSV ghi 62,5% (có chỗ ghi 62%); chưa rõ nắm trực tiếp hay qua GEL."
+  },
+  {
+   "tu": "gex",
+   "den": "eib",
+   "loai": "so_huu",
+   "ty_le": 10,
+   "ngay": "2026",
+   "nguon": [
+    "bctn25",
+    "kbsv0226"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Cổ đông lớn nhất Eximbank."
+  },
+  {
+   "tu": "gel",
+   "den": "masterise",
+   "loai": "so_huu",
+   "ty_le": 20,
+   "ngay": "04/2026",
+   "nguon": [
+    "ndt_cm",
+    "abs0626"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Góp 20% vốn công ty thực hiện dự án sân bay quốc tế Gia Bình; giá trị khoản đầu tư khoảng 8.088 tỷ tại 30/09/2026 (An ninh Thủ đô)."
+  }
+ ],
+ "tai_chinh": {
+  "chinh": [
+   {
+    "chi_tieu": "Doanh thu thuần hợp nhất",
+    "gia_tri": 39158,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1026",
+     "tbtc1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+40,5%; 87,6% kế hoạch năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế hợp nhất",
+    "gia_tri": 3931,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1026",
+     "tbtc1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+14,2%; vượt 8,8% kế hoạch năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 83379,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1026",
+     "tbtc1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+13,4% so với đầu năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Nợ vay ngắn và dài hạn (kể cả thuê tài chính)",
+    "gia_tri": 33426,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "antd1126"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"; tăng khoảng 4.700 tỷ so với đầu năm",
+    "cach_tinh": ""
+   }
+  ],
+  "quy": [
+   {
+    "ky": "Q1/2026",
+    "gia_tri": 10722,
+    "nguon": [
+     "kqq1",
+     "vne0426"
+    ],
+    "ghi": "+35,4%"
+   },
+   {
+    "ky": "Q2/2026",
+    "gia_tri": 14480,
+    "nguon": [
+     "bpl0726",
+     "tcbs0826"
+    ],
+    "ghi": "+43,1%"
+   },
+   {
+    "ky": "Q3/2026",
+    "gia_tri": 13957,
+    "nguon": [
+     "bpl1026",
+     "tbtc1026"
+    ],
+    "ghi": "+41,8%"
+   }
+  ],
+  "kqkd": [
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 13957,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1026",
+     "tbtc1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+41,8%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận gộp",
+    "gia_tri": 2778,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1026",
+     "tbtc1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+51,6%; biên gộp 19,9% (cùng kỳ 18,6%)",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chi phí tài chính",
+    "gia_tri": 1024,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "vnb1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chi phí lãi vay",
+    "gia_tri": 588.6,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "antd1126",
+     "vnb1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+82% (cùng kỳ khoảng 323,5 tỷ)",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 1316,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1026",
+     "tbtc1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+5%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 882,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "antd1126"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"; +13%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "LNST thuộc cổ đông công ty mẹ",
+    "gia_tri": 246,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "antd1126"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"; −60,5% (cùng kỳ khoảng 622 tỷ)",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 39158,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1026",
+     "tbtc1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+40,5%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 3931,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1026",
+     "tbtc1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+14,2%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 2817,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1026",
+     "tbtc1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+16,7%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 14480,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "bpl0726",
+     "tcbs0826"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+43,1%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 1805,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "bpl0726",
+     "tcbs0826"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+16,8%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "LNST thuộc cổ đông công ty mẹ",
+    "gia_tri": 539,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "tcbs0826"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−18%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 10722,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1/2026",
+    "nguon": [
+     "kqq1",
+     "vne0426"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+35,4%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 806,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1/2026",
+    "nguon": [
+     "kqq1",
+     "vne0426"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+24,9%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "LNST thuộc cổ đông công ty mẹ",
+    "gia_tri": 246,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1/2026",
+    "nguon": [
+     "abs0626"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+5,1%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lưu chuyển tiền thuần từ kinh doanh",
+    "gia_tri": -2857,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1/2026",
+    "nguon": [
+     "abs0626"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần kế hoạch",
+    "gia_tri": 44712,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2026",
+    "nguon": [
+     "bpl0426"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+13,2%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế kế hoạch",
+    "gia_tri": 3615,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2026",
+    "nguon": [
+     "bpl0426"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−21,8%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 39519,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "tbtc0126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+17,1%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 4636,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "tbtc0126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+28,3%; ĐHĐCĐ ghi 4.621 tỷ, xem đối chiếu",
+    "cach_tinh": ""
+   }
+  ],
+  "can_doi": [
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 83379,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1026",
+     "tbtc1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+13,4% so với đầu năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Đầu tư vào công ty liên doanh, liên kết",
+    "gia_tri": 17831,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "antd1126"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"; đầu năm khoảng 2.947 tỷ. Lớn nhất: Hạ tầng Hàng không Masterise khoảng 8.088 tỷ, FIH Việt Nam 3.325 tỷ, BĐS Citynest 1.729 tỷ, Viglacera Đông Triều 1.291 tỷ, BĐS Landora 736 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tiền và tương đương tiền",
+    "gia_tri": 3774,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "antd1126"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"; đầu năm khoảng 8.617 tỷ (−56%)",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Nợ vay ngắn hạn",
+    "gia_tri": 16163,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "antd1126"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Nợ vay dài hạn",
+    "gia_tri": 17263,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "antd1126"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 85749,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "bpl0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+16,5% so với đầu năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vốn chủ sở hữu",
+    "gia_tri": 33937,
+    "don_vi": "tỷ đồng",
+    "ky": "31/03/2026",
+    "nguon": [
+     "kqq1"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Nợ phải trả",
+    "gia_tri": 53078,
+    "don_vi": "tỷ đồng",
+    "ky": "31/03/2026",
+    "nguon": [
+     "kqq1"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Ngắn hạn 26.440; dài hạn 26.638",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vốn chủ sở hữu",
+    "gia_tri": 30174,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "abs0626",
+     "kbsv0226"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 73557,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "tbtc0126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   }
+  ],
+  "tinh_ra": [
+   {
+    "chi_tieu": "LNST thuộc cổ đông công ty mẹ 9T/2026",
+    "cong_thuc": "Q1 (246) + Q2 (539) + Q3 (246)",
+    "ket_qua": 1031,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "tin_cay": "trung_binh",
+    "nguon": [
+     "abs0626",
+     "tcbs0826",
+     "antd1126"
+    ]
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế 9T so với kế hoạch năm",
+    "cong_thuc": "3.931 / 3.615",
+    "ket_qua": 108.7,
+    "don_vi": "%",
+    "ky": "9T/2026",
+    "tin_cay": "cao",
+    "nguon": [
+     "bpl1026",
+     "bpl0426"
+    ]
+   },
+   {
+    "chi_tieu": "Phần LNST thuộc cổ đông thiểu số Q3/2026",
+    "cong_thuc": "882 − 246",
+    "ket_qua": 636,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "tin_cay": "trung_binh",
+    "nguon": [
+     "antd1126"
+    ]
+   }
+  ],
+  "mang": {
+   "ky": "Q1/2026",
+   "ten_loi": "Lãi gộp",
+   "chu_thich": "Doanh thu và lãi gộp theo mảng, tỷ đồng; tăng là doanh thu so cùng kỳ.",
+   "nguon": [
+    "kqq1",
+    "vne0426"
+   ],
+   "ghi": "Kỳ gần nhất có số theo mảng đã công bố. Q3/2026: GELEX Electric LNTT 9 tháng 2.718 tỷ; Hạ tầng GELEX LNTT 9 tháng 1.760 tỷ.",
+   "rows": [
+    {
+     "mang": "Thiết bị điện",
+     "doanh_thu": 7061,
+     "lai_gop": 1027,
+     "bien": 14.5,
+     "tang": 38.2
+    },
+    {
+     "mang": "Vật liệu xây dựng",
+     "doanh_thu": 2103,
+     "lai_gop": 337,
+     "bien": 16.1,
+     "tang": 47.6
+    },
+    {
+     "mang": "Khu công nghiệp và bất động sản",
+     "doanh_thu": 1262,
+     "lai_gop": 534,
+     "bien": 42.3,
+     "tang": 8.4
+    },
+    {
+     "mang": "Hạ tầng tiện ích",
+     "doanh_thu": 266,
+     "lai_gop": 89,
+     "bien": 33.5,
+     "tang": 44.7
+    }
+   ]
+  }
+ },
+ "hoat_dong": [
+  {
+   "chi_tieu": "LNTT GELEX Electric (hợp nhất)",
+   "gia_tri": 2718,
+   "don_vi": "tỷ đồng",
+   "ky": "9T/2026",
+   "nguon": [
+    "cafef_gee"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "100,5% kế hoạch năm; LNTT thiết bị điện cốt lõi hơn 2.717 tỷ, +32%",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Doanh thu GELEX Electric",
+   "gia_tri": 26293,
+   "don_vi": "tỷ đồng",
+   "ky": "9T/2026",
+   "nguon": [
+    "cafef_gee"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "+44,2%",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "LNTT Hạ tầng GELEX (hợp nhất)",
+   "gia_tri": 1760,
+   "don_vi": "tỷ đồng",
+   "ky": "9T/2026",
+   "nguon": [
+    "bpl_gel"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "+30%; LNST cổ đông mẹ GEL chỉ khoảng 73 tỷ, −83%",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Nợ vay tài chính Hạ tầng GELEX",
+   "gia_tri": 22600,
+   "don_vi": "tỷ đồng",
+   "ky": "30/09/2026",
+   "nguon": [
+    "bpl_gel"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Số tròn",
+   "cach_tinh": ""
+  }
+ ],
+ "su_kien": [
+  {
+   "ngay": "2025-10-01",
+   "noi_dung": "Bà Đào Thị Lơ (mẹ ông Nguyễn Văn Tuấn) đăng ký mua thêm 12 triệu cổ phiếu GEX",
+   "loai": "von",
+   "nguon": [
+    "vne1025"
+   ]
+  },
+  {
+   "ngay": "2026-01-30",
+   "noi_dung": "Công bố KQKD 2025: doanh thu 39.519 tỷ, LNTT 4.636 tỷ, cao nhất lịch sử",
+   "loai": "ket_qua",
+   "nguon": [
+    "tbtc0126"
+   ]
+  },
+  {
+   "ngay": "2026-04-01",
+   "noi_dung": "ĐHĐCĐ 2026: kế hoạch doanh thu 44.712 tỷ, LNTT 3.615 tỷ; bầu HĐQT 2026–2031; ông Nguyễn Văn Tuấn làm Chủ tịch HĐQT",
+   "loai": "quan_tri",
+   "nguon": [
+    "bpl0426",
+    "ndt_ct"
+   ]
+  },
+  {
+   "ngay": "2026-04",
+   "noi_dung": "Bổ nhiệm ông Lê Tuấn Anh làm Tổng Giám đốc",
+   "loai": "quan_tri",
+   "nguon": [
+    "ndt_tgd"
+   ]
+  },
+  {
+   "ngay": "2026-05-06",
+   "noi_dung": "Chốt quyền nhận cổ tức 25% và cổ phiếu thưởng 20%, vốn dự kiến lên 13.084 tỷ",
+   "loai": "von",
+   "nguon": [
+    "ndt_ct2"
+   ]
+  },
+  {
+   "ngay": "2026-07-03",
+   "noi_dung": "Phản hồi quyết định xử phạt của UBCKNN về công bố thông tin trái phiếu",
+   "loai": "quan_tri",
+   "nguon": [
+    "bpl_tp"
+   ]
+  },
+  {
+   "ngay": "2026-07-30",
+   "noi_dung": "KQKD 6 tháng: doanh thu 25.202 tỷ, LNTT 2.611 tỷ (72,2% kế hoạch)",
+   "loai": "ket_qua",
+   "nguon": [
+    "bpl0726"
+   ]
+  },
+  {
+   "ngay": "2026-10-27",
+   "noi_dung": "KQKD 9 tháng: doanh thu 39.158 tỷ, LNTT 3.931 tỷ, vượt kế hoạch năm",
+   "loai": "ket_qua",
+   "nguon": [
+    "bpl1026",
+    "tbtc1026"
+   ]
+  }
+ ],
+ "doi_chieu": [
+  {
+   "chi_tieu": "Lợi nhuận trước thuế năm 2025",
+   "cac_so": [
+    [
+     "4.636 tỷ",
+     "Thời báo Tài chính 30/01/2026 (BCTC vừa công bố)",
+     "tbtc0126"
+    ],
+    [
+     "4.621 tỷ",
+     "Báo Pháp luật thuật lại ĐHĐCĐ 01/04/2026",
+     "bpl0426"
+    ]
+   ],
+   "ket_luan": "Có thể do chênh giữa BCTC quý 4 và BCTC kiểm toán; cần BCTC kiểm toán 2025 để xác nhận."
+  },
+  {
+   "chi_tieu": "Doanh thu thuần năm 2025",
+   "cac_so": [
+    [
+     "39.519 tỷ",
+     "Thời báo Tài chính",
+     "tbtc0126"
+    ],
+    [
+     "39.513 tỷ",
+     "Báo Pháp luật (ĐHĐCĐ)",
+     "bpl0426"
+    ]
+   ],
+   "ket_luan": "Chênh nhỏ, có thể do số kiểm toán; giữ cả hai."
+  },
+  {
+   "chi_tieu": "Tỷ lệ sở hữu của ông Nguyễn Văn Tuấn",
+   "cac_so": [
+    [
+     "23,63%",
+     "BCTN 2025, danh sách 24/02/2026",
+     "bctn25"
+    ],
+    [
+     "23,8%",
+     "KBSV 13/02/2026",
+     "kbsv0226"
+    ]
+   ],
+   "ket_luan": "Dùng số BCTN (nguồn doanh nghiệp, có ngày chốt)."
+  }
+ ],
+ "chua_co": [
+  "Danh sách cổ đông lớn sau đợt phát hành 45% (05/2026) và tỷ lệ Dragon Capital, VIX có ngày chốt.",
+  "Vốn chủ sở hữu và LNST cổ đông mẹ 9T/2026 từ BCTC (hiện là số tự cộng).",
+  "Dư nợ trái phiếu đang lưu hành.",
+  "Tỷ lệ GELEX Electric nắm tại CADIVI, THIBIDI, EMIC, HEM.",
+  "Kết quả theo mảng Q3/2026."
+ ],
+ "rui_ro": [
+  {
+   "muc": "Chi phí lãi vay và đòn bẩy",
+   "noi_dung": "Nợ vay khoảng 33.400 tỷ; chi phí lãi vay quý 3 tăng khoảng 82%. Báo cáo thường niên tự nêu lợi nhuận 2026 chịu áp lực từ lãi vay và chi phí vận hành dự án mới.",
+   "nguon": [
+    "antd1126",
+    "bctn25"
+   ]
+  },
+  {
+   "muc": "Lợi nhuận cổ đông mẹ giảm",
+   "noi_dung": "LNST cổ đông công ty mẹ quý 3 giảm khoảng 60% dù doanh thu tăng 42%, phần lớn lợi nhuận thuộc cổ đông thiểu số tại GEE, GEL.",
+   "nguon": [
+    "antd1126",
+    "vnb1026"
+   ]
+  },
+  {
+   "muc": "Dòng tiền và tiền mặt",
+   "noi_dung": "Tiền mặt giảm khoảng 56% trong 9 tháng do rót gần 15.000 tỷ vào công ty liên doanh, liên kết; dòng tiền kinh doanh quý 1 âm 2.857 tỷ.",
+   "nguon": [
+    "antd1126",
+    "abs0626"
+   ]
+  },
+  {
+   "muc": "Giá nguyên liệu",
+   "noi_dung": "Giá đồng, nhôm, thép, PVC biến động ảnh hưởng biên lợi nhuận thiết bị điện.",
+   "nguon": [
+    "kbsv0226",
+    "abs0626"
+   ]
+  },
+  {
+   "muc": "Thuế quan và khu công nghiệp",
+   "noi_dung": "Chính sách thuế quan của Mỹ có thể ảnh hưởng mảng khu công nghiệp của Viglacera; mảng kính còn khó khăn.",
+   "nguon": [
+    "bctn25",
+    "abs0626"
+   ]
+  },
+  {
+   "muc": "Tuân thủ công bố thông tin",
+   "noi_dung": "Bị UBCKNN xử phạt hành chính về công bố thông tin sử dụng vốn trái phiếu riêng lẻ (07/2026).",
+   "nguon": [
+    "bpl_tp"
+   ]
+  }
+ ],
+ "gioi_thieu": "Tập đoàn đa ngành đặt tại Hà Nội, hai trụ cột là thiết bị điện (qua GELEX Electric – GEE, nắm CADIVI, THIBIDI…) và hạ tầng (qua Hạ tầng GELEX – GEL, nắm chi phối Viglacera, khu công nghiệp, nước sạch). Là cổ đông lớn nhất Eximbank (10%). Ông Nguyễn Văn Tuấn là cổ đông lớn nhất (23,63%) và trở lại ghế Chủ tịch HĐQT từ 04/2026.",
+ "kiem_soat": {
+  "nhom": [
+   "nvt",
+   "dtl"
+  ],
+  "ten_nhom": "Ông Nguyễn Văn Tuấn và mẹ",
+  "chu_thich_co_dong": "Ông Tuấn theo danh sách 24/02/2026; bà Lơ theo thông báo 01/10/2025. Chưa có danh sách sau đợt phát hành 45% (chốt quyền 06/05/2026).",
+  "nguon_co_dong": [
+   "bctn25",
+   "vne1025"
+  ],
+  "ghi_chu": "Cổ đông lớn chiếm 23,63%, cổ đông nhỏ 76,37%; cá nhân 80,01%, tổ chức 19,99% (nước ngoài 7,77%) theo BCTN 2025. Nhà nước không nắm cổ phần.",
+  "nguon": [
+   "bctn25"
+  ]
+ },
+ "no_vay": {
+  "tieu_de": "Nợ vay và trái phiếu",
+  "chu_thich": "Nợ vay tăng mạnh trong 2026 để rót vốn vào các dự án hạ tầng (sân bay Gia Bình, bất động sản, khu công nghiệp); chi phí lãi vay quý 3 tăng hơn 80%.",
+  "co_cau": {
+   "ky": "30/09/2026",
+   "chu_thich": "Theo BCTC hợp nhất Q3/2026 do báo chí thuật lại, và báo cáo công ty chứng khoán cho các kỳ trước.",
+   "nguon": [
+    "antd1126",
+    "tcbs0826",
+    "abs0626"
+   ],
+   "dong": [
+    [
+     "Tổng nợ vay và thuê tài chính",
+     "33.426 tỷ",
+     [
+      "antd1126"
+     ],
+     "trung_binh",
+     false
+    ],
+    [
+     "Vay ngắn hạn",
+     "16.163 tỷ",
+     [
+      "antd1126"
+     ],
+     "trung_binh",
+     false
+    ],
+    [
+     "Vay dài hạn",
+     "17.263 tỷ",
+     [
+      "antd1126"
+     ],
+     "trung_binh",
+     false
+    ],
+    [
+     "Chi phí lãi vay Q3/2026",
+     "588,6 tỷ (+82%)",
+     [
+      "antd1126",
+      "vnb1026"
+     ],
+     "cao",
+     true
+    ],
+    [
+     "Nợ vay 30/06/2026",
+     "35.321 tỷ (đầu năm 28.837 tỷ); vay ròng/vốn chủ 0,52 lần",
+     [
+      "tcbs0826"
+     ],
+     "cao",
+     false
+    ],
+    [
+     "Nợ vay 31/03/2026",
+     "35.498 tỷ (ngắn hạn 13.904; dài hạn 21.594); nợ vay/vốn chủ 1,05 lần",
+     [
+      "abs0626",
+      "kqq1"
+     ],
+     "cao",
+     false
+    ],
+    [
+     "Nợ vay/vốn chủ cuối 2025",
+     "0,96 lần (cuối 2024: 0,71)",
+     [
+      "bctn25",
+      "abs0626"
+     ],
+     "cao",
+     false
+    ]
+   ],
+   "ghi": "Năm 2025 và đầu 2026 có hai khoản vay hợp vốn quốc tế 79 triệu USD và 200 triệu USD (BCTN 2025)."
+  },
+  "chu_thich_tp": "Chưa có số dư trái phiếu đang lưu hành. Tháng 07/2026 UBCKNN xử phạt về công bố thông tin sử dụng vốn trái phiếu riêng lẻ các kỳ trước; GELEX cho biết các lô liên quan đã tất toán.",
+  "nguon_tp": [
+   "bpl_tp"
+  ],
+  "trai_phieu": []
+ }
+}

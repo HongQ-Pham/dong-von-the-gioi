@@ -1,7 +1,7 @@
 {
  "cap_nhat": "2026-12-22",
  "do_phu": {
-  "co_ho_so": 40,
+  "co_ho_so": 50,
   "tong": 101
  },
  "ho_so": {
@@ -228,7 +228,7 @@
   "VIC": {
    "so_huu_moi_nhat": "2026-09-29",
    "tai_chinh_moi_nhat": "2026-09-30",
-   "so_nguon": 42,
+   "so_nguon": 43,
    "so_canh_bao": 3,
    "canh_bao": [
     "nguồn nhdt0226 khai báo nhưng không dùng",
@@ -368,6 +368,96 @@
    "so_canh_bao": 1,
    "canh_bao": [
     "9 quan hệ có độ tin cậy dưới \"cao\""
+   ]
+  },
+  "VIX": {
+   "so_huu_moi_nhat": "2026-10-09",
+   "tai_chinh_moi_nhat": "2026-12-31",
+   "so_nguon": 10,
+   "so_canh_bao": 1,
+   "canh_bao": [
+    "1 quan hệ có độ tin cậy dưới \"cao\""
+   ]
+  },
+  "REE": {
+   "so_huu_moi_nhat": "2026-10-22",
+   "tai_chinh_moi_nhat": "2026-12-31",
+   "so_nguon": 18,
+   "so_canh_bao": 1,
+   "canh_bao": [
+    "3 quan hệ có độ tin cậy dưới \"cao\""
+   ]
+  },
+  "EIB": {
+   "so_huu_moi_nhat": "2026-12-28",
+   "tai_chinh_moi_nhat": "2026-12-31",
+   "so_nguon": 15,
+   "so_canh_bao": 1,
+   "canh_bao": [
+    "6 quan hệ có độ tin cậy dưới \"cao\""
+   ]
+  },
+  "FRT": {
+   "so_huu_moi_nhat": "2026-09-28",
+   "tai_chinh_moi_nhat": "2026-12-31",
+   "so_nguon": 20,
+   "so_canh_bao": 1,
+   "canh_bao": [
+    "5 quan hệ có độ tin cậy dưới \"cao\""
+   ]
+  },
+  "NAB": {
+   "so_huu_moi_nhat": "2026-12-28",
+   "tai_chinh_moi_nhat": "2026-12-31",
+   "so_nguon": 12,
+   "so_canh_bao": 1,
+   "canh_bao": [
+    "6 quan hệ có độ tin cậy dưới \"cao\""
+   ]
+  },
+  "KBC": {
+   "so_huu_moi_nhat": "2026-09-28",
+   "tai_chinh_moi_nhat": "2026-12-31",
+   "so_nguon": 16,
+   "so_canh_bao": 1,
+   "canh_bao": [
+    "7 quan hệ có độ tin cậy dưới \"cao\""
+   ]
+  },
+  "GEX": {
+   "so_huu_moi_nhat": "2026-12-31",
+   "tai_chinh_moi_nhat": "2026-12-31",
+   "so_nguon": 21,
+   "so_canh_bao": 1,
+   "canh_bao": [
+    "6 quan hệ có độ tin cậy dưới \"cao\""
+   ]
+  },
+  "HCM": {
+   "so_huu_moi_nhat": "2026-06-28",
+   "tai_chinh_moi_nhat": "2026-12-31",
+   "so_nguon": 19,
+   "so_canh_bao": 1,
+   "canh_bao": [
+    "1 quan hệ có độ tin cậy dưới \"cao\""
+   ]
+  },
+  "NVL": {
+   "so_huu_moi_nhat": "2026-11-17",
+   "tai_chinh_moi_nhat": "2026-12-31",
+   "so_nguon": 21,
+   "so_canh_bao": 1,
+   "canh_bao": [
+    "6 quan hệ có độ tin cậy dưới \"cao\""
+   ]
+  },
+  "SBT": {
+   "so_huu_moi_nhat": "2026-11-30",
+   "tai_chinh_moi_nhat": "2030-12-31",
+   "so_nguon": 22,
+   "so_canh_bao": 1,
+   "canh_bao": [
+    "4 quan hệ có độ tin cậy dưới \"cao\""
    ]
   }
  }
