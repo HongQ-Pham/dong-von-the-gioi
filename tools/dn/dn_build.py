@@ -42,7 +42,7 @@ S = {  # nguồn
  'bpl_h24': ('Báo Pháp luật — Vingroup tất toán VICH2426001/002/004', '05/2026', 'https://doanhnhan.baophapluat.vn/vingroup-vic-tat-toan-hang-ngan-ty-dong-trai-phieu-lan-san-mang-thiet-bi-y-te-cong-nghe-cao.html', 'Báo chí'),
  'ndt_h24': ('Người Đưa tin — Vingroup tiếp tục chi nghìn tỷ trả nợ trái phiếu', '14/05/2026', 'https://www.nguoiduatin.vn/vingroup-tiep-tuc-chi-nghin-ty-tra-no-trai-phieu-204260514150920372.htm', 'Báo chí'),
  'wiki': ('Wikipedia — Vingroup (mốc lịch sử)', 'truy cập 12/2026', 'https://en.wikipedia.org/wiki/Vingroup', 'Bách khoa mở — chỉ dùng cho mốc lịch sử'),
- 'vg_ar25': ('Vingroup — Báo cáo thường niên 2025, chương 1–6 (HĐQT tr. 78–79)', '07/05/2026', 'https://ircdn.vingroup.net/storage/Uploads/0_Bao cao thuong nien/2025/ENG Vingroup AR25_Chap 1-6_260507.pdf', 'Doanh nghiệp tự công bố'),
+ 'vg_ar25': ('Vingroup — Báo cáo thường niên 2025, chương 1–6 (HĐQT tr. 78–79)', '07/05/2026', 'https://ircdn.vingroup.net/storage/Uploads/0_Bao%20cao%20thuong%20nien/2025/ENG%20Vingroup%20AR25_Chap%201-6_260507.pdf', 'Doanh nghiệp tự công bố'),
  'tn_vftp': ('TechNode Global — VinFast Auto Ltd bán toàn bộ 10,369% VinFast Trading and Production', '07/09/2026', 'https://technode.global/2026/09/07/vinfasts-vietnam-factory-arm-becomes-fully-domestically-owned-after-singapore-parent-exits/', 'Báo chí'),
  'vnb_vsf': ('VnBusiness — VinSpeed thành cổ đông lớn thứ 2 tại Vingroup', '2025', 'https://vnbusiness.vn/vinspeed-vuot-chu-tich-pham-nhat-vuong-tro-thanh-co-dong-lon-thu-2-tai-vingroup.html', 'Báo chí'),
 }

@@ -22,6 +22,12 @@
    "ngay": "01/04/2026",
    "url": "https://doanhnhan.baophapluat.vn/quy-ngoai-dragon-capital-tro-lai-ghe-co-dong-lon-the-gioi-di-dong-mwg-chot-phuong-an-chia-3-000-ty-dong-tien-mat.html",
    "loai": "Báo chí"
+  },
+  "bpl0426b": {
+   "ten": "Báo Pháp luật — ĐHĐCĐ Thế Giới Di Động: chủ động cắt nửa ESOP, mục tiêu thu 1 tỷ USD từ Apple",
+   "ngay": "18/04/2026",
+   "url": "https://doanhnhan.baophapluat.vn/dhdcd-the-gioi-di-dong-mwg-chu-dong-cat-nua-esop-de-bao-ve-co-dong-he-lo-muc-tieu-thu-1-ty-usd-tu-apple.html",
+   "loai": "Báo chí"
   }
  },
  "thuc_the": [
@@ -55,6 +61,18 @@
    "loai": "cong_ty",
    "ngan": "EraBlue",
    "nganh": "Bán lẻ điện máy"
+  },
+  {
+   "id": "ndtai",
+   "ten": "Nguyễn Đức Tài",
+   "loai": "ca_nhan",
+   "vai": "Chủ tịch HĐQT"
+  },
+  {
+   "id": "dvhe",
+   "ten": "Đoàn Văn Hiểu Em",
+   "loai": "ca_nhan",
+   "vai": "Thành viên HĐQT"
   }
  ],
  "quan_he": [
@@ -93,6 +111,32 @@
    ],
    "tin_cay": "trung_binh",
    "ghi_chu": "Liên doanh tại Indonesia; tỷ lệ chưa có."
+  },
+  {
+   "tu": "ndtai",
+   "den": "mwg",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "18/04/2026",
+   "nguon": [
+    "bpl0426b"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Chủ tịch HĐQT"
+  },
+  {
+   "tu": "dvhe",
+   "den": "mwg",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "18/04/2026",
+   "nguon": [
+    "bpl0426b"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Thành viên HĐQT"
   }
  ],
  "tai_chinh": {
@@ -316,7 +360,7 @@
  "chua_co": [
   "Sở hữu của nhóm sáng lập (ông Nguyễn Đức Tài, ông Trần Lê Quân...).",
   "Tỷ lệ tại Bách Hóa Xanh và kế hoạch IPO.",
-  "Danh sách HĐQT 2026."
+  "Danh sách đầy đủ HĐQT và Tổng Giám đốc 2026 (mới có Chủ tịch và một thành viên)."
  ],
  "rui_ro": [
   {

@@ -96,6 +96,9 @@ I = ('inv0126',)
 h.rel('scic', 'vnm', 'so_huu', 36.0, '01/2026', I, ghi='Gần 752,5 triệu cổ phiếu.')
 h.rel('fn', 'vnm', 'so_huu', 25.0, '01/2026', I, 'trung_binh', '"Gần 25%"; mua thêm 96 triệu cổ phiếu (4,6%) từ Platinum Victory 12/2025.')
 h.rel('pv', 'vnm', 'so_huu', 6.02, '01/2026', I, 'trung_binh', 'Đăng ký bán toàn bộ 125,76 triệu cổ phiếu 28/01–26/02/2026; kết quả chưa xác nhận trong nguồn đã đọc.')
+h.src('ndt0426', 'Nhà Đầu tư — Tăng trưởng quý I khởi sắc, Vinamilk vẫn giữ kế hoạch 2026 thận trọng', '23/04/2026', 'https://nhadautu.vn/tang-truong-quy-i-khoi-sac-vinamilk-van-giu-ke-hoach-2026-than-trong-d104512.html')
+h.ent('mkl', 'Mai Kiều Liên', 'ca_nhan', vai='Thành viên HĐQT, Tổng Giám đốc')
+h.rel('mkl', 'vnm', 'lanh_dao', ngay='23/04/2026', src=('ndt0426',), chuc='Thành viên HĐQT, Tổng Giám đốc')
 h.d['kiem_soat'] = dict(nhom=['scic'], ten_nhom='SCIC (Nhà nước)', chu_thich_co_dong='Theo The Investor, 01/2026.', nguon_co_dong=['inv0126'],
     ghi_chu='SCIC 36% đủ quyền phủ quyết; F&N gần 25% là cổ đông lớn thứ hai và đã nhiều lần muốn tăng sở hữu.', nguon=['inv0126'])
 tc = h.d['tai_chinh']
@@ -114,7 +117,7 @@ for a in (('2025-12', 'F&N mua 96 triệu cổ phiếu (4,6%) từ Platinum Vict
           ('2026-01-28', 'Platinum Victory đăng ký bán toàn bộ 6,02% (đến 26/02/2026)', 'von', I),
           ('2026-10-31', 'KQKD 9 tháng: LNST 8.605 tỷ, +30,6%', 'ket_qua', ('bpl1026',))):
     h.ev(*a)
-h.d['chua_co'] = ['Kết quả đợt bán của Platinum Victory (02/2026).', 'Chủ tịch HĐQT, Tổng Giám đốc 2026.', 'Tỷ lệ tại công ty con (Mộc Châu Milk, Driftwood, Angkor Milk...).']
+h.d['chua_co'] = ['Kết quả đợt bán của Platinum Victory (02/2026).', 'Chủ tịch HĐQT 2026 (đã có Tổng Giám đốc).', 'Tỷ lệ tại công ty con (Mộc Châu Milk, Driftwood, Angkor Milk...).']
 h.save()
 
 # ---------- SAB
@@ -128,6 +131,9 @@ h.ent('scic', 'Tổng Công ty Đầu tư và Kinh doanh vốn Nhà nước (SCI
 I = ('inv1026',)
 h.rel('vbc', 'sab', 'so_huu', 53.59, '10/2026', I, ghi='Hơn 687 triệu cổ phiếu.')
 h.rel('scic', 'sab', 'so_huu', 36.0, '10/2026', I, ghi='Hơn 461 triệu cổ phiếu.')
+h.src('nqs0426', 'Người Quan sát — Chủ hãng Bia Sài Gòn lãi quý I hơn 1.200 tỷ, tăng 56%', '23/04/2026', 'https://nguoiquansat.vn/chu-hang-bia-sai-gon-lai-quy-i-hon-1-200-ty-tang-56-lanh-dao-noi-quy-ii-2026-bat-dau-chiu-rui-ro-287836.html')
+h.ent('ttcl', 'Tan Teck Chuan Lester', 'ca_nhan', vai='Tổng Giám đốc', nuoc_ngoai=True)
+h.rel('ttcl', 'sab', 'lanh_dao', ngay='23/04/2026', src=('nqs0426',), chuc='Tổng Giám đốc')
 h.d['kiem_soat'] = dict(nhom=['vbc'], ten_nhom='ThaiBev (qua Vietnam Beverage)', chu_thich_co_dong='Theo The Investor 10/2026.', nguon_co_dong=['inv1026'],
     ghi_chu='Hai cổ đông nắm 89,6%; tỷ lệ tự do chuyển nhượng khoảng 10%.', nguon=['inv1026'])
 tc = h.d['tai_chinh']
@@ -139,7 +145,7 @@ tc['kqkd'] = [F('Doanh thu thuần', 6680, 'tỷ đồng', 'Q3/2026', I, ghi='+3
 h.d['no_vay'] = None
 h.d['rui_ro'] = [dict(muc='Nhu cầu bia chậm', noi_dung='Quy định xử phạt nồng độ cồn và sức mua yếu làm doanh thu tăng chậm.', nguon=['inv1026'])]
 h.ev('2026-10-30', 'KQKD 9 tháng: LNST 3.760 tỷ; tạm ứng cổ tức tiền 30%', 'ket_qua', I)
-h.d['chua_co'] = ['Tổng tài sản, tiền gửi 30/09/2026 (báo chí nêu hơn 18.500 tỷ tiền nhàn rỗi ở kỳ trước).', 'Lãnh đạo 2026.', 'Công ty con và liên kết.']
+h.d['chua_co'] = ['Tổng tài sản, tiền gửi 30/09/2026 (báo chí nêu hơn 18.500 tỷ tiền nhàn rỗi ở kỳ trước).', 'Chủ tịch HĐQT 2026 (đã có Tổng Giám đốc).', 'Công ty con và liên kết.']
 h.save()
 
 # ---------- MWG
@@ -155,6 +161,11 @@ h.ent('erablue', 'EraBlue (Indonesia)', 'cong_ty', ngan='EraBlue', nganh='Bán l
 h.rel('dc', 'mwg', 'so_huu', 5.0, '26/03/2026', ('bpl0426',), ghi='73,53 triệu cổ phiếu, "hơn 5%".')
 h.rel('mwg', 'bhx', 'so_huu', None, '2026', ('bpl1226',), 'trung_binh', 'Công ty con; tỷ lệ chưa có từ nguồn đã đọc.')
 h.rel('mwg', 'erablue', 'gop_von', None, '2026', ('bpl1226',), 'trung_binh', 'Liên doanh tại Indonesia; tỷ lệ chưa có.')
+h.src('bpl0426b', 'Báo Pháp luật — ĐHĐCĐ Thế Giới Di Động: chủ động cắt nửa ESOP, mục tiêu thu 1 tỷ USD từ Apple', '18/04/2026', 'https://doanhnhan.baophapluat.vn/dhdcd-the-gioi-di-dong-mwg-chu-dong-cat-nua-esop-de-bao-ve-co-dong-he-lo-muc-tieu-thu-1-ty-usd-tu-apple.html')
+h.ent('ndtai', 'Nguyễn Đức Tài', 'ca_nhan', vai='Chủ tịch HĐQT')
+h.ent('dvhe', 'Đoàn Văn Hiểu Em', 'ca_nhan', vai='Thành viên HĐQT')
+h.rel('ndtai', 'mwg', 'lanh_dao', ngay='18/04/2026', src=('bpl0426b',), chuc='Chủ tịch HĐQT')
+h.rel('dvhe', 'mwg', 'lanh_dao', ngay='18/04/2026', src=('bpl0426b',), chuc='Thành viên HĐQT')
 h.d['kiem_soat'] = dict(nhom=[], ten_nhom='Không có cổ đông chi phối công bố', chu_thich_co_dong='Dragon Capital là cổ đông lớn duy nhất có công bố mới (03/2026).', nguon_co_dong=['bpl0426'],
     ghi_chu='Nhóm sáng lập (ông Nguyễn Đức Tài và cộng sự) nắm tỷ lệ nhỏ; cần báo cáo quản trị để có số.', nguon=['bpl0426'])
 tc = h.d['tai_chinh']
@@ -171,5 +182,5 @@ h.d['no_vay'] = dict(chu_thich='Nợ vay chủ yếu ngắn hạn tài trợ hà
 h.d['rui_ro'] = [dict(muc='Hàng tồn kho tăng', noi_dung='Tồn kho tăng từ 27.267 lên 35.054 tỷ trong 9 tháng; dự phòng giảm giá 776 tỷ.', nguon=['vb1026'])]
 for a in (('2026-03-26', 'Dragon Capital trở lại ghế cổ đông lớn (trên 5%)', 'von', ('bpl0426',)), ('2026-10', 'KQKD 9 tháng: LNST 9.634 tỷ, vượt kế hoạch năm', 'ket_qua', ('bpl1226',))):
     h.ev(*a)
-h.d['chua_co'] = ['Sở hữu của nhóm sáng lập (ông Nguyễn Đức Tài, ông Trần Lê Quân...).', 'Tỷ lệ tại Bách Hóa Xanh và kế hoạch IPO.', 'Danh sách HĐQT 2026.']
+h.d['chua_co'] = ['Sở hữu của nhóm sáng lập (ông Nguyễn Đức Tài, ông Trần Lê Quân...).', 'Tỷ lệ tại Bách Hóa Xanh và kế hoạch IPO.', 'Danh sách đầy đủ HĐQT và Tổng Giám đốc 2026 (mới có Chủ tịch và một thành viên).']
 h.save()

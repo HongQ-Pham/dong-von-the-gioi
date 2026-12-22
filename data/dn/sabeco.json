@@ -16,6 +16,12 @@
    "ngay": "2026",
    "url": "https://www.vcci.com.vn/news/sabeco-nam-hon-18500-ty-tien-nhan-roi-thu-lai-ngan-hang-hang-tram-ty-dong",
    "loai": "Báo chí"
+  },
+  "nqs0426": {
+   "ten": "Người Quan sát — Chủ hãng Bia Sài Gòn lãi quý I hơn 1.200 tỷ, tăng 56%",
+   "ngay": "23/04/2026",
+   "url": "https://nguoiquansat.vn/chu-hang-bia-sai-gon-lai-quy-i-hon-1-200-ty-tang-56-lanh-dao-noi-quy-ii-2026-bat-dau-chiu-rui-ro-287836.html",
+   "loai": "Báo chí"
   }
  },
  "thuc_the": [
@@ -42,6 +48,13 @@
    "ten": "Tổng Công ty Đầu tư và Kinh doanh vốn Nhà nước (SCIC)",
    "loai": "nha_nuoc",
    "ngan": "SCIC"
+  },
+  {
+   "id": "ttcl",
+   "ten": "Tan Teck Chuan Lester",
+   "loai": "ca_nhan",
+   "vai": "Tổng Giám đốc",
+   "nuoc_ngoai": true
   }
  ],
  "quan_he": [
@@ -68,6 +81,19 @@
    ],
    "tin_cay": "cao",
    "ghi_chu": "Hơn 461 triệu cổ phiếu."
+  },
+  {
+   "tu": "ttcl",
+   "den": "sab",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "23/04/2026",
+   "nguon": [
+    "nqs0426"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Tổng Giám đốc"
   }
  ],
  "tai_chinh": {
@@ -208,7 +234,7 @@
  "doi_chieu": [],
  "chua_co": [
   "Tổng tài sản, tiền gửi 30/09/2026 (báo chí nêu hơn 18.500 tỷ tiền nhàn rỗi ở kỳ trước).",
-  "Lãnh đạo 2026.",
+  "Chủ tịch HĐQT 2026 (đã có Tổng Giám đốc).",
   "Công ty con và liên kết."
  ],
  "rui_ro": [

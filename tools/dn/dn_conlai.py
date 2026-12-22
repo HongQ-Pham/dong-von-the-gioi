@@ -38,6 +38,11 @@ h.d['gioi_thieu'] = 'Tập đoàn cao su nhà nước, quỹ đất lớn nhất
 h.ent('gvr', 'Tập đoàn Công nghiệp Cao su Việt Nam – CTCP', 'holding', ma='GVR', san='HOSE', nganh='Cao su, khu công nghiệp', ngan='Cao su Việt Nam', trungtam=True)
 h.ent('btc', 'Bộ Tài chính', 'nha_nuoc', ngan='Bộ Tài chính')
 h.rel('btc', 'gvr', 'so_huu', 96.77, '06/2026', ('bpl0626',))
+h.src('tbtc0626', 'Thời báo Tài chính — Tập đoàn Công nghiệp Cao su Việt Nam báo lãi 5 tháng tăng hơn 30%', '18/06/2026', 'https://thoibaotaichinhvietnam.vn/tap-doan-cong-nghiep-cao-su-viet-nam-bao-lai-5-thang-tang-hon-30-nho-3-dong-luc-tang-truong-chinh-199297.html')
+h.ent('dkp', 'Đỗ Khắc Phước', 'ca_nhan', vai='Thành viên HĐQT, Phó Tổng giám đốc thường trực')
+h.ent('ttp', 'Trần Thanh Phụng', 'ca_nhan', vai='Phó Tổng giám đốc')
+h.rel('dkp', 'gvr', 'lanh_dao', ngay='18/06/2026', src=('tbtc0626',), chuc='Thành viên HĐQT, Phó Tổng giám đốc thường trực')
+h.rel('ttp', 'gvr', 'lanh_dao', ngay='18/06/2026', src=('tbtc0626',), chuc='Phó Tổng giám đốc')
 h.d['kiem_soat'] = dict(nhom=['btc'], ten_nhom='Bộ Tài chính (Nhà nước)', chu_thich_co_dong='06/2026.', nguon_co_dong=['bpl0626'],
     ghi_chu='21.458 cổ đông khác nắm 3,23%. GVR chưa đạt ngưỡng 10% cổ phiếu tự do nhưng vẫn giữ tư cách đại chúng theo quy định chuyển tiếp (Nghị định 57/2026).', nguon=['bpl0626'])
 tc = h.d['tai_chinh']
@@ -55,7 +60,7 @@ h.d['rui_ro'] = [dict(muc='Số liệu ước', noi_dung='Kết quả 9 tháng l
                  dict(muc='Thanh khoản cổ phiếu', noi_dung='Cổ phiếu tự do chỉ 3,23%.', nguon=['bpl0626'])]
 for a in (('2026-06-08', 'Công bố vẫn giữ tư cách công ty đại chúng theo quy định chuyển tiếp', 'quan_tri', ('bpl0626',)), ('2026-10-06', 'Ước KQKD 9 tháng: LNTT 6.818 tỷ', 'ket_qua', ('bpl1026',))):
     h.ev(*a)
-h.d['chua_co'] = ['BCTC hợp nhất Q3/2026 (số hiện tại là ước).', 'Danh sách hơn 80 công ty con và tỷ lệ.', 'Lãnh đạo 2026.', 'Tổng tài sản, nợ vay.']
+h.d['chua_co'] = ['BCTC hợp nhất Q3/2026 (số hiện tại là ước).', 'Danh sách hơn 80 công ty con và tỷ lệ.', 'Chủ tịch HĐQT và Tổng Giám đốc 2026 (mới có hai lãnh đạo phát biểu tại ĐHĐCĐ 06/2026).', 'Tổng tài sản, nợ vay.']
 h.save()
 
 # ---------- DGC
