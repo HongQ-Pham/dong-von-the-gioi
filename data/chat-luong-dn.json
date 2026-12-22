@@ -1,7 +1,7 @@
 {
  "cap_nhat": "2026-12-22",
  "do_phu": {
-  "co_ho_so": 30,
+  "co_ho_so": 40,
   "tong": 101
  },
  "ho_so": {
@@ -281,6 +281,93 @@
    "canh_bao": [
     "nguồn tcbs_vre khai báo nhưng không dùng",
     "1 quan hệ có độ tin cậy dưới \"cao\""
+   ]
+  },
+  "HVN": {
+   "so_huu_moi_nhat": "2026-06-28",
+   "tai_chinh_moi_nhat": "2026-12-31",
+   "so_nguon": 17,
+   "so_canh_bao": 0,
+   "canh_bao": []
+  },
+  "MSB": {
+   "so_huu_moi_nhat": "2026-03-31",
+   "tai_chinh_moi_nhat": "2026-12-31",
+   "so_nguon": 11,
+   "so_canh_bao": 0,
+   "canh_bao": []
+  },
+  "VCK": {
+   "so_huu_moi_nhat": "2025-11-28",
+   "tai_chinh_moi_nhat": "2026-12-31",
+   "so_nguon": 9,
+   "so_canh_bao": 2,
+   "canh_bao": [
+    "số liệu sở hữu mới nhất là 28/11/2025, cũ hơn 365 ngày",
+    "1 quan hệ có độ tin cậy dưới \"cao\""
+   ]
+  },
+  "POW": {
+   "so_huu_moi_nhat": "2026-04-28",
+   "tai_chinh_moi_nhat": "2026-12-31",
+   "so_nguon": 10,
+   "so_canh_bao": 1,
+   "canh_bao": [
+    "1 quan hệ có độ tin cậy dưới \"cao\""
+   ]
+  },
+  "BVH": {
+   "so_huu_moi_nhat": "2026-12-31",
+   "tai_chinh_moi_nhat": "2026-09-30",
+   "so_nguon": 14,
+   "so_canh_bao": 1,
+   "canh_bao": [
+    "1 quan hệ có độ tin cậy dưới \"cao\""
+   ]
+  },
+  "TPB": {
+   "so_huu_moi_nhat": "2026-04-28",
+   "tai_chinh_moi_nhat": "2026-12-31",
+   "so_nguon": 10,
+   "so_canh_bao": 1,
+   "canh_bao": [
+    "3 quan hệ có độ tin cậy dưới \"cao\""
+   ]
+  },
+  "PLX": {
+   "so_huu_moi_nhat": "2026-12-28",
+   "tai_chinh_moi_nhat": "2026-12-31",
+   "so_nguon": 16,
+   "so_canh_bao": 1,
+   "canh_bao": [
+    "3 quan hệ có độ tin cậy dưới \"cao\""
+   ]
+  },
+  "OCB": {
+   "so_huu_moi_nhat": "2026-04-28",
+   "tai_chinh_moi_nhat": "2026-12-31",
+   "so_nguon": 10,
+   "so_canh_bao": 1,
+   "canh_bao": [
+    "1 quan hệ có độ tin cậy dưới \"cao\""
+   ]
+  },
+  "BCM": {
+   "so_huu_moi_nhat": "2026-12-19",
+   "tai_chinh_moi_nhat": "2026-12-31",
+   "so_nguon": 14,
+   "so_canh_bao": 1,
+   "canh_bao": [
+    "12 quan hệ có độ tin cậy dưới \"cao\""
+   ]
+  },
+  "GMD": {
+   "so_huu_moi_nhat": "2026-12-31",
+   "tai_chinh_moi_nhat": "2026-12-31",
+   "so_nguon": 14,
+   "so_canh_bao": 1,
+   "canh_bao": [
+    "9 quan hệ có độ tin cậy dưới \"cao\""
    ]
   }
  }

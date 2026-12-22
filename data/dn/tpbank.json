@@ -1,0 +1,617 @@
+{
+ "phien_ban": "2026-12-22",
+ "ten": "Ngân hàng TMCP Tiên Phong",
+ "ma": "TPB",
+ "san": "HOSE",
+ "luu_y": "Chỉ dùng thông tin đã công bố công khai. Không phải khuyến nghị đầu tư.",
+ "nguon": {
+  "cafef1026": {
+   "ten": "CafeF — TPBank lãi trước thuế gần 7.500 tỷ đồng sau 9 tháng",
+   "ngay": "28/10/2026",
+   "url": "https://cafef.vn/tpbank-lai-truoc-thue-gan-7500-ty-dong-sau-9-thang-188261028192125199.chn",
+   "loai": "Báo chí"
+  },
+  "tttc1026": {
+   "ten": "Thị trường Tài chính Tiền tệ — TPBank tiến sát mốc 600.000 tỷ đồng tổng tài sản sau 9 tháng năm 2026",
+   "ngay": "28/10/2026",
+   "url": "https://thitruongtaichinhtiente.vn/tpbank-tien-sat-moc-600-000-ty-dong-tong-tai-san-sau-9-thang-nam-2026-86619.html",
+   "loai": "Báo chí"
+  },
+  "nnmt0826": {
+   "ten": "Nông nghiệp và Môi trường — Dòng tiền kinh doanh âm 16.932 tỷ đồng, nợ xấu TPBank tăng 59,5% lên 6.278 tỷ",
+   "ngay": "01/08/2026",
+   "url": "https://nongnghiepmoitruong.vn/dong-tien-kinh-doanh-am-16932-ty-dong-no-xau-tpbank-tang-595-len-6278-ty-d824086.html",
+   "loai": "Báo chí"
+  },
+  "bpl0726": {
+   "ten": "Báo Pháp luật — Lợi nhuận bán niên đạt 4.668 tỷ đồng, TPBank tiến gần mục tiêu 10.300 tỷ năm 2026",
+   "ngay": "15/07/2026",
+   "url": "https://doanhnhan.baophapluat.vn/loi-nhuan-ban-nien-dat-4-668-ty-dong-tpbank-tpb-tien-gan-muc-tieu-10-300-ty-nam-2026.html",
+   "loai": "Báo chí"
+  },
+  "bpl0426": {
+   "ten": "Báo Pháp luật — ĐHĐCĐ TPBank 2026: bước vào câu lạc bộ lãi vạn tỷ, chốt lập ngân hàng con tại trung tâm tài chính quốc tế",
+   "ngay": "25/04/2026",
+   "url": "https://doanhnhan.baophapluat.vn/dhdcd-tpbank-tpb-2026-chinh-thuc-buoc-vao-cau-lac-bo-lai-van-ty-chot-lap-ngan-hang-con-tai-trung-tam-tai-chinh-quoc-te.html",
+   "loai": "Báo chí"
+  },
+  "bpl_qa": {
+   "ten": "Báo Pháp luật — TPBank dự kiến đưa cổ đông 9x sở hữu khối tài sản nghìn tỷ vào HĐQT",
+   "ngay": "06/04/2026",
+   "url": "https://doanhnhan.baophapluat.vn/tpbank-tpb-du-kien-dua-co-dong-9x-so-huu-khoi-tai-san-nghin-ty-vao-hoi-dong-quan-tri.html",
+   "loai": "Báo chí"
+  },
+  "vnd0426": {
+   "ten": "VNDIRECT — TPB Update (06/04/2026)",
+   "ngay": "06/04/2026",
+   "url": "https://www.vndirect.com.vn/cmsupload/beta/TPB-Update-20260406-EN-Final.pdf",
+   "loai": "Công ty chứng khoán"
+  },
+  "ma0924": {
+   "ten": "Mekong ASEAN — Ông Đỗ Minh Phú không nằm trong danh sách cổ đông giữ trên 1% vốn điều lệ TPBank",
+   "ngay": "07/09/2024",
+   "url": "https://mekongasean.vn/ong-do-minh-phu-khong-nam-trong-danh-sach-co-dong-giu-tren-1-von-dieu-le-tpbank-33154.html",
+   "loai": "Báo chí"
+  },
+  "bpl_tps": {
+   "ten": "Báo Pháp luật — Hoàn tất chào bán gần 288 triệu cổ phiếu, Chứng khoán Tiên Phong chính thức thành công ty con của TPBank",
+   "ngay": "03/01/2026",
+   "url": "https://doanhnhan.baophapluat.vn/hoan-tat-chao-ban-toan-bo-gan-288-trieu-co-phieu-chung-khoan-tien-phong-ors-chinh-thuc-tro-thanh-cong-ty-con-cua-tpbank.html",
+   "loai": "Báo chí"
+  },
+  "bpl1026": {
+   "ten": "Báo Pháp luật — TPBank vươn lên mốc vốn điều lệ 31.900 tỷ đồng, chuẩn bị chi nghìn tỷ trả cổ tức tiền mặt",
+   "ngay": "10/10/2026",
+   "url": "https://doanhnhan.baophapluat.vn/tpbank-tpb-vuon-len-moc-von-dieu-le-31-900-ty-dong-va-chuan-bi-chi-nghin-ty-tra-co-tuc-tien-mat.html",
+   "loai": "Báo chí"
+  }
+ },
+ "thuc_the": [
+  {
+   "id": "tpb",
+   "ten": "Ngân hàng TMCP Tiên Phong",
+   "loai": "ngan_hang",
+   "ma": "TPB",
+   "san": "HOSE",
+   "ngan": "TPBank",
+   "trungtam": true,
+   "mo_ta": "Vốn điều lệ hơn 31.900 tỷ đồng, gần 3,2 tỷ cổ phiếu (10/2026), sau khi chia cổ tức 15% bằng cổ phiếu."
+  },
+  {
+   "id": "fpt",
+   "ten": "CTCP FPT",
+   "loai": "cong_ty",
+   "ma": "FPT",
+   "ngan": "FPT"
+  },
+  {
+   "id": "doji",
+   "ten": "Tập đoàn Vàng bạc Đá quý DOJI",
+   "loai": "cong_ty",
+   "ngan": "DOJI"
+  },
+  {
+   "id": "sbi",
+   "ten": "SBI Ven Holdings Pte. Ltd.",
+   "loai": "holding",
+   "ngan": "SBI Ven Holdings",
+   "nuoc_ngoai": true,
+   "mo_ta": "Pháp nhân Singapore."
+  },
+  {
+   "id": "jb",
+   "ten": "JB Co., Ltd",
+   "loai": "holding",
+   "ngan": "JB Co."
+  },
+  {
+   "id": "sp",
+   "ten": "SP Co., Ltd",
+   "loai": "holding",
+   "ngan": "SP Co."
+  },
+  {
+   "id": "vg",
+   "ten": "VG Co., Ltd",
+   "loai": "holding",
+   "ngan": "VG Co."
+  },
+  {
+   "id": "dqa",
+   "ten": "Đỗ Quỳnh Anh",
+   "loai": "ca_nhan",
+   "vai": "Cổ đông, ứng viên HĐQT"
+  },
+  {
+   "id": "dmp",
+   "ten": "Đỗ Minh Phú",
+   "loai": "ca_nhan",
+   "vai": "Chủ tịch HĐQT"
+  },
+  {
+   "id": "nh",
+   "ten": "Nguyễn Hưng",
+   "loai": "ca_nhan",
+   "vai": "Tổng Giám đốc"
+  },
+  {
+   "id": "tps",
+   "ten": "CTCP Chứng khoán Tiên Phong",
+   "loai": "cong_ty",
+   "ma": "ORS",
+   "ngan": "TPS",
+   "mo_ta": "Vốn điều lệ 6.239 tỷ đồng sau đợt chào bán riêng lẻ cho TPBank (31/12/2025)."
+  },
+  {
+   "id": "vcam",
+   "ten": "Công ty Quản lý quỹ Việt Cát",
+   "loai": "cong_ty",
+   "ngan": "Quỹ Việt Cát"
+  }
+ ],
+ "quan_he": [
+  {
+   "tu": "fpt",
+   "den": "tpb",
+   "loai": "so_huu",
+   "ty_le": 6.77,
+   "ngay": "04/2026",
+   "nguon": [
+    "vnd0426",
+    "ma0924"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Danh sách 09/2024 ghi \"hơn 6,7%\"."
+  },
+  {
+   "tu": "doji",
+   "den": "tpb",
+   "loai": "so_huu",
+   "ty_le": 5.93,
+   "ngay": "04/2026",
+   "nguon": [
+    "vnd0426",
+    "ma0924"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Danh sách 09/2024 ghi 5,9%."
+  },
+  {
+   "tu": "sbi",
+   "den": "tpb",
+   "loai": "so_huu",
+   "ty_le": 4.51,
+   "ngay": "04/2026",
+   "nguon": [
+    "vnd0426"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Bài 09/2024 ghi nhóm SBI Ven Holdings và người liên quan khoảng 20%; chưa rõ gồm những pháp nhân nào."
+  },
+  {
+   "tu": "jb",
+   "den": "tpb",
+   "loai": "so_huu",
+   "ty_le": 4.08,
+   "ngay": "04/2026",
+   "nguon": [
+    "vnd0426"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "sp",
+   "den": "tpb",
+   "loai": "so_huu",
+   "ty_le": 4.08,
+   "ngay": "04/2026",
+   "nguon": [
+    "vnd0426"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "vg",
+   "den": "tpb",
+   "loai": "so_huu",
+   "ty_le": 3.84,
+   "ngay": "04/2026",
+   "nguon": [
+    "vnd0426"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "dqa",
+   "den": "tpb",
+   "loai": "so_huu",
+   "ty_le": 3.07,
+   "ngay": "04/2026",
+   "nguon": [
+    "bpl_qa"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "\"Hơn 85 triệu cổ phiếu, khoảng 3,07%\"; con gái ông Đỗ Anh Tú (cựu Phó Chủ tịch HĐQT)."
+  },
+  {
+   "tu": "dmp",
+   "den": "tpb",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "24/04/2026",
+   "nguon": [
+    "bpl0426"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Chủ tịch HĐQT"
+  },
+  {
+   "tu": "nh",
+   "den": "tpb",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "24/04/2026",
+   "nguon": [
+    "bpl0426"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Tổng Giám đốc"
+  },
+  {
+   "tu": "tpb",
+   "den": "tps",
+   "loai": "so_huu",
+   "ty_le": 51,
+   "ngay": "31/12/2025",
+   "nguon": [
+    "bpl_tps"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Từ 9,01% lên 51% sau khi mua gần 288 triệu cổ phiếu, giá 12.500 đồng (gần 3.600 tỷ)."
+  },
+  {
+   "tu": "tpb",
+   "den": "vcam",
+   "loai": "so_huu",
+   "ty_le": null,
+   "ngay": "04/2026",
+   "nguon": [
+    "vnd0426"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "VNDIRECT ghi TPBank nắm đa số từ đầu 2024; chưa có tỷ lệ cụ thể."
+  }
+ ],
+ "tai_chinh": {
+  "chinh": [
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 7464,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "cafef1026",
+     "tttc1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+23,4%; 72% kế hoạch năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản hợp nhất",
+    "gia_tri": 600000,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "cafef1026",
+     "tttc1026"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Sát mốc 600.000 tỷ\"; +17,9% từ đầu năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Dư nợ cấp tín dụng hợp nhất",
+    "gia_tri": 345000,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "cafef1026"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn 345.000 tỷ\", gồm trái phiếu doanh nghiệp; +10,5% từ đầu năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tỷ lệ nợ xấu hợp nhất",
+    "gia_tri": 1.52,
+    "don_vi": "%",
+    "ky": "30/09/2026",
+    "nguon": [
+     "cafef1026",
+     "tttc1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Theo Thông tư 31; −0,30 điểm % so với cùng kỳ",
+    "cach_tinh": ""
+   }
+  ],
+  "quy": [
+   {
+    "ky": "Q1/2026",
+    "gia_tri": 2106,
+    "nguon": [
+     "nnmt0826"
+    ],
+    "cach_tinh": "= 6T (4.483) − Q2 (2.377)",
+    "tin_cay": "trung_binh"
+   },
+   {
+    "ky": "Q2/2026",
+    "gia_tri": 2377,
+    "nguon": [
+     "nnmt0826"
+    ],
+    "ghi": "+16,7%"
+   },
+   {
+    "ky": "Q3/2026",
+    "gia_tri": 2981,
+    "nguon": [
+     "cafef1026",
+     "nnmt0826"
+    ],
+    "cach_tinh": "= 9T (7.464) − 6T (4.483)",
+    "tin_cay": "trung_binh",
+    "ghi": "Nếu dùng 6T = 4.668 thì Q3 ≈ 2.796; xem đối chiếu."
+   }
+  ],
+  "kqkd": [
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 7464,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "cafef1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+23,4%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 2377,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "nnmt0826"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+16,7%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 4483,
+    "don_vi": "tỷ đồng",
+    "ky": "6T/2026",
+    "nguon": [
+     "nnmt0826"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+8,12%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Thu nhập thuần từ dịch vụ",
+    "gia_tri": 3559,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "cafef1026",
+     "tttc1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+21,3%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "ROE",
+    "gia_tri": 16.63,
+    "don_vi": "%",
+    "ky": "9T/2026",
+    "nguon": [
+     "cafef1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+0,18 điểm %",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Kế hoạch lợi nhuận trước thuế hợp nhất",
+    "gia_tri": 10300,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2026",
+    "nguon": [
+     "bpl0426"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+12%; ngân hàng mẹ 10.000 tỷ",
+    "cach_tinh": ""
+   }
+  ],
+  "can_doi": [
+   {
+    "chi_tieu": "Tổng huy động",
+    "gia_tri": 529000,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "cafef1026",
+     "tttc1026"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn 529.000 tỷ\"; +18,8% từ cuối 2025",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 547664,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "nnmt0826"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+8,2% từ đầu năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Cho vay khách hàng",
+    "gia_tri": 333970,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "nnmt0826"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+10,5% từ đầu năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Nợ xấu",
+    "gia_tri": 6278,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "nnmt0826"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+59,5% từ đầu năm; 1,87% cho vay khách hàng",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vốn điều lệ",
+    "gia_tri": 31900,
+    "don_vi": "tỷ đồng",
+    "ky": "10/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn 31.900 tỷ\"; từ 27.740 tỷ",
+    "cach_tinh": ""
+   }
+  ],
+  "tinh_ra": [],
+  "ten_quy": "Lợi nhuận trước thuế"
+ },
+ "hoat_dong": [],
+ "su_kien": [
+  {
+   "ngay": "2025-12-31",
+   "noi_dung": "Hoàn tất mua gần 288 triệu cổ phiếu, nâng sở hữu tại Chứng khoán Tiên Phong lên 51%",
+   "loai": "mo_rong",
+   "nguon": [
+    "bpl_tps"
+   ]
+  },
+  {
+   "ngay": "2026-04-24",
+   "noi_dung": "ĐHĐCĐ: kế hoạch LNTT 10.300 tỷ, cổ tức 20%, lập công ty bảo hiểm phi nhân thọ và ngân hàng con tại VIFC",
+   "loai": "quan_tri",
+   "nguon": [
+    "bpl0426"
+   ]
+  },
+  {
+   "ngay": "2026-07-15",
+   "noi_dung": "Công bố LNTT 6 tháng hơn 4.668 tỷ",
+   "loai": "ket_qua",
+   "nguon": [
+    "bpl0726"
+   ]
+  },
+  {
+   "ngay": "2026-10-14",
+   "noi_dung": "Trả cổ tức 5% tiền mặt (gần 1.400 tỷ); vốn điều lệ lên hơn 31.900 tỷ sau cổ tức cổ phiếu 15%",
+   "loai": "von",
+   "nguon": [
+    "bpl1026"
+   ]
+  },
+  {
+   "ngay": "2026-10-28",
+   "noi_dung": "KQKD 9 tháng: LNTT 7.464 tỷ, +23,4%",
+   "loai": "ket_qua",
+   "nguon": [
+    "cafef1026",
+    "tttc1026"
+   ]
+  }
+ ],
+ "doi_chieu": [
+  {
+   "chi_tieu": "Lợi nhuận trước thuế 6T/2026",
+   "cac_so": [
+    [
+     "hơn 4.668 tỷ",
+     "Báo Pháp luật 15/07/2026 (thông cáo)",
+     "bpl0726"
+    ],
+    [
+     "4.483 tỷ",
+     "Nông nghiệp và Môi trường 01/08/2026 (BCTC Q2)",
+     "nnmt0826"
+    ]
+   ],
+   "ket_luan": "Chưa rõ khác nhau do hợp nhất/riêng lẻ hay số sơ bộ; quý III tự tính có thể lệch ±185 tỷ."
+  },
+  {
+   "chi_tieu": "Tỷ lệ nợ xấu 30/06/2026",
+   "cac_so": [
+    [
+     "dưới 1,5%",
+     "Báo Pháp luật (thông cáo)",
+     "bpl0726"
+    ],
+    [
+     "1,87% cho vay khách hàng",
+     "Nông nghiệp và Môi trường (BCTC)",
+     "nnmt0826"
+    ]
+   ],
+   "ket_luan": "Có thể khác cách tính (hợp nhất theo Thông tư 31 so với cho vay khách hàng); cần thuyết minh BCTC."
+  }
+ ],
+ "chua_co": [
+  "Lợi nhuận trước thuế riêng quý III/2026 do ngân hàng công bố.",
+  "Danh sách cổ đông trên 1% năm 2026 (nguồn gốc JB, SP, VG Co., Ltd; nhóm SBI).",
+  "Tỷ lệ tại Quỹ Việt Cát; tiến độ lập công ty bảo hiểm phi nhân thọ Tiên Phong và ngân hàng con tại VIFC.",
+  "NIM, CASA, vốn chủ sở hữu 30/09/2026."
+ ],
+ "rui_ro": [
+  {
+   "muc": "Nợ xấu tăng nửa đầu năm",
+   "noi_dung": "Nợ xấu 30/06/2026 là 6.278 tỷ (+59,5% từ đầu năm), nợ nhóm 3 tăng 83%, nhóm 5 tăng 71,8%.",
+   "nguon": [
+    "nnmt0826"
+   ]
+  },
+  {
+   "muc": "Dòng tiền kinh doanh âm",
+   "noi_dung": "Lưu chuyển tiền thuần từ hoạt động kinh doanh 6T/2026 âm 16.932 tỷ.",
+   "nguon": [
+    "nnmt0826"
+   ]
+  }
+ ],
+ "gioi_thieu": "Ngân hàng tư nhân cỡ vừa, mạnh về ngân hàng số. Cổ đông phân tán: FPT, DOJI và SBI Ven Holdings (Singapore) là các tổ chức lớn nhất, mỗi bên dưới 7%. Tổng tài sản tiến sát 600.000 tỷ đồng sau 9 tháng 2026; từ cuối 2025 nắm 51% Chứng khoán Tiên Phong.",
+ "no_vay": null
+}

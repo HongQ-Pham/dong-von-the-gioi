@@ -1,0 +1,865 @@
+{
+ "phien_ban": "2026-12-22",
+ "ten": "Tổng Công ty Hàng không Việt Nam – CTCP",
+ "ma": "HVN",
+ "san": "HOSE",
+ "luu_y": "Chỉ dùng thông tin đã công bố công khai. Không phải khuyến nghị đầu tư.",
+ "nguon": {
+  "vt1026": {
+   "ten": "VietTimes — Vietnam Airlines còn lỗ lũy kế hơn 23.000 tỷ, giảm hơn 1.100 lao động sau 9 tháng",
+   "ngay": "31/10/2026",
+   "url": "https://viettimes.vn/vietnam-airlines-con-lo-luy-ke-hon-23000-ty-dong-giam-hon-1100-lao-dong-sau-9-thang-post207762.html",
+   "loai": "Báo chí"
+  },
+  "tbtc1026": {
+   "ten": "Thời báo Tài chính — Vietnam Airlines lãi gần 4.700 tỷ, nhân đôi danh mục đầu tư",
+   "ngay": "31/10/2026",
+   "url": "https://thoibaotaichinhvietnam.vn/vietnam-airlines-lai-gan-4-700-ty-dong-tren-nen-doanh-thu-tram-nghin-ty-va-nhan-doi-danh-muc-dau-tu-206224.html",
+   "loai": "Báo chí"
+  },
+  "bpl1026": {
+   "ten": "Báo Pháp luật — Vietnam Airlines doanh thu 9 tháng vượt 114.000 tỷ",
+   "ngay": "31/10/2026",
+   "url": "https://doanhnhan.baophapluat.vn/vietnam-airlines-hvn-doanh-thu-9-thang-vuot-114-000-ty-dong-tang-toc-mo-rong-mang-bay-quoc-te.html",
+   "loai": "Báo chí"
+  },
+  "tttc1026": {
+   "ten": "Thị trường Tài chính Tiền tệ — Vietnam Airlines thu hơn 114.000 tỷ sau 9 tháng, lợi nhuận gần 4.200 tỷ",
+   "ngay": "31/10/2026",
+   "url": "https://thitruongtaichinhtiente.vn/vietnam-airlines-thu-hon-114-000-ty-dong-sau-9-thang-loi-nhuan-dat-gan-4-200-ty-dong-86711.html",
+   "loai": "Báo chí"
+  },
+  "vnb1126": {
+   "ten": "VnBusiness — Vietnam Airlines tăng doanh thu, lợi nhuận vẫn chịu sức ép lớn",
+   "ngay": "03/11/2026",
+   "url": "https://vnbusiness.vn/vietnam-airlines-tang-doanh-thu-loi-nhuan-van-chiu-suc-ep-lon.html",
+   "loai": "Báo chí"
+  },
+  "dbnd0626": {
+   "ten": "Đại biểu Nhân dân — ĐHĐCĐ 2026: Vietnam Airlines đặt mục tiêu doanh thu 138.899 tỷ",
+   "ngay": "29/06/2026",
+   "url": "https://daibieunhandan.vn/dai-hoi-dong-co-dong-thuong-nien-nam-2026-vietnam-airlines-dat-muc-tieu-doanh-thu-138-899-ty-dong-10421903.html",
+   "loai": "Báo chí"
+  },
+  "sb0626": {
+   "ten": "Stockbiz (theo Nhà đầu tư) — Chủ tịch Vietnam Airlines: sẽ chia cổ tức sau khi xóa hết lỗ lũy kế",
+   "ngay": "29/06/2026",
+   "url": "https://stockbiz.vn/tin-tuc/chu-tich-vietnam-airlines-se-chia-co-tuc-sau-khi-xoa-het-lo-luy-ke/40660211",
+   "loai": "Tổng hợp thị trường"
+  },
+  "vna_tv": {
+   "ten": "Vietnam Airlines — Báo cáo kết quả thực hiện tăng vốn (tài liệu ĐHĐCĐ 2026, bản tiếng Anh)",
+   "ngay": "06/2026",
+   "url": "https://www.vietnamairlines.com/content/dam/vna/vna-footer/investor-relations/dai-hoi-dong-co-dong/2026/27062026-en/10.%20BC%20KQ%20k%E1%BA%BFt%20qu%E1%BA%A3%20th%E1%BB%B1c%20hi%E1%BB%87n%20t%C4%83ng%20v%E1%BB%91n%20(TA).pdf",
+   "loai": "Doanh nghiệp tự công bố"
+  },
+  "vna_tcc": {
+   "ten": "Vietnam Airlines — Tờ trình ĐHĐCĐ về tái cơ cấu (tài liệu ĐHĐCĐ 2026)",
+   "ngay": "06/2026",
+   "url": "https://www.vietnamairlines.com/content/dam/vna/vna-footer/investor-relations/dai-hoi-dong-co-dong/2026/27062026/9.%20T%E1%BB%9D%20tr%C3%ACnh%20%C4%90H%C4%90C%C4%90%20t%C3%A1i%20c%C6%A1%20c%E1%BA%A5u%20TCT%202026_r%C3%BAt%20g%E1%BB%8Dn_1.pdf",
+   "loai": "Doanh nghiệp tự công bố"
+  },
+  "vt0925": {
+   "ten": "VietTimes — Vietnam Airlines tăng vốn điều lệ vượt 31.000 tỷ, SCIC thành cổ đông lớn nhất",
+   "ngay": "30/09/2025",
+   "url": "https://viettimes.vn/vietnam-airlines-tang-von-dieu-le-vuot-31000-ty-dong-scic-tro-thanh-co-dong-lon-nhat-post189977.html",
+   "loai": "Báo chí"
+  },
+  "tnck0925": {
+   "ten": "Tin nhanh Chứng khoán — SCIC tiếp tục đầu tư 7.770 tỷ vào Vietnam Airlines",
+   "ngay": "16/09/2025",
+   "url": "https://www.tinnhanhchungkhoan.vn/scic-tiep-tuc-dau-tu-7770-ty-dong-vao-vietnam-airlines-hvn-post376664.html",
+   "loai": "Báo chí"
+  },
+  "cafef1026": {
+   "ten": "CafeF — Cơ cấu lại vốn Nhà nước tại 3 doanh nghiệp và 3 ngân hàng",
+   "ngay": "29/10/2026",
+   "url": "https://cafef.vn/co-cau-lai-von-nha-nuoc-tai-3-doanh-nghiep-va-3-ngan-hang-188261029095036194.chn",
+   "loai": "Báo chí"
+  },
+  "gd0726": {
+   "ten": "Giáo dục Việt Nam — Củng cố nền tảng tài chính, HVN được gỡ bỏ hạn chế giao dịch",
+   "ngay": "14/07/2026",
+   "url": "https://giaoduc.net.vn/cung-co-nen-tang-tai-chinh-hvn-duoc-go-bo-han-che-giao-dich-post261413.gd",
+   "loai": "Báo chí"
+  },
+  "dnhn1224": {
+   "ten": "Doanh nghiệp và Hội nhập — Quốc hội cho phép Vietnam Airlines tăng vốn thêm 22.000 tỷ",
+   "ngay": "01/12/2024",
+   "url": "https://doanhnghiephoinhap.vn/quoc-hoi-cho-phep-vietnam-airlines-tang-von-them-22000-ty-dong-89134.html",
+   "loai": "Báo chí"
+  },
+  "bpl0426": {
+   "ten": "Báo Pháp luật — Vietnam Airlines thu lãi lớn từ mảng nhiên liệu bay, chốt mục tiêu tăng trưởng hai chữ số 2026",
+   "ngay": "22/04/2026",
+   "url": "https://doanhnhan.baophapluat.vn/vietnam-airlines-hvn-thu-lai-lon-tu-mang-nhien-lieu-bay-chot-muc-tieu-tang-truong-hai-chu-so-nam-2026.html",
+   "loai": "Báo chí"
+  },
+  "dti0626": {
+   "ten": "Dân trí (DTiNews) — Vietnam Airlines lên phương án chuyển nhượng vốn tại Pacific Airlines",
+   "ngay": "24/06/2026",
+   "url": "https://dtinews.dantri.com.vn/print/20260624160751935.htm",
+   "loai": "Báo chí"
+  },
+  "cafef0726": {
+   "ten": "CafeF — Bao nhiêu máy bay đăng ký quốc tịch Việt Nam?",
+   "ngay": "31/07/2026",
+   "url": "https://cafef.vn/bao-nhieu-may-bay-dang-ky-quoc-tich-viet-nam-188260731174522976.chn",
+   "loai": "Báo chí"
+  }
+ },
+ "thuc_the": [
+  {
+   "id": "hvn",
+   "ten": "Tổng Công ty Hàng không Việt Nam – CTCP",
+   "loai": "cong_ty",
+   "ma": "HVN",
+   "san": "HOSE",
+   "nganh": "Hàng không",
+   "ngan": "Vietnam Airlines",
+   "trungtam": true,
+   "mo_ta": "Vốn điều lệ 31.115 tỷ đồng, 3.111.498.211 cổ phiếu sau đợt chào bán 09/2025."
+  },
+  {
+   "id": "scic",
+   "ten": "Tổng Công ty Đầu tư và Kinh doanh vốn Nhà nước (SCIC)",
+   "loai": "nha_nuoc",
+   "ngan": "SCIC"
+  },
+  {
+   "id": "btc",
+   "ten": "Bộ Tài chính",
+   "loai": "nha_nuoc",
+   "ngan": "Bộ Tài chính"
+  },
+  {
+   "id": "ana",
+   "ten": "ANA Holdings Inc.",
+   "loai": "holding",
+   "ngan": "ANA Holdings",
+   "nuoc_ngoai": true
+  },
+  {
+   "id": "dnh",
+   "ten": "Đặng Ngọc Hòa",
+   "loai": "ca_nhan",
+   "vai": "Chủ tịch HĐQT"
+  },
+  {
+   "id": "lhh",
+   "ten": "Lê Hồng Hà",
+   "loai": "ca_nhan",
+   "vai": "Tổng Giám đốc"
+  },
+  {
+   "id": "pa",
+   "ten": "Công ty TNHH Hàng không Pacific Airlines",
+   "loai": "cong_ty",
+   "ngan": "Pacific Airlines"
+  },
+  {
+   "id": "skypec",
+   "ten": "Công ty TNHH MTV Nhiên liệu Hàng không Việt Nam (Skypec)",
+   "loai": "cong_ty",
+   "ngan": "Skypec"
+  }
+ ],
+ "quan_he": [
+  {
+   "tu": "scic",
+   "den": "hvn",
+   "loai": "so_huu",
+   "ty_le": 47.13,
+   "ngay": "06/2026",
+   "nguon": [
+    "vna_tv"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Theo báo cáo kết quả tăng vốn trình ĐHĐCĐ 2026."
+  },
+  {
+   "tu": "btc",
+   "den": "hvn",
+   "loai": "so_huu",
+   "ty_le": 39.29,
+   "ngay": "06/2026",
+   "nguon": [
+    "vna_tv"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Bộ Tài chính chuyển quyền mua trong đợt chào bán cho SCIC."
+  },
+  {
+   "tu": "ana",
+   "den": "hvn",
+   "loai": "so_huu",
+   "ty_le": 5.62,
+   "ngay": "06/2026",
+   "nguon": [
+    "vna_tv"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Cổ đông chiến lược từ 2016. Khối ngoại cộng 8,99%."
+  },
+  {
+   "tu": "dnh",
+   "den": "hvn",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "06/2026",
+   "nguon": [
+    "dbnd0626",
+    "sb0626",
+    "bpl0426"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Chủ tịch HĐQT"
+  },
+  {
+   "tu": "lhh",
+   "den": "hvn",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "06/2026",
+   "nguon": [
+    "dbnd0626"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Tổng Giám đốc"
+  },
+  {
+   "tu": "hvn",
+   "den": "pa",
+   "loai": "so_huu",
+   "ty_le": 98.84,
+   "ngay": "06/2026",
+   "nguon": [
+    "dti0626",
+    "vna_tcc"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Đang lập phương án chuyển nhượng toàn bộ vốn; khoản đầu tư khoảng 633 tỷ đã trích lập dự phòng đủ."
+  },
+  {
+   "tu": "hvn",
+   "den": "skypec",
+   "loai": "so_huu",
+   "ty_le": 100,
+   "ngay": "04/2026",
+   "nguon": [
+    "bpl0426"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "HĐQT duyệt bán tối đa 49% vốn qua đấu giá công khai trước 2027."
+  }
+ ],
+ "tai_chinh": {
+  "chinh": [
+   {
+    "chi_tieu": "Doanh thu thuần hợp nhất",
+    "gia_tri": 114264,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "vnb1126",
+     "tbtc1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+28,5%; ≈82% kế hoạch năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế hợp nhất",
+    "gia_tri": 4171,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "vt1026",
+     "vnb1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−41,8%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vốn chủ sở hữu",
+    "gia_tri": 10249,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnb1126",
+     "tttc1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+52,3% so với đầu năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lỗ lũy kế",
+    "gia_tri": -23263,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vt1026",
+     "vnb1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Đầu năm −26.685 tỷ; dự kiến xóa lỗ giai đoạn 2030–2032",
+    "cach_tinh": ""
+   }
+  ],
+  "quy": [
+   {
+    "ky": "6T/2026",
+    "gia_tri": 75186,
+    "so_quy": 2,
+    "nguon": [
+     "vnb1126"
+    ],
+    "cach_tinh": "= 9T (114.264) − Q3 (39.078)",
+    "tin_cay": "trung_binh"
+   },
+   {
+    "ky": "Q3/2026",
+    "gia_tri": 39078,
+    "nguon": [
+     "vt1026",
+     "vnb1126"
+    ],
+    "ghi": "Doanh thu thuần; +28,7%"
+   }
+  ],
+  "kqkd": [
+   {
+    "chi_tieu": "Doanh thu thuần hợp nhất",
+    "gia_tri": 39078,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "vt1026",
+     "tttc1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+28,7%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận gộp",
+    "gia_tri": 2867,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "tttc1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−24,7%; biên gộp ≈7,3% (cùng kỳ 12,5%)",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 470,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "tttc1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−45,7%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế hợp nhất",
+    "gia_tri": 319.7,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "vnb1126",
+     "vt1026"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng 319,7 tỷ\"; −56%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế công ty mẹ",
+    "gia_tri": -284.2,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "vnb1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Cùng kỳ lãi 412,3 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 4652.4,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "tbtc1026",
+     "tttc1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−38,6%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế thuộc cổ đông công ty mẹ",
+    "gia_tri": 3741,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "vnb1126"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Gần 3.741 tỷ\"; −45,6%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 4000,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1/2026",
+    "nguon": [
+     "sb0626"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Gần 4.000 tỷ\"; 96,5% từ kinh doanh cốt lõi",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu hợp nhất kế hoạch",
+    "gia_tri": 138899,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2026",
+    "nguon": [
+     "dbnd0626",
+     "vt1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+12%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế hợp nhất kế hoạch",
+    "gia_tri": 510,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2026",
+    "nguon": [
+     "sb0626"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Giả định Jet A1 ≈120 USD/thùng nửa cuối năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế kế hoạch",
+    "gia_tri": 22,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2026",
+    "nguon": [
+     "vt1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   }
+  ],
+  "can_doi": [
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 83459,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnb1126",
+     "tttc1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+14,3%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Nợ phải trả",
+    "gia_tri": 73210,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnb1126",
+     "tttc1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+10,5%; ngắn hạn 64.139, dài hạn 9.072",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vốn góp chủ sở hữu",
+    "gia_tri": 31115,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "tttc1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tiền và tương đương tiền",
+    "gia_tri": 5285,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnb1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−46,8% so với đầu năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Đầu tư nắm giữ đến ngày đáo hạn",
+    "gia_tri": 16853,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "tbtc1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Gấp hơn 2 lần đầu năm; chủ yếu tiền gửi ngân hàng",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Góp vốn công ty liên doanh, liên kết",
+    "gia_tri": 2354,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "tbtc1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   }
+  ],
+  "tinh_ra": [
+   {
+    "chi_tieu": "Biên LNST 9 tháng",
+    "cong_thuc": "4.171 / 114.264",
+    "ket_qua": 3.7,
+    "don_vi": "%",
+    "ky": "9T/2026"
+   },
+   {
+    "chi_tieu": "Nợ phải trả / vốn chủ sở hữu",
+    "cong_thuc": "73.210 / 10.249",
+    "ket_qua": 7.1,
+    "don_vi": "lần",
+    "ky": "30/09/2026"
+   }
+  ]
+ },
+ "hoat_dong": [
+  {
+   "chi_tieu": "Hành khách vận chuyển",
+   "gia_tri": 20,
+   "don_vi": "triệu lượt",
+   "ky": "9T/2026",
+   "nguon": [
+    "bpl1026",
+    "tttc1026"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "\"Vượt 20 triệu\"; +4,3%",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Hàng hóa và bưu kiện",
+   "gia_tri": 274000,
+   "don_vi": "tấn",
+   "ky": "9T/2026",
+   "nguon": [
+    "bpl1026"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "+9%",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Chuyến bay",
+   "gia_tri": 122000,
+   "don_vi": "chuyến",
+   "ky": "9T/2026",
+   "nguon": [
+    "bpl1026"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "\"Hơn 122.000\"",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Lao động",
+   "gia_tri": 22580,
+   "don_vi": "người",
+   "ky": "30/09/2026",
+   "nguon": [
+    "vt1026"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Giảm 1.106 người (≈4,6%) so với cuối 2025",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Tàu bay Vietnam Airlines",
+   "gia_tri": 94,
+   "don_vi": "tàu",
+   "ky": "07/2026",
+   "nguon": [
+    "cafef0726"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "59 A321, 17 B787, 14 A350, 4 A320; Pacific Airlines thêm 3 A321",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Đội tàu bay (kế hoạch)",
+   "gia_tri": 151,
+   "don_vi": "tàu",
+   "ky": "Năm 2030",
+   "nguon": [
+    "bpl0426"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Từ 102 tàu năm 2025",
+   "cach_tinh": ""
+  }
+ ],
+ "su_kien": [
+  {
+   "ngay": "2024-12",
+   "noi_dung": "Quốc hội cho phép tăng vốn tối đa 22.000 tỷ qua chào bán cho cổ đông hiện hữu",
+   "loai": "von",
+   "nguon": [
+    "dnhn1224"
+   ]
+  },
+  {
+   "ngay": "2025-09-16",
+   "noi_dung": "Kết thúc chào bán 897,1 triệu cổ phiếu giá 10.000 đồng; vốn điều lệ lên 31.115 tỷ",
+   "loai": "von",
+   "nguon": [
+    "vna_tv",
+    "vt0925"
+   ]
+  },
+  {
+   "ngay": "2025-09",
+   "noi_dung": "SCIC giải ngân 7.770 tỷ, thành cổ đông lớn nhất",
+   "loai": "von",
+   "nguon": [
+    "tnck0925",
+    "vt0925"
+   ]
+  },
+  {
+   "ngay": "2026-06-28",
+   "noi_dung": "ĐHĐCĐ thường niên 2026: kế hoạch doanh thu 138.899 tỷ",
+   "loai": "quan_tri",
+   "nguon": [
+    "sb0626",
+    "dbnd0626"
+   ]
+  },
+  {
+   "ngay": "2026-07-14",
+   "noi_dung": "HOSE gỡ cổ phiếu HVN khỏi diện hạn chế giao dịch; chuẩn bị chào bán giai đoạn 2 tối đa 13.000 tỷ",
+   "loai": "von",
+   "nguon": [
+    "gd0726"
+   ]
+  },
+  {
+   "ngay": "2026-10-27",
+   "noi_dung": "Quyết định 2054/QĐ-TTg: mục tiêu vốn Nhà nước 86,42% đến 2030",
+   "loai": "quan_tri",
+   "nguon": [
+    "cafef1026"
+   ]
+  },
+  {
+   "ngay": "2026-10-31",
+   "noi_dung": "KQKD 9 tháng: doanh thu 114.264 tỷ, LNST 4.171 tỷ",
+   "loai": "ket_qua",
+   "nguon": [
+    "vt1026",
+    "tttc1026"
+   ]
+  }
+ ],
+ "doi_chieu": [
+  {
+   "chi_tieu": "Doanh thu 9T/2026",
+   "cac_so": [
+    [
+     "114.264 tỷ (doanh thu thuần)",
+     "VnBusiness, Thời báo Tài chính",
+     "vnb1126"
+    ],
+    [
+     "114.480 tỷ (doanh thu bán hàng và dịch vụ)",
+     "Báo Pháp luật, TTTC",
+     "bpl1026"
+    ]
+   ],
+   "ket_luan": "Hai chỉ tiêu khác nhau (trước và sau giảm trừ); trang dùng doanh thu thuần."
+  },
+  {
+   "chi_tieu": "Tỷ lệ vốn Nhà nước",
+   "cac_so": [
+    [
+     "86,42% (SCIC 47,13% + Bộ Tài chính 39,29%)",
+     "Báo cáo tăng vốn trình ĐHĐCĐ 2026",
+     "vna_tv"
+    ],
+    [
+     "39,29% hiện tại, mục tiêu 86,42% đến 2030",
+     "CafeF thuật lại quyết định của Thủ tướng",
+     "cafef1026"
+    ]
+   ],
+   "ket_luan": "Có thể QĐ 2054 chỉ tính phần Bộ Tài chính trực tiếp nắm; cần văn bản gốc để xác nhận."
+  },
+  {
+   "chi_tieu": "Tỷ lệ SCIC",
+   "cac_so": [
+    [
+     "47,13%",
+     "Báo cáo tăng vốn trình ĐHĐCĐ 2026",
+     "vna_tv"
+    ],
+    [
+     "47,09%",
+     "Tin nhanh Chứng khoán 09/2025",
+     "tnck0925"
+    ]
+   ],
+   "ket_luan": "Dùng số doanh nghiệp công bố (47,13%)."
+  },
+  {
+   "chi_tieu": "LNST nửa đầu 2026",
+   "cac_so": [
+    [
+     "≈3.852 tỷ (9T 4.171 − Q3 319)",
+     "tự tính từ VnBusiness",
+     "vnb1126"
+    ],
+    [
+     "Q1 gần 4.000 tỷ, Q2 lỗ hơn 600 tỷ (≈3.400 tỷ)",
+     "Stockbiz, VietTimes",
+     "sb0626"
+    ]
+   ],
+   "ket_luan": "Lệch khoảng 450 tỷ; có thể Q1 là số ước hoặc khác chỉ tiêu. Chờ BCTC từng quý."
+  }
+ ],
+ "chua_co": [
+  "Danh sách cổ đông 2026 sau khi chuyển cổ phần giữa Bộ Tài chính và SCIC (nếu có).",
+  "Tỷ lệ sở hữu tại VASCO, VAECO, VIAGS, VACS, Nội Bài Cargo, TCS.",
+  "Tiến độ chào bán giai đoạn 2 (tối đa 13.000 tỷ).",
+  "Tổng số tàu bay của cả tập đoàn năm 2026 (gồm thuê).",
+  "Doanh thu và lợi nhuận Q1, Q2/2026 tách riêng từ BCTC."
+ ],
+ "rui_ro": [
+  {
+   "muc": "Giá nhiên liệu",
+   "noi_dung": "Kế hoạch giả định Jet A1 ≈120 USD/thùng; nếu cả năm ≈128,54 USD/thùng thì chi phí nhiên liệu tăng thêm khoảng 11.900 tỷ.",
+   "nguon": [
+    "sb0626"
+   ]
+  },
+  {
+   "muc": "Biên lợi nhuận mỏng",
+   "noi_dung": "Biên gộp Q3/2026 còn ≈7,3%; công ty mẹ lỗ 284 tỷ trong quý.",
+   "nguon": [
+    "tttc1026",
+    "vnb1126"
+   ]
+  },
+  {
+   "muc": "Lỗ lũy kế",
+   "noi_dung": "Còn lỗ lũy kế hơn 23.263 tỷ nên chưa được chia cổ tức; dự kiến xóa lỗ 2030–2032.",
+   "nguon": [
+    "vt1026",
+    "sb0626"
+   ]
+  },
+  {
+   "muc": "Thanh khoản tiền",
+   "noi_dung": "Tiền và tương đương tiền giảm 46,8% so với đầu năm.",
+   "nguon": [
+    "vnb1126"
+   ]
+  }
+ ],
+ "gioi_thieu": "Hãng hàng không quốc gia, Nhà nước nắm khoảng 86% qua SCIC và Bộ Tài chính; ANA Holdings (Nhật Bản) là cổ đông chiến lược. Vốn chủ sở hữu đã dương trở lại sau đợt tăng vốn 9.000 tỷ năm 2025 nhưng còn lỗ lũy kế hơn 23.000 tỷ. Lợi nhuận 2026 chịu sức ép giá nhiên liệu.",
+ "kiem_soat": {
+  "nhom": [
+   "scic",
+   "btc"
+  ],
+  "ten_nhom": "Nhà nước (SCIC và Bộ Tài chính)",
+  "chu_thich_co_dong": "Theo báo cáo trình ĐHĐCĐ 06/2026, số sau đợt chào bán 09/2025.",
+  "nguon_co_dong": [
+   "vna_tv"
+  ],
+  "ghi_chu": "SCIC 47,13% và Bộ Tài chính 39,29%, cộng 86,42%. Quyết định 2054/QĐ-TTg (27/10/2026) ghi tỷ lệ vốn Nhà nước hiện tại 39,29% và mục tiêu 86,42% đến 2030, cơ quan đại diện chủ sở hữu là Bộ Tài chính (xem đối chiếu).",
+  "nguon": [
+   "vna_tv",
+   "cafef1026"
+  ]
+ },
+ "no_vay": {
+  "chu_thich": "Vay và nợ thuê tài chính giảm 8,8% so với đầu năm; tiền gửi có kỳ hạn lớn hơn dư nợ vay.",
+  "co_cau": {
+   "ky": "30/09/2026",
+   "chu_thich": "Theo BCTC hợp nhất Q3/2026 do báo chí thuật lại.",
+   "nguon": [
+    "tbtc1026"
+   ],
+   "dong": [
+    [
+     "Tổng vay và nợ thuê tài chính",
+     "13.921,6 tỷ",
+     [
+      "tbtc1026"
+     ]
+    ],
+    [
+     "Ngắn hạn",
+     "9.120,1 tỷ (−1,7%)",
+     [
+      "tbtc1026"
+     ]
+    ],
+    [
+     "Dài hạn",
+     "4.801,5 tỷ (−20,5%)",
+     [
+      "tbtc1026"
+     ]
+    ],
+    [
+     "Tổng nợ phải trả",
+     "73.210 tỷ",
+     [
+      "vnb1126"
+     ]
+    ]
+   ]
+  },
+  "trai_phieu": []
+ }
+}

@@ -215,93 +215,83 @@
   },
   {
    "ma": "HVN",
-   "ten": "Vietnam Airlines JSC",
-   "nganh": "",
+   "ten": "Tổng Công ty Hàng không Việt Nam – CTCP",
+   "nganh": "Hàng không",
    "ro": "Top 100 vốn hóa HOSE",
-   "tep": null,
-   "thu_tu": 2,
-   "ten_tam": true
+   "tep": "vietnam-airlines.json",
+   "thu_tu": 2
   },
   {
    "ma": "MSB",
-   "ten": "Vietnam Maritime Commercial JS Bank",
-   "nganh": "",
+   "ten": "Ngân hàng TMCP Hàng Hải Việt Nam",
+   "nganh": "Ngân hàng",
    "ro": "Top 100 vốn hóa HOSE",
-   "tep": null,
-   "thu_tu": 3,
-   "ten_tam": true
+   "tep": "msb.json",
+   "thu_tu": 3
   },
   {
    "ma": "VCK",
-   "ten": "VPS Securities JSC",
-   "nganh": "",
+   "ten": "CTCP Chứng khoán VPS",
+   "nganh": "Chứng khoán",
    "ro": "Top 100 vốn hóa HOSE",
-   "tep": null,
-   "thu_tu": 4,
-   "ten_tam": true
+   "tep": "vps.json",
+   "thu_tu": 4
   },
   {
    "ma": "POW",
-   "ten": "Petrovietnam Power Corp",
-   "nganh": "",
+   "ten": "Tổng Công ty Điện lực Dầu khí Việt Nam – CTCP",
+   "nganh": "Điện",
    "ro": "Top 100 vốn hóa HOSE",
-   "tep": null,
-   "thu_tu": 5,
-   "ten_tam": true
+   "tep": "pv-power.json",
+   "thu_tu": 5
   },
   {
    "ma": "BVH",
-   "ten": "BaoViet Holdings",
-   "nganh": "",
+   "ten": "Tập đoàn Bảo Việt",
+   "nganh": "Bảo hiểm",
    "ro": "Top 100 vốn hóa HOSE",
-   "tep": null,
-   "thu_tu": 6,
-   "ten_tam": true
+   "tep": "bao-viet.json",
+   "thu_tu": 6
   },
   {
    "ma": "TPB",
-   "ten": "Tien Phong Commercial Joint Stock Bank",
-   "nganh": "",
+   "ten": "Ngân hàng TMCP Tiên Phong",
+   "nganh": "Ngân hàng",
    "ro": "Top 100 vốn hóa HOSE",
-   "tep": null,
-   "thu_tu": 7,
-   "ten_tam": true
+   "tep": "tpbank.json",
+   "thu_tu": 7
   },
   {
    "ma": "PLX",
-   "ten": "Vietnam National Petroleum Group",
-   "nganh": "",
+   "ten": "Tập đoàn Xăng dầu Việt Nam",
+   "nganh": "Xăng dầu",
    "ro": "Top 100 vốn hóa HOSE",
-   "tep": null,
-   "thu_tu": 8,
-   "ten_tam": true
+   "tep": "petrolimex.json",
+   "thu_tu": 8
   },
   {
    "ma": "OCB",
-   "ten": "Orient Commercial JS Bank",
-   "nganh": "",
+   "ten": "Ngân hàng TMCP Phương Đông",
+   "nganh": "Ngân hàng",
    "ro": "Top 100 vốn hóa HOSE",
-   "tep": null,
-   "thu_tu": 9,
-   "ten_tam": true
+   "tep": "ocb.json",
+   "thu_tu": 9
   },
   {
    "ma": "BCM",
-   "ten": "Investment and Industrial Development Joint Stock Corp",
-   "nganh": "",
+   "ten": "Tập đoàn Đầu tư và Phát triển Công nghiệp Becamex – CTCP",
+   "nganh": "Khu công nghiệp, bất động sản",
    "ro": "Top 100 vốn hóa HOSE",
-   "tep": null,
-   "thu_tu": 10,
-   "ten_tam": true
+   "tep": "becamex.json",
+   "thu_tu": 10
   },
   {
    "ma": "GMD",
-   "ten": "Gemadept Corp",
-   "nganh": "",
+   "ten": "CTCP Gemadept",
+   "nganh": "Cảng biển, logistics",
    "ro": "Top 100 vốn hóa HOSE",
-   "tep": null,
-   "thu_tu": 11,
-   "ten_tam": true
+   "tep": "gemadept.json",
+   "thu_tu": 11
   },
   {
    "ma": "VIX",

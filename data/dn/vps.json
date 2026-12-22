@@ -1,0 +1,612 @@
+{
+ "phien_ban": "2026-12-22",
+ "ten": "CTCP Chứng khoán VPS",
+ "ma": "VCK",
+ "san": "HOSE",
+ "luu_y": "Chỉ dùng thông tin đã công bố công khai. Không phải khuyến nghị đầu tư.",
+ "nguon": {
+  "bpl1026": {
+   "ten": "Báo Pháp luật — Chứng khoán VPS báo lãi 9 tháng vượt 4.000 tỷ, giữ vững vị trí số 1 thị phần",
+   "ngay": "20/10/2026",
+   "url": "https://doanhnhan.baophapluat.vn/chung-khoan-vps-vck-bao-lai-9-thang-vuot-4-000-ty-dong-giu-vung-vi-tri-so-1-thi-phan.html",
+   "loai": "Báo chí"
+  },
+  "vnf1026": {
+   "ten": "VietnamFinance — Lãi quý III của VPS bị \"thổi bay\" 21%, doanh thu môi giới lao dốc 70%",
+   "ngay": "21/10/2026",
+   "url": "https://vietnamfinance.vn/lai-quy-iii-cua-vps-bi-thoi-bay-21-doanh-thu-moi-gioi-chung-khoan-lao-doc-70-d152407.html",
+   "loai": "Báo chí"
+  },
+  "bpl0426": {
+   "ten": "Báo Pháp luật — ĐHĐCĐ Chứng khoán VPS 2026: mục tiêu lợi nhuận 5.750 tỷ",
+   "ngay": "16/04/2026",
+   "url": "https://doanhnhan.baophapluat.vn/dhdcd-chung-khoan-vps-2026-lo-dien-don-bay-ty-usd-dang-sau-muc-tieu-loi-nhuan-5-750-ty-dong.html",
+   "loai": "Báo chí"
+  },
+  "bpl0326": {
+   "ten": "Báo Pháp luật — Chứng khoán VPS trình kế hoạch lãi 5.750 tỷ, tăng vốn điều lệ vượt 24.300 tỷ",
+   "ngay": "27/03/2026",
+   "url": "https://doanhnhan.baophapluat.vn/chung-khoan-vps-vck-trinh-ke-hoach-lai-5-750-ty-dong-tang-von-dieu-le-vuot-24-300-ty-dong.html",
+   "loai": "Báo chí"
+  },
+  "bpl1125": {
+   "ten": "Báo Pháp luật — IPO thu 12.138 tỷ, Chứng khoán VPS ghi nhận quỹ đầu tư Saigon Capital nắm 39,9% vốn",
+   "ngay": "19/11/2025",
+   "url": "https://doanhnhan.baophapluat.vn/ipo-thu-12138-ty-dong-chung-khoan-vps-vps-ghi-nhan-quy-dau-tu-saigon-capital-nam-399-von-88940.html",
+   "loai": "Báo chí"
+  },
+  "dbnd1125": {
+   "ten": "Đại biểu Nhân dân — Đại gia chứng khoán VPS vốn điều lệ lên gần 15.000 tỷ, thay tướng điều hành sát ngày lên sàn",
+   "ngay": "21/11/2025",
+   "url": "https://daibieunhandan.vn/dai-gia-chung-khoan-vps-von-dieu-le-len-gan-15-000-ty-thay-tuong-dieu-hanh-sat-ngay-len-san-10396498.html",
+   "loai": "Báo chí"
+  },
+  "vnf1125": {
+   "ten": "VietnamFinance — Quỹ đầu tư có vốn điều lệ 43 tỷ nhưng nắm 40% cổ phần Chứng khoán VPS",
+   "ngay": "19/11/2025",
+   "url": "https://vietnamfinance.vn/quy-dau-tu-co-von-dieu-le-43-ty-nhung-nam-40-co-phan-chung-khoan-vps-d135920.html",
+   "loai": "Báo chí"
+  },
+  "hose1225": {
+   "ten": "Vietstock lưu — Thông cáo báo chí của HOSE về niêm yết cổ phiếu VCK",
+   "ngay": "16/12/2025",
+   "url": "https://static2.vietstock.vn/vietstock/2025/12/16/20251216___hose___tcbc_niem_yet_co_phieu_vck_16_12.pdf",
+   "loai": "Tổng hợp thị trường"
+  },
+  "ma0526": {
+   "ten": "Mekong ASEAN — VPS muốn chào bán 240 triệu cổ phiếu, tăng vốn lên gần 26.750 tỷ",
+   "ngay": "26/05/2026",
+   "url": "https://mekongasean.vn/vps-muon-chao-ban-240-trieu-co-phieu-tang-von-len-gan-26750-ty-dong-55572.html",
+   "loai": "Báo chí"
+  }
+ },
+ "thuc_the": [
+  {
+   "id": "vck",
+   "ten": "CTCP Chứng khoán VPS",
+   "loai": "cong_ty",
+   "ma": "VCK",
+   "san": "HOSE",
+   "nganh": "Chứng khoán",
+   "ngan": "VPS",
+   "trungtam": true,
+   "mo_ta": "Vốn điều lệ 24.349 tỷ đồng (từ 03/2026, sau khi phát hành 913 triệu cổ phiếu thưởng)."
+  },
+  {
+   "id": "sgc",
+   "ten": "CTCP Quản lý Quỹ Sài Gòn (Saigon Capital)",
+   "loai": "holding",
+   "ngan": "Saigon Capital",
+   "mo_ta": "Vốn điều lệ khoảng 43,8 tỷ đồng (Q3/2025)."
+  },
+  {
+   "id": "nld",
+   "ten": "Nguyễn Lâm Dũng",
+   "loai": "ca_nhan",
+   "vai": "Chủ tịch HĐQT"
+  },
+  {
+   "id": "lmt",
+   "ten": "Lê Minh Tài",
+   "loai": "ca_nhan",
+   "vai": "Tổng Giám đốc"
+  },
+  {
+   "id": "ddt",
+   "ten": "Đỗ Duy Tân",
+   "loai": "ca_nhan",
+   "vai": "Chủ tịch HĐQT Saigon Capital",
+   "an_vai": true
+  }
+ ],
+ "quan_he": [
+  {
+   "tu": "sgc",
+   "den": "vck",
+   "loai": "so_huu",
+   "ty_le": 39.9,
+   "ngay": "11/2025",
+   "nguon": [
+    "bpl1125",
+    "vnf1125",
+    "dbnd1125"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Khoảng 591,4 triệu cổ phiếu sau IPO."
+  },
+  {
+   "tu": "nld",
+   "den": "vck",
+   "loai": "so_huu",
+   "ty_le": 8.7,
+   "ngay": "11/2025",
+   "nguon": [
+    "bpl1125",
+    "dbnd1125"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "\"Gần 129 triệu cổ phiếu\", 8,7% sau IPO."
+  },
+  {
+   "tu": "nld",
+   "den": "vck",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "05/2026",
+   "nguon": [
+    "ma0526",
+    "bpl0426"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Thôi kiêm Tổng Giám đốc từ 19/11/2025.",
+   "chuc": "Chủ tịch HĐQT"
+  },
+  {
+   "tu": "lmt",
+   "den": "vck",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "19/11/2025",
+   "nguon": [
+    "dbnd1125",
+    "vnf1125"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Nhiệm kỳ 5 năm; từng là Chủ tịch HĐQT Saigon Capital 09/2024–10/2025.",
+   "chuc": "Tổng Giám đốc"
+  },
+  {
+   "tu": "ddt",
+   "den": "sgc",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "10/2025",
+   "nguon": [
+    "vnf1125"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Chủ tịch HĐQT"
+  }
+ ],
+ "tai_chinh": {
+  "chinh": [
+   {
+    "chi_tieu": "Doanh thu hoạt động",
+    "gia_tri": 6949,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1026",
+     "vnf1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+17,8%; 60,4% kế hoạch",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 4044,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1026",
+     "vnf1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+26,7%; 70,3% kế hoạch",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Dư nợ cho vay ký quỹ",
+    "gia_tri": 25363,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1026",
+     "vnf1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+14,9% từ đầu năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Thị phần môi giới HOSE",
+    "gia_tri": 11.54,
+    "don_vi": "%",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   }
+  ],
+  "quy": [
+   {
+    "ky": "Q1/2026",
+    "gia_tri": 1547,
+    "nguon": [
+     "bpl0426"
+    ]
+   },
+   {
+    "ky": "Q2/2026",
+    "gia_tri": 1378,
+    "nguon": [
+     "bpl0426",
+     "bpl1026"
+    ],
+    "cach_tinh": "= 9T (4.044) − Q1 (1.547) − Q3 (1.119)",
+    "tin_cay": "trung_binh"
+   },
+   {
+    "ky": "Q3/2026",
+    "gia_tri": 1119,
+    "nguon": [
+     "bpl1026",
+     "vnf1026"
+    ],
+    "ghi": "−19,8%"
+   }
+  ],
+  "kqkd": [
+   {
+    "chi_tieu": "Doanh thu hoạt động",
+    "gia_tri": 2076,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−23,3%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 1119,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1026",
+     "vnf1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−19,8%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 894,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−20,7%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu cho vay và phải thu",
+    "gia_tri": 948,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1026",
+     "vnf1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+34,3%; gần 46% doanh thu quý",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu môi giới",
+    "gia_tri": 484.6,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "vnf1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−68,2%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 3233,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1026",
+     "vnf1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+26,1%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu cho vay ký quỹ",
+    "gia_tri": 2926,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1026",
+     "vnf1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+68,3%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu môi giới",
+    "gia_tri": 2122,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−25,6%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lãi từ tài sản FVTPL",
+    "gia_tri": 1251,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+56,8%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Kế hoạch lợi nhuận trước thuế",
+    "gia_tri": 5750,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2026",
+    "nguon": [
+     "bpl0426",
+     "bpl0326"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+29%; doanh thu kế hoạch 11.500 tỷ",
+    "cach_tinh": ""
+   }
+  ],
+  "can_doi": [
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 48809,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnf1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+0,8% từ cuối 2025",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vốn chủ sở hữu",
+    "gia_tri": 32074,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1026",
+     "vnf1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+11% từ đầu năm; ≈66% tổng tài sản",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Nợ phải trả",
+    "gia_tri": 16734,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1026",
+     "vnf1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−14,5%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vốn điều lệ",
+    "gia_tri": 24349,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnf1026",
+     "bpl0326"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Cuối 2025: 15.218 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tỷ lệ an toàn tài chính",
+    "gia_tri": 988,
+    "don_vi": "%",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Tối thiểu 260%",
+    "cach_tinh": ""
+   }
+  ],
+  "tinh_ra": [],
+  "ten_quy": "Lợi nhuận trước thuế"
+ },
+ "hoat_dong": [],
+ "su_kien": [
+  {
+   "ngay": "2025-11-17",
+   "noi_dung": "IPO 202,3 triệu cổ phiếu giá 60.000 đồng, thu ròng hơn 12.138 tỷ",
+   "loai": "von",
+   "nguon": [
+    "bpl1125"
+   ]
+  },
+  {
+   "ngay": "2025-11-19",
+   "noi_dung": "Ông Lê Minh Tài làm Tổng Giám đốc thay ông Nguyễn Lâm Dũng",
+   "loai": "quan_tri",
+   "nguon": [
+    "dbnd1125"
+   ]
+  },
+  {
+   "ngay": "2025-12-16",
+   "noi_dung": "Niêm yết và giao dịch đầu tiên 1.482.315.700 cổ phiếu VCK trên HOSE, giá tham chiếu 60.000 đồng",
+   "loai": "von",
+   "nguon": [
+    "hose1225"
+   ]
+  },
+  {
+   "ngay": "2026-03-11",
+   "noi_dung": "Phát hành 913,09 triệu cổ phiếu thưởng; vốn điều lệ lên 24.349 tỷ",
+   "loai": "von",
+   "nguon": [
+    "bpl0326"
+   ]
+  },
+  {
+   "ngay": "2026-04-15",
+   "noi_dung": "ĐHĐCĐ đầu tiên sau niêm yết: kế hoạch LNTT 5.750 tỷ, không chia cổ tức 2025",
+   "loai": "quan_tri",
+   "nguon": [
+    "bpl0426"
+   ]
+  },
+  {
+   "ngay": "2026-05-26",
+   "noi_dung": "Đề xuất chào bán riêng lẻ tối đa 240 triệu cổ phiếu cho nhà đầu tư chuyên nghiệp",
+   "loai": "von",
+   "nguon": [
+    "ma0526"
+   ]
+  },
+  {
+   "ngay": "2026-10-20",
+   "noi_dung": "KQKD 9 tháng: LNTT 4.044 tỷ, +26,7%",
+   "loai": "ket_qua",
+   "nguon": [
+    "bpl1026",
+    "vnf1026"
+   ]
+  }
+ ],
+ "doi_chieu": [
+  {
+   "chi_tieu": "Doanh thu quý III/2026",
+   "cac_so": [
+    [
+     "2.076 tỷ, −23,3%",
+     "Báo Pháp luật (doanh thu hoạt động)",
+     "bpl1026"
+    ],
+    [
+     "hơn 2.101 tỷ, −30% (cùng kỳ 3.001)",
+     "VietnamFinance (tổng doanh thu)",
+     "vnf1026"
+    ]
+   ],
+   "ket_luan": "Có thể khác phạm vi (doanh thu hoạt động so với tổng doanh thu gồm doanh thu tài chính); dùng 2.076 tỷ cho doanh thu hoạt động."
+  }
+ ],
+ "chua_co": [
+  "Danh sách cổ đông lớn 2026 (sau cổ phiếu thưởng 03/2026 và đợt chào bán riêng lẻ dự kiến).",
+  "Kết quả đợt chào bán riêng lẻ 240 triệu cổ phiếu.",
+  "Công ty con, công ty liên kết.",
+  "Danh sách HĐQT đầy đủ.",
+  "Chi tiết lô trái phiếu (mã, lãi suất, tài sản bảo đảm)."
+ ],
+ "rui_ro": [
+  {
+   "muc": "Doanh thu môi giới giảm mạnh",
+   "noi_dung": "Doanh thu môi giới quý III giảm 68,2%; chênh lệch doanh thu – chi phí môi giới còn khoảng 34 tỷ (cùng kỳ ≈353 tỷ).",
+   "nguon": [
+    "vnf1026"
+   ]
+  },
+  {
+   "muc": "Phụ thuộc cho vay ký quỹ",
+   "noi_dung": "Dư nợ ký quỹ 25.363 tỷ, khoảng 52% tổng tài sản; lãi cho vay chiếm gần 46% doanh thu quý III.",
+   "nguon": [
+    "vnf1026",
+    "bpl1026"
+   ]
+  },
+  {
+   "muc": "Dòng tiền kinh doanh âm",
+   "noi_dung": "Dòng tiền thuần từ hoạt động kinh doanh 9T/2026 âm 1.872 tỷ.",
+   "nguon": [
+    "vnf1026"
+   ]
+  }
+ ],
+ "gioi_thieu": "Công ty chứng khoán dẫn đầu thị phần môi giới HOSE nhiều quý liên tiếp, IPO tháng 11/2025 và niêm yết HOSE ngày 16/12/2025. Công ty CP Quản lý Quỹ Sài Gòn (Saigon Capital) và Chủ tịch Nguyễn Lâm Dũng cùng nắm 48,6% sau IPO. Cho vay ký quỹ là nguồn thu lớn nhất trong năm 2026.",
+ "kiem_soat": {
+  "nhom": [
+   "sgc",
+   "nld"
+  ],
+  "ten_nhom": "Saigon Capital và ông Nguyễn Lâm Dũng",
+  "chu_thich_co_dong": "Sau IPO, 11/2025.",
+  "nguon_co_dong": [
+   "bpl1125",
+   "dbnd1125"
+  ],
+  "ghi_chu": "Hai cổ đông lớn nhất cộng lại 48,6%. Nguồn không nêu quan hệ sở hữu giữa Saigon Capital và ông Dũng; Tổng Giám đốc hiện tại từng làm Chủ tịch Saigon Capital.",
+  "nguon": [
+   "dbnd1125",
+   "vnf1125"
+  ]
+ },
+ "no_vay": {
+  "chu_thich": "Nợ vay gồm vay ngắn hạn và một lô trái phiếu dài hạn khoảng 5.000 tỷ đáo hạn 03/2027.",
+  "co_cau": {
+   "ky": "30/09/2026",
+   "chu_thich": "Theo VietnamFinance dẫn BCTC Q3/2026.",
+   "nguon": [
+    "vnf1026"
+   ],
+   "dong": [
+    [
+     "Vay ngắn hạn",
+     "10.708 tỷ (giảm hơn 2.216 tỷ từ đầu năm)",
+     [
+      "vnf1026"
+     ]
+    ],
+    [
+     "Trái phiếu dài hạn",
+     "Gần 5.000 tỷ; phát hành chủ yếu 03/2025, đáo hạn 03/2027",
+     [
+      "vnf1026"
+     ],
+     "trung_binh"
+    ],
+    [
+     "Tổng nợ phải trả",
+     "16.734 tỷ",
+     [
+      "vnf1026",
+      "bpl1026"
+     ]
+    ]
+   ]
+  },
+  "trai_phieu": []
+ }
+}
