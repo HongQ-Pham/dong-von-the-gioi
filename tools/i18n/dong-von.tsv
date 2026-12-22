@@ -1,0 +1,100 @@
+# Bảng Dòng vốn trên index.html (các tab Dòng vốn, Địa phương, Ai đầu tư, Ngành, Vĩ mô) -> i18n/en-dong-von.json
+Mọi ngành	All sectors
+Đối tác	Partner
+Biết vốn từ	Known sources
+Vốn từ mọi nước	Capital from all countries
+Dự án mới các công ty công bố	New projects announced by companies
+Mua lại công ty và tài trợ dự án	Acquisitions and project finance
+Nhóm mua do quỹ PIF dẫn đầu	Buyer group led by PIF
+Liên danh có MGX	Consortium including MGX
+thương vụ cảng biển	port deal
+Công ty Trung Quốc đầu tư	Chinese companies investing
+Nhà nước Trung Quốc cho vay, viện trợ	Chinese state lending and aid
+Nhà thầu Trung Quốc trúng thầu	Chinese contractors winning bids
+Bấm một nước trên địa cầu để xem vốn ngoại nằm ở ngành nào.	Click a country on the globe to see which sectors foreign capital is in.
+Ngành của các dự án lớn nhất UNCTAD nêu tên	Sectors of the largest projects named by UNCTAD
+, cao theo căn bậc hai để nước nhỏ vẫn thấy được. Bấm một nước để xem đủ chỉ số.	, height by square root so small countries stay visible. Click a country to see all indicators.
+, cao theo căn bậc hai để nước nhỏ vẫn thấy được.	, height by square root so small countries stay visible.
+. Mỗi vạch mờ là một nước, vạch sáng là	. Each faint tick is a country; the bright tick is
+Bấm một chỉ số để dựng cột trên địa cầu. Cột trên địa cầu:	Click an indicator to raise bars on the globe. Bars on the globe:
+Chỉ số	Indicator
+GDP đầu người	GDP per capita
+Tăng trưởng GDP thực	Real GDP growth
+Lạm phát bình quân	Average inflation
+Cân đối ngân sách	Fiscal balance
+Cán cân vãng lai	Current account balance
+Dự trữ ngoại hối, đủ trả nhập khẩu	FX reserves, months of imports
+Nợ nước ngoài	External debt
+FDI ròng vào	Net FDI inflows
+Kiều hối nhận	Remittances received
+Báo dẫn cơ quan	Press citing an agency
+Cơ quan công bố	Agency release
+Cần kiểm lại	Needs re-checking
+Số cũ	Old figure
+Không có danh sách chính thức nào	There is no official list
+Không có danh sách chính thức nào: Cục Đầu tư nước ngoài chỉ công bố tổng. Số dưới đây do báo trong nước dẫn lại, có cái mới là cam kết.	There is no official list: the Foreign Investment Agency publishes only totals. The figures below are as reported by the domestic press; some are only pledges.
+. Tiền thật đã vào, theo Cục Thống kê.	. Money actually received, per the Statistics Office.
+Chế biến, chế tạo	Processing and manufacturing
+Điện, khí đốt, điều hòa	Electricity, gas, air conditioning
+Ngành khác	Other sectors
+Chính phủ nước nào, vào ngành nào	Which governments, into which sectors
+Công nghiệp chế tạo	Manufacturing
+Dịch vụ khác, gồm tài chính và nhà nước	Other services, incl. finance and government
+Thương mại, khách sạn, ăn uống	Trade, hotels, restaurants
+Nông, lâm, ngư nghiệp	Agriculture, forestry, fishing
+Vận tải, viễn thông	Transport, telecoms
+Khai khoáng, điện, nước	Mining, power, water
+Xây dựng	Construction
+Tỷ trọng trong giá trị gia tăng, theo Liên Hợp Quốc. Không phải dòng vốn. Đổi theo cột thời gian từ 1970.	Share of value added, per the United Nations. Not capital flows. Follows the timeline from 1970.
+, do cơ quan thống kê nước này báo cáo cho OECD.	, as reported to the OECD by this country's statistics office.
+Giữ kín số của	Figures withheld for
+Công nghiệp chế biến, chế tạo	Manufacturing
+Tài chính, bảo hiểm	Finance, insurance
+Bán buôn, bán lẻ	Wholesale, retail
+Chuyên môn, khoa học, trụ sở công ty	Professional, scientific, head offices
+chuyên môn, khoa học, trụ sở công ty	professional, scientific, head offices
+Thông tin, truyền thông	Information, communications
+Vận tải, kho bãi	Transport, warehousing
+Điện, khí đốt	Electricity, gas
+điện, khí đốt	electricity, gas
+Nông nghiệp, khai khoáng	Agriculture, mining
+nông nghiệp, khai khoáng	agriculture, mining
+Hành chính, hỗ trợ	Administrative, support
+hành chính, hỗ trợ	administrative, support
+Khách sạn, ăn uống	Hotels, restaurants
+khách sạn, ăn uống	hotels, restaurants
+Vốn ngoại vào ngành nào	Which sectors foreign capital goes into
+Giữ kín hoặc chưa phân ngành	Withheld or unclassified
+Giá cố định 2021. Dự án nằm trên nhiều tỉnh được chia đều. Tên dự án giữ nguyên tiếng Anh của nguồn.	Constant 2021 prices. Projects spanning several provinces are split evenly. Project names are kept in the source's English.
+bấm một nước trên địa cầu để xem chi tiết.	click a country on the globe for details.
+Xem thêm	Show more
+Khu đô thị Thủ Thiêm, TP.HCM	Thu Thiem urban area, Ho Chi Minh City
+Liên danh do SK Innovation dẫn đầu	Consortium led by SK Innovation
+Điện khí LNG Quỳnh Lập, Nghệ An. Vốn cả liên danh	Quynh Lap LNG power plant, Nghe An. Whole consortium's capital
+Đế đóng gói bán dẫn, Thái Nguyên. Cam kết bổ sung	Semiconductor packaging substrates, Thai Nguyen. Additional pledge
+Đế đóng gói bán dẫn, Hải Phòng. Cam kết	Semiconductor packaging substrates, Hai Phong. Pledge
+Mở rộng thiết bị điện tử. Kế hoạch	Electronics expansion. Plan
+Cảng trung chuyển quốc tế Cần Giờ, TP.HCM. Đã cấp phép. Vốn của cả dự án, gồm phần đối tác trong nước	Can Gio international transshipment port, Ho Chi Minh City. Licensed. Whole-project capital, incl. the domestic partner's share
+nhôm	aluminium
+khí	gas
+dầu	oil
+than	coal
+thép	steel
+điện tái tạo	renewable power
+thủy điện	hydropower
+ô tô, lốp, pin	autos, tyres, batteries
+bất động sản	real estate
+cảng, vận tải biển	ports, shipping
+hàng không	aviation
+đường sắt	railways
+xây dựng	construction
+trung tâm dữ liệu	data centres
+Trung tâm dữ liệu AI	AI data centre
+chưa có	not available
+vận tải, kho bãi	transport, warehousing
+tài chính, bảo hiểm	finance, insurance
+bán buôn, bán lẻ	wholesale, retail
+thông tin, truyền thông	information, communications
+công nghiệp chế biến, chế tạo	manufacturing
+giáo dục	education
+Điện khí và điện mặt trời	Gas-fired and solar power

@@ -263,15 +263,15 @@
  const ORIG=new WeakMap(), SET=new WeakMap(), AORIG=new WeakMap();
  const ATTRS=['title','placeholder','aria-label','alt'];
  const SKIP=new Set(['SCRIPT','STYLE','TEXTAREA','NOSCRIPT','CODE','PRE']);
- const PACKS=['i18n/en.json'];           // tải ngay khi vào EN
+ const PACKS=['i18n/en.json','i18n/en-dong-von.json'];           // tải ngay khi vào EN
  const LAZY=['i18n/en-du-lieu.json','i18n/en-dia-danh.json']; // tải khi gặp chuỗi chưa có
  let lazyState=0, loading=null, busy=false;
  const norm=s=>s.replace(/\s+/g,' ').trim();
  const numConv=v=>v.replace(/\d{1,3}(?:\.\d{3})+(?:,\d+)?|\d+,\d+/g,m=>m.replace(/\./g,'\u0001').replace(/,/g,'.').replace(/\u0001/g,','));
- const KEPT=new Set(["Côte d'Ivoire",'São Tomé and Príncipe','Curaçao','Réunion','Türkiye','Union Générale','Đổi Mới','Shōwa','pengő']), NAME_RE=/^\p{Lu}\p{L}*(?: \p{Lu}\p{L}*){0,4}$/u;
+ const KEPT=new Set(["Côte d'Ivoire",'São Tomé and Príncipe','Curaçao','Réunion','Türkiye','Union Générale','Đổi Mới','Shōwa','pengő','Atlântico']), NAME_RE=/^\p{Lu}\p{L}*(?: \p{Lu}\p{L}*){0,4}$/u;
  function mkRep(rep){return function(){const g=[].slice.call(arguments,1,-2);return rep.replace(/\$(\d)/g,(_,i)=>{const v=g[i-1]||'';if(!VI_RE.test(v))return numConv(v);const t=trCore(v);if((t==null||t===v)&&NAME_RE.test(v))KEPT.add(v);return t??v})}}
  function unName(x){for(const n of KEPT)if(x.includes(n))x=x.split(n).join('');return x}
- function addDict(o){if(!o)return;if(o.dict||o.pat){Object.assign(EN,o.dict||{});for(const[r,f]of(o.pat||[]))PAT.push([new RegExp(r,'gu'),mkRep(f)])}else Object.assign(EN,o);CVC.clear();if(cur==='en')sweep()}
+ function addDict(o){if(!o)return;if(o.dict||o.pat||o.pat_dau){Object.assign(EN,o.dict||{});for(const[r,f]of(o.pat_dau||[]).slice().reverse())PAT.unshift([new RegExp(r,'gu'),mkRep(f)]);for(const[r,f]of(o.pat||[]))PAT.push([new RegExp(r,'gu'),mkRep(f)])}else Object.assign(EN,o);CVC.clear();if(cur==='en')sweep()}
  function addPat(re,rep){PAT.push([re,typeof rep==='string'?mkRep(rep):rep])}
  function look(k){const e=EN[k];return e!=null?e:null}
  const SEPS=[' · ',' — ',' – ',' → ',' ← ','; ',': ',' | ',' / ',' = ',', ',' và '];
@@ -279,6 +279,7 @@
   if(d>6)return null;
   let e=look(k); if(e!=null)return e;
   if(isName(k))return k;
+  if(KEPT.size&&!VI_RE.test(unName(k)))return k;   // chỉ còn dấu trong tên riêng đã biết (Côte d'Ivoire…)
   if(k.length>4&&k.endsWith('…')){const pre=k.slice(0,-1);for(const kk in EN)if(kk.startsWith(pre)){const v=EN[kk];return v.length>pre.length+2?v.slice(0,pre.length+2).trimEnd()+'…':v}}
   const m=k.match(/^(.*?)([.:;,!?…]+)$/); if(m&&m[1]){e=look(m[1]);if(e!=null)return e+m[2]}
   let x=k; for(const[re,f]of PAT){re.lastIndex=0;x=x.replace(re,f)} if(!VI_RE.test(x)||(x!==k&&!VN_ONLY.test(unName(x))))return x;
