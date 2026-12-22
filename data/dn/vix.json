@@ -1,0 +1,756 @@
+{
+ "phien_ban": "2026-12-22",
+ "ten": "CTCP Chứng khoán VIX",
+ "ma": "VIX",
+ "san": "HOSE",
+ "luu_y": "Chỉ dùng thông tin đã công bố công khai. Không phải khuyến nghị đầu tư.",
+ "nguon": {
+  "vnf1026": {
+   "ten": "VietnamFinance — Quý III/2026 của VIX: lợi nhuận lao dốc 93%, danh mục tự doanh phình lên 23.000 tỷ",
+   "ngay": "20/10/2026",
+   "url": "https://vietnamfinance.vn/quy-iii-2026-cua-vix-loi-nhuan-lao-doc-93-danh-muc-tu-doanh-phinh-len-23000-ty-dong-d152303.html",
+   "loai": "Báo chí"
+  },
+  "bpl0826": {
+   "ten": "Báo Pháp luật — Chứng khoán VIX: lợi nhuận bán niên 2026 \"bốc hơi\" 90% do danh mục tự doanh biến động mạnh",
+   "ngay": "14/08/2026",
+   "url": "https://doanhnhan.baophapluat.vn/chung-khoan-vix-vix-loi-nhuan-ban-nien-2026-boc-hoi-90-do-danh-muc-tu-doanh-bien-dong-manh.html",
+   "loai": "Báo chí"
+  },
+  "bdt0726": {
+   "ten": "Báo Đầu tư — Tự doanh lao dốc, lợi nhuận Chứng khoán VIX giảm sốc 94%",
+   "ngay": "20/07/2026",
+   "url": "https://baodautu.vn/tu-doanh-lao-doc-loi-nhuan-chung-khoan-vix-giam-soc-94-d648556.html",
+   "loai": "Báo chí"
+  },
+  "bpl0726": {
+   "ten": "Báo Pháp luật — Lỗ tự doanh tăng đột biến, lợi nhuận quý II của Chứng khoán VIX giảm hơn 93%",
+   "ngay": "19/07/2026",
+   "url": "https://doanhnhan.baophapluat.vn/lo-tu-doanh-tang-dot-bien-loi-nhuan-quy-ii-cua-chung-khoan-vix-vix-giam-hon-93.html",
+   "loai": "Báo chí"
+  },
+  "bpl0626": {
+   "ten": "Báo Pháp luật — ĐHĐCĐ Chứng khoán VIX 2026: chốt tăng vốn lên 25.700 tỷ giữa 128.000 cổ đông nhỏ lẻ",
+   "ngay": "26/06/2026",
+   "url": "https://doanhnhan.baophapluat.vn/dhdcd-chung-khoan-vix-2026-von-nho-khong-choi-duoc-voi-khach-lon-chot-tang-von-len-25-700-ty-dong-giua-128-000-co-dong-nho-le.html",
+   "loai": "Báo chí"
+  },
+  "bpl0626b": {
+   "ten": "Báo Pháp luật — Chứng khoán VIX biến động thượng tầng: đổi Chủ tịch, Tổng Giám đốc từ nhiệm",
+   "ngay": "29/06/2026",
+   "url": "https://doanhnhan.baophapluat.vn/chung-khoan-vix-vix-bien-dong-thuong-tang-doi-chu-tich-tong-giam-doc-tu-nhiem.html",
+   "loai": "Báo chí"
+  },
+  "nqs0626": {
+   "ten": "Người Quan sát — Chứng khoán VIX có tân Chủ tịch HĐQT và Tổng Giám đốc",
+   "ngay": "29/06/2026",
+   "url": "https://nguoiquansat.vn/chung-khoan-vix-co-tan-chu-tich-hdqt-va-tong-giam-doc-300804.html",
+   "loai": "Báo chí"
+  },
+  "nqs0926": {
+   "ten": "Người Quan sát — Gần 130.000 cổ đông được chia cổ tức, Chứng khoán VIX hoàn tất tăng vốn lên 25.700 tỷ",
+   "ngay": "11/09/2026",
+   "url": "https://nguoiquansat.vn/gan-130-000-co-dong-duoc-chia-co-tuc-chung-khoan-vix-hoan-tat-tang-von-len-25-700-ty-dong-315604.html",
+   "loai": "Báo chí"
+  },
+  "dbnd0326": {
+   "ten": "Đại biểu Nhân dân — Chứng khoán VIX: khoảng trống cổ đông lớn và bài toán quản trị khi vốn điều lệ chạm mốc tỷ USD",
+   "ngay": "09/03/2026",
+   "url": "https://daibieunhandan.vn/chung-khoan-vix-khoang-trong-co-dong-lon-va-bai-toan-quan-tri-khi-von-dieu-le-cham-muc-ty-usd-10409105.html",
+   "loai": "Báo chí"
+  },
+  "sb1026": {
+   "ten": "Stockbiz (tổng hợp từ Asean Times) — Chứng khoán VIX sở hữu hơn 1% vốn của VPBank",
+   "ngay": "09/10/2026",
+   "url": "https://stockbiz.vn/tin-tuc/chung-khoan-vix-so-huu-hon-1-von-cua-vpbank/42205521",
+   "loai": "Tổng hợp thị trường"
+  }
+ },
+ "thuc_the": [
+  {
+   "id": "vix",
+   "ten": "CTCP Chứng khoán VIX",
+   "loai": "cong_ty",
+   "ma": "VIX",
+   "san": "HOSE",
+   "nganh": "Chứng khoán",
+   "ngan": "Chứng khoán VIX",
+   "trungtam": true,
+   "mo_ta": "Vốn điều lệ 25.728 tỷ đồng sau khi trả cổ tức bằng cổ phiếu 5% (09/2026)."
+  },
+  {
+   "id": "cdnl",
+   "ten": "Cổ đông nhỏ lẻ (không ai từ 5% trở lên)",
+   "loai": "holding",
+   "ngan": "Cổ đông phân tán",
+   "mo_ta": "Khoảng 128.000 cổ đông tại ngày chốt danh sách ĐHĐCĐ 2026."
+  },
+  {
+   "id": "hhh",
+   "ten": "Hà Huy Hùng",
+   "loai": "ca_nhan",
+   "vai": "Chủ tịch HĐQT"
+  },
+  {
+   "id": "ntd",
+   "ten": "Nguyễn Tuấn Dũng",
+   "loai": "ca_nhan",
+   "vai": "Tổng Giám đốc"
+  },
+  {
+   "id": "vpb",
+   "ten": "Ngân hàng TMCP Việt Nam Thịnh Vượng (VPBank)",
+   "loai": "ngan_hang",
+   "ma": "VPB",
+   "san": "HOSE",
+   "ngan": "VPBank",
+   "vai": "VIX đầu tư"
+  }
+ ],
+ "quan_he": [
+  {
+   "tu": "cdnl",
+   "den": "vix",
+   "loai": "so_huu",
+   "ty_le": null,
+   "ngay": "06/2026",
+   "nguon": [
+    "bpl0626",
+    "dbnd0326"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Không cá nhân hay tổ chức nào nắm từ 5% vốn; nguồn không nêu tỷ lệ cụ thể của từng cổ đông."
+  },
+  {
+   "tu": "hhh",
+   "den": "vix",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "29/06/2026",
+   "nguon": [
+    "bpl0626b",
+    "nqs0626"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Thành viên HĐQT từ 05/2025.",
+   "chuc": "Chủ tịch HĐQT"
+  },
+  {
+   "tu": "ntd",
+   "den": "vix",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "29/06/2026",
+   "nguon": [
+    "bpl0626b",
+    "nqs0626"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Thôi Chủ tịch HĐQT (hết nhiệm kỳ 2021–2026), thay ông Trương Ngọc Lân làm Tổng Giám đốc.",
+   "chuc": "Tổng Giám đốc"
+  },
+  {
+   "tu": "vix",
+   "den": "vpb",
+   "loai": "so_huu",
+   "ty_le": 1.17,
+   "ngay": "09/10/2026",
+   "nguon": [
+    "sb1026"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Gần 117 triệu cổ phiếu VPB, khoảng 1,17% vốn điều lệ."
+  }
+ ],
+ "tai_chinh": {
+  "chinh": [
+   {
+    "chi_tieu": "Doanh thu hoạt động",
+    "gia_tri": 5050.3,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "vnf1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Giảm hơn 18%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 423.7,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "vnf1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−91,7%; ≈12% kế hoạch 3.500 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Danh mục FVTPL (giá trị hợp lý)",
+    "gia_tri": 23099.1,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnf1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+58,9% từ đầu năm; giá gốc 19.433 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Dư nợ cho vay ký quỹ",
+    "gia_tri": 12415.5,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnf1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−19% từ đầu năm",
+    "cach_tinh": ""
+   }
+  ],
+  "quy": [
+   {
+    "ky": "Q1/2026",
+    "gia_tri": 156,
+    "nguon": [
+     "bpl0626b",
+     "bpl0626"
+    ],
+    "ghi": "−66%"
+   },
+   {
+    "ky": "Q2/2026",
+    "gia_tri": 75.6,
+    "nguon": [
+     "bpl0826",
+     "bpl0626b"
+    ],
+    "cach_tinh": "= 6T (231,6) − Q1 (156)",
+    "tin_cay": "trung_binh"
+   },
+   {
+    "ky": "Q3/2026",
+    "gia_tri": 192.1,
+    "nguon": [
+     "vnf1026"
+    ]
+   }
+  ],
+  "kqkd": [
+   {
+    "chi_tieu": "Doanh thu hoạt động",
+    "gia_tri": 2047.6,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "vnf1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−36,4% (cùng kỳ 3.221,8)",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 192.1,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "vnf1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 173.8,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "vnf1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−92,9% (cùng kỳ 2.449,4)",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lỗ từ tài sản FVTPL",
+    "gia_tri": 1717.8,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "vnf1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Gồm 1.362,8 tỷ chênh lệch giảm đánh giá lại",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu hoạt động",
+    "gia_tri": 1349.3,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "bpl0726",
+     "bdt0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−31,7%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 75.88,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "bpl0726",
+     "bdt0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−93,7%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lãi cho vay và phải thu",
+    "gia_tri": 347.91,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "bpl0726",
+     "bdt0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+62,3%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 231.6,
+    "don_vi": "tỷ đồng",
+    "ky": "6T/2026",
+    "nguon": [
+     "bpl0826"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Giảm gần 90% (cùng kỳ hơn 2.067 tỷ)",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 388.1,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "vnf1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−90,6%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chi phí hoạt động",
+    "gia_tri": 4239.3,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "vnf1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Cùng kỳ 806,9 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 6717,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "bpl0626"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Mức cao kỷ lục",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 5410,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "nqs0926"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Kế hoạch lợi nhuận trước thuế",
+    "gia_tri": 3500,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2026",
+    "nguon": [
+     "bpl0626"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "LNST kế hoạch 2.800 tỷ; thấp hơn 2025 khoảng 48%",
+    "cach_tinh": ""
+   }
+  ],
+  "can_doi": [
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 39860.1,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnf1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+16,7% từ đầu năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vốn chủ sở hữu",
+    "gia_tri": 32865.7,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnf1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Tăng hơn 11.410 tỷ từ đầu năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Nợ phải trả",
+    "gia_tri": 6994.5,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnf1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Đầu năm 12.712,3 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vốn góp của chủ sở hữu",
+    "gia_tri": 25727.9,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnf1026",
+     "nqs0926"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Đầu năm 15.314,3 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Cổ phiếu niêm yết trong FVTPL",
+    "gia_tri": 12310.6,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnf1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Đầu năm 10.030,9 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Ủy thác đầu tư trong FVTPL",
+    "gia_tri": 7603.5,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnf1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Đầu năm 2.487,4 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Cổ phiếu chưa niêm yết trong FVTPL",
+    "gia_tri": 2048.9,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnf1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Trái phiếu chưa niêm yết trong FVTPL",
+    "gia_tri": 1136.1,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnf1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận chưa phân phối",
+    "gia_tri": 5005.6,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnf1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Trong đó lãi chưa thực hiện 2.932,9 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tiền và tương đương tiền",
+    "gia_tri": 2263.8,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnf1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   }
+  ],
+  "tinh_ra": [
+   {
+    "chi_tieu": "Tỷ lệ hoàn thành kế hoạch LNTT 9T/2026",
+    "gia_tri": 12.1,
+    "don_vi": "%",
+    "ky": "9T/2026",
+    "nguon": [
+     "vnf1026",
+     "bpl0626"
+    ],
+    "tin_cay": "cao",
+    "cong_thuc": "423,7 / 3.500"
+   },
+   {
+    "chi_tieu": "Nợ phải trả / Vốn chủ sở hữu",
+    "gia_tri": 0.21,
+    "don_vi": "lần",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnf1026"
+    ],
+    "tin_cay": "cao",
+    "cong_thuc": "6.994,5 / 32.865,7"
+   }
+  ],
+  "ten_quy": "Lợi nhuận trước thuế"
+ },
+ "hoat_dong": [],
+ "su_kien": [
+  {
+   "ngay": "2025-05",
+   "noi_dung": "Ông Hà Huy Hùng vào HĐQT; ông Nguyễn Tuấn Dũng làm Chủ tịch HĐQT",
+   "loai": "quan_tri",
+   "nguon": [
+    "bpl0626b",
+    "bpl0626"
+   ]
+  },
+  {
+   "ngay": "2026-06",
+   "noi_dung": "Đến 30/06/2026 đã phát hành khoảng 919 triệu cổ phiếu, vốn chủ sở hữu lên 32.696 tỷ",
+   "loai": "von",
+   "nguon": [
+    "bdt0726"
+   ]
+  },
+  {
+   "ngay": "2026-06-26",
+   "noi_dung": "ĐHĐCĐ 2026: kế hoạch LNTT 3.500 tỷ, chia cổ tức cổ phiếu 5%",
+   "loai": "quan_tri",
+   "nguon": [
+    "bpl0626"
+   ]
+  },
+  {
+   "ngay": "2026-06-29",
+   "noi_dung": "Ông Hà Huy Hùng làm Chủ tịch HĐQT; ông Nguyễn Tuấn Dũng làm Tổng Giám đốc thay ông Trương Ngọc Lân",
+   "loai": "quan_tri",
+   "nguon": [
+    "bpl0626b",
+    "nqs0626"
+   ]
+  },
+  {
+   "ngay": "2026-09",
+   "noi_dung": "Phát hành 122,5 triệu cổ phiếu trả cổ tức 5%; vốn điều lệ lên 25.728 tỷ",
+   "loai": "von",
+   "nguon": [
+    "nqs0926"
+   ]
+  },
+  {
+   "ngay": "2026-10-09",
+   "noi_dung": "Lộ diện nắm gần 117 triệu cổ phiếu VPB (≈1,17% vốn VPBank)",
+   "loai": "dau_tu",
+   "nguon": [
+    "sb1026"
+   ]
+  },
+  {
+   "ngay": "2026-10-20",
+   "noi_dung": "KQKD 9 tháng: LNTT 423,7 tỷ, −91,7%",
+   "loai": "ket_qua",
+   "nguon": [
+    "vnf1026"
+   ]
+  }
+ ],
+ "doi_chieu": [
+  {
+   "chi_tieu": "Doanh thu 6T/2026",
+   "cac_so": [
+    [
+     "3.002,71 tỷ, +1,6%",
+     "Báo Pháp luật 19/07 (doanh thu hoạt động)",
+     "bpl0726"
+    ],
+    [
+     "3.033 tỷ (cùng kỳ 2.956)",
+     "Báo Pháp luật 14/08 (tổng doanh thu)",
+     "bpl0826"
+    ]
+   ],
+   "ket_luan": "Khác phạm vi (có thể gồm doanh thu tài chính). Q1 1.653,4 + Q2 1.349,3 + Q3 2.047,6 = 5.050,3 tỷ, khớp số 9T của VietnamFinance, nên dùng doanh thu hoạt động."
+  },
+  {
+   "chi_tieu": "Vốn điều lệ đầu 2026",
+   "cac_so": [
+    [
+     "15.314,3 tỷ (vốn góp đầu năm)",
+     "VietnamFinance",
+     "vnf1026"
+    ],
+    [
+     "24.500 tỷ",
+     "Báo Pháp luật (ĐHĐCĐ)",
+     "bpl0626"
+    ]
+   ],
+   "ket_luan": "15.314 tỷ là số 31/12/2025; 24.500 tỷ là sau đợt phát hành khoảng 919 triệu cổ phiếu nửa đầu 2026."
+  },
+  {
+   "chi_tieu": "Tổng tài sản 30/06/2026",
+   "cac_so": [
+    [
+     "38.592,3 tỷ",
+     "Báo Pháp luật",
+     "bpl0726"
+    ],
+    [
+     "hơn 38.529 tỷ",
+     "Báo Đầu tư",
+     "bdt0726"
+    ]
+   ],
+   "ket_luan": "Lệch nhỏ, chưa xác định số đúng; không dùng cho biểu đồ."
+  }
+ ],
+ "chua_co": [
+  "Danh sách HĐQT, Ban kiểm soát nhiệm kỳ 2026–2031 đầy đủ.",
+  "LNTT riêng quý II/2026 công bố trực tiếp (đang tự tính 75,6 tỷ).",
+  "Công ty con, công ty liên kết (nếu có).",
+  "Chi tiết danh mục tự doanh 30/09/2026 theo mã cổ phiếu.",
+  "Tỷ lệ an toàn tài chính 30/09/2026.",
+  "Thị phần môi giới 2026."
+ ],
+ "rui_ro": [
+  {
+   "muc": "Phụ thuộc tự doanh",
+   "noi_dung": "Danh mục FVTPL hơn 23.000 tỷ, khoảng 58% tổng tài sản; quý III lỗ FVTPL 1.717,8 tỷ, kéo LNST quý giảm 92,9%.",
+   "nguon": [
+    "vnf1026"
+   ]
+  },
+  {
+   "muc": "Tập trung cổ phiếu hệ sinh thái",
+   "noi_dung": "Danh mục nắm lớn GEX, GEE, EIB, VPX, TCB, VSC; riêng GEE giảm từ 4.419 tỷ (cuối 2025) xuống khoảng 2.252 tỷ giữa 08/2026, giá gốc 1.677 tỷ.",
+   "nguon": [
+    "bpl0826",
+    "sb1026"
+   ]
+  },
+  {
+   "muc": "Dòng tiền kinh doanh âm",
+   "noi_dung": "Dòng tiền thuần từ hoạt động kinh doanh 9T/2026 âm 5.130,1 tỷ, bù bằng hơn 11.026 tỷ thu từ phát hành cổ phiếu.",
+   "nguon": [
+    "vnf1026"
+   ]
+  },
+  {
+   "muc": "Không có cổ đông lớn",
+   "noi_dung": "Sở hữu phân tán trong khoảng 128.000 cổ đông, không ai từ 5%; báo chí đặt câu hỏi về quản trị khi vốn điều lệ lên mức tỷ USD.",
+   "nguon": [
+    "dbnd0326",
+    "bpl0626"
+   ]
+  }
+ ],
+ "gioi_thieu": "Công ty chứng khoán có vốn điều lệ 25.728 tỷ đồng (09/2026), thuộc nhóm ba công ty chứng khoán vốn lớn nhất. Cơ cấu cổ đông rất phân tán: khoảng 128.000–130.000 cổ đông và không ai nắm từ 5% trở lên. Tự doanh là mảng lớn nhất (danh mục FVTPL hơn 23.000 tỷ, nhiều cổ phiếu hệ sinh thái GELEX), nên lợi nhuận 2026 giảm mạnh khi giá cổ phiếu trong danh mục đi xuống.",
+ "kiem_soat": {
+  "nhom": [],
+  "ten_nhom": "Không có cổ đông lớn",
+  "chu_thich_co_dong": "ĐHĐCĐ 26/06/2026.",
+  "nguon_co_dong": [
+   "bpl0626",
+   "dbnd0326"
+  ],
+  "ghi_chu": "Từ đầu 2026 không cá nhân hay tổ chức nào nắm từ 5% vốn. Trước đây cổ đông lớn lần lượt là VincomSC, XuanThanhSC rồi nhóm liên quan hệ sinh thái GELEX; nhóm này rời vị trí cổ đông lớn cuối 2022 (nguồn không nêu tỷ lệ).",
+  "nguon": [
+   "dbnd0326",
+   "bpl0626"
+  ]
+ },
+ "no_vay": {
+  "chu_thich": "Nợ vay chủ yếu là vay ngắn hạn ngân hàng để cho vay ký quỹ; đã giảm mạnh sau đợt tăng vốn đầu 2026.",
+  "co_cau": {
+   "ky": "30/09/2026",
+   "chu_thich": "Theo VietnamFinance dẫn BCTC Q3/2026.",
+   "nguon": [
+    "vnf1026"
+   ],
+   "dong": [
+    [
+     "Vay ngắn hạn",
+     "5.650 tỷ (đầu năm 11.332 tỷ)",
+     [
+      "vnf1026"
+     ]
+    ],
+    [
+     "Vay ngắn hạn 30/06/2026",
+     "4.559,5 tỷ (−59,8% từ đầu năm)",
+     [
+      "bpl0726",
+      "bdt0726"
+     ]
+    ],
+    [
+     "Tổng nợ phải trả",
+     "6.994,5 tỷ",
+     [
+      "vnf1026"
+     ]
+    ]
+   ]
+  },
+  "trai_phieu": []
+ }
+}
