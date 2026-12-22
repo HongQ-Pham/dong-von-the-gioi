@@ -1,0 +1,1637 @@
+{
+ "phien_ban": "2026-12-22",
+ "ten": "CTCP Cơ Điện Lạnh",
+ "ma": "REE",
+ "san": "HOSE",
+ "luu_y": "Chỉ dùng thông tin đã công bố công khai. Không phải khuyến nghị đầu tư.",
+ "nguon": {
+  "ar25": {
+   "ten": "REE — Báo cáo thường niên năm 2025",
+   "ngay": "16/03/2026",
+   "url": "https://static2.vietstock.vn/vietstock/2026/3/17/20260316___ree___bao_cao_thuong_nien_nam_2025.pdf",
+   "loai": "Doanh nghiệp tự công bố"
+  },
+  "cafef_q3": {
+   "ten": "CafeF — Cơ Điện Lạnh (REE) báo doanh thu cao nhất lịch sử, mảng BĐS đi lùi",
+   "ngay": "30/10/2026",
+   "url": "https://cafef.vn/co-dien-lanh-ree-bao-doanh-thu-cao-nhat-lich-su-mang-bds-di-lui-188261030081005122.chn",
+   "loai": "Báo chí"
+  },
+  "bpl_q3": {
+   "ten": "Báo Pháp luật — REE lãi ròng 9 tháng vượt 2.100 tỷ đồng, đẩy mạnh giải ngân dự án năng lượng",
+   "ngay": "30/10/2026",
+   "url": "https://doanhnhan.baophapluat.vn/cong-ty-co-phan-co-dien-lanh-ree-lai-rong-9-thang-vuot-2-100-ty-dong-day-manh-giai-ngan-du-an-nang-luong.html",
+   "loai": "Báo chí"
+  },
+  "vnb_q3": {
+   "ten": "VnBusiness — REE: Nợ phải trả phình thêm 2.740 tỷ đồng, cổ phiếu giảm gần 30% từ đỉnh",
+   "ngay": "02/11/2026",
+   "url": "https://vnbusiness.vn/ree-no-phai-tra-phinh-them-2740-ty-dong-co-phieu-giam-gan-30-dinh.html",
+   "loai": "Báo chí"
+  },
+  "mk_q2": {
+   "ten": "Mekong ASEAN — REE có hơn 14.000 tỷ đồng lợi nhuận chưa phân phối",
+   "ngay": "01/08/2026",
+   "url": "https://mekongasean.vn/ree-co-hon-14000-ty-dong-loi-nhuan-chua-phan-phoi-57980.html",
+   "loai": "Báo chí"
+  },
+  "bm_q1": {
+   "ten": "Báo Mới (theo Mekong ASEAN) — REE báo lãi quý 1/2026 cao nhất 11 quý",
+   "ngay": "30/04/2026",
+   "url": "https://baomoi.com/ree-bao-lai-quy-1-2026-cao-nhat-11-quy-c55057820.epi",
+   "loai": "Báo chí"
+  },
+  "bpl_dh": {
+   "ten": "Báo Pháp luật — ĐHĐCĐ 2026: REE đặt mục tiêu lãi hơn 2.800 tỷ đồng, dồn lực cho năng lượng tái tạo",
+   "ngay": "31/03/2026",
+   "url": "https://doanhnhan.baophapluat.vn/dhdcd-2026-co-dien-lanh-ree-dat-muc-tieu-lai-hon-2-800-ty-dong-don-luc-cho-nang-luong-tai-tao.html",
+   "loai": "Báo chí"
+  },
+  "bpl_von": {
+   "ten": "Báo Pháp luật — REE tăng vốn lên 6.229 tỷ đồng, bà Nguyễn Thị Mai Thanh rời ghế Chủ tịch",
+   "ngay": "26/05/2026",
+   "url": "https://doanhnhan.baophapluat.vn/ree-tang-von-len-6-229-ty-dong-nu-tuong-nguyen-thi-mai-thanh-roi-ghe-chu-tich.html",
+   "loai": "Báo chí"
+  },
+  "bpl_pv07": {
+   "ten": "Báo Pháp luật — Platinum Victory muốn nâng sở hữu tại REE lên gần 45%, ông Nguyễn Ngọc Thái Bình chính thức làm Tổng Giám đốc",
+   "ngay": "18/07/2026",
+   "url": "https://doanhnhan.baophapluat.vn/platinum-victory-muon-nang-so-huu-tai-ree-len-gan-45-ong-nguyen-ngoc-thai-binh-chinh-thuc-lam-tong-giam-doc.html",
+   "loai": "Báo chí"
+  },
+  "bpl_pv09": {
+   "ten": "Báo Pháp luật — REE: quỹ ngoại Platinum Victory tiếp tục mua hụt 20,5 triệu cổ phiếu, hoàn tất phân phối cổ phiếu ESOP",
+   "ngay": "24/09/2026",
+   "url": "https://doanhnhan.baophapluat.vn/co-dien-lanh-ree-quy-ngoai-platinum-victory-tiep-tuc-mua-hut-20-5-trieu-co-phieu-hoan-tat-phan-phoi-co-phieu-esop.html",
+   "loai": "Báo chí"
+  },
+  "mk_dhbt": {
+   "ten": "Mekong ASEAN — Bà Nguyễn Thị Mai Thanh chính thức rời HĐQT REE sau hơn 3 thập kỷ gắn bó",
+   "ngay": "11/07/2026",
+   "url": "https://mekongasean.vn/ba-nguyen-thi-mai-thanh-chinh-thuc-roi-hdqt-ree-sau-hon-3-thap-ky-gan-bo-57251.html",
+   "loai": "Báo chí"
+  },
+  "vnb0226": {
+   "ten": "VnBusiness — Hai lãnh đạo có liên quan tới cổ đông ngoại đều từ nhiệm chức vụ tại REE",
+   "ngay": "10/02/2026",
+   "url": "https://vnbusiness.vn/hai-lanh-dao-co-lien-quan-toi-co-dong-ngoai-deu-tu-nhiem-chuc-vu-tai-ree.html",
+   "loai": "Báo chí"
+  },
+  "inv0526": {
+   "ten": "The Investor — JC&C-backed REE’s longtime chairwoman to step down as son takes CEO role",
+   "ngay": "16/05/2026",
+   "url": "https://theinvestor.vn/jcc-backed-rees-longtime-chairwoman-to-step-down-as-son-takes-ceo-role-d19090.html",
+   "loai": "Báo chí"
+  },
+  "dnse1125": {
+   "ten": "DNSE — Con trai Chủ tịch Mai Thanh muốn bán 400.000 cổ phiếu REE",
+   "ngay": "21/11/2025",
+   "url": "https://www.dnse.com.vn/senses/tin-tuc/con-trai-chu-tich-mai-thanh-muon-ban-400000-co-phieu-ree-35159952",
+   "loai": "Báo chí"
+  },
+  "vs_mt": {
+   "ten": "Vietstock — Hồ sơ lãnh đạo Nguyễn Thị Mai Thanh",
+   "ngay": "08/2026",
+   "url": "https://finance.vietstock.vn/lanh-dao-doanh-nghiep/nguyen-thi-mai-thanh/4673.htm",
+   "loai": "Tổng hợp thị trường"
+  },
+  "vnf1026": {
+   "ten": "VietnamFinance — Doanh nghiệp cơ điện gắn với tên tuổi nữ tướng Mai Thanh muốn lập công ty tài chính tại VIFC",
+   "ngay": "22/10/2026",
+   "url": "https://vietnamfinance.vn/dn-co-dien-gan-voi-ten-tuoi-nu-tuong-mai-thanh-muon-lap-cong-ty-tai-chinh-tai-vifc-d152479.html",
+   "loai": "Báo chí"
+  },
+  "bpl_sp2": {
+   "ten": "Báo Pháp luật — Nhóm Cơ Điện Lạnh (REE) thoái sạch vốn tại Thủy điện Sử Pán 2",
+   "ngay": "11/09/2026",
+   "url": "https://doanhnhan.baophapluat.vn/nhom-co-dien-lanh-ree-thoai-sach-von-tai-thuy-dien-su-pan-2-sp2.html",
+   "loai": "Báo chí"
+  },
+  "bdt1226": {
+   "ten": "Báo Đấu thầu — REE khánh thành loạt nhà máy điện gió tại Vĩnh Long",
+   "ngay": "18/12/2026",
+   "url": "https://baodauthau.vn/ree-khanh-thanh-loat-nha-may-dien-gio-tai-vinh-long-post216041.html",
+   "loai": "Báo chí"
+  }
+ },
+ "thuc_the": [
+  {
+   "id": "ree",
+   "ten": "CTCP Cơ Điện Lạnh",
+   "loai": "holding",
+   "ma": "REE",
+   "san": "HOSE",
+   "nganh": "Điện, nước, bất động sản, cơ điện",
+   "ngan": "REE",
+   "trungtam": true,
+   "mo_ta": "Vốn điều lệ khoảng 6.229 tỷ đồng sau đợt cổ tức cổ phiếu 15% (chốt quyền 19/05/2026)."
+  },
+  {
+   "id": "pv",
+   "ten": "Platinum Victory Pte. Ltd.",
+   "loai": "holding",
+   "ngan": "Platinum Victory",
+   "nuoc_ngoai": true,
+   "mo_ta": "Công ty đầu tư 100% vốn của Jardine Cycle & Carriage (JC&C)."
+  },
+  {
+   "id": "jcc",
+   "ten": "Jardine Cycle & Carriage",
+   "loai": "holding",
+   "ngan": "JC&C",
+   "nuoc_ngoai": true
+  },
+  {
+   "id": "nmt",
+   "ten": "Nguyễn Thị Mai Thanh",
+   "loai": "ca_nhan",
+   "vai": "Nhà sáng lập; Chủ tịch Ủy ban Chiến lược"
+  },
+  {
+   "id": "nnh",
+   "ten": "Nguyễn Ngọc Hải",
+   "loai": "ca_nhan",
+   "vai": "Cổ đông lớn",
+   "an_vai": true
+  },
+  {
+   "id": "ntb",
+   "ten": "Nguyễn Ngọc Thái Bình",
+   "loai": "ca_nhan",
+   "vai": "Tổng Giám đốc (từ 2026)"
+  },
+  {
+   "id": "llw",
+   "ten": "Lee Liang Whye",
+   "loai": "ca_nhan",
+   "vai": "Chủ tịch HĐQT (từ 10/07/2026)"
+  },
+  {
+   "id": "hfic",
+   "ten": "Công ty Đầu tư Tài chính Nhà nước TP.HCM (HFIC)",
+   "loai": "nha_nuoc",
+   "ngan": "HFIC"
+  },
+  {
+   "id": "reee",
+   "ten": "CTCP Năng lượng REE",
+   "loai": "cong_ty",
+   "ngan": "REE Energy"
+  },
+  {
+   "id": "tbc",
+   "ten": "CTCP Thủy điện Thác Bà",
+   "loai": "cong_ty",
+   "ngan": "Thủy điện Thác Bà",
+   "ma": "TBC"
+  },
+  {
+   "id": "vsh",
+   "ten": "CTCP Thủy điện Vĩnh Sơn – Sông Hinh",
+   "loai": "cong_ty",
+   "ngan": "Vĩnh Sơn – Sông Hinh",
+   "ma": "VSH"
+  },
+  {
+   "id": "tmp",
+   "ten": "CTCP Thủy điện Thác Mơ",
+   "loai": "cong_ty",
+   "ngan": "Thủy điện Thác Mơ",
+   "ma": "TMP"
+  },
+  {
+   "id": "tbc2",
+   "ten": "CTCP Thủy điện Thác Bà 2",
+   "loai": "cong_ty",
+   "ngan": "Thác Bà 2"
+  },
+  {
+   "id": "chp",
+   "ten": "CTCP Thủy điện Miền Trung",
+   "loai": "cong_ty",
+   "ngan": "Thủy điện Miền Trung",
+   "ma": "CHP"
+  },
+  {
+   "id": "tbw",
+   "ten": "CTCP Phong điện Thuận Bình",
+   "loai": "cong_ty",
+   "ngan": "Phong điện Thuận Bình"
+  },
+  {
+   "id": "pc",
+   "ten": "Cụm dự án điện gió Phú Cường 1A, 1B",
+   "loai": "cong_ty",
+   "ngan": "Điện gió Phú Cường"
+  },
+  {
+   "id": "sp2",
+   "ten": "CTCP Thủy điện Sử Pán 2",
+   "loai": "cong_ty",
+   "ngan": "Sử Pán 2 (đã thoái)",
+   "ma": "SP2"
+  },
+  {
+   "id": "reef",
+   "ten": "Công ty TNHH REE Energy Finance",
+   "loai": "cong_ty",
+   "ngan": "REE Energy Finance (VIFC)"
+  },
+  {
+   "id": "me",
+   "ten": "CTCP Kỹ thuật Cơ Điện Lạnh REE (REE M&E)",
+   "loai": "cong_ty",
+   "ngan": "REE M&E"
+  },
+  {
+   "id": "reetech",
+   "ten": "CTCP Điện máy R.E.E (Reetech)",
+   "loai": "cong_ty",
+   "ngan": "Reetech"
+  },
+  {
+   "id": "land",
+   "ten": "CTCP Bất động sản REE (REE Land)",
+   "loai": "cong_ty",
+   "ngan": "REE Land"
+  },
+  {
+   "id": "water",
+   "ten": "CTCP Nước REE (REE Water)",
+   "loai": "cong_ty",
+   "ngan": "REE Water"
+  },
+  {
+   "id": "tdw",
+   "ten": "CTCP Cấp nước Thủ Đức",
+   "loai": "cong_ty",
+   "ngan": "Cấp nước Thủ Đức",
+   "ma": "TDW"
+  }
+ ],
+ "quan_he": [
+  {
+   "tu": "pv",
+   "den": "ree",
+   "loai": "so_huu",
+   "ty_le": 41.7,
+   "ngay": "22/09/2026",
+   "nguon": [
+    "bpl_pv09",
+    "ar25"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Khoảng 259,8 triệu cổ phiếu. Đăng ký mua thêm ba đợt (01–02, 06–07, 08–09/2026) để lên 44,99% nhưng không mua được."
+  },
+  {
+   "tu": "jcc",
+   "den": "pv",
+   "loai": "so_huu",
+   "ty_le": 100,
+   "ngay": "16/05/2026",
+   "nguon": [
+    "inv0526"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "nmt",
+   "den": "ree",
+   "loai": "so_huu",
+   "ty_le": 12.8,
+   "ngay": "27/02/2026",
+   "nguon": [
+    "ar25",
+    "dnse1125"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Danh sách trong BCTN 2025, trước đợt cổ tức cổ phiếu 15%."
+  },
+  {
+   "tu": "nnh",
+   "den": "ree",
+   "loai": "so_huu",
+   "ty_le": 5.5,
+   "ngay": "27/02/2026",
+   "nguon": [
+    "ar25"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "hfic",
+   "den": "ree",
+   "loai": "so_huu",
+   "ty_le": 5.3,
+   "ngay": "27/02/2026",
+   "nguon": [
+    "ar25"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "BCTN ghi \"Nhà nước (HFIC)\"."
+  },
+  {
+   "tu": "ntb",
+   "den": "ree",
+   "loai": "so_huu",
+   "ty_le": 1.98,
+   "ngay": "21/11/2025",
+   "nguon": [
+    "dnse1125"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Hơn 10,7 triệu cổ phiếu trước khi đăng ký bán 400.000 cổ phiếu (11/2025); tỷ lệ mới chưa có."
+  },
+  {
+   "tu": "nnh",
+   "den": "nmt",
+   "loai": "gia_dinh",
+   "ty_le": null,
+   "ngay": "08/2026",
+   "nguon": [
+    "vs_mt"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Chồng bà Nguyễn Thị Mai Thanh (theo danh sách người liên quan)."
+  },
+  {
+   "tu": "ntb",
+   "den": "nmt",
+   "loai": "gia_dinh",
+   "ty_le": null,
+   "ngay": "05/2026",
+   "nguon": [
+    "mk_dhbt",
+    "inv0526"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Con trai bà Nguyễn Thị Mai Thanh."
+  },
+  {
+   "tu": "llw",
+   "den": "ree",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "10/07/2026",
+   "nguon": [
+    "mk_dhbt",
+    "bpl_pv07"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Chủ tịch HĐQT; đại diện Platinum Victory"
+  },
+  {
+   "tu": "ntb",
+   "den": "ree",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "10/07/2026",
+   "nguon": [
+    "bpl_von",
+    "bpl_pv07"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Tổng Giám đốc, người đại diện theo pháp luật"
+  },
+  {
+   "tu": "nmt",
+   "den": "ree",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "10/07/2026",
+   "nguon": [
+    "mk_dhbt"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Chủ tịch Ủy ban Chiến lược (rời HĐQT 10/07/2026)"
+  },
+  {
+   "tu": "llw",
+   "den": "pv",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "2026",
+   "nguon": [
+    "mk_dhbt"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Người đại diện"
+  },
+  {
+   "tu": "ree",
+   "den": "reee",
+   "loai": "so_huu",
+   "ty_le": 100,
+   "ngay": "31/12/2025",
+   "nguon": [
+    "ar25",
+    "vnf1026"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Vốn điều lệ REE Energy 10.500 tỷ đồng."
+  },
+  {
+   "tu": "reee",
+   "den": "tbc",
+   "loai": "so_huu",
+   "ty_le": 60.42,
+   "ngay": "31/12/2025",
+   "nguon": [
+    "ar25"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Tỷ lệ của nhóm REE theo BCTN."
+  },
+  {
+   "tu": "reee",
+   "den": "vsh",
+   "loai": "so_huu",
+   "ty_le": 52.58,
+   "ngay": "31/12/2025",
+   "nguon": [
+    "ar25"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "reee",
+   "den": "tmp",
+   "loai": "so_huu",
+   "ty_le": 42.63,
+   "ngay": "31/12/2025",
+   "nguon": [
+    "ar25"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "reee",
+   "den": "tbc2",
+   "loai": "so_huu",
+   "ty_le": 35.6,
+   "ngay": "31/12/2025",
+   "nguon": [
+    "ar25"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "reee",
+   "den": "chp",
+   "loai": "so_huu",
+   "ty_le": 24.25,
+   "ngay": "31/12/2025",
+   "nguon": [
+    "ar25"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "reee",
+   "den": "tbw",
+   "loai": "so_huu",
+   "ty_le": 50,
+   "ngay": "31/12/2025",
+   "nguon": [
+    "ar25"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "reee",
+   "den": "pc",
+   "loai": "so_huu",
+   "ty_le": 90,
+   "ngay": "03/2026",
+   "nguon": [
+    "bpl_dh"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "ĐHĐCĐ 03/2026 nêu đã mua 90%."
+  },
+  {
+   "tu": "reee",
+   "den": "sp2",
+   "loai": "so_huu",
+   "ty_le": null,
+   "ngay": "30/09/2026",
+   "nguon": [
+    "bpl_sp2"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Đăng ký bán toàn bộ 8.068.250 cổ phiếu (39,12%) trong 14–30/09/2026; Q3 ghi nhận 86 tỷ lãi thoái vốn."
+  },
+  {
+   "tu": "reee",
+   "den": "reef",
+   "loai": "so_huu",
+   "ty_le": 100,
+   "ngay": "22/10/2026",
+   "nguon": [
+    "vnf1026"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Vốn dự kiến 1 triệu USD (26,2 tỷ đồng), đặt tại Trung tâm Tài chính Quốc tế TP.HCM."
+  },
+  {
+   "tu": "ree",
+   "den": "me",
+   "loai": "so_huu",
+   "ty_le": 90.91,
+   "ngay": "31/12/2025",
+   "nguon": [
+    "ar25"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "ree",
+   "den": "reetech",
+   "loai": "so_huu",
+   "ty_le": 99.99,
+   "ngay": "31/12/2025",
+   "nguon": [
+    "ar25"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "ree",
+   "den": "land",
+   "loai": "so_huu",
+   "ty_le": 100,
+   "ngay": "31/12/2025",
+   "nguon": [
+    "ar25"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "ree",
+   "den": "water",
+   "loai": "so_huu",
+   "ty_le": 100,
+   "ngay": "31/12/2025",
+   "nguon": [
+    "ar25"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "water",
+   "den": "tdw",
+   "loai": "so_huu",
+   "ty_le": 44.17,
+   "ngay": "31/12/2025",
+   "nguon": [
+    "ar25"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Tỷ lệ của nhóm REE theo BCTN."
+  }
+ ],
+ "tai_chinh": {
+  "chinh": [
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 8167,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "cafef_q3"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+14%; 67% kế hoạch năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "LNST thuộc cổ đông công ty mẹ",
+    "gia_tri": 2134,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "cafef_q3"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+12%; 76% kế hoạch năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 44397.6,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnb_q3",
+     "cafef_q3"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+11% so với đầu năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Nợ vay",
+    "gia_tri": 11465,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "cafef_q3"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"; +6% so với đầu năm",
+    "cach_tinh": ""
+   }
+  ],
+  "quy": [
+   {
+    "ky": "Q1/2026",
+    "gia_tri": 2471,
+    "nguon": [
+     "mk_q2"
+    ],
+    "cach_tinh": "= 6T (4.897) − Q2 (2.426)",
+    "tin_cay": "trung_binh"
+   },
+   {
+    "ky": "Q2/2026",
+    "gia_tri": 2426,
+    "nguon": [
+     "mk_q2"
+    ],
+    "ghi": "Khoảng −3,5%",
+    "tin_cay": "trung_binh"
+   },
+   {
+    "ky": "Q3/2026",
+    "gia_tri": 3269.6,
+    "nguon": [
+     "vnb_q3",
+     "cafef_q3"
+    ],
+    "ghi": "+28,1%; cao nhất lịch sử"
+   }
+  ],
+  "kqkd": [
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 3269.6,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "vnb_q3",
+     "cafef_q3"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+28,1%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận gộp",
+    "gia_tri": 1088,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "cafef_q3"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+16%; biên gộp 33,3% (cùng kỳ 36,7%)",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu tài chính",
+    "gia_tri": 213,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "cafef_q3",
+     "bpl_q3"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Gấp đôi; gồm hơn 105 tỷ lãi tiền gửi và 86 tỷ lãi thoái vốn Sử Pán 2",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chi phí lãi vay",
+    "gia_tri": 192.2,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "vnb_q3"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Cùng kỳ 179 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lãi từ công ty liên doanh, liên kết",
+    "gia_tri": 219.7,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "vnb_q3"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Cùng kỳ 242,6 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chi phí quản lý doanh nghiệp",
+    "gia_tri": 185.1,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "vnb_q3"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+47,9%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 926,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "cafef_q3"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Gần 926 tỷ\"; +12%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "LNST thuộc cổ đông công ty mẹ",
+    "gia_tri": 788,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "cafef_q3",
+     "vnb_q3"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+17%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "LNST công ty mẹ (riêng)",
+    "gia_tri": 159.8,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "vnb_q3"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−49,6%; cổ tức nhận về giảm từ 244,1 xuống 36,97 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 2426,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "mk_q2"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"; −3,5%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 782,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "mk_q2"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+6%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 939,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1/2026",
+    "nguon": [
+     "mk_q2",
+     "bm_q1"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "Báo Mới ghi \"gần 939 tỷ\", cao nhất 11 quý",
+    "cach_tinh": "= 6T (1.721) − Q2 (782)"
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 4897,
+    "don_vi": "tỷ đồng",
+    "ky": "6T/2026",
+    "nguon": [
+     "mk_q2"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+7%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 1939,
+    "don_vi": "tỷ đồng",
+    "ky": "6T/2026",
+    "nguon": [
+     "mk_q2"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+12%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 1721,
+    "don_vi": "tỷ đồng",
+    "ky": "6T/2026",
+    "nguon": [
+     "mk_q2"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+11%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 8167,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "cafef_q3"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+14%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 2647,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "cafef_q3"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+11%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "LNST thuộc cổ đông công ty mẹ",
+    "gia_tri": 2134,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "cafef_q3"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+12%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu kế hoạch",
+    "gia_tri": 12230,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2026",
+    "nguon": [
+     "bpl_dh"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+22,2% so với 2025",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "LNST kế hoạch",
+    "gia_tri": 2814,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2026",
+    "nguon": [
+     "bpl_dh"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+11,3%; khớp mức tăng so với LNST cổ đông mẹ 2025 (2.529 tỷ)",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu",
+    "gia_tri": 10012,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "ar25"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế hợp nhất",
+    "gia_tri": 3150,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "ar25"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "LNST thuộc cổ đông công ty mẹ",
+    "gia_tri": 2529,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "ar25"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   }
+  ],
+  "can_doi": [
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 44397.6,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnb_q3"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tài sản ngắn hạn",
+    "gia_tri": 14600,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl_q3"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn 14.600 tỷ\"",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tiền và tương đương tiền",
+    "gia_tri": 3000,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl_q3"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"; 30/06/2026 là 3.332 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chứng khoán kinh doanh",
+    "gia_tri": 733,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl_q3"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Chủ yếu cổ phiếu VIB",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Hàng tồn kho",
+    "gia_tri": 2090,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "cafef_q3"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+37%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chi phí xây dựng cơ bản dở dang",
+    "gia_tri": 4857,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "cafef_q3"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Đầu năm 2.433 tỷ; điện gió 3.950,5 tỷ, thủy điện 723 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Nợ phải trả",
+    "gia_tri": 18018.8,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnb_q3",
+     "cafef_q3"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+18%, tăng khoảng 2.740 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Nợ vay",
+    "gia_tri": 11465,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "cafef_q3"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vốn chủ sở hữu",
+    "gia_tri": 25677,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "mk_q2"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"; lợi nhuận chưa phân phối khoảng 14.081 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 40075,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "ar25"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vốn chủ sở hữu",
+    "gia_tri": 24797,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "ar25"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Phần của cổ đông công ty mẹ 20.946 tỷ",
+    "cach_tinh": ""
+   }
+  ],
+  "tinh_ra": [
+   {
+    "chi_tieu": "Vốn chủ sở hữu suy ra",
+    "cong_thuc": "44.397,6 − 18.018,8",
+    "ket_qua": 26378.8,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "tin_cay": "trung_binh"
+   },
+   {
+    "chi_tieu": "Nợ vay / vốn chủ sở hữu",
+    "cong_thuc": "11.465 / 26.378,8",
+    "ket_qua": 43.5,
+    "don_vi": "%",
+    "ky": "30/09/2026",
+    "tin_cay": "trung_binh"
+   },
+   {
+    "chi_tieu": "LNST cổ đông mẹ 6T/2026 suy ra",
+    "cong_thuc": "2.134 − 788",
+    "ket_qua": 1346,
+    "don_vi": "tỷ đồng",
+    "ky": "6T/2026",
+    "tin_cay": "trung_binh"
+   }
+  ]
+ },
+ "hoat_dong": [
+  {
+   "chi_tieu": "Doanh thu mảng cơ điện lạnh và thương mại",
+   "gia_tri": 3208,
+   "don_vi": "tỷ đồng",
+   "ky": "9T/2026",
+   "nguon": [
+    "cafef_q3"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "+41%",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "LNST mảng cơ điện lạnh và thương mại",
+   "gia_tri": 205,
+   "don_vi": "tỷ đồng",
+   "ky": "9T/2026",
+   "nguon": [
+    "cafef_q3"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "+86%",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Giá trị hợp đồng M&E ký mới",
+   "gia_tri": 9069,
+   "don_vi": "tỷ đồng",
+   "ky": "9T/2026",
+   "nguon": [
+    "cafef_q3"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Doanh thu mảng năng lượng",
+   "gia_tri": 3900,
+   "don_vi": "tỷ đồng",
+   "ky": "9T/2026",
+   "nguon": [
+    "bpl_q3"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "\"Hơn 3.900 tỷ\"; giá điện bình quân +42%, sản lượng giảm nhẹ",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "LNST mảng năng lượng",
+   "gia_tri": 1100,
+   "don_vi": "tỷ đồng",
+   "ky": "9T/2026",
+   "nguon": [
+    "bpl_q3"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "\"Hơn 1.100 tỷ\"",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Doanh thu mảng bất động sản",
+   "gia_tri": 961,
+   "don_vi": "tỷ đồng",
+   "ky": "9T/2026",
+   "nguon": [
+    "cafef_q3"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "−7%; phát triển BĐS giảm từ 175 tỷ còn khoảng 1 tỷ",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Lợi nhuận mảng bất động sản",
+   "gia_tri": 404,
+   "don_vi": "tỷ đồng",
+   "ky": "9T/2026",
+   "nguon": [
+    "cafef_q3"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "−13%; Báo Pháp luật ghi LNST cho thuê văn phòng 411 tỷ",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "LNST mảng nước và môi trường",
+   "gia_tri": 276,
+   "don_vi": "tỷ đồng",
+   "ky": "9T/2026",
+   "nguon": [
+    "bpl_q3"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "LNST mảng năng lượng",
+   "gia_tri": 695,
+   "don_vi": "tỷ đồng",
+   "ky": "6T/2026",
+   "nguon": [
+    "mk_q2"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "+6,7%",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "LNST mảng nước và môi trường",
+   "gia_tri": 190,
+   "don_vi": "tỷ đồng",
+   "ky": "6T/2026",
+   "nguon": [
+    "mk_q2"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "+18%",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "LNST mảng cơ điện lạnh và thương mại",
+   "gia_tri": 89,
+   "don_vi": "tỷ đồng",
+   "ky": "6T/2026",
+   "nguon": [
+    "mk_q2"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "+109%",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "LNST mảng bất động sản",
+   "gia_tri": 254,
+   "don_vi": "tỷ đồng",
+   "ky": "6T/2026",
+   "nguon": [
+    "mk_q2"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "−21%",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Tỷ lệ lấp đầy văn phòng cho thuê",
+   "gia_tri": 91.9,
+   "don_vi": "%",
+   "ky": "03/2026",
+   "nguon": [
+    "bpl_dh"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Mục tiêu 97%",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Công suất điện gió Duyên Hải 2 và 3 (V1-3, V1-5, V1-6)",
+   "gia_tri": 128,
+   "don_vi": "MW",
+   "ky": "17/12/2026",
+   "nguon": [
+    "bdt1226"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Khánh thành 17/12/2026; dự kiến gần 344 triệu kWh/năm",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Công suất cụm V3-5 và V3-7 (khởi công)",
+   "gia_tri": 449,
+   "don_vi": "MW",
+   "ky": "17/12/2026",
+   "nguon": [
+    "bdt1226"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Dự kiến vận hành cuối 2028",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Công suất điện gió Phú Cường",
+   "gia_tri": 200,
+   "don_vi": "MW",
+   "ky": "03/2026",
+   "nguon": [
+    "bpl_dh"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Khoảng 300 triệu USD; Báo Pháp luật 10/2026 ghi vốn hơn 9.000 tỷ, vận hành dự kiến Q4/2027",
+   "cach_tinh": ""
+  }
+ ],
+ "su_kien": [
+  {
+   "ngay": "2026-01-20",
+   "noi_dung": "Platinum Victory đăng ký mua hơn 17,8 triệu cổ phiếu để lên 44,99%",
+   "loai": "von",
+   "nguon": [
+    "vnb0226"
+   ]
+  },
+  {
+   "ngay": "2026-03-31",
+   "noi_dung": "ĐHĐCĐ 2026: kế hoạch doanh thu 12.230 tỷ, LNST 2.814 tỷ; cổ tức 2025 gồm 10% tiền và 15% cổ phiếu; bầu ông Lee Liang Whye và ông Nirukt Narain Sapru vào HĐQT",
+   "loai": "quan_tri",
+   "nguon": [
+    "bpl_dh"
+   ]
+  },
+  {
+   "ngay": "2026-05-19",
+   "noi_dung": "Chốt quyền nhận cổ tức cổ phiếu 15%, vốn điều lệ lên khoảng 6.229 tỷ",
+   "loai": "von",
+   "nguon": [
+    "bpl_von"
+   ]
+  },
+  {
+   "ngay": "2026-05-31",
+   "noi_dung": "Ông Ashok Ramachandran thôi chức Tổng Giám đốc",
+   "loai": "quan_tri",
+   "nguon": [
+    "bpl_von",
+    "bpl_pv07"
+   ]
+  },
+  {
+   "ngay": "2026-07-10",
+   "noi_dung": "ĐHĐCĐ bất thường: bà Nguyễn Thị Mai Thanh và ông Ashok Ramachandran rời HĐQT; ông Lee Liang Whye làm Chủ tịch; ông Nguyễn Ngọc Thái Bình làm Tổng Giám đốc",
+   "loai": "quan_tri",
+   "nguon": [
+    "mk_dhbt",
+    "bpl_pv07"
+   ]
+  },
+  {
+   "ngay": "2026-08-19",
+   "noi_dung": "Kết thúc phân phối 500.000 cổ phiếu ESOP giá 10.000 đồng cho 54 người",
+   "loai": "von",
+   "nguon": [
+    "bpl_pv09"
+   ]
+  },
+  {
+   "ngay": "2026-09-22",
+   "noi_dung": "Platinum Victory kết thúc đợt đăng ký mua 20,48 triệu cổ phiếu, không mua được cổ phiếu nào",
+   "loai": "von",
+   "nguon": [
+    "bpl_pv09"
+   ]
+  },
+  {
+   "ngay": "2026-09-30",
+   "noi_dung": "REE Energy hết hạn bán toàn bộ 39,12% Thủy điện Sử Pán 2",
+   "loai": "tai_cau_truc",
+   "nguon": [
+    "bpl_sp2",
+    "bpl_q3"
+   ]
+  },
+  {
+   "ngay": "2026-10-22",
+   "noi_dung": "Lập REE Energy Finance tại Trung tâm Tài chính Quốc tế TP.HCM, vốn 1 triệu USD",
+   "loai": "mo_rong",
+   "nguon": [
+    "vnf1026"
+   ]
+  },
+  {
+   "ngay": "2026-10-30",
+   "noi_dung": "KQKD 9 tháng: doanh thu 8.167 tỷ, LNST cổ đông mẹ 2.134 tỷ, +12%",
+   "loai": "ket_qua",
+   "nguon": [
+    "cafef_q3"
+   ]
+  },
+  {
+   "ngay": "2026-12-17",
+   "noi_dung": "Khánh thành 128 MW điện gió Duyên Hải 2, 3; khởi công cụm V3-5, V3-7 (449 MW) tại Vĩnh Long",
+   "loai": "mo_rong",
+   "nguon": [
+    "bdt1226"
+   ]
+  }
+ ],
+ "doi_chieu": [
+  {
+   "chi_tieu": "Lợi nhuận mảng bất động sản 9T/2026",
+   "cac_so": [
+    [
+     "404 tỷ (mảng bất động sản)",
+     "CafeF",
+     "cafef_q3"
+    ],
+    [
+     "411 tỷ (LNST cho thuê văn phòng)",
+     "Báo Pháp luật",
+     "bpl_q3"
+    ]
+   ],
+   "ket_luan": "Khác phạm vi: số của Báo Pháp luật chỉ tính cho thuê văn phòng; mảng phát triển BĐS gần như không có doanh thu."
+  },
+  {
+   "chi_tieu": "Sở hữu của bà Nguyễn Thị Mai Thanh",
+   "cac_so": [
+    [
+     "12,8% (27/02/2026)",
+     "BCTN 2025",
+     "ar25"
+    ],
+    [
+     "80.092.114 cổ phiếu (08/2026), khoảng 12,86% trên 622,9 triệu cổ phiếu (tự tính)",
+     "Vietstock",
+     "vs_mt"
+    ]
+   ],
+   "ket_luan": "Khớp nhau sau đợt cổ tức cổ phiếu 15%; dùng 12,8% của BCTN."
+  },
+  {
+   "chi_tieu": "Thời điểm ông Nguyễn Ngọc Thái Bình nhận chức Tổng Giám đốc",
+   "cac_so": [
+    [
+     "hiệu lực 10/07/2026 (Nghị quyết 12/2026/NQ-HĐQT-REE)",
+     "Báo Pháp luật",
+     "bpl_von"
+    ],
+    [
+     "được bổ nhiệm tháng 05/2026",
+     "Mekong ASEAN",
+     "mk_dhbt"
+    ]
+   ],
+   "ket_luan": "HĐQT ra nghị quyết 05/2026, hiệu lực 10/07/2026; trong khoảng 31/05–10/07 bà Mai Thanh tạm làm người đại diện pháp luật."
+  }
+ ],
+ "chua_co": [
+  "LNTT Q3/2026 và 9T/2026.",
+  "Vốn chủ sở hữu 30/09/2026 (hiện là số suy ra).",
+  "Dư nợ còn lại và lãi suất trái phiếu REEH1929001.",
+  "Tỷ lệ sở hữu tại Thủy điện Trị An, Sông Ba, BWE, Điện gió Duyên Hải; tỷ lệ mới của ông Nguyễn Ngọc Thái Bình.",
+  "Tổng công suất điện đang vận hành sau khi Duyên Hải 2, 3 vào vận hành.",
+  "Danh sách cổ đông lớn sau đợt cổ tức cổ phiếu 05/2026."
+ ],
+ "rui_ro": [
+  {
+   "muc": "Thủy văn và El Niño",
+   "noi_dung": "Sản lượng điện 9 tháng 2026 giảm nhẹ do thủy văn; mảng điện được bù nhờ giá điện bình quân tăng 42% và nguồn thu từ nhiệt điện, năng lượng tái tạo.",
+   "nguon": [
+    "bpl_q3"
+   ]
+  },
+  {
+   "muc": "Nợ vay tăng theo điện gió",
+   "noi_dung": "Nợ phải trả tăng khoảng 2.740 tỷ trong 9 tháng; xây dựng dở dang gấp đôi; chi phí lãi vay tăng.",
+   "nguon": [
+    "vnb_q3",
+    "cafef_q3"
+   ]
+  },
+  {
+   "muc": "Lợi nhuận công ty mẹ riêng giảm",
+   "noi_dung": "LNST công ty mẹ riêng Q3 giảm gần 50% do cổ tức nhận từ công ty con giảm mạnh.",
+   "nguon": [
+    "vnb_q3"
+   ]
+  },
+  {
+   "muc": "Biên lợi nhuận và chi phí",
+   "noi_dung": "Biên gộp Q3 giảm từ 36,7% xuống 33,3%; chi phí bán hàng và quản lý tăng 43–48%; mảng bất động sản đi lùi.",
+   "nguon": [
+    "cafef_q3",
+    "bpl_q3"
+   ]
+  },
+  {
+   "muc": "Thay đổi quản trị",
+   "noi_dung": "Chủ tịch, Tổng Giám đốc và Giám đốc tài chính cùng thay trong năm 2026; cổ đông lớn nhất đăng ký mua thêm nhiều lần không thành.",
+   "nguon": [
+    "mk_dhbt",
+    "bpl_pv09"
+   ]
+  }
+ ],
+ "gioi_thieu": "Tập đoàn đa ngành TP.HCM, khởi đầu từ cơ điện lạnh, nay lợi nhuận đến chủ yếu từ điện (thủy điện, điện gió, nắm cổ phần các nhà máy lớn qua REE Energy), nước sạch và cho thuê văn phòng. Platinum Victory (công ty con 100% của JC&C, Singapore) là cổ đông lớn nhất với 41,7%; từ 10/07/2026 đại diện của quỹ giữ ghế Chủ tịch, nhà sáng lập Nguyễn Thị Mai Thanh rời HĐQT.",
+ "kiem_soat": {
+  "nhom": [
+   "pv"
+  ],
+  "ten_nhom": "Platinum Victory (JC&C)",
+  "chu_thich_co_dong": "Danh sách cổ đông lớn chốt 27/02/2026 (BCTN 2025); Platinum Victory cập nhật 09/2026.",
+  "nguon_co_dong": [
+   "ar25",
+   "bpl_pv09"
+  ],
+  "ghi_chu": "Platinum Victory 41,7% là cổ đông lớn nhất và giữ ghế Chủ tịch từ 10/07/2026. Gia đình bà Mai Thanh (bà 12,8%, ông Nguyễn Ngọc Hải 5,5%, con trai khoảng 2%) giữ ghế Tổng Giám đốc. HFIC 5,3%; cổ đông khác 34,7%.",
+  "nguon": [
+   "ar25",
+   "mk_dhbt",
+   "dnse1125"
+  ]
+ },
+ "no_vay": {
+  "tieu_de": "Nợ vay và trái phiếu",
+  "chu_thich": "Nợ vay tăng theo giải ngân điện gió (cơ cấu vốn dự án 30% tự có, 70% vay); phần lớn là vay dài hạn.",
+  "co_cau": {
+   "ky": "30/09/2026",
+   "chu_thich": "Theo BCTC hợp nhất Q3/2026 do báo chí thuật lại; số cuối 2025 theo BCTN.",
+   "nguon": [
+    "cafef_q3",
+    "bpl_q3",
+    "vnb_q3",
+    "ar25"
+   ],
+   "dong": [
+    [
+     "Tổng nợ vay, 30/09/2026",
+     "khoảng 11.465 tỷ (+6%)",
+     [
+      "cafef_q3"
+     ],
+     "trung_binh",
+     false
+    ],
+    [
+     "Vay dài hạn, 30/09/2026",
+     "hơn 10.000 tỷ",
+     [
+      "bpl_q3",
+      "vnb_q3"
+     ],
+     "trung_binh",
+     false
+    ],
+    [
+     "Vay ngắn hạn, 30/09/2026",
+     "khoảng 1.300 tỷ",
+     [
+      "bpl_q3",
+      "vnb_q3"
+     ],
+     "trung_binh",
+     false
+    ],
+    [
+     "Nợ ròng / vốn chủ, 30/09/2026",
+     "16% (đầu năm 17%)",
+     [
+      "bpl_q3",
+      "vnb_q3"
+     ],
+     "cao",
+     false
+    ],
+    [
+     "Vay và nợ thuê tài chính, 30/06/2026",
+     "khoảng 10.195 tỷ",
+     [
+      "mk_q2"
+     ],
+     "trung_binh",
+     false
+    ],
+    [
+     "Vay ngắn hạn / dài hạn, 31/12/2025",
+     "1.473 / 9.380 tỷ",
+     [
+      "ar25"
+     ],
+     "cao",
+     false
+    ],
+    [
+     "Chi phí lãi vay Q3/2026",
+     "192,2 tỷ (cùng kỳ 179 tỷ)",
+     [
+      "vnb_q3"
+     ],
+     "cao",
+     false
+    ]
+   ],
+   "ghi": "Chi phí xây dựng dở dang gấp đôi đầu năm (4.857 tỷ) cho thấy nợ vay còn tăng khi các dự án điện gió vào giai đoạn giải ngân lớn."
+  },
+  "chu_thich_tp": "Lô trái phiếu dài hạn do báo chí nêu năm 2026; dư nợ hiện tại chưa có.",
+  "nguon_tp": [
+   "bpl_pv09"
+  ],
+  "trai_phieu": [
+   {
+    "ma": "REEH1929001",
+    "loai": "Riêng lẻ",
+    "quy_mo": 2318,
+    "lai": "",
+    "dao_han": "28/01/2029",
+    "bao_dam": "",
+    "trang_thai": "Đang lưu hành; phát hành 28/01/2019, kỳ hạn 10 năm; trả khoảng 81,8 tỷ lãi trong 6T/2026",
+    "nguon": [
+     "bpl_pv09"
+    ]
+   }
+  ]
+ }
+}

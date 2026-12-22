@@ -228,7 +228,6 @@ Kiều hối, chuyển trong năm 2024, cộng từ các cặp nước. 20 nơi 
 Kiểm định mô hình 2 riêng cho nhóm nước mới nổi châu Á.	Model 2 validated separately for emerging Asia.
 Kiểm định:	Validation:
 Kiểu ánh sáng	Lighting style
-Kết quả	Results
 Kết quả kinh doanh	Business results
 Kết quả tìm kiếm	Search results
 Kết quả:	Result:
@@ -243,7 +242,6 @@ Lãnh đạo	Leadership
 Lãnh đạo, gia đình, kinh doanh	Leadership, family, business
 Lũy kế	Cumulative
 Lạm phát	Inflation
-Lịch sử	History
 Lọc loại sự kiện	Filter event types
 Lọc theo ngành	Filter by sector
 Lỗ	Loss
@@ -289,7 +287,6 @@ Mỹ (Denver)	US (Denver)
 Mỹ (Chicago)	US (Chicago)
 Lào	Laos
 Hồng Kông	Hong Kong
-Hàn Quốc	South Korea
 Hà Lan	Netherlands
 Anh	United Kingdom
 Nga	Russia
@@ -483,7 +480,7 @@ Tuần tới khối ngoại mua hay bán ròng, bao nhiêu?	Will foreign investo
 Tài chính	Financials
 Tài sản	Assets
 Tên tiếng Việt do chương trình đặt theo mẫu; câu tiếng Anh bên dưới là tiêu đề gốc.	Vietnamese names are generated from a template; the English line below is the original title.
-Tìm kiếm trên Dòng vốn thế giới	Search Global Capital Flows
+Tìm kiếm trên Capveyn	Search Capveyn
 Tìm nút trong sơ đồ này…	Find a node in this diagram…
 Tìm nút trong sơ đồ quan hệ	Find a node in the relationship map
 Tình trạng nguồn giá	Price source status
@@ -570,9 +567,6 @@ dưới 0,1 TWh	below 0.1 TWh
 dự báo	forecast
 Thời báo Tài chính	Thoi bao Tai chinh
 Tổng tài sản	Total assets
-Thoát chế độ trình chiếu	Exit presentation mode
-Thoái vốn	Divestment
-Tiếng Việt	Vietnamese
 dự trữ ngoại hối, nợ nước ngoài, FDI, kiều hối, từ 2006 đến 2025.	FX reserves, external debt, FDI, remittances, 2006 to 2025.
 giá bán ra	selling price
 giá trị mua bán ròng của khối ngoại theo tuần (nhánh	weekly net foreign buying and selling (branch
@@ -614,7 +608,6 @@ với mỗi nước vay	for each borrowing country
 xuất khẩu dịch vụ	services exports
 xuất siêu 4,2 tỷ USD	trade surplus of USD 4.2 billion
 · Ước tính dòng tiền:	· Flow estimate:
-Úc ASX 200	Australia ASX 200
 áp lực	pressure
 Đang theo giờ thực.	Following real time.
 Đang tải biểu đồ…	Loading chart…
@@ -670,7 +663,6 @@ xuất siêu 4,2 tỷ USD	trade surplus of USD 4.2 billion
 −17,1% trong 3 tháng. Cùng rổ với Việt Nam trong mắt quỹ ngoại.	−17.1% in 3 months. In the same basket as Vietnam for foreign funds.
 hỗ trợ	support
 trung tính	neutral
-áp lực	pressure
 Thả nổi	Floating
 Cố định	Fixed
 đcb	bp
@@ -687,22 +679,17 @@ Không phải khuyến nghị đầu tư.	Not investment advice.
 Bản xem trước.	Preview.
 Chấm vàng: độ tin cậy trung bình, cần đối chiếu văn bản gốc.	Amber dot: medium confidence, check against the original document.
 Dữ liệu	Data
-cấu trúc dữ liệu	data structure
 Hồ sơ khác	Other profiles
-Cổ đông khác	Other shareholders
 Niêm yết HOSE	Listed on HOSE
 Ngân hàng niêm yết HOSE	Bank listed on HOSE
 Báo Mới	Bao Moi
 Báo Pháp luật	Phap Luat
-Người Quan sát	Nguoi Quan Sat
-Người Đưa tin	Nguoi Dua Tin
 Người Đưa Tin	Nguoi Dua Tin
 Nhà Đầu tư	Nha Dau tu
 Hiệp hội Ngân hàng	Vietnam Banks Association
 Tạp chí Công thương	Tap chi Cong thuong
 Việt Nam News	Viet Nam News
 Đại biểu Nhân dân	Dai bieu Nhan dan
-Thời báo Tài chính	Thoi bao Tai chinh
 Kinh tế Tiêu dùng	Kinh te Tieu dung
 Phụ nữ Việt Nam	Phu nu Viet Nam
 Thương gia	Thuong gia
@@ -714,8 +701,6 @@ Tuổi Trẻ	Tuoi Tre
 Stockbiz (Nhịp sống thị trường)	Stockbiz (Nhip song thi truong)
 Vợ ông Trần Đình Long	Wife of Mr Trần Đình Long
 cổ đông lớn	major shareholder
-Cơ quan lưu ký	Depository
-Doanh nghiệp tự công bố	Company disclosure
 Pháp lý	Legal
 Chủ tịch	Chair
 Chủ tịch Vingroup	Chair of Vingroup
@@ -824,3 +809,96 @@ Chưa có cá nhân/nhà nước đủ lớn để tính xuyên.	No individual o
 Chưa có danh sách cổ đông lớn.	No major shareholder list available.
 Chưa có công ty con trọng yếu công bố tỷ lệ.	No key subsidiaries with disclosed stakes.
 Chưa ghi nhận cảnh báo rủi ro hoặc số liệu lệch nguồn.	No risk flags or source discrepancies recorded.
+Bên trong mọi dòng vốn	Inside every flow
+Capveyn — Bên trong mọi dòng vốn	Capveyn — Inside every flow
+Chưa có nguồn đáng tin nào có số kinh tế của nước này trong năm này. Chương trình để trống, không ước đoán.	No reliable source has economic data for this country in this year. Left blank, not estimated.
+Chứng khoán Mỹ trong năm	US stocks over the year
+Chứng khoán trong năm	Stocks over the year
+Cà phê robusta	Robusta coffee
+Cán cân vãng lai so với GDP	Current account (% of GDP)
+Cán cân vãng lai trong quý	Current account in the quarter
+Cân đối ngân sách so với GDP	Budget balance (% of GDP)
+Cả thế giới	Whole world
+Dòng tiền và thương mại, số mới nhất	Flows and trade, latest figures
+Dư nợ vay ngân hàng nước ngoài	Foreign bank loans outstanding
+Dấu trừ là tiền ra nhiều hơn tiền vào.	A minus sign means more money flowed out than in.
+Dầu thô	Crude oil
+FDI ròng trong quý	Net FDI in the quarter
+GDP mỗi người	GDP per person
+Giá hàng hóa	Commodity prices
+Giá nhà thực, so cùng kỳ	Real house prices, year on year
+Global Macro Database, theo các nghiên cứu về khủng hoảng	Global Macro Database, based on crisis research
+Gạo Thái 5%	Thai rice 5%
+IMF, tính đến nay	IMF, year to date
+IMF, ước cả năm	IMF, full-year estimate
+Không có sự kiện riêng đã kiểm chứng trong năm này.	No verified country-specific events this year.
+Khủng hoảng ngân hàng	Banking crisis
+Khủng hoảng tiền tệ	Currency crisis
+Lãi suất chính sách, cuối năm	Policy rate, year end
+Lãi suất của Fed, cuối năm	Fed rate, year end
+Lãi suất, lạm phát, GDP quý mới nhất	Rates, inflation, latest quarterly GDP
+Lúa mì	Wheat
+Lạm phát Mỹ	US inflation
+Lạm phát, nước đứng giữa bảng	Inflation, median country
+Lợi suất Mỹ dài hạn	US long-term yield
+Lợi suất trái phiếu dài hạn	Long-term bond yield
+Ngân hàng Nhà nước, hiện tại	State Bank of Vietnam, current
+Ngân hàng Thế giới	World Bank
+Ngân hàng Thế giới, Pink Sheet.	World Bank, Pink Sheet.
+Nhập khẩu hàng hóa trong tháng	Goods imports in the month
+Nhập khẩu hàng hóa, dịch vụ	Imports of goods and services
+Năm 2026 chưa hết: số cả năm là ước tính của IMF tháng 10/2026. Số thật theo tháng và quý nằm ở cuối bảng của từng nước.	2026 is not over: full-year figures are IMF estimates from Oct 2026. Actual monthly and quarterly figures are at the bottom of each country's table.
+Năm sau	Next year
+Năm trước	Previous year
+Nơi có điện đầu tiên	First place with electricity
+Nơi đang xem	Now viewing
+Nước gặp khủng hoảng	Countries in crisis
+Nền kinh tế lớn nhất	Largest economy
+Nền kinh tế lớn nhất trong các nước có số	Largest economy among countries with data
+Nợ công	Public debt
+Nợ công so với GDP	Public debt (% of GDP)
+Thế giới lúc đó	The world at the time
+Thất nghiệp	Unemployment
+Thứ tự ưu tiên nguồn: Ngân hàng Thế giới (cũng là số Google hay hiện), IMF, rồi Global Macro Database 2026/09. Bấm một nước trên địa cầu để xem riêng nước đó.	Source priority: World Bank (also what Google usually shows), IMF, then Global Macro Database 2026/09. Click a country on the globe to see it alone.
+Trước năm 1960 chưa có số chính thức thống nhất. Các số này do nhà nghiên cứu ghép từ sổ sách cũ, chỉ nên đọc theo độ lớn.	There are no consistent official figures before 1960. These numbers were pieced together by researchers from old records; read them for magnitude only.
+Tài chính và kinh tế	Finance and economy
+Tín dụng cho khu vực tư nhân so với GDP	Private-sector credit (% of GDP)
+Tô màu bản đồ theo	Colour the map by
+Tăng trưởng kinh tế	Economic growth
+Tăng trưởng, nước đứng giữa bảng	Growth, median country
+Tổng sản lượng	Total output
+Tỷ giá, đồng tiền nước này đổi 1 USD	Exchange rate, local currency per USD
+Vốn chứng khoán ròng trong quý	Net portfolio flows in the quarter
+Vỡ nợ hoặc phải cơ cấu lại nợ công	Default or public debt restructuring
+Xuất khẩu hàng hóa trong tháng	Goods exports in the month
+Xuất khẩu hàng hóa, dịch vụ	Exports of goods and services
+chưa tìm được số liệu	no data found yet
+dưới 0,001 TWh	under 0.001 TWh
+nguồn đổi cách tính	source changed method
+như năm trước	same as previous year
+sở giao dịch	exchange
+sở giao dịch, tính đến nay	exchange, year to date
+Ánh đèn điện	Electric lights
+Đã xảy ra	What happened
+Đầu tư so với GDP	Investment (% of GDP)
+Đồng	Copper
+Chưa có sự kiện nào được kiểm chứng cho năm này. Các số bên dưới vẫn là số của đúng năm đó.	No verified events for this year. The figures below are still for that exact year.
+Lịch sử cho vay của IMF	IMF lending history
+Ngân hàng Nhà nước	State Bank of Vietnam
+chưa có điện công cộng	no public electricity yet
+thương mại hàng hóa	goods trade
+cán cân thanh toán	balance of payments
+Côte d'Ivoire	Côte d'Ivoire
+Union Générale	Union Générale
+Đổi Mới	Đổi Mới
+Tên tiếng Việt do chương trình đặt theo mẫu; rê chuột lên tin để xem tiêu đề gốc.	Titles are shown as published by each institution.
+lãi suất	interest rates
+giá cả	prices
+tăng trưởng	growth
+việc làm	jobs
+thương mại	trade
+tài chính	finance
+năng lượng	energy
+kinh tế	the economy
+Chuyển chế độ Sáng / Tối	Switch light / dark mode
+VỐN NGOẠI HÔM NAY — Capveyn	FOREIGN FLOWS TODAY — Capveyn

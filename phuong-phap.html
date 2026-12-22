@@ -11,7 +11,7 @@
 <meta name="theme-color" content="#121110">
 <script>try{if(localStorage.getItem('dv_theme')==='ivory'){document.documentElement.dataset.theme='ivory';document.querySelector('meta[name=theme-color]').content='#f6f1e7'}}catch(e){}</script>
 <script src="i18n.js"></script>
-<meta name="description" content="Capveyn — Đọc vị dòng vốn toàn cầu: phương pháp, kiểm định ngoài mẫu và mức độ tin cậy của ba mô hình định lượng.">
+<meta name="description" content="Capveyn — Bên trong mọi dòng vốn: phương pháp, kiểm định ngoài mẫu và mức độ tin cậy của ba mô hình định lượng.">
 <meta property="og:type" content="article">
 <meta property="og:locale" content="vi_VN">
 <meta property="og:title" content="Phương pháp và độ chính xác của ba mô hình — Capveyn">
@@ -169,7 +169,7 @@ html[data-theme=ivory] .act a.sec{background:#ede5d6;border-color:rgba(24,22,21,
 </head>
 <body>
 <nav id="gnav" aria-label="Điều hướng chính">
-  <a class="brand" href="./" title="Capveyn — Đọc vị dòng vốn toàn cầu"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M57.43 26.59A26 26 0 1 1 51.32 14.6 M24.18 48.77L21.01 55.56 M14.41 26.28A18.5 18.5 0 1 1 14.41 37.72 M35.76 21.66L38.33 14.62 M34.66 42.67A11 11 0 1 1 41.71 37.16" fill="none" stroke="currentColor" stroke-width="4.6" stroke-linecap="butt" stroke-linejoin="miter"/></svg><span data-i18n-html="brand.html">Capveyn</span></a>
+  <a class="brand" href="./" title="Capveyn — Bên trong mọi dòng vốn"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M57.43 26.59A26 26 0 1 1 51.32 14.6 M24.18 48.77L21.01 55.56 M14.41 26.28A18.5 18.5 0 1 1 14.41 37.72 M35.76 21.66L38.33 14.62 M34.66 42.67A11 11 0 1 1 41.71 37.16" fill="none" stroke="currentColor" stroke-width="4.6" stroke-linecap="butt" stroke-linejoin="miter"/></svg><span data-i18n-html="brand.html">Capveyn</span></a>
   <div class="nav-items">
     <a href="./#lenh=dong-von"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8h15l-4-4M21 16H6l4 4"/></svg><span data-i18n="nav.flows">Dòng vốn</span></a>
     <a class="primary" href="doanh-nghiep.html"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="6" r="2.5"/><circle cx="6" cy="18" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="M10.8 8.2 7.2 15.8M13.2 8.2l3.6 7.6"/></svg><span data-i18n="nav.companies">Doanh nghiệp</span></a>
@@ -253,6 +253,21 @@ html[data-theme=ivory] .act a.sec{background:#ede5d6;border-color:rgba(24,22,21,
       <li><strong>Đọc thế nào:</strong> khoảng dự báo dùng được để biết biên độ hợp lý; còn dự báo chiều gần như không có giá trị. Nên ghi "Thử nghiệm" trên giao diện.</li>
       <li><strong>Script:</strong> <code>scripts/mohinh.py</code>, <code>scripts/yeuto.py</code>.</li>
     </ul>
+  </section>
+
+  <section id="so-thich">
+    <h2>Gợi ý theo sở thích đọc</h2>
+    <p>Trang ghi lại bạn hay xem phần vĩ mô (địa cầu, lịch sử, tin của các cơ quan, số liệu từng nước) hay phần vi mô (hồ sơ doanh nghiệp, bảng giá), rồi xếp tin và gợi ý nội dung theo đó. Cần khoảng 8 lượt xem trở lên và một phía chiếm từ 60% mới bắt đầu gợi ý.</p>
+    <ul>
+      <li>Dữ liệu chỉ nằm trong trình duyệt trên máy này (localStorage, khóa <code>cv.so-thich</code>). Không gửi lên máy chủ nào, không có tài khoản, không dùng cookie.</li>
+      <li>Mỗi lượt chỉ lưu thời điểm, loại (vĩ mô hoặc vi mô), nhóm tin hoặc mã doanh nghiệp. Lượt cũ giảm một nửa sau 14 ngày; giữ tối đa 400 lượt.</li>
+      <li>Gợi ý chỉ là thứ tự hiển thị, không phải khuyến nghị đầu tư.</li>
+    </ul>
+    <p><span>Sở thích đọc trên máy này:</span> <span data-st-tom></span></p>
+    <div class="act">
+      <button type="button" class="sec" data-st-xoa>Xóa dữ liệu sở thích</button>
+      <label><input type="checkbox" data-st-tat> <span>Không ghi sở thích đọc</span></label>
+    </div>
   </section>
 
   <section>

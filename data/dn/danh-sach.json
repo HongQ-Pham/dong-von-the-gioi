@@ -295,93 +295,83 @@
   },
   {
    "ma": "VIX",
-   "ten": "VIX Securities JSC",
-   "nganh": "",
+   "ten": "CTCP Chứng khoán VIX",
+   "nganh": "Chứng khoán",
    "ro": "Top 100 vốn hóa HOSE",
-   "tep": null,
-   "thu_tu": 12,
-   "ten_tam": true
+   "tep": "vix.json",
+   "thu_tu": 12
   },
   {
    "ma": "REE",
-   "ten": "Refrigeration Electrical Engineering Corp",
-   "nganh": "",
+   "ten": "CTCP Cơ Điện Lạnh",
+   "nganh": "Điện, nước, bất động sản cho thuê, cơ điện (M&E)",
    "ro": "Top 100 vốn hóa HOSE",
-   "tep": null,
-   "thu_tu": 13,
-   "ten_tam": true
+   "tep": "ree.json",
+   "thu_tu": 13
   },
   {
    "ma": "EIB",
-   "ten": "Vietnam Export Import Commercial Joint Stock Bank",
-   "nganh": "",
+   "ten": "Ngân hàng TMCP Xuất Nhập khẩu Việt Nam",
+   "nganh": "Ngân hàng",
    "ro": "Top 100 vốn hóa HOSE",
-   "tep": null,
-   "thu_tu": 14,
-   "ten_tam": true
+   "tep": "eximbank.json",
+   "thu_tu": 14
   },
   {
    "ma": "FRT",
-   "ten": "FPT Digital Retail JSC",
-   "nganh": "",
+   "ten": "CTCP Bán lẻ Kỹ thuật số FPT",
+   "nganh": "Bán lẻ dược phẩm và thiết bị công nghệ",
    "ro": "Top 100 vốn hóa HOSE",
-   "tep": null,
-   "thu_tu": 15,
-   "ten_tam": true
+   "tep": "frt.json",
+   "thu_tu": 15
   },
   {
    "ma": "NAB",
-   "ten": "Nam A Commercial Joint Stock Bank",
-   "nganh": "",
+   "ten": "Ngân hàng TMCP Nam Á",
+   "nganh": "Ngân hàng",
    "ro": "Top 100 vốn hóa HOSE",
-   "tep": null,
-   "thu_tu": 16,
-   "ten_tam": true
+   "tep": "nab.json",
+   "thu_tu": 16
   },
   {
    "ma": "KBC",
-   "ten": "Kinh Bac City Development Share Holding Corp",
-   "nganh": "",
+   "ten": "Tổng Công ty Phát triển Đô thị Kinh Bắc – CTCP",
+   "nganh": "Bất động sản khu công nghiệp",
    "ro": "Top 100 vốn hóa HOSE",
-   "tep": null,
-   "thu_tu": 17,
-   "ten_tam": true
+   "tep": "kbc.json",
+   "thu_tu": 17
   },
   {
    "ma": "GEX",
-   "ten": "Gelex Group JSC",
-   "nganh": "",
+   "ten": "Công ty Cổ phần Tập đoàn GELEX",
+   "nganh": "Thiết bị điện, hạ tầng, vật liệu xây dựng",
    "ro": "Top 100 vốn hóa HOSE",
-   "tep": null,
-   "thu_tu": 18,
-   "ten_tam": true
+   "tep": "gex.json",
+   "thu_tu": 18
   },
   {
    "ma": "HCM",
-   "ten": "Ho Chi Minh City Securities Corp",
-   "nganh": "",
+   "ten": "CTCP Chứng khoán Thành phố Hồ Chí Minh",
+   "nganh": "Chứng khoán",
    "ro": "Top 100 vốn hóa HOSE",
-   "tep": null,
-   "thu_tu": 19,
-   "ten_tam": true
+   "tep": "hsc.json",
+   "thu_tu": 19
   },
   {
    "ma": "NVL",
-   "ten": "No Va Land Investment Group Corp",
-   "nganh": "",
+   "ten": "CTCP Tập đoàn Đầu tư Địa ốc No Va",
+   "nganh": "Bất động sản",
    "ro": "Top 100 vốn hóa HOSE",
-   "tep": null,
-   "thu_tu": 20,
-   "ten_tam": true
+   "tep": "novaland.json",
+   "thu_tu": 20
   },
   {
    "ma": "SBT",
-   "ten": "Thanh Thanh Cong Tay Ninh JSC",
-   "nganh": "",
+   "ten": "CTCP Thành Thành Công – Biên Hòa",
+   "nganh": "Mía đường, nông nghiệp",
    "ro": "Top 100 vốn hóa HOSE",
-   "tep": null,
-   "thu_tu": 21,
-   "ten_tam": true
+   "tep": "sbt.json",
+   "thu_tu": 21
   },
   {
    "ma": "VND",

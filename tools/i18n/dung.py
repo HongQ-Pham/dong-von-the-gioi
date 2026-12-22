@@ -5,6 +5,7 @@ Nguồn (sửa ở đây, không sửa i18n/*.json bằng tay):
   tools/i18n/ui.tsv          giao diện: index, bảng giá, hồ sơ DN, phương pháp   -> i18n/en.json
   tools/i18n/du-lieu.tsv     nội dung dữ liệu (hồ sơ DN, tin, nguồn...)          -> i18n/en-du-lieu.json
   tools/i18n/dia-danh.tsv    địa danh, nước, thành phố                           -> i18n/en-dia-danh.json
+  tools/i18n/dong-von.tsv    bảng Dòng vốn trên index (+ mau_dong_von.py)        -> i18n/en-dong-von.json
   tools/i18n/dn.tsv          hồ sơ doanh nghiệp data/dn/<tệp>                     -> i18n/dn/<tệp> (một gói mỗi hồ sơ,
                              i18n.js tự tải khi trang đọc data/dn/<tệp> ở chế độ EN)
 Mỗi dòng TSV: <tiếng Việt>\t<tiếng Anh>. Dòng bắt đầu bằng # là ghi chú.
@@ -14,6 +15,7 @@ import json, os, sys
 D = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.join(D, '..', '..')
 sys.path.insert(0, D)
 from mau import PAT
+from mau_dong_von import PAT_DV, PAT_DAU
 
 
 def doc(ten):
@@ -63,9 +65,24 @@ def ghi_dn():
     return thieu
 
 
+def thieu_nam():
+    """Sự kiện lịch sử (data/nam.json, bảng Lịch sử) phải có bản tiếng Anh trong du-lieu.tsv."""
+    import re
+    vi = re.compile(r'[ăâđêôơưạảấầẩẫậắằẳẵặẹẻẽếềểễệỉịọỏốồổỗộớờởỡợụủứừửữựỳỵỷỹàáèéìíòóùúýãĩõũ]', re.I)
+    m = doc('du-lieu.tsv'); d = json.load(open(os.path.join(ROOT, 'data/nam.json')))
+    thieu = sorted({' '.join(x.split()) for L in d.get('e', {}).values() for e in L for x in e
+                    if isinstance(x, str) and vi.search(x) and ' '.join(x.split()) not in m})
+    print('data/nam.json:', len(thieu), 'sự kiện chưa có bản tiếng Anh trong tools/i18n/du-lieu.tsv')
+    for x in thieu[:30]:
+        print('   ', x)
+    return len(thieu)
+
+
 if __name__ == '__main__':
     ghi('en.json', dict(dict=doc('ui.tsv'), pat=PAT))
     ghi('en-du-lieu.json', dict(dict=doc('du-lieu.tsv')))
     ghi('en-dia-danh.json', dict(dict=doc('dia-danh.tsv')))
-    if ghi_dn() and '--chat' in sys.argv:
+    ghi('en-dong-von.json', dict(dict=doc('dong-von.tsv'), pat_dau=PAT_DAU, pat=PAT_DV))
+    t = ghi_dn() + thieu_nam()
+    if t and '--chat' in sys.argv:
         raise SystemExit(1)
