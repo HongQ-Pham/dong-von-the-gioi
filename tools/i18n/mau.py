@@ -5,6 +5,8 @@ M = r'(\$[\d.,]+[KMBT]?)'
 THANG = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec']
 THU = {'Hai': 'Mon', 'Ba': 'Tue', 'Tư': 'Wed', 'Năm': 'Thu', 'Sáu': 'Fri', 'Bảy': 'Sat'}
 PAT = []
+PAT.append([r'^(⚠ )?Số liệu sở hữu tại (\d{1,2}/\d{1,2}/\d{4}) · BCTC (\d{1,2}/\d{1,2}/\d{4})$',
+            '$1Ownership data as of $2 · financial statements $3'])   # danh mục DN (dn.js)
 for vi, en in THU.items():
     for m in range(12, 0, -1):
         PAT.append([rf'^Thứ {vi}, (\d{{1,2}})/{m}/(\d{{4}})$', f'{en}, $1 {THANG[m-1]} $2'])
@@ -124,6 +126,10 @@ PAT += [
     [r'^Anh ông (.+)$', 'Older brother of Mr $1'],
     [r'^Con trai ông (.+)$', 'Son of Mr $1'],
     [r'^Con gái ông (.+)$', 'Daughter of Mr $1'],
+    [r'^⚠ (.+)$', '⚠ $1'],
+    [r'^Số liệu sở hữu tại (\d{1,2}/\d{1,2}/\d{4}|\d{1,2}/\d{4}|\d{4})$', 'Ownership data as of $1'],
+    [r'^BCTC (\d{1,2}/\d{1,2}/\d{4}|\d{1,2}/\d{4}|\d{4})$', 'Financials $1'],
+    [r'^Đã có (\d+)/(\d+) hồ sơ$', '$1/$2 profiles available'],
     [r'^— (.+)$', '— $1'],
     [r'^\. (.+)$', '. $1'],
     [r'^(.+?) (\d{1,2}/\d{1,2}/\d{4}|\d{1,2}/\d{4}|\d{4})$', '$1 $2'],   # "Tên báo 10/07/2026"
