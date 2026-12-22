@@ -1,0 +1,31 @@
+name: Đọc báo cáo tài chính gốc
+
+# Giai đoạn thử: tải PDF trong data/bctc/nguon.json, nhận dạng chữ (OCR) nếu là bản scan,
+# bóc lưu chuyển tiền tệ + kết quả kinh doanh, kiểm tra cân đối. Kết quả để ở artifact để Claude
+# đối chiếu với bản gốc; chưa tự ghi vào kho cho tới khi tỷ lệ số đúng đạt ngưỡng (xem đặc tả).
+on:
+  pull_request:
+    paths: ['scripts/bctc.py', 'data/bctc/nguon.json', '.github/workflows/bctc.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  doc:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Cài poppler và tesseract tiếng Việt
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils tesseract-ocr tesseract-ocr-vie >/dev/null
+      - name: Đọc và kiểm tra
+        run: python3 scripts/bctc.py --van-ban /tmp/chu | tee /tmp/ket-qua.txt
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: bctc
+          path: |
+            data/bctc/*.json
+            /tmp/chu
+            /tmp/ket-qua.txt
