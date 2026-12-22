@@ -1,0 +1,872 @@
+{
+ "phien_ban": "2026-12-22",
+ "ten": "Tập đoàn Bảo Việt",
+ "ma": "BVH",
+ "san": "HOSE",
+ "luu_y": "Chỉ dùng thông tin đã công bố công khai. Không phải khuyến nghị đầu tư.",
+ "nguon": {
+  "bpl1026": {
+   "ten": "Báo Pháp luật — Tập đoàn Bảo Việt (BVH) đạt gần 48.000 tỷ đồng doanh thu 9 tháng đầu năm",
+   "ngay": "30/10/2026",
+   "url": "https://doanhnhan.baophapluat.vn/tap-doan-bao-viet-bvh-dat-gan-48-000-ty-dong-doanh-thu-9-thang-dau-nam.html",
+   "loai": "Báo chí"
+  },
+  "vnf1126": {
+   "ten": "VietnamFinance — Bảo Việt: Lợi nhuận tăng 24%, tiền gửi ngân hàng mang về 2.600 tỷ đồng",
+   "ngay": "01/11/2026",
+   "url": "https://vietnamfinance.vn/bao-viet-loi-nhuan-tang-24-tien-gui-ngan-hang-mang-ve-2600-ty-dong-d153010.html",
+   "loai": "Báo chí"
+  },
+  "nqs1126": {
+   "ten": "Người Quan sát — Tập đoàn Bảo Việt mang gần 160.000 tỷ đồng đi gửi ngân hàng",
+   "ngay": "08/11/2026",
+   "url": "https://nguoiquansat.vn/tap-doan-bao-viet-mang-gan-160-000-ty-dong-di-gui-ngan-hang-326811.html",
+   "loai": "Báo chí"
+  },
+  "bdt0726": {
+   "ten": "Báo Đấu thầu — BVH: Lợi nhuận sau thuế hợp nhất nửa đầu năm 2026 tăng 33,9%",
+   "ngay": "31/07/2026",
+   "url": "https://baodauthau.vn/tap-doan-bao-viet-bvh-loi-nhuan-sau-thue-hop-nhat-nua-dau-nam-2026-tang-339-post204079.html",
+   "loai": "Báo chí"
+  },
+  "bpl0626": {
+   "ten": "Báo Pháp luật — BVH chốt ngày tổ chức ĐHĐCĐ thường niên 2026, lãi quý I tăng hơn 18%",
+   "ngay": "08/06/2026",
+   "url": "https://doanhnhan.baophapluat.vn/tap-doan-bao-viet-bvh-chot-ngay-to-chuc-dhdcd-thuong-nien-2026-lai-quy-i-tang-truong-hon-18.html",
+   "loai": "Báo chí"
+  },
+  "bpl1126": {
+   "ten": "Báo Pháp luật — BVH chi hơn 600 tỷ đồng trả cổ tức",
+   "ngay": "12/11/2026",
+   "url": "https://doanhnhan.baophapluat.vn/tap-doan-bao-viet-bvh-chi-hon-600-ty-dong-tra-co-tuc-loi-nhuan-9-thang-but-pha-manh-me.html",
+   "loai": "Báo chí"
+  },
+  "bctn25": {
+   "ten": "Tập đoàn Bảo Việt — Báo cáo thường niên 2025 (bản đăng trên FireAnt)",
+   "ngay": "04/2026",
+   "url": "https://mobiv2.fireant.vn/News/NewsAttachedFile/1875183",
+   "loai": "Doanh nghiệp tự công bố"
+  },
+  "sb_cd": {
+   "ten": "Stockbiz — Cổ đông lớn BVH (dữ liệu FireAnt)",
+   "ngay": "22/12/2026",
+   "url": "https://stockbiz.vn/ja/stocks/BVH/shareholders",
+   "loai": "Tổng hợp thị trường"
+  },
+  "vnb0426": {
+   "ten": "VietnamBiz — Bảo Việt Nhân thọ bổ nhiệm Chủ tịch và Tổng Giám đốc mới",
+   "ngay": "06/04/2026",
+   "url": "https://vietnambiz.vn/bao-viet-nhan-tho-bo-nhiem-chu-tich-va-tong-giam-doc-moi-202646105744100.htm",
+   "loai": "Báo chí"
+  },
+  "vnf0626": {
+   "ten": "VietnamFinance — Chứng khoán Bảo Việt có tân Tổng giám đốc",
+   "ngay": "16/06/2026",
+   "url": "https://vietnamfinance.vn/chung-khoan-bao-viet-co-tan-tong-giam-doc-d146286.html",
+   "loai": "Báo chí"
+  },
+  "bpl1024": {
+   "ten": "Báo Pháp luật — Chứng khoán Bảo Việt (BVS) chi gần 58 tỷ đồng cổ tức",
+   "ngay": "01/10/2024",
+   "url": "https://doanhnhan.baophapluat.vn/chung-khoan-bao-viet-bvs-chi-gan-58-ty-dong-co-tuc-ty-le-8-78150.md",
+   "loai": "Báo chí"
+  },
+  "vnba1026": {
+   "ten": "Hiệp hội Ngân hàng — BAOVIET Bank công bố kết quả quý III/2026",
+   "ngay": "21/10/2026",
+   "url": "https://vnba.org.vn/vi/baoviet-bank-cong-bo-ket-qua-quy-iii-2026--thu-ngoai-lai-tang-11-3-uu-tien-trich-lap-du-phong-23961.htm",
+   "loai": "Báo chí"
+  },
+  "tnck0426": {
+   "ten": "Tin nhanh Chứng khoán — Năm 2025, LNST hợp nhất sau kiểm toán của Bảo Việt đạt 2.922 tỷ đồng",
+   "ngay": "01/04/2026",
+   "url": "https://www.tinnhanhchungkhoan.vn/nam-2025-loi-nhuan-sau-thue-hop-nhat-sau-kiem-toan-cua-bao-viet-dat-2922-ty-dong-post387926.html",
+   "loai": "Báo chí"
+  },
+  "bv0126": {
+   "ten": "Bảo Việt — Năm 2025, Bảo Việt hoàn thành các chỉ tiêu kinh doanh",
+   "ngay": "16/01/2026",
+   "url": "https://www.baoviet.com.vn/vi/nam-2025-bao-viet-hoan-thanh-cac-chi-tieu-kinh-doanh",
+   "loai": "Doanh nghiệp tự công bố"
+  }
+ },
+ "thuc_the": [
+  {
+   "id": "bvh",
+   "ten": "Tập đoàn Bảo Việt",
+   "loai": "holding",
+   "ma": "BVH",
+   "san": "HOSE",
+   "nganh": "Bảo hiểm",
+   "ngan": "Bảo Việt",
+   "trungtam": true,
+   "mo_ta": "742.322.764 cổ phiếu; 10.235 cổ đông (31/12/2025)."
+  },
+  {
+   "id": "btc",
+   "ten": "Bộ Tài chính",
+   "loai": "nha_nuoc",
+   "ngan": "Bộ Tài chính"
+  },
+  {
+   "id": "scic",
+   "ten": "Tổng Công ty Đầu tư và Kinh doanh vốn Nhà nước (SCIC)",
+   "loai": "nha_nuoc",
+   "ngan": "SCIC"
+  },
+  {
+   "id": "sumi",
+   "ten": "Công ty Bảo hiểm Nhân thọ Sumitomo (Sumitomo Life)",
+   "loai": "holding",
+   "ngan": "Sumitomo Life",
+   "nuoc_ngoai": true
+  },
+  {
+   "id": "ntn",
+   "ten": "Nguyễn Thừa Nhật",
+   "loai": "ca_nhan",
+   "vai": "Quyền Chủ tịch HĐQT"
+  },
+  {
+   "id": "nqp",
+   "ten": "Nguyễn Quang Phi",
+   "loai": "ca_nhan",
+   "vai": "Thành viên HĐQT, Quyền Tổng Giám đốc (từ 10/02/2026)"
+  },
+  {
+   "id": "ttdh",
+   "ten": "Trần Thị Diệu Hằng",
+   "loai": "ca_nhan",
+   "vai": "Phó Chủ tịch HĐQT; TGĐ Bảo Việt Nhân thọ",
+   "an_vai": true
+  },
+  {
+   "id": "nxv",
+   "ten": "Nguyễn Xuân Việt",
+   "loai": "ca_nhan",
+   "vai": "Phó Chủ tịch HĐQT (từ 10/02/2026)",
+   "an_vai": true
+  },
+  {
+   "id": "bvnt",
+   "ten": "Tổng Công ty Bảo Việt Nhân thọ",
+   "loai": "cong_ty",
+   "ngan": "Bảo Việt Nhân thọ"
+  },
+  {
+   "id": "bhbv",
+   "ten": "Tổng Công ty Bảo hiểm Bảo Việt",
+   "loai": "cong_ty",
+   "ngan": "Bảo hiểm Bảo Việt"
+  },
+  {
+   "id": "bvf",
+   "ten": "Công ty TNHH Quản lý Quỹ Bảo Việt",
+   "loai": "cong_ty",
+   "ngan": "BVF"
+  },
+  {
+   "id": "bvi",
+   "ten": "Công ty TNHH MTV Đầu tư Bảo Việt",
+   "loai": "cong_ty",
+   "ngan": "Đầu tư Bảo Việt"
+  },
+  {
+   "id": "bvsc",
+   "ten": "CTCP Chứng khoán Bảo Việt",
+   "loai": "cong_ty",
+   "ma": "BVS",
+   "san": "HNX",
+   "ngan": "BVSC"
+  },
+  {
+   "id": "bvb",
+   "ten": "Ngân hàng TMCP Bảo Việt",
+   "loai": "ngan_hang",
+   "ngan": "BAOVIET Bank",
+   "mo_ta": "Tổng tài sản gần 112.499 tỷ đồng (09/2026)."
+  }
+ ],
+ "quan_he": [
+  {
+   "tu": "btc",
+   "den": "bvh",
+   "loai": "so_huu",
+   "ty_le": 65.0,
+   "ngay": "31/12/2025",
+   "nguon": [
+    "bctn25",
+    "sb_cd"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "482.509.800 cổ phiếu; Stockbiz ghi cùng số tại báo cáo 30/06/2026."
+  },
+  {
+   "tu": "sumi",
+   "den": "bvh",
+   "loai": "so_huu",
+   "ty_le": 22.09,
+   "ngay": "31/12/2025",
+   "nguon": [
+    "bctn25",
+    "sb_cd"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "163.945.421 cổ phiếu; cổ đông chiến lược nước ngoài."
+  },
+  {
+   "tu": "scic",
+   "den": "bvh",
+   "loai": "so_huu",
+   "ty_le": 2.98,
+   "ngay": "31/12/2025",
+   "nguon": [
+    "bctn25",
+    "sb_cd"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "22.154.400 cổ phiếu."
+  },
+  {
+   "tu": "bvh",
+   "den": "bvnt",
+   "loai": "so_huu",
+   "ty_le": 100,
+   "ngay": "31/12/2025",
+   "nguon": [
+    "bctn25"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Giá trị đầu tư 6.000 tỷ đồng."
+  },
+  {
+   "tu": "bvh",
+   "den": "bhbv",
+   "loai": "so_huu",
+   "ty_le": 100,
+   "ngay": "31/12/2025",
+   "nguon": [
+    "bctn25"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Giá trị đầu tư 2.900 tỷ đồng."
+  },
+  {
+   "tu": "bvh",
+   "den": "bvf",
+   "loai": "so_huu",
+   "ty_le": 100,
+   "ngay": "31/12/2025",
+   "nguon": [
+    "bctn25"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Giá trị đầu tư 100 tỷ đồng."
+  },
+  {
+   "tu": "bvh",
+   "den": "bvi",
+   "loai": "so_huu",
+   "ty_le": 100,
+   "ngay": "31/12/2025",
+   "nguon": [
+    "bctn25"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Giá trị đầu tư 201 tỷ đồng."
+  },
+  {
+   "tu": "bvh",
+   "den": "bvsc",
+   "loai": "so_huu",
+   "ty_le": 59.9,
+   "ngay": "30/06/2024",
+   "nguon": [
+    "bpl1024"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Sở hữu trực tiếp; chưa có số 2026."
+  },
+  {
+   "tu": "bvh",
+   "den": "bvb",
+   "loai": "so_huu",
+   "ty_le": null,
+   "ngay": "2026",
+   "nguon": [
+    "bctn25",
+    "vnba1026"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Thuộc hệ sinh thái Bảo Việt; tỷ lệ chưa có trong nguồn đã đọc."
+  },
+  {
+   "tu": "ntn",
+   "den": "bvh",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "10/02/2026",
+   "nguon": [
+    "bctn25"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Quyền Chủ tịch HĐQT"
+  },
+  {
+   "tu": "nqp",
+   "den": "bvh",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "10/02/2026",
+   "nguon": [
+    "bctn25",
+    "vnb0426"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Thành viên HĐQT, Quyền Tổng Giám đốc"
+  },
+  {
+   "tu": "ttdh",
+   "den": "bvh",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "10/02/2026",
+   "nguon": [
+    "bctn25",
+    "vnb0426"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Phó Chủ tịch HĐQT"
+  },
+  {
+   "tu": "ttdh",
+   "den": "bvnt",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "10/02/2026",
+   "nguon": [
+    "vnb0426"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Tổng Giám đốc"
+  },
+  {
+   "tu": "nxv",
+   "den": "bvh",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "10/02/2026",
+   "nguon": [
+    "bctn25"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Phó Chủ tịch HĐQT"
+  }
+ ],
+ "tai_chinh": {
+  "chinh": [
+   {
+    "chi_tieu": "Doanh thu hợp nhất",
+    "gia_tri": 47928,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1026",
+     "vnf1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+9,1%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế hợp nhất",
+    "gia_tri": 3299,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1026",
+     "nqs1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+24,3%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế hợp nhất",
+    "gia_tri": 2698,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1026",
+     "vnf1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+23,9%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản hợp nhất",
+    "gia_tri": 305991,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1026",
+     "nqs1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+4,9% so với đầu năm",
+    "cach_tinh": ""
+   }
+  ],
+  "quy": [
+   {
+    "ky": "Q1/2026",
+    "gia_tri": 15610,
+    "nguon": [
+     "bpl0626"
+    ],
+    "ghi": "+9,1%"
+   },
+   {
+    "ky": "Q2/2026",
+    "gia_tri": 16394,
+    "nguon": [
+     "bdt0726",
+     "bpl0626"
+    ],
+    "cach_tinh": "= 6T (32.004) − Q1 (15.610)",
+    "tin_cay": "trung_binh"
+   },
+   {
+    "ky": "Q3/2026",
+    "gia_tri": 15924,
+    "nguon": [
+     "bpl1026",
+     "bdt0726"
+    ],
+    "cach_tinh": "= 9T (47.928) − 6T (32.004)",
+    "tin_cay": "trung_binh"
+   }
+  ],
+  "kqkd": [
+   {
+    "chi_tieu": "Lợi nhuận trước thuế hợp nhất",
+    "gia_tri": 1009,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "nqs1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+6,1%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế hợp nhất",
+    "gia_tri": 835,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "vnf1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu hợp nhất",
+    "gia_tri": 47928,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Bảo hiểm 34.270; đầu tư tài chính 13.130; khác 528",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế hợp nhất",
+    "gia_tri": 3299,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế hợp nhất",
+    "gia_tri": 2698,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu hoạt động tài chính",
+    "gia_tri": 13130,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "vnf1126",
+     "nqs1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+30,1%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu Bảo Việt Nhân thọ",
+    "gia_tri": 35639,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+6,9%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "LNST Bảo Việt Nhân thọ",
+    "gia_tri": 2082,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu Bảo hiểm Bảo Việt",
+    "gia_tri": 11063,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+15,1%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "LNST Bảo hiểm Bảo Việt",
+    "gia_tri": 245,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+23,1%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu BVSC",
+    "gia_tri": 734,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−3,7%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "LNST BVSC",
+    "gia_tri": 142,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu BVF",
+    "gia_tri": 203,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+28,9%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "LNST công ty mẹ",
+    "gia_tri": 1007,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+6,9%",
+    "cach_tinh": ""
+   }
+  ],
+  "can_doi": [
+   {
+    "chi_tieu": "Tổng tài sản hợp nhất",
+    "gia_tri": 305991,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Nợ phải trả hợp nhất",
+    "gia_tri": 279000,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnf1126"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Gần 279.000 tỷ\"",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Giá trị thuần các khoản đầu tư",
+    "gia_tri": 289000,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnf1126"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "Đầu năm gần 275.000 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tiền gửi tại tổ chức tín dụng (giá gốc)",
+    "gia_tri": 159913,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "nqs1126"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng 159.913 tỷ\"",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản công ty mẹ",
+    "gia_tri": 19730,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vốn chủ sở hữu công ty mẹ",
+    "gia_tri": 18895,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vốn chủ sở hữu hợp nhất",
+    "gia_tri": 25480,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "bctn25"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   }
+  ],
+  "tinh_ra": [
+   {
+    "chi_tieu": "LNTT Q3 kiểm lại",
+    "cong_thuc": "3.299 − 2.289 (6T)",
+    "ket_qua": 1010,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026"
+   },
+   {
+    "chi_tieu": "Tiền gửi / tổng tài sản",
+    "cong_thuc": "159.913 / 305.991",
+    "ket_qua": 52.3,
+    "don_vi": "%",
+    "ky": "30/09/2026"
+   }
+  ],
+  "chu_thich_quy": "Nguồn chỉ công bố số lũy kế; Q2 và Q3 tự tính từ lũy kế."
+ },
+ "hoat_dong": [
+  {
+   "chi_tieu": "Tài sản quỹ BVF quản lý (AUM)",
+   "gia_tri": 167183,
+   "don_vi": "tỷ đồng",
+   "ky": "30/09/2026",
+   "nguon": [
+    "bpl1026"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Lãi tiền gửi",
+   "gia_tri": 7580,
+   "don_vi": "tỷ đồng",
+   "ky": "9T/2026",
+   "nguon": [
+    "vnf1126"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "cach_tinh": ""
+  }
+ ],
+ "su_kien": [
+  {
+   "ngay": "2026-01-16",
+   "noi_dung": "Tổng kết 2025: doanh thu gần 59.000 tỷ, LNST 2.330 tỷ (số sơ bộ)",
+   "loai": "ket_qua",
+   "nguon": [
+    "bv0126"
+   ]
+  },
+  {
+   "ngay": "2026-02-10",
+   "noi_dung": "Ông Nguyễn Thừa Nhật làm Quyền Chủ tịch HĐQT; ông Nguyễn Quang Phi Quyền Tổng Giám đốc",
+   "loai": "quan_tri",
+   "nguon": [
+    "bctn25",
+    "vnb0426"
+   ]
+  },
+  {
+   "ngay": "2026-06-16",
+   "noi_dung": "Ông Nguyễn Đình An làm Tổng giám đốc Chứng khoán Bảo Việt",
+   "loai": "quan_tri",
+   "nguon": [
+    "vnf0626"
+   ]
+  },
+  {
+   "ngay": "2026-06-28",
+   "noi_dung": "ĐHĐCĐ thường niên 2026",
+   "loai": "quan_tri",
+   "nguon": [
+    "bpl0626"
+   ]
+  },
+  {
+   "ngay": "2026-10-30",
+   "noi_dung": "KQKD 9 tháng: LNTT hợp nhất 3.299 tỷ, +24,3%",
+   "loai": "ket_qua",
+   "nguon": [
+    "bpl1026"
+   ]
+  },
+  {
+   "ngay": "2026-12-28",
+   "noi_dung": "Dự kiến trả cổ tức tiền mặt 2025 tỷ lệ 8,09%, hơn 600 tỷ đồng",
+   "loai": "von",
+   "nguon": [
+    "bpl1126"
+   ]
+  }
+ ],
+ "doi_chieu": [
+  {
+   "chi_tieu": "LNST hợp nhất năm 2025",
+   "cac_so": [
+    [
+     "2.330 tỷ",
+     "Bảo Việt, hội nghị 16/01/2026 (sơ bộ)",
+     "bv0126"
+    ],
+    [
+     "2.922 tỷ",
+     "Báo cáo thường niên 2025",
+     "bctn25"
+    ],
+    [
+     "2.922 tỷ",
+     "Tin nhanh Chứng khoán (số sau kiểm toán)",
+     "tnck0426"
+    ]
+   ],
+   "ket_luan": "Số 01/2026 là số sơ bộ; số sau kiểm toán là 2.922 tỷ. Nguồn không giải thích phần chênh."
+  }
+ ],
+ "chua_co": [
+  "Tỷ lệ sở hữu tại Ngân hàng TMCP Bảo Việt và tại BVSC năm 2026.",
+  "Doanh thu phí bảo hiểm gốc tách riêng.",
+  "Vốn chủ sở hữu hợp nhất 30/09/2026.",
+  "Kế hoạch 2026 bằng số."
+ ],
+ "rui_ro": [
+  {
+   "muc": "Tập trung vào tiền gửi",
+   "noi_dung": "Khoảng 159.913 tỷ đồng tiền gửi, hơn một nửa tổng tài sản; thu nhập đầu tư phụ thuộc lãi suất huy động.",
+   "nguon": [
+    "nqs1126",
+    "vnf1126"
+   ]
+  },
+  {
+   "muc": "Quản trị",
+   "noi_dung": "Ghế Chủ tịch HĐQT vẫn ở dạng \"Quyền\" (từ 10/02/2026), Tổng Giám đốc cũng là quyền.",
+   "nguon": [
+    "bctn25",
+    "vnb0426"
+   ]
+  }
+ ],
+ "gioi_thieu": "Tập đoàn tài chính – bảo hiểm nhà nước, gồm bảo hiểm nhân thọ, phi nhân thọ, quản lý quỹ, chứng khoán và ngân hàng. Bộ Tài chính nắm 65%, Sumitomo Life (Nhật Bản) 22,09%. Tài sản chủ yếu là tiền gửi và trái phiếu nắm giữ đến đáo hạn.",
+ "kiem_soat": {
+  "nhom": [
+   "btc",
+   "scic"
+  ],
+  "ten_nhom": "Nhà nước (Bộ Tài chính và SCIC)",
+  "chu_thich_co_dong": "31/12/2025, theo báo cáo thường niên 2025.",
+  "nguon_co_dong": [
+   "bctn25"
+  ],
+  "ghi_chu": "Cổ đông Nhà nước nắm 67,98%; cùng Sumitomo Life, hai cổ đông lớn nắm 87,09%. Cổ đông khác 9,90%; khối ngoại 26,90%.",
+  "nguon": [
+   "bctn25"
+  ]
+ },
+ "no_vay": null
+}

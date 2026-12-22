@@ -1,0 +1,1056 @@
+{
+ "phien_ban": "2026-12-22",
+ "ten": "Tập đoàn Đầu tư và Phát triển Công nghiệp Becamex – CTCP",
+ "ma": "BCM",
+ "san": "HOSE",
+ "luu_y": "Chỉ dùng thông tin đã công bố công khai. Không phải khuyến nghị đầu tư.",
+ "nguon": {
+  "bpl1026": {
+   "ten": "Báo Pháp luật — Becamex IDC (BCM) lợi nhuận 9 tháng giảm sâu, gánh nặng nợ vay vượt 26.000 tỷ đồng",
+   "ngay": "30/10/2026",
+   "url": "https://doanhnhan.baophapluat.vn/becamex-idc-bcm-loi-nhuan-9-thang-giam-sau-ganh-nang-no-vay-vuot-26-000-ty-dong.html",
+   "loai": "Báo chí"
+  },
+  "vnb1026": {
+   "ten": "VnBusiness — Becamex IDC gánh hơn 26.000 tỷ đồng nợ vay, lợi nhuận suy giảm",
+   "ngay": "31/10/2026",
+   "url": "https://vnbusiness.vn/becamex-idc-ganh-hon-26000-ty-dong-no-vay-loi-nhuan-suy-giam.html",
+   "loai": "Báo chí"
+  },
+  "bpl_tp": {
+   "ten": "Báo Pháp luật — Becamex Group (BCM) vừa tất toán 2.500 tỷ đồng trái phiếu, chuẩn bị huy động thêm 710 tỷ",
+   "ngay": "18/09/2026",
+   "url": "https://doanhnhan.baophapluat.vn/becamex-group-bcm-vua-tat-toan-2-500-ty-dong-trai-phieu-chuan-bi-huy-dong-them-710-ty-dong.html",
+   "loai": "Báo chí"
+  },
+  "bpl0626": {
+   "ten": "Báo Pháp luật — Becamex IDC (BCM) lên kế hoạch phát hành cổ phiếu giảm sở hữu nhà nước, mục tiêu lãi gần 3.900 tỷ",
+   "ngay": "05/06/2026",
+   "url": "https://doanhnhan.baophapluat.vn/becamex-idc-bcm-len-ke-hoach-phat-hanh-co-phieu-giam-so-huu-nha-nuoc-dat-muc-tieu-lai-gan-3-900-ty-dong.html",
+   "loai": "Báo chí"
+  },
+  "tt0626": {
+   "ten": "Tuổi Trẻ — Vì sao Becamex đề xuất UBND TP.HCM giảm sở hữu nhà nước từ 95% xuống 65%?",
+   "ngay": "02/06/2026",
+   "url": "https://tuoitre.vn/vi-sao-becamex-de-xuat-ubnd-tp-hcm-giam-so-huu-nha-nuoc-tu-95-xuong-65-20260602210258927.htm",
+   "loai": "Báo chí"
+  },
+  "dhcd26": {
+   "ten": "Becamex — Biên bản, nghị quyết và tài liệu ĐHĐCĐ thường niên 2026",
+   "ngay": "26/06/2026",
+   "url": "https://becamex.com.vn/wp-content/uploads/2026/06/20260626-BCM-BIEN-BAN-NGHI-QUYET-KEM-TAI-LIEU-DHDCD-TN-2026.pdf",
+   "loai": "Doanh nghiệp tự công bố"
+  },
+  "nq_bp": {
+   "ten": "Becamex — Nghị quyết HĐQT 44/NQ-HĐQT góp tăng vốn cho Becamex Bình Phước",
+   "ngay": "28/09/2026",
+   "url": "https://becamex.com.vn/wp-content/uploads/2026/09/20260928-BCM-NQ-HDQT-GOP-TANG-VON-CHO-BECAMEX-BINH-PHUOC.pdf",
+   "loai": "Doanh nghiệp tự công bố"
+  },
+  "shs0526": {
+   "ten": "SHS — Báo cáo doanh nghiệp BCM (lần đầu)",
+   "ngay": "11/05/2026",
+   "url": "https://s3-storage.shs.com.vn/shs-website/Bao_cao_doanh_nghiep_BCM_b818d240f1.pdf",
+   "loai": "Công ty chứng khoán"
+  },
+  "bpl1126": {
+   "ten": "Báo Pháp luật — Becamex Group (BCM) rót 300 tỷ lập công ty con bất động sản, tăng vốn dự án cao tốc",
+   "ngay": "17/11/2026",
+   "url": "https://doanhnhan.baophapluat.vn/becamex-group-bcm-rot-300-ty-dong-lap-cong-ty-con-bat-dong-san-tang-von-du-an-cao-toc.md",
+   "loai": "Báo chí"
+  },
+  "dnse0926": {
+   "ten": "DNSE — Cổ phiếu \"họ\" Becamex giảm sâu, công ty mẹ mắc kẹt bài toán tăng vốn",
+   "ngay": "25/09/2026",
+   "url": "https://www.dnse.com.vn/senses/tin-tuc/co-phieu-ho-becamex-giam-sau-cong-ty-me-mac-ket-bai-toan-tang-von-35287210",
+   "loai": "Báo chí"
+  },
+  "bpl1226": {
+   "ten": "Báo Pháp luật — Becamex IJC (IJC) rót gần 76 tỷ vào Becamex Bình Phước, nâng sở hữu lên 45,61%",
+   "ngay": "19/12/2026",
+   "url": "https://doanhnhan.baophapluat.vn/becamex-ijc-ijc-rot-gan-76-ty-dong-vao-becamex-binh-phuoc-nang-so-huu-len-45-61.html",
+   "loai": "Báo chí"
+  },
+  "vs_hs": {
+   "ten": "Vietstock — Hồ sơ doanh nghiệp BCM (ban lãnh đạo)",
+   "ngay": "12/2026",
+   "url": "https://finance.vietstock.vn/BCM/ho-so-doanh-nghiep.htm",
+   "loai": "Tổng hợp thị trường"
+  },
+  "vcci0625": {
+   "ten": "VCCI — Becamex IDC bất ngờ thay Tổng giám đốc",
+   "ngay": "27/06/2025",
+   "url": "https://www.vcci.com.vn/news/becamex-idc-bat-ngo-thay-tong-giam-doc",
+   "loai": "Báo chí"
+  },
+  "vne0925": {
+   "ten": "VnEconomy — BCM tiếp tục xin ý kiến cổ đông đổi tên công ty lần 2",
+   "ngay": "08/09/2025",
+   "url": "https://vneconomy.vn/bcm-tiep-tuc-xin-y-kien-co-dong-doi-ten-cong-ty-lan-2.htm",
+   "loai": "Báo chí"
+  }
+ },
+ "thuc_the": [
+  {
+   "id": "bcm",
+   "ten": "Tập đoàn Đầu tư và Phát triển Công nghiệp Becamex – CTCP",
+   "loai": "holding",
+   "ma": "BCM",
+   "san": "HOSE",
+   "nganh": "Khu công nghiệp, bất động sản",
+   "ngan": "Becamex",
+   "trungtam": true,
+   "mo_ta": "Vốn điều lệ 10.350 tỷ đồng, 1.035 triệu cổ phần (06/2026)."
+  },
+  {
+   "id": "ubnd",
+   "ten": "Ủy ban Nhân dân TP. Hồ Chí Minh",
+   "loai": "nha_nuoc",
+   "ngan": "UBND TP.HCM",
+   "mo_ta": "Trước sáp nhập tỉnh 2025, cổ phần do UBND tỉnh Bình Dương đại diện."
+  },
+  {
+   "id": "nvh",
+   "ten": "Nguyễn Văn Hùng",
+   "loai": "ca_nhan",
+   "vai": "Chủ tịch HĐQT"
+  },
+  {
+   "id": "nhv",
+   "ten": "Nguyễn Hoàn Vũ",
+   "loai": "ca_nhan",
+   "vai": "Tổng Giám đốc (từ 06/2025)"
+  },
+  {
+   "id": "ijc",
+   "ten": "CTCP Phát triển Hạ tầng Kỹ thuật Becamex",
+   "loai": "cong_ty",
+   "ngan": "Becamex IJC",
+   "ma": "IJC"
+  },
+  {
+   "id": "tdc",
+   "ten": "CTCP Kinh doanh và Phát triển Bình Dương",
+   "loai": "cong_ty",
+   "ngan": "Becamex TDC",
+   "ma": "TDC"
+  },
+  {
+   "id": "bce",
+   "ten": "CTCP Xây dựng và Giao thông Bình Dương",
+   "loai": "cong_ty",
+   "ngan": "Becamex BCE",
+   "ma": "BCE"
+  },
+  {
+   "id": "vsip",
+   "ten": "Liên doanh TNHH Khu công nghiệp Việt Nam – Singapore",
+   "loai": "cong_ty",
+   "ngan": "VSIP"
+  },
+  {
+   "id": "bbp",
+   "ten": "CTCP Phát triển Hạ tầng Kỹ thuật Becamex – Bình Phước",
+   "loai": "cong_ty",
+   "ngan": "Becamex Bình Phước"
+  },
+  {
+   "id": "bbd",
+   "ten": "CTCP Becamex Bình Định",
+   "loai": "cong_ty",
+   "ngan": "Becamex Bình Định"
+  },
+  {
+   "id": "tokyu",
+   "ten": "Công ty TNHH Becamex Tokyu",
+   "loai": "cong_ty",
+   "ngan": "Becamex Tokyu"
+  },
+  {
+   "id": "setia",
+   "ten": "Công ty Setia – Becamex",
+   "loai": "cong_ty",
+   "ngan": "Setia – Becamex"
+  },
+  {
+   "id": "bwid",
+   "ten": "CTCP Phát triển Công nghiệp BW",
+   "loai": "cong_ty",
+   "ngan": "BW Industrial"
+  },
+  {
+   "id": "biwase",
+   "ten": "CTCP Nước – Môi trường Bình Dương",
+   "loai": "cong_ty",
+   "ngan": "BIWASE",
+   "ma": "BWE"
+  },
+  {
+   "id": "dienvsip",
+   "ten": "CTCP Đầu tư và Phát triển Điện Becamex – VSIP",
+   "loai": "cong_ty",
+   "ngan": "Điện Becamex – VSIP"
+  },
+  {
+   "id": "caotoc",
+   "ten": "CTCP Đường Cao tốc TP.HCM – Thủ Dầu Một – Chơn Thành",
+   "loai": "cong_ty",
+   "ngan": "Cao tốc TP.HCM – Chơn Thành"
+  },
+  {
+   "id": "tmdv",
+   "ten": "Công ty TNHH Đầu tư và Phát triển Thương mại Dịch vụ",
+   "loai": "cong_ty",
+   "ngan": "Becamex TM-DV (BĐS)"
+  },
+  {
+   "id": "sembcorp",
+   "ten": "Sembcorp Industries",
+   "loai": "holding",
+   "ngan": "Sembcorp",
+   "nuoc_ngoai": true
+  }
+ ],
+ "quan_he": [
+  {
+   "tu": "ubnd",
+   "den": "bcm",
+   "loai": "so_huu",
+   "ty_le": 95.44,
+   "ngay": "25/05/2026",
+   "nguon": [
+    "bpl0626",
+    "tt0626"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "9.220 cổ đông khác nắm 4,56%."
+  },
+  {
+   "tu": "nvh",
+   "den": "bcm",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "25/06/2026",
+   "nguon": [
+    "dhcd26",
+    "nq_bp",
+    "vs_hs"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Chủ tịch HĐQT"
+  },
+  {
+   "tu": "nhv",
+   "den": "bcm",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "25/06/2026",
+   "nguon": [
+    "dhcd26",
+    "vcci0625"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Tổng Giám đốc"
+  },
+  {
+   "tu": "bcm",
+   "den": "ijc",
+   "loai": "so_huu",
+   "ty_le": 49.76,
+   "ngay": "05/2026",
+   "nguon": [
+    "shs0526"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "SHS ghi 50% ở phần mô tả, 49,76% trong bảng định giá."
+  },
+  {
+   "tu": "bcm",
+   "den": "tdc",
+   "loai": "so_huu",
+   "ty_le": 48,
+   "ngay": "05/2026",
+   "nguon": [
+    "shs0526"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Số tròn theo SHS."
+  },
+  {
+   "tu": "bcm",
+   "den": "bce",
+   "loai": "so_huu",
+   "ty_le": 44,
+   "ngay": "05/2026",
+   "nguon": [
+    "shs0526"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Số tròn theo SHS."
+  },
+  {
+   "tu": "bcm",
+   "den": "vsip",
+   "loai": "so_huu",
+   "ty_le": 49,
+   "ngay": "06/2026",
+   "nguon": [
+    "dhcd26",
+    "shs0526"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Liên doanh; Sembcorp nắm 51%."
+  },
+  {
+   "tu": "sembcorp",
+   "den": "vsip",
+   "loai": "so_huu",
+   "ty_le": 51,
+   "ngay": "05/2026",
+   "nguon": [
+    "shs0526"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "bcm",
+   "den": "bbp",
+   "loai": "so_huu",
+   "ty_le": 40,
+   "ngay": "28/09/2026",
+   "nguon": [
+    "nq_bp"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "107,9 triệu cổ phần; góp thêm 266,3 tỷ, tỷ lệ giữ khoảng 40%."
+  },
+  {
+   "tu": "ijc",
+   "den": "bbp",
+   "loai": "so_huu",
+   "ty_le": 44.35,
+   "ngay": "19/12/2026",
+   "nguon": [
+    "bpl1226"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Dự kiến lên 45,61% sau giao dịch. SHS 05/2026 ghi 31,4%; xem đối chiếu."
+  },
+  {
+   "tu": "bcm",
+   "den": "bbd",
+   "loai": "so_huu",
+   "ty_le": 40,
+   "ngay": "05/2026",
+   "nguon": [
+    "shs0526"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "bcm",
+   "den": "tokyu",
+   "loai": "so_huu",
+   "ty_le": 35,
+   "ngay": "05/2026",
+   "nguon": [
+    "shs0526"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "bcm",
+   "den": "setia",
+   "loai": "so_huu",
+   "ty_le": 40,
+   "ngay": "05/2026",
+   "nguon": [
+    "shs0526"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "bcm",
+   "den": "bwid",
+   "loai": "so_huu",
+   "ty_le": 24.06,
+   "ngay": "05/2026",
+   "nguon": [
+    "shs0526"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "SHS ghi 24% và 24,06%."
+  },
+  {
+   "tu": "bcm",
+   "den": "biwase",
+   "loai": "so_huu",
+   "ty_le": 19,
+   "ngay": "05/2026",
+   "nguon": [
+    "shs0526"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "bcm",
+   "den": "dienvsip",
+   "loai": "so_huu",
+   "ty_le": 49,
+   "ngay": "06/2026",
+   "nguon": [
+    "dhcd26"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "ĐHĐCĐ 2026 thông qua nâng sở hữu từ 36% lên 49%."
+  },
+  {
+   "tu": "bcm",
+   "den": "caotoc",
+   "loai": "so_huu",
+   "ty_le": 49,
+   "ngay": "17/11/2026",
+   "nguon": [
+    "bpl1126"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Vốn điều lệ tăng từ 100 tỷ lên hơn 866,2 tỷ; BCM góp thêm khoảng 375,5 tỷ."
+  },
+  {
+   "tu": "ijc",
+   "den": "caotoc",
+   "loai": "so_huu",
+   "ty_le": 20,
+   "ngay": "11/2026",
+   "nguon": [
+    "bpl1126"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "20 tỷ trên 100 tỷ vốn ban đầu."
+  },
+  {
+   "tu": "bcm",
+   "den": "tmdv",
+   "loai": "so_huu",
+   "ty_le": 100,
+   "ngay": "17/11/2026",
+   "nguon": [
+    "bpl1126"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Vốn điều lệ 300 tỷ; kinh doanh bất động sản."
+  }
+ ],
+ "tai_chinh": {
+  "chinh": [
+   {
+    "chi_tieu": "Doanh thu thuần hợp nhất",
+    "gia_tri": 2590.89,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−53,5%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế hợp nhất",
+    "gia_tri": 886.4,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−60,9%; 22,8% kế hoạch năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 63450.3,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+4% so với đầu năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Nợ vay ngắn và dài hạn",
+    "gia_tri": 26259.4,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+9,7% so với đầu năm; bằng 114,1% vốn chủ",
+    "cach_tinh": ""
+   }
+  ],
+  "quy": [
+   {
+    "ky": "6T/2026",
+    "gia_tri": 1649.9,
+    "so_quy": 2,
+    "nguon": [
+     "bpl1026"
+    ],
+    "cach_tinh": "= 9T (2.590,89) − Q3 (940,99)",
+    "tin_cay": "trung_binh"
+   },
+   {
+    "ky": "Q3/2026",
+    "gia_tri": 940.99,
+    "nguon": [
+     "bpl1026"
+    ],
+    "ghi": "+13,6%"
+   }
+  ],
+  "kqkd": [
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 940.99,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+13,6%; biên gộp 57,7% (cùng kỳ 61,6%)",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lãi từ công ty liên doanh, liên kết",
+    "gia_tri": 706.79,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+33,4%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chi phí tài chính",
+    "gia_tri": 373.48,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 579.3,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+37,1%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 2590.89,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−53,5%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lãi từ công ty liên doanh, liên kết",
+    "gia_tri": 1439,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "vnb1026"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn 1.439 tỷ\"",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chi phí tài chính",
+    "gia_tri": 1255,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "vnb1026"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"; tăng gần 30%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 886.4,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−60,9%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lưu chuyển tiền thuần từ kinh doanh",
+    "gia_tri": -2614.97,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Cùng kỳ âm 392,9 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu kế hoạch hợp nhất",
+    "gia_tri": 10230,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2026",
+    "nguon": [
+     "dhcd26",
+     "bpl0626"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế kế hoạch hợp nhất",
+    "gia_tri": 3883,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2026",
+    "nguon": [
+     "dhcd26",
+     "bpl0626"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu hợp nhất",
+    "gia_tri": 9819,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "dhcd26"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế hợp nhất",
+    "gia_tri": 3525,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "dhcd26"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   }
+  ],
+  "can_doi": [
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 63450.3,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Đầu tư tài chính dài hạn",
+    "gia_tri": 25360.8,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "39,97% tổng tài sản",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Hàng tồn kho",
+    "gia_tri": 23496.7,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "37,03% tổng tài sản",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Phải thu ngắn hạn",
+    "gia_tri": 5786,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnb1026"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tiền và tương đương tiền",
+    "gia_tri": 1063,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnb1026"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Nợ vay ngắn và dài hạn",
+    "gia_tri": 26259.4,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Trong đó vay dài hạn",
+    "gia_tri": 20672.6,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   }
+  ],
+  "tinh_ra": [
+   {
+    "chi_tieu": "Vốn chủ sở hữu suy ra",
+    "cong_thuc": "26.259,4 / 1,141",
+    "ket_qua": 23014,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "tin_cay": "trung_binh"
+   },
+   {
+    "chi_tieu": "Vay ngắn hạn suy ra",
+    "cong_thuc": "26.259,4 − 20.672,6",
+    "ket_qua": 5586.8,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026"
+   }
+  ]
+ },
+ "hoat_dong": [],
+ "su_kien": [
+  {
+   "ngay": "2025-06-26",
+   "noi_dung": "Bổ nhiệm ông Nguyễn Hoàn Vũ làm Tổng Giám đốc thay ông Phạm Ngọc Thuận",
+   "loai": "quan_tri",
+   "nguon": [
+    "vcci0625"
+   ]
+  },
+  {
+   "ngay": "2025-09",
+   "noi_dung": "Xin ý kiến cổ đông đổi tên thành Tập đoàn Đầu tư và Phát triển Công nghiệp Becamex – CTCP",
+   "loai": "quan_tri",
+   "nguon": [
+    "vne0925"
+   ]
+  },
+  {
+   "ngay": "2026-06-02",
+   "noi_dung": "Đề xuất UBND TP.HCM giảm sở hữu nhà nước từ 95,44% xuống trên 65% giai đoạn 2026–2030",
+   "loai": "von",
+   "nguon": [
+    "tt0626"
+   ]
+  },
+  {
+   "ngay": "2026-06-25",
+   "noi_dung": "ĐHĐCĐ 2026: kế hoạch doanh thu 10.230 tỷ, LNST 3.883 tỷ; cổ tức 2025 tỷ lệ 14%",
+   "loai": "quan_tri",
+   "nguon": [
+    "dhcd26"
+   ]
+  },
+  {
+   "ngay": "2026-09-15",
+   "noi_dung": "Tất toán lô trái phiếu BCMH2126005 trị giá 2.500 tỷ",
+   "loai": "no",
+   "nguon": [
+    "bpl_tp"
+   ]
+  },
+  {
+   "ngay": "2026-09-28",
+   "noi_dung": "HĐQT duyệt góp thêm 266,3 tỷ vào Becamex Bình Phước",
+   "loai": "von",
+   "nguon": [
+    "nq_bp"
+   ]
+  },
+  {
+   "ngay": "2026-10-30",
+   "noi_dung": "KQKD 9 tháng: LNST 886,4 tỷ, −60,9%",
+   "loai": "ket_qua",
+   "nguon": [
+    "bpl1026"
+   ]
+  },
+  {
+   "ngay": "2026-11-17",
+   "noi_dung": "Lập công ty con bất động sản vốn 300 tỷ; tăng vốn công ty cao tốc TP.HCM – Chơn Thành",
+   "loai": "mo_rong",
+   "nguon": [
+    "bpl1126"
+   ]
+  }
+ ],
+ "doi_chieu": [
+  {
+   "chi_tieu": "Tỷ lệ Becamex IJC nắm tại Becamex Bình Phước",
+   "cac_so": [
+    [
+     "31,4%",
+     "SHS 05/2026",
+     "shs0526"
+    ],
+    [
+     "44,35% (dự kiến 45,61%)",
+     "Báo Pháp luật 19/12/2026",
+     "bpl1226"
+    ]
+   ],
+   "ket_luan": "Dùng số mới hơn (12/2026). Chênh có thể do IJC góp thêm trong các đợt tăng vốn 2026; cần công bố của IJC để xác nhận."
+  },
+  {
+   "chi_tieu": "Cơ cấu nợ vay ngắn/dài hạn",
+   "cac_so": [
+    [
+     "ngắn hạn 9.433, dài hạn 16.909 (30/06/2026)",
+     "DNSE",
+     "dnse0926"
+    ],
+    [
+     "dài hạn 20.672,6, ngắn hạn suy ra 5.586,8 (30/09/2026)",
+     "Báo Pháp luật",
+     "bpl1026"
+    ]
+   ],
+   "ket_luan": "Hai kỳ khác nhau; tổng gần như không đổi nhưng dịch sang dài hạn, phù hợp việc tái cơ cấu bằng trái phiếu. Cần BCTC để xác nhận."
+  }
+ ],
+ "chua_co": [
+  "LNTT và LNST cổ đông công ty mẹ Q3/2026.",
+  "Vốn chủ sở hữu 30/09/2026 (hiện là số suy ra).",
+  "Tổng dư nợ trái phiếu đang lưu hành.",
+  "Tỷ lệ sở hữu tại Warrick và các công ty con khác (bệnh viện, trường học, UDJ...).",
+  "Tỷ lệ chính xác tại IJC, TDC, BCE từ thuyết minh BCTC."
+ ],
+ "rui_ro": [
+  {
+   "muc": "Nợ vay và chi phí lãi",
+   "noi_dung": "Nợ vay hơn 26.259 tỷ, bằng 114,1% vốn chủ; chi phí tài chính 9 tháng tăng gần 30%.",
+   "nguon": [
+    "bpl1026",
+    "vnb1026"
+   ]
+  },
+  {
+   "muc": "Dòng tiền kinh doanh âm",
+   "noi_dung": "Lưu chuyển tiền kinh doanh 9 tháng âm 2.615 tỷ, âm liên tục từ 2023.",
+   "nguon": [
+    "bpl1026"
+   ]
+  },
+  {
+   "muc": "Phụ thuộc liên doanh",
+   "noi_dung": "Không tính lãi liên doanh, liên kết, kết quả trước thuế 9 tháng có thể lỗ khoảng 644 tỷ.",
+   "nguon": [
+    "vnb1026"
+   ]
+  },
+  {
+   "muc": "Thanh khoản và tư cách đại chúng",
+   "noi_dung": "Cổ đông nhỏ nắm 4,56%; các đợt bán cổ phần ra ngoài năm 2025 bị hoãn hoặc không được thông qua.",
+   "nguon": [
+    "tt0626",
+    "dnse0926"
+   ]
+  }
+ ],
+ "gioi_thieu": "Nhà phát triển khu công nghiệp và đô thị lớn của TP.HCM (vùng Bình Dương cũ), tên cũ Tổng Công ty Đầu tư và Phát triển Công nghiệp (Becamex IDC). UBND TP.HCM nắm 95,44% vốn sau khi tỉnh Bình Dương nhập vào TP.HCM. Lợi nhuận dựa nhiều vào các liên doanh như VSIP; nợ vay hơn 26.000 tỷ đồng.",
+ "kiem_soat": {
+  "nhom": [
+   "ubnd"
+  ],
+  "ten_nhom": "UBND TP.HCM (Nhà nước)",
+  "chu_thich_co_dong": "Danh sách cổ đông chốt 25/05/2026.",
+  "nguon_co_dong": [
+   "tt0626",
+   "bpl0626"
+  ],
+  "ghi_chu": "9.221 cổ đông, nhóm cổ đông nhỏ chỉ nắm 4,56%, dưới ngưỡng 10% của Luật Chứng khoán; BCM giữ tư cách đại chúng theo quy định chuyển tiếp. Đề án giảm sở hữu nhà nước xuống trên 65% giai đoạn 2026–2030 bằng phát hành cổ phiếu ra công chúng.",
+  "nguon": [
+   "tt0626",
+   "dhcd26"
+  ]
+ },
+ "no_vay": {
+  "tieu_de": "Nợ vay và trái phiếu",
+  "chu_thich": "Nợ vay tăng đều; dòng tiền kinh doanh âm nhiều năm, công ty dùng trái phiếu riêng lẻ để cơ cấu lại vay ngân hàng.",
+  "co_cau": {
+   "ky": "30/09/2026",
+   "chu_thich": "Theo BCTC hợp nhất Q3/2026 do báo chí thuật lại.",
+   "nguon": [
+    "bpl1026",
+    "vnb1026"
+   ],
+   "dong": [
+    [
+     "Tổng nợ vay ngắn và dài hạn",
+     "26.259,4 tỷ",
+     [
+      "bpl1026"
+     ],
+     "cao",
+     false
+    ],
+    [
+     "Vay dài hạn",
+     "20.672,6 tỷ",
+     [
+      "bpl1026"
+     ],
+     "cao",
+     false
+    ],
+    [
+     "Vay ngắn hạn (tự tính)",
+     "5.586,8 tỷ",
+     [
+      "bpl1026"
+     ],
+     "trung_binh",
+     false
+    ],
+    [
+     "Nợ vay / vốn chủ sở hữu",
+     "114,1%",
+     [
+      "bpl1026"
+     ],
+     "cao",
+     true
+    ],
+    [
+     "Nợ vay 30/06/2026",
+     "26.343 tỷ (ngắn hạn 9.433; dài hạn 16.909)",
+     [
+      "dnse0926"
+     ],
+     "trung_binh",
+     false
+    ],
+    [
+     "Dư nợ vay ngân hàng và trái phiếu (công ty mẹ), cuối 2025",
+     "23.916 tỷ",
+     [
+      "dhcd26"
+     ],
+     "cao",
+     false
+    ]
+   ],
+   "ghi": "Cơ cấu ngắn/dài hạn 30/06 và 30/09 chênh nhiều; xem đối chiếu."
+  },
+  "chu_thich_tp": "Các lô trái phiếu riêng lẻ do báo chí nêu năm 2026.",
+  "nguon_tp": [
+   "bpl_tp",
+   "vnb1026"
+  ],
+  "trai_phieu": [
+   {
+    "ma": "BCMH2126005",
+    "loai": "Riêng lẻ",
+    "quy_mo": 2500,
+    "lai": "",
+    "dao_han": "15/09/2026",
+    "bao_dam": "Quyền sử dụng đất 7 lô tại phường Hòa Phú (Thủ Dầu Một cũ), định giá hơn 3.911 tỷ",
+    "trang_thai": "Đã tất toán 15/09/2026 (gốc 2.500 tỷ, lãi gần 69 tỷ)",
+    "nguon": [
+     "bpl_tp"
+    ]
+   },
+   {
+    "ma": "—",
+    "loai": "Riêng lẻ, phát hành 09/2026",
+    "quy_mo": 710,
+    "lai": "11%/năm hai kỳ đầu; sau đó tham chiếu + 4%, sàn 10,5%",
+    "dao_han": "3 năm",
+    "bao_dam": "Quyền sử dụng đất ở đô thị gần 8,1 ha, định giá hơn 1.016 tỷ",
+    "trang_thai": "Đang lưu hành; đã huy động 710 tỷ cuối 08 – giữa 09/2026",
+    "nguon": [
+     "bpl_tp",
+     "vnb1026"
+    ]
+   },
+   {
+    "ma": "—",
+    "loai": "Riêng lẻ, phương án 10/2026",
+    "quy_mo": 1200,
+    "lai": "12,5%/năm cố định bốn kỳ đầu",
+    "dao_han": "36 tháng",
+    "bao_dam": "Không có tài sản bảo đảm",
+    "trang_thai": "Chưa phát hành; HĐQT duyệt phương án 10/2026, tối đa 1.200 tỷ",
+    "nguon": [
+     "vnb1026"
+    ]
+   }
+  ]
+ }
+}
