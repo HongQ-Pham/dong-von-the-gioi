@@ -1,0 +1,1324 @@
+{
+ "phien_ban": "2026-12-22",
+ "ten": "Tổng Công ty CP Khoan và Dịch vụ Khoan Dầu khí",
+ "ma": "PVD",
+ "san": "HOSE",
+ "luu_y": "Chỉ dùng thông tin đã công bố công khai. Không phải khuyến nghị đầu tư.",
+ "nguon": {
+  "bpl1126": {
+   "ten": "Báo Pháp luật — PV Drilling (PVD): lợi nhuận quý III lao dốc 70% vì gánh nặng lãi vay",
+   "ngay": "03/11/2026",
+   "url": "https://doanhnhan.baophapluat.vn/pv-drilling-pvd-loi-nhuan-quy-iii-lao-doc-70-vi-ganh-nang-lai-vay.html",
+   "loai": "Báo chí"
+  },
+  "sb0826": {
+   "ten": "Stockbiz (dẫn BSC) — PVD: doanh thu tăng 25%, vì sao lợi nhuận của PV Drilling lại đi lùi?",
+   "ngay": "21/08/2026",
+   "url": "https://stockbiz.vn/tin-tuc/pvd-doanh-thu-tang-25-vi-sao-loi-nhuan-cua-pv-drilling-lai-di-lui/41517071",
+   "loai": "Tổng hợp thị trường"
+  },
+  "nqs0926": {
+   "ten": "Người Quan sát — Giàn khoan kín lịch năm 2026, PV Drilling (PVD) được dự báo lãi 1.200 tỷ đồng",
+   "ngay": "14/09/2026",
+   "url": "https://nguoiquansat.vn/gian-khoan-kin-lich-nam-2026-pv-drilling-pvd-duoc-du-bao-lai-1-200-ty-dong-316109.html",
+   "loai": "Báo chí"
+  },
+  "bpl0626": {
+   "ten": "Báo Pháp luật — PV Drilling (PVD) chốt quyền phát hành gần 372 triệu cổ phiếu thưởng, lợi nhuận quý I tăng bằng lần",
+   "ngay": "25/06/2026",
+   "url": "https://doanhnhan.baophapluat.vn/pv-drilling-pvd-chot-quyen-phat-hanh-gan-372-trieu-co-phieu-thuong-loi-nhuan-quy-i-tang-bang-lan.html",
+   "loai": "Báo chí"
+  },
+  "cafef0726": {
+   "ten": "CafeF — PV Drilling hoàn tất tăng vốn điều lệ vượt 9.200 tỷ đồng",
+   "ngay": "29/07/2026",
+   "url": "https://cafef.vn/pv-drilling-hoan-tat-tang-von-dieu-le-vuot-9200-ty-dong-188260729112248993.chn",
+   "loai": "Báo chí"
+  },
+  "bpl0426": {
+   "ten": "Báo Pháp luật — ĐHĐCĐ PV Drilling (PVD) 2026: lợi nhuận quý 1 tăng 104%, chốt phương án thưởng cổ phiếu tỷ lệ 66,9%",
+   "ngay": "21/04/2026",
+   "url": "https://doanhnhan.baophapluat.vn/dhdcd-pv-drilling-pvd-2026-loi-nhuan-quy-1-tang-104-chot-phuong-an-thuong-co-phieu-ty-le-66-9.html",
+   "loai": "Báo chí"
+  },
+  "bdt0426": {
+   "ten": "Báo Đầu tư — PV Drilling kiện toàn nhân sự cấp cao",
+   "ngay": "21/04/2026",
+   "url": "https://baodautu.vn/pv-drilling-kien-toan-nhan-su-cap-cao-d574823.html",
+   "loai": "Báo chí"
+  },
+  "sggp0426": {
+   "ten": "Sài Gòn Giải Phóng — PV Drilling đạt kết quả kinh doanh cao nhất trong một thập niên",
+   "ngay": "24/04/2026",
+   "url": "https://www.sggp.org.vn/pv-drilling-dat-ket-qua-kinh-doanh-cao-nhat-trong-mot-thap-nien-post849480.html",
+   "loai": "Báo chí"
+  },
+  "sggp0626": {
+   "ten": "Sài Gòn Giải Phóng — PV Drilling hoàn thành vượt kế hoạch 6 tháng đầu năm 2026",
+   "ngay": "24/06/2026",
+   "url": "https://www.sggp.org.vn/pv-drilling-hoan-thanh-vuot-ke-hoach-6-thang-dau-nam-2026-post858851.html",
+   "loai": "Báo chí"
+  },
+  "tcct0626": {
+   "ten": "Tạp chí Công Thương — PV Drilling (PVD): chuẩn bị có thêm giàn khoan mới, đón đầu nhu cầu khoan bùng nổ",
+   "ngay": "03/06/2026",
+   "url": "https://tapchicongthuong.vn/pv-drilling--pvd-chuan-bi-co-them-gian-khoan-moi--don-dau-nhu-cau-khoan-bung-no-522964.htm",
+   "loai": "Báo chí"
+  },
+  "tcct0526": {
+   "ten": "Tạp chí Công Thương — PV Drilling (PVD): cơ hội trong thách thức, đẩy mạnh mảng dịch vụ giếng khoan",
+   "ngay": "06/05/2026",
+   "url": "https://tapchicongthuong.vn/pv-drilling--pvd-co-hoi-trong-thach-thuc--day-manh-mang-dich-vu-gieng-khoan-515628.htm",
+   "loai": "Báo chí"
+  },
+  "nqs0726": {
+   "ten": "Người Quan sát — Doanh nghiệp dầu khí Việt Nam đưa giàn khoan từ châu Phi về nước, vận hành ngay trong năm 2027",
+   "ngay": "29/07/2026",
+   "url": "https://nguoiquansat.vn/doanh-nghiep-dau-khi-viet-nam-dua-gian-khoan-tu-chau-phi-ve-nuoc-van-hanh-ngay-trong-nam-2027-306996.html",
+   "loai": "Báo chí"
+  },
+  "inv0924": {
+   "ten": "The Investor — Dragon Capital-linked team no longer major shareholder of PV Drilling",
+   "ngay": "25/09/2024",
+   "url": "https://theinvestor.vn/dragon-capital-linked-team-no-longer-major-shareholder-of-pv-drilling-d12438.html",
+   "loai": "Báo chí"
+  },
+  "pvd9t25": {
+   "ten": "PV Drilling — PV Drilling nine-month net profit increased sharply year over year (kết quả 9T/2025)",
+   "ngay": "",
+   "url": "https://pvdrilling.com.vn/en-US/news/pv-drillings-news/pv-drilling-nine-month-net-profit-increased-sharply-year-over-year",
+   "loai": "Doanh nghiệp tự công bố"
+  },
+  "pvdbh": {
+   "ten": "PV Drilling — Trang giới thiệu PVD Baker Hughes",
+   "ngay": "",
+   "url": "https://www.pvdrilling.com.vn/en-US/pvd-baker-hughes-en",
+   "loai": "Doanh nghiệp tự công bố"
+  },
+  "pvdws": {
+   "ten": "PV Drilling — Trang giới thiệu PVD Well Services",
+   "ngay": "",
+   "url": "https://www.pvdrilling.com.vn/en-US/pvd-well-services-1",
+   "loai": "Doanh nghiệp tự công bố"
+  }
+ },
+ "thuc_the": [
+  {
+   "id": "pvd",
+   "ten": "Tổng Công ty CP Khoan và Dịch vụ Khoan Dầu khí",
+   "loai": "holding",
+   "ma": "PVD",
+   "san": "HOSE",
+   "nganh": "Dịch vụ khoan dầu khí",
+   "ngan": "PV Drilling",
+   "trungtam": true,
+   "mo_ta": "Vốn điều lệ khoảng 9.282 tỷ đồng sau đợt thưởng cổ phiếu tỷ lệ 66,9% (chốt quyền 15/07/2026)."
+  },
+  {
+   "id": "pvn",
+   "ten": "Tập đoàn Công nghiệp – Năng lượng Quốc gia Việt Nam (Petrovietnam, PVN)",
+   "loai": "nha_nuoc",
+   "ngan": "Petrovietnam",
+   "vai": "Cổ đông chi phối"
+  },
+  {
+   "id": "mtt",
+   "ten": "Mai Thế Toàn",
+   "loai": "ca_nhan",
+   "vai": "Chủ tịch HĐQT"
+  },
+  {
+   "id": "nxc",
+   "ten": "Nguyễn Xuân Cường",
+   "loai": "ca_nhan",
+   "vai": "Tổng Giám đốc"
+  },
+  {
+   "id": "ndh",
+   "ten": "Nguyễn Duyên Hiếu",
+   "loai": "ca_nhan",
+   "vai": "Thành viên HĐQT (TGĐ PVTrans)",
+   "an_vai": true
+  },
+  {
+   "id": "pvdbh",
+   "ten": "Công ty TNHH Liên doanh Kỹ thuật giếng khoan PV Drilling & Baker Hughes",
+   "loai": "cong_ty",
+   "ngan": "PVD Baker Hughes",
+   "mo_ta": "Thành lập 2011; dịch vụ kỹ thuật giếng khoan công nghệ cao."
+  },
+  {
+   "id": "bhn",
+   "ten": "Baker Hughes Nederland Holdings B.V.",
+   "loai": "holding",
+   "ngan": "Baker Hughes",
+   "nuoc_ngoai": true
+  },
+  {
+   "id": "pvdws",
+   "ten": "Công ty TNHH Dịch vụ Giếng khoan PVD (PVD Well Services)",
+   "loai": "cong_ty",
+   "ngan": "PVD Well Services",
+   "mo_ta": "Thành lập 26/11/2001; chạy ống chống, cho thuê dụng cụ khoan, kiểm soát chất rắn."
+  }
+ ],
+ "quan_he": [
+  {
+   "tu": "pvn",
+   "den": "pvd",
+   "loai": "so_huu",
+   "ty_le": 50.41,
+   "ngay": "25/09/2024",
+   "nguon": [
+    "inv0924"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Tỷ lệ do The Investor nêu năm 2024; chưa tìm được số cập nhật 2026. Đợt thưởng cổ phiếu 2026 chia đều theo tỷ lệ nên về nguyên tắc không làm đổi tỷ lệ."
+  },
+  {
+   "tu": "mtt",
+   "den": "pvd",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "21/04/2026",
+   "nguon": [
+    "bpl0426",
+    "bdt0426"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Tái đắc cử HĐQT nhiệm kỳ mới tại ĐHĐCĐ 21/04/2026.",
+   "chuc": "Chủ tịch HĐQT"
+  },
+  {
+   "tu": "nxc",
+   "den": "pvd",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "21/04/2026",
+   "nguon": [
+    "bpl0426",
+    "bdt0426",
+    "sggp0626"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Thành viên HĐQT, Tổng Giám đốc"
+  },
+  {
+   "tu": "ndh",
+   "den": "pvd",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "21/04/2026",
+   "nguon": [
+    "bpl0426",
+    "bdt0426"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Đang là Tổng Giám đốc PVTrans.",
+   "chuc": "Thành viên HĐQT (mới)"
+  },
+  {
+   "tu": "pvd",
+   "den": "pvdbh",
+   "loai": "so_huu",
+   "ty_le": 51,
+   "ngay": "không ghi ngày",
+   "nguon": [
+    "pvdbh"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Theo trang giới thiệu của PV Drilling."
+  },
+  {
+   "tu": "bhn",
+   "den": "pvdbh",
+   "loai": "so_huu",
+   "ty_le": 49,
+   "ngay": "không ghi ngày",
+   "nguon": [
+    "pvdbh"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Phần còn lại sau 51% của PV Drilling; trang không ghi trực tiếp.",
+   "cach_tinh": "100 − 51"
+  },
+  {
+   "tu": "pvd",
+   "den": "pvdws",
+   "loai": "so_huu",
+   "ty_le": null,
+   "ngay": "không ghi ngày",
+   "nguon": [
+    "pvdws"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Trang ghi là công ty con của PV Drilling, không nêu tỷ lệ."
+  }
+ ],
+ "tai_chinh": {
+  "chinh": [
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 9647,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+47,3%; khoảng 86% kế hoạch 11.185 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 560.1,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Giảm khoảng 17%; khoảng 70% kế hoạch 800 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 30433.7,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+7,5% so với đầu năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Nợ vay và thuê tài chính",
+    "gia_tri": 6231.5,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+41,3% so với đầu năm",
+    "cach_tinh": ""
+   }
+  ],
+  "quy": [
+   {
+    "ky": "Q1/2026",
+    "gia_tri": 3401.1,
+    "nguon": [
+     "bpl0626"
+    ],
+    "ghi": "+126,3%; CafeF ghi khoảng 3.538 tỷ"
+   },
+   {
+    "ky": "Q2/2026",
+    "gia_tri": 3028,
+    "nguon": [
+     "sb0826"
+    ],
+    "ghi": "+25%; Người Quan sát ghi 3.036 tỷ"
+   },
+   {
+    "ky": "Q3/2026",
+    "gia_tri": 3213.5,
+    "nguon": [
+     "bpl1126"
+    ],
+    "ghi": "+25%"
+   }
+  ],
+  "kqkd": [
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 3213.5,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+25%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Giá vốn hàng bán",
+    "gia_tri": 2803.1,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+42,9%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận gộp",
+    "gia_tri": 410.5,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−32,6%; biên gộp khoảng 12,8%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chi phí lãi vay",
+    "gia_tri": 83,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Tăng gần 79%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chi phí quản lý doanh nghiệp",
+    "gia_tri": 235.8,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+19,1%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lãi từ công ty liên doanh, liên kết",
+    "gia_tri": 63.7,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 81.7,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−70,5%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "LNST thuộc cổ đông công ty mẹ",
+    "gia_tri": 70.9,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−74,5%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 3028,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "sb0826"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+25%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận gộp",
+    "gia_tri": 544,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "sb0826"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+5%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chi phí lãi vay",
+    "gia_tri": 111,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "sb0826"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+139%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 179,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "nqs0926"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−28,5%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "LNST thuộc cổ đông công ty mẹ",
+    "gia_tri": 163,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "sb0826"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−32%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 3401.1,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1/2026",
+    "nguon": [
+     "bpl0626"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+126,3%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 400,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1/2026",
+    "nguon": [
+     "bpl0426"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn 400 tỷ\"; +104%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 300.05,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1/2026",
+    "nguon": [
+     "bpl0626",
+     "cafef0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+109,9%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 6429,
+    "don_vi": "tỷ đồng",
+    "ky": "6T/2026",
+    "nguon": [
+     "sb0826"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+63%; Người Quan sát ghi 6.437 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 479,
+    "don_vi": "tỷ đồng",
+    "ky": "6T/2026",
+    "nguon": [
+     "nqs0926"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+22%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "LNST thuộc cổ đông công ty mẹ",
+    "gia_tri": 469,
+    "don_vi": "tỷ đồng",
+    "ky": "6T/2026",
+    "nguon": [
+     "sb0826"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+19%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chi phí lãi vay",
+    "gia_tri": 177,
+    "don_vi": "tỷ đồng",
+    "ky": "6T/2026",
+    "nguon": [
+     "sb0826"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 9647,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+47,3%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 560.1,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Giảm khoảng 17% (9T/2025: 673 tỷ)",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "LNST thuộc cổ đông công ty mẹ",
+    "gia_tri": 540,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−19,4%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu kế hoạch",
+    "gia_tri": 11185,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2026",
+    "nguon": [
+     "bpl0426",
+     "bpl0626"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−3,2% so với 2025; giả định Brent 56 USD/thùng",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "LNST kế hoạch",
+    "gia_tri": 800,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2026",
+    "nguon": [
+     "bpl0426",
+     "bpl0626"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−24% so với 2025",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu",
+    "gia_tri": 11553,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "sggp0426"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Vượt 60% kế hoạch",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 1052,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "sggp0426",
+     "bpl0426"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Vượt 98% kế hoạch; cao nhất khoảng 10 năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu",
+    "gia_tri": 6945,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2025",
+    "nguon": [
+     "pvd9t25"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Nền so sánh",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 673,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2025",
+    "nguon": [
+     "pvd9t25"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Nền so sánh",
+    "cach_tinh": ""
+   }
+  ],
+  "can_doi": [
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 30433.7,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+7,5% so với đầu năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Nợ phải trả",
+    "gia_tri": 12958.6,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+15,6%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tiền và tương đương tiền",
+    "gia_tri": 1514,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Giảm 307,3 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Đầu tư nắm giữ đến ngày đáo hạn ngắn hạn",
+    "gia_tri": 1216,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+75,2%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Phải thu ngắn hạn",
+    "gia_tri": 5776.9,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Hàng tồn kho",
+    "gia_tri": 1930.5,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Nợ vay và thuê tài chính",
+    "gia_tri": 6231.5,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+41,3%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 29800,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "sb0826",
+     "nqs0926"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng / hơn\"",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Nợ phải trả",
+    "gia_tri": 12209,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "sb0826"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Nợ vay",
+    "gia_tri": 5474,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "sb0826",
+     "nqs0926"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tiền",
+    "gia_tri": 1317,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "sb0826"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 29542.2,
+    "don_vi": "tỷ đồng",
+    "ky": "31/03/2026",
+    "nguon": [
+     "bpl0626",
+     "cafef0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+4,4% (tăng 1.232,3 tỷ)",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Nợ phải trả",
+    "gia_tri": 12095,
+    "don_vi": "tỷ đồng",
+    "ky": "31/03/2026",
+    "nguon": [
+     "cafef0726"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn\"; +7,9%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tài sản cố định",
+    "gia_tri": 14468,
+    "don_vi": "tỷ đồng",
+    "ky": "31/03/2026",
+    "nguon": [
+     "cafef0726"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"; 49% tổng tài sản",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vốn điều lệ",
+    "gia_tri": 9282,
+    "don_vi": "tỷ đồng",
+    "ky": "07/2026",
+    "nguon": [
+     "cafef0726"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"; trước đợt thưởng 5.563 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Quỹ đầu tư phát triển",
+    "gia_tri": 3719,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "tcct0526",
+     "cafef0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Dùng toàn bộ để thưởng cổ phiếu",
+    "cach_tinh": ""
+   }
+  ],
+  "tinh_ra": [
+   {
+    "chi_tieu": "Vốn chủ sở hữu suy ra",
+    "gia_tri": 17475.1,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1126"
+    ],
+    "tin_cay": "trung_binh",
+    "cong_thuc": "30.433,7 − 12.958,6"
+   },
+   {
+    "chi_tieu": "Nợ vay / vốn chủ sở hữu suy ra",
+    "gia_tri": 0.36,
+    "don_vi": "lần",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1126"
+    ],
+    "tin_cay": "trung_binh",
+    "cong_thuc": "6.231,5 / 17.475,1"
+   },
+   {
+    "chi_tieu": "Tổng tài sản đầu năm suy ra",
+    "gia_tri": 28309.9,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "bpl0626"
+    ],
+    "tin_cay": "trung_binh",
+    "cong_thuc": "29.542,2 − 1.232,3"
+   },
+   {
+    "chi_tieu": "LNST 9T/2026 so cùng kỳ",
+    "gia_tri": -16.8,
+    "don_vi": "%",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1126",
+     "pvd9t25"
+    ],
+    "tin_cay": "trung_binh",
+    "cong_thuc": "560,1 / 673 − 1"
+   },
+   {
+    "chi_tieu": "Tỷ lệ hoàn thành kế hoạch LNST 9T/2026",
+    "gia_tri": 70,
+    "don_vi": "%",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1126"
+    ],
+    "tin_cay": "cao",
+    "cong_thuc": "560,1 / 800"
+   }
+  ]
+ },
+ "hoat_dong": [
+  {
+   "chi_tieu": "Hiệu suất sử dụng giàn khoan",
+   "gia_tri": 91,
+   "don_vi": "%",
+   "ky": "Q3/2026",
+   "nguon": [
+    "bpl1126"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Cùng kỳ 87%",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Số giàn thuê vận hành bình quân",
+   "gia_tri": 3.7,
+   "don_vi": "giàn",
+   "ky": "Q3/2026",
+   "nguon": [
+    "bpl1126"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Cùng kỳ 1,1 giàn",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Số giàn thuê vận hành bình quân",
+   "gia_tri": 3.1,
+   "don_vi": "giàn",
+   "ky": "6T/2026",
+   "nguon": [
+    "nqs0926"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Cùng kỳ 1,1 giàn",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Doanh thu mảng khoan",
+   "gia_tri": 1980,
+   "don_vi": "tỷ đồng",
+   "ky": "Q2/2026",
+   "nguon": [
+    "sb0826",
+    "nqs0926"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "+46%; biên gộp khoảng 12%",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Doanh thu dịch vụ kỹ thuật giếng khoan",
+   "gia_tri": 912,
+   "don_vi": "tỷ đồng",
+   "ky": "Q2/2026",
+   "nguon": [
+    "sb0826"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Biên gộp gần 31%",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Giá thuê giàn bình quân",
+   "gia_tri": 90000,
+   "don_vi": "USD/ngày",
+   "ky": "6T/2026",
+   "nguon": [
+    "sggp0626",
+    "bpl0426"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "\"Khoảng\"",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Số giàn khoan sở hữu",
+   "gia_tri": 8,
+   "don_vi": "giàn",
+   "ky": "07/2026",
+   "nguon": [
+    "tcct0626",
+    "nqs0726"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Sau khi nhận PV DRILLING X",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Vốn đầu tư kế hoạch",
+   "gia_tri": 4229,
+   "don_vi": "tỷ đồng",
+   "ky": "Năm 2026",
+   "nguon": [
+    "bpl0426"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Gồm giàn tự nâng đa năng (JU10, khoảng 2.252,5 tỷ), thiết bị HWU và thiết bị khác",
+   "cach_tinh": ""
+  }
+ ],
+ "su_kien": [
+  {
+   "ngay": "2025-09",
+   "noi_dung": "Giàn PV DRILLING VIII bắt đầu khai thác (phục vụ Vietsovpetro)",
+   "loai": "mo_rong",
+   "nguon": [
+    "tcct0626",
+    "sggp0426"
+   ]
+  },
+  {
+   "ngay": "2026-04",
+   "noi_dung": "Giàn PV DRILLING IX vào vận hành thương mại",
+   "loai": "mo_rong",
+   "nguon": [
+    "sggp0626",
+    "nqs0726"
+   ]
+  },
+  {
+   "ngay": "2026-04-21",
+   "noi_dung": "ĐHĐCĐ 2026: kế hoạch doanh thu 11.185 tỷ, LNST 800 tỷ; không chia cổ tức tiền 2025; thưởng cổ phiếu 66,9%; bầu HĐQT nhiệm kỳ mới",
+   "loai": "quan_tri",
+   "nguon": [
+    "bpl0426",
+    "bdt0426"
+   ]
+  },
+  {
+   "ngay": "2026-07-15",
+   "noi_dung": "Chốt quyền nhận cổ phiếu thưởng tỷ lệ 100:66,9 (khoảng 371,9 triệu cổ phiếu)",
+   "loai": "von",
+   "nguon": [
+    "bpl0626",
+    "cafef0726"
+   ]
+  },
+  {
+   "ngay": "2026-07-28",
+   "noi_dung": "Nhận quyền sở hữu giàn tự nâng dự kiến mang tên PV DRILLING X tại Namibia",
+   "loai": "mo_rong",
+   "nguon": [
+    "nqs0726"
+   ]
+  },
+  {
+   "ngay": "2026-07-29",
+   "noi_dung": "Hoàn tất phát hành cổ phiếu thưởng, vốn điều lệ lên khoảng 9.282 tỷ",
+   "loai": "von",
+   "nguon": [
+    "cafef0726"
+   ]
+  },
+  {
+   "ngay": "2026-11-03",
+   "noi_dung": "KQKD Q3/2026: LNST 81,7 tỷ, −70,5%; 9 tháng đạt khoảng 70% kế hoạch lợi nhuận",
+   "loai": "ket_qua",
+   "nguon": [
+    "bpl1126"
+   ]
+  }
+ ],
+ "doi_chieu": [
+  {
+   "chi_tieu": "Doanh thu Q1/2026",
+   "cac_so": [
+    [
+     "3.401,1 tỷ, +126,3%",
+     "Báo Pháp luật 25/06",
+     "bpl0626"
+    ],
+    [
+     "khoảng 3.538 tỷ, +105,2%",
+     "CafeF 29/07",
+     "cafef0726"
+    ],
+    [
+     "khoảng 3.500 tỷ, +130%",
+     "Báo Pháp luật 21/04 (ĐHĐCĐ)",
+     "bpl0426"
+    ]
+   ],
+   "ket_luan": "Dùng 3.401,1 tỷ vì khớp với 6T (6.429) − Q2 (3.028) của BSC; số 3.538 có thể là tổng doanh thu."
+  },
+  {
+   "chi_tieu": "Doanh thu và LNST Q2, 6T/2026",
+   "cac_so": [
+    [
+     "Q2 3.028 tỷ; 6T 6.429 tỷ",
+     "BSC qua Stockbiz",
+     "sb0826"
+    ],
+    [
+     "Q2 3.036 tỷ; 6T 6.437 tỷ",
+     "Người Quan sát",
+     "nqs0926"
+    ]
+   ],
+   "ket_luan": "Lệch 8 tỷ ở cả hai kỳ, có thể do khác dòng doanh thu; dùng số BSC cho biểu đồ."
+  },
+  {
+   "chi_tieu": "Tăng tổng tài sản nửa đầu 2026",
+   "cac_so": [
+    [
+     "Hơn 29.800 tỷ, +20% từ đầu năm",
+     "Người Quan sát",
+     "nqs0926"
+    ],
+    [
+     "Đầu năm khoảng 28.310 tỷ (tự tính từ số 31/03)",
+     "Báo Pháp luật",
+     "bpl0626"
+    ]
+   ],
+   "ket_luan": "29.800 / 28.310 chỉ tăng khoảng 5%; số +20% của Người Quan sát có thể là của nợ vay hoặc so cùng kỳ. Không dùng mức +20%."
+  },
+  {
+   "chi_tieu": "Nhiệm kỳ HĐQT mới",
+   "cac_so": [
+    [
+     "2026–2030",
+     "Báo Pháp luật",
+     "bpl0426"
+    ],
+    [
+     "2026–2031",
+     "Báo Đầu tư",
+     "bdt0426"
+    ]
+   ],
+   "ket_luan": "Chưa xác định; cần đối chiếu nghị quyết ĐHĐCĐ."
+  }
+ ],
+ "chua_co": [
+  "Danh sách cổ đông lớn và tỷ lệ của PVN cập nhật năm 2026 (đang dùng 50,41% từ 09/2024).",
+  "LNTT Q2, Q3 và 9T/2026.",
+  "Vốn chủ sở hữu công bố 30/09/2026 (đang là số suy ra).",
+  "Tỷ lệ sở hữu tại các công ty con, liên doanh khác (PVD Offshore, PVD Tech, PVD Logging, PVD Deepwater, Vietubes, BJ-PV Drilling…) và tỷ lệ tại PVD Well Services.",
+  "Giá mua giàn PV DRILLING X và PV DRILLING IX.",
+  "Báo cáo thường niên 2025 (không truy cập được bản phân tích Shinhan 12/03/2026)."
+ ],
+ "rui_ro": [
+  {
+   "muc": "Lãi vay tăng",
+   "noi_dung": "Khoản vay mua giàn PV DRILLING VIII, IX làm chi phí lãi vay quý III tăng gần 79%, kéo LNST quý giảm hơn 70%.",
+   "nguon": [
+    "bpl1126"
+   ]
+  },
+  {
+   "muc": "Biên lãi thấp của giàn đi thuê",
+   "noi_dung": "Số giàn thuê bình quân tăng lên 3,7; mảng khoan có biên gộp giảm mạnh.",
+   "nguon": [
+    "bpl1126"
+   ]
+  },
+  {
+   "muc": "Giàn hoạt động ít hơn kế hoạch",
+   "noi_dung": "Thời gian hoạt động thực tế của PV DRILLING V, VI và IX trong quý III thấp hơn kế hoạch; lãi chênh lệch tỷ giá giảm.",
+   "nguon": [
+    "bpl1126"
+   ]
+  },
+  {
+   "muc": "Giá dầu và giá thuê giàn",
+   "noi_dung": "Kế hoạch 2026 dựa trên Brent 56 USD/thùng và giá thuê khoảng 90.000 USD/ngày, thấp hơn mức cần để đóng giàn mới (khoảng 200.000 USD/ngày cho giàn khoảng 200 triệu USD).",
+   "nguon": [
+    "bpl0426"
+   ]
+  },
+  {
+   "muc": "Lịch khoan 2027 chưa kín",
+   "noi_dung": "PV DRILLING X dự kiến khoan từ Q2/2027 nhưng chưa có hợp đồng công bố.",
+   "nguon": [
+    "nqs0726"
+   ]
+  }
+ ],
+ "gioi_thieu": "Nhà thầu khoan dầu khí lớn nhất Việt Nam, thuộc Tập đoàn Dầu khí Việt Nam (PVN nắm khoảng 50,4%). Có đội giàn khoan tự nâng hoạt động ở Việt Nam, Malaysia, Indonesia, Brunei và mảng dịch vụ kỹ thuật giếng khoan. Năm 2026 công ty mở rộng mạnh: đưa PV DRILLING IX vào vận hành (04/2026), nhận giàn thứ tám PV DRILLING X (07/2026), thuê thêm giàn và tăng vốn điều lệ lên khoảng 9.282 tỷ đồng bằng cổ phiếu thưởng. Doanh thu 9T/2026 tăng gần một nửa nhưng lợi nhuận giảm vì lãi vay, khấu hao và biên lãi thấp của giàn đi thuê.",
+ "kiem_soat": {
+  "nhom": [
+   "pvn"
+  ],
+  "ten_nhom": "Petrovietnam (Nhà nước)",
+  "chu_thich_co_dong": "Tỷ lệ PVN theo The Investor 25/09/2024; chưa có danh sách cổ đông lớn 2026.",
+  "nguon_co_dong": [
+   "inv0924"
+  ],
+  "ghi_chu": "PVN nắm khoảng 50,4% nên chi phối PV Drilling. Các quỹ ngoại (nhóm Dragon Capital) từng xuống dưới 5% từ 09/2024. Chưa có tỷ lệ cập nhật của các cổ đông khác.",
+  "nguon": [
+   "inv0924"
+  ]
+ },
+ "no_vay": {
+  "tieu_de": "Nợ vay",
+  "chu_thich": "Nợ vay tăng nhanh để mua và tái khởi động PV DRILLING IX và X; phần lớn là vay dài hạn. Chưa thấy báo chí nêu trái phiếu đang lưu hành.",
+  "co_cau": {
+   "ky": "30/09/2026",
+   "chu_thich": "Theo BCTC hợp nhất Q3/2026 do Báo Pháp luật thuật lại; các kỳ trước theo CafeF, BSC.",
+   "nguon": [
+    "bpl1126",
+    "sb0826",
+    "cafef0726"
+   ],
+   "dong": [
+    [
+     "Vay và nợ thuê tài chính, 30/09/2026",
+     "6.231,5 tỷ (+41,3% từ đầu năm)",
+     [
+      "bpl1126"
+     ],
+     "cao",
+     false
+    ],
+    [
+     "Vay dài hạn, 30/09/2026",
+     "5.094,3 tỷ",
+     [
+      "bpl1126"
+     ],
+     "cao",
+     false
+    ],
+    [
+     "Vay và nợ thuê tài chính ngắn hạn, 30/09/2026",
+     "1.137,2 tỷ",
+     [
+      "bpl1126"
+     ],
+     "cao",
+     false
+    ],
+    [
+     "Nợ vay, 30/06/2026",
+     "5.474 tỷ",
+     [
+      "sb0826",
+      "nqs0926"
+     ],
+     "cao",
+     false
+    ],
+    [
+     "Nợ vay, 31/03/2026",
+     "khoảng 5.522 tỷ",
+     [
+      "cafef0726"
+     ],
+     "trung_binh",
+     false
+    ],
+    [
+     "Chi phí lãi vay Q3/2026",
+     "83 tỷ (tăng gần 79%)",
+     [
+      "bpl1126"
+     ],
+     "cao",
+     true
+    ],
+    [
+     "Chi phí lãi vay 6T/2026",
+     "khoảng 177 tỷ",
+     [
+      "sb0826"
+     ],
+     "trung_binh",
+     false
+    ]
+   ],
+   "ghi": "Chưa thấy nguồn nêu trái phiếu đang lưu hành."
+  },
+  "chu_thich_tp": "Chưa tìm được thông tin trái phiếu doanh nghiệp đang lưu hành.",
+  "nguon_tp": [],
+  "trai_phieu": []
+ }
+}

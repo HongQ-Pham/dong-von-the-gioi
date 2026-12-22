@@ -1,0 +1,1372 @@
+{
+ "phien_ban": "2026-12-22",
+ "ten": "Tổng Công ty Viglacera – CTCP",
+ "ma": "VGC",
+ "san": "HOSE",
+ "luu_y": "Chỉ dùng thông tin đã công bố công khai. Không phải khuyến nghị đầu tư.",
+ "nguon": {
+  "bpl1025": {
+   "ten": "Báo Pháp luật — Viglacera (VGC) lãi quý III tăng gấp 5,2 lần, mảng kính và gương chuyển từ lỗ sang lãi",
+   "ngay": "25/10/2026",
+   "url": "https://doanhnhan.baophapluat.vn/viglacera-vgc-lai-quy-iii-tang-gap-5-2-lan-mang-kinh-va-guong-chuyen-tu-lo-sang-lai.html",
+   "loai": "Báo chí"
+  },
+  "zn1024": {
+   "ten": "Znews — Viglacera lãi đột biến",
+   "ngay": "24/10/2026",
+   "url": "https://znews.vn/viglacera-lai-dot-bien-post1691719.html",
+   "loai": "Báo chí"
+  },
+  "vb1024": {
+   "ten": "Việt Báo (theo VietTimes) — Cho thuê khu công nghiệp bùng nổ, Viglacera báo lãi tăng 400%",
+   "ngay": "24/10/2026",
+   "url": "https://vietbao.vn/cho-thue-khu-cong-nghiep-bung-no-viglacera-bao-lai-tang-400-612890.html",
+   "loai": "Báo chí"
+  },
+  "bpl1126": {
+   "ten": "Báo Pháp luật — Viglacera (VGC) tiếp tục đóng một chi nhánh, đẩy mạnh tinh gọn bộ máy",
+   "ngay": "28/11/2026",
+   "url": "https://doanhnhan.baophapluat.vn/viglacera-vgc-tiep-tuc-dong-mot-chi-nhanh-day-manh-tinh-gon-bo-may.html",
+   "loai": "Báo chí"
+  },
+  "mk0726": {
+   "ten": "Mekong ASEAN — Viglacera lần đầu lãi hơn 1.000 tỷ đồng trong một quý",
+   "ngay": "28/07/2026",
+   "url": "https://mekongasean.vn/viglacera-la-n-da-u-lai-hon-1000-ty-do-ng-trong-mot-quy-57797.html",
+   "loai": "Báo chí"
+  },
+  "thcl0826": {
+   "ten": "Thương hiệu và Công luận — VGC ghi nhận 1.452,5 tỷ đồng lợi nhuận trước thuế sau 6 tháng",
+   "ngay": "01/08/2026",
+   "url": "https://thuonghieucongluan.com.vn/vgc-ghi-nhan-1-452-5-ty-dong-loi-nhuan-truoc-thue-sau-6-thang-a328836.html",
+   "loai": "Báo chí"
+  },
+  "bpl0726q": {
+   "ten": "Báo Pháp luật — Viglacera (VGC) ghi nhận doanh thu kỷ lục, hoàn thành 80% chỉ tiêu lợi nhuận năm",
+   "ngay": "29/07/2026",
+   "url": "https://doanhnhan.baophapluat.vn/viglacera-vgc-ghi-nhan-doanh-thu-ky-luc-hoan-thanh-80-chi-tieu-loi-nhuan-nam.html",
+   "loai": "Báo chí"
+  },
+  "nqs0726": {
+   "ten": "Người Quan sát — Viglacera (VGC) báo lãi quý II tăng 54%, mở rộng quỹ đất lên tới 6.000 ha",
+   "ngay": "29/07/2026",
+   "url": "https://nguoiquansat.vn/viglacera-vgc-bao-lai-quy-ii-tang-54-mo-rong-quy-dat-len-toi-6-000-ha-306968.html",
+   "loai": "Báo chí"
+  },
+  "qr_q1": {
+   "ten": "Quartr — Viglacera (VGC) Q1 2026 earnings summary",
+   "ngay": "24/04/2026",
+   "url": "https://quartr.com/events/viglacera-corporation-vgc-q1-2026_F9LpkLVt",
+   "loai": "Tổng hợp thị trường"
+  },
+  "qr_q4": {
+   "ten": "Quartr — Viglacera (VGC) Q4 2025 earnings summary",
+   "ngay": "27/01/2026",
+   "url": "https://quartr.com/events/viglacera-corporation-vgc-q4-2025_F9LpkLVO",
+   "loai": "Tổng hợp thị trường"
+  },
+  "bsc0626": {
+   "ten": "BSC — VGC: cập nhật KQKD quý I/2026 và ĐHĐCĐ 2026",
+   "ngay": "01/06/2026",
+   "url": "https://www.bsc.com.vn/en/bao-cao/15484-x-stock-vgc-51800-23-q1-2026-earnings-update-and-2026-agm",
+   "loai": "Công ty chứng khoán"
+  },
+  "kbsv0226": {
+   "ten": "KBSV — Báo cáo lần đầu VGC",
+   "ngay": "25/02/2026",
+   "url": "https://kbsec.com.vn/pic/Service/KBSV_VGC_Baocaolandau_250226.pdf",
+   "loai": "Công ty chứng khoán"
+  },
+  "tgd26": {
+   "ten": "Viglacera — Báo cáo của Ban Tổng giám đốc tại ĐHĐCĐ thường niên 2026",
+   "ngay": "04/2026",
+   "url": "https://www.viglacera.com.vn/storage/documents/quan-he-co-dong/dai-hoi-co-dong/20260403-7-bao-cao-cua-ban-tgd-tai-dhdcd-1.pdf",
+   "loai": "Doanh nghiệp tự công bố"
+  },
+  "mk0426": {
+   "ten": "Mekong ASEAN — Tổng giám đốc Viglacera: 'Sẽ vượt kế hoạch năm 2026, cổ đông cứ yên tâm'",
+   "ngay": "25/04/2026",
+   "url": "https://mekongasean.vn/to-ng-giam-doc-viglacera-se-vuot-ke-hoach-nam-2026-co-dong-cu-yen-tam-54534.html",
+   "loai": "Báo chí"
+  },
+  "ndt0426": {
+   "ten": "Nhà Đầu tư — Bộ Xây dựng sẽ lùi thời điểm thoái vốn Viglacera",
+   "ngay": "25/04/2026",
+   "url": "https://nhadautu.vn/bo-xay-dung-se-lui-thoi-diem-thoai-von-viglacera-d104604.html",
+   "loai": "Báo chí"
+  },
+  "bpl0426": {
+   "ten": "Báo Pháp luật — ĐHĐCĐ Viglacera (VGC) 2026: đề xuất lùi thời hạn thoái vốn nhà nước, chuẩn bị khởi công 900 ha khu công nghiệp",
+   "ngay": "27/04/2026",
+   "url": "https://doanhnhan.baophapluat.vn/dhdcd-viglacera-vgc-2026-de-xuat-lui-thoi-han-thoai-von-nha-nuoc-chuan-bi-khoi-cong-900-ha-khu-cong-nghiep.html",
+   "loai": "Báo chí"
+  },
+  "bpl0126": {
+   "ten": "Báo Pháp luật — Viglacera (VGC) đặt mục tiêu thận trọng: doanh thu đi ngang, lợi nhuận tăng nhẹ trong năm 2026",
+   "ngay": "02/01/2026",
+   "url": "https://doanhnhan.baophapluat.vn/viglacera-vgc-dat-muc-tieu-than-trong-doanh-thu-di-ngang-loi-nhuan-tang-nhe-trong-nam-2026-90366.html",
+   "loai": "Báo chí"
+  },
+  "bpl0726ct": {
+   "ten": "Báo Pháp luật — Viglacera (VGC) chi gần 1.000 tỷ đồng trả cổ tức tỷ lệ 22%, mở rộng quỹ đất khu công nghiệp xanh",
+   "ngay": "15/07/2026",
+   "url": "https://doanhnhan.baophapluat.vn/viglacera-vgc-chi-gan-1-000-ty-dong-tra-co-tuc-ty-le-22-mo-rong-quy-dat-khu-cong-nghiep-xanh.html",
+   "loai": "Báo chí"
+  },
+  "bpl0726pfg": {
+   "ten": "Báo Pháp luật — Viglacera (VGC) hoàn tất chuyển nhượng quyền sở hữu tại PFG",
+   "ngay": "17/07/2026",
+   "url": "https://doanhnhan.baophapluat.vn/viglacera-vgc-hoan-tat-chuyen-nhuong-quyen-so-huu-tai-pfg.html",
+   "loai": "Báo chí"
+  },
+  "bpl0626": {
+   "ten": "Báo Pháp luật — Rót hơn 660 tỷ đồng \"thâu tóm\" nội bộ, Viglacera (VGC) sang trang mới cho toàn bộ đế chế ngành kính",
+   "ngay": "10/06/2026",
+   "url": "https://doanhnhan.baophapluat.vn/rot-hon-660-ty-dong-thau-tom-noi-bo-viglacera-vgc-sang-trang-moi-cho-toan-bo-de-che-nganh-kinh.html",
+   "loai": "Báo chí"
+  },
+  "bpl0826": {
+   "ten": "Báo Pháp luật — Viglacera (VGC) có tân Tổng giám đốc",
+   "ngay": "01/08/2026",
+   "url": "https://doanhnhan.baophapluat.vn/viglacera-vgc-co-tan-tong-giam-doc.html",
+   "loai": "Báo chí"
+  },
+  "tcct0625": {
+   "ten": "Tạp chí Công Thương — Tổng công ty Viglacera kiện toàn nhân sự cấp cao",
+   "ngay": "11/06/2025",
+   "url": "https://tapchicongthuong.vn/tong-cong-ty-viglacera-kien-toan-nhan-su-cap-cao-141593.htm",
+   "loai": "Báo chí"
+  },
+  "gel_bpl": {
+   "ten": "Báo Pháp luật — Hạ tầng GELEX (GEL) chính thức được chấp thuận niêm yết HOSE, định giá doanh nghiệp vượt mốc 1 tỷ USD",
+   "ngay": "28/01/2026",
+   "url": "https://doanhnhan.baophapluat.vn/ha-tang-gelex-gel-chinh-thuc-duoc-chap-thuan-niem-yet-hose-dinh-gia-doanh-nghiep-vuot-moc-1-ty-usd.html",
+   "loai": "Báo chí"
+  }
+ },
+ "thuc_the": [
+  {
+   "id": "vgc",
+   "ten": "Tổng Công ty Viglacera – CTCP",
+   "loai": "holding",
+   "ma": "VGC",
+   "san": "HOSE",
+   "nganh": "Bất động sản khu công nghiệp, vật liệu xây dựng",
+   "ngan": "Viglacera",
+   "trungtam": true,
+   "mo_ta": "Hơn 448,3 triệu cổ phiếu lưu hành (07/2026); 21 công ty con trực tiếp và 18 công ty liên doanh, liên kết (cuối 2025)."
+  },
+  {
+   "id": "gel",
+   "ten": "CTCP Hạ tầng GELEX",
+   "loai": "holding",
+   "ma": "GEL",
+   "san": "HOSE",
+   "ngan": "Hạ tầng GELEX",
+   "mo_ta": "Thuộc hệ sinh thái GELEX; vốn điều lệ 8.900 tỷ đồng (890 triệu cổ phiếu niêm yết HOSE, 01/2026)."
+  },
+  {
+   "id": "bxd",
+   "ten": "Bộ Xây dựng (đại diện vốn nhà nước)",
+   "loai": "nha_nuoc",
+   "ngan": "Bộ Xây dựng"
+  },
+  {
+   "id": "tmh",
+   "ten": "Trần Mạnh Hữu",
+   "loai": "ca_nhan",
+   "vai": "Chủ tịch HĐQT"
+  },
+  {
+   "id": "tna",
+   "ten": "Trần Ngọc Anh",
+   "loai": "ca_nhan",
+   "vai": "Tổng Giám đốc (từ 01/08/2026)"
+  },
+  {
+   "id": "nat",
+   "ten": "Nguyễn Anh Tuấn",
+   "loai": "ca_nhan",
+   "vai": "Nguyên Tổng Giám đốc",
+   "an_vai": true
+  },
+  {
+   "id": "dvh",
+   "ten": "Đinh Văn Hiệp",
+   "loai": "ca_nhan",
+   "vai": "Thành viên HĐQT độc lập",
+   "an_vai": true
+  },
+  {
+   "id": "ntc",
+   "ten": "Nguyễn Thế Chinh",
+   "loai": "ca_nhan",
+   "vai": "Phó Tổng Giám đốc",
+   "an_vai": true
+  },
+  {
+   "id": "vfg",
+   "ten": "Công ty TNHH Kính nổi Việt Nam",
+   "loai": "cong_ty",
+   "ngan": "Kính nổi Việt Nam (VFG)"
+  },
+  {
+   "id": "pfg",
+   "ten": "Công ty TNHH Kính nổi Siêu trắng Phú Mỹ",
+   "loai": "cong_ty",
+   "ngan": "Kính Phú Mỹ (PFG)"
+  },
+  {
+   "id": "dsg",
+   "ten": "CTCP Kính Viglacera Đáp Cầu",
+   "loai": "cong_ty",
+   "ngan": "Kính Đáp Cầu (DSG)"
+  },
+  {
+   "id": "ldk",
+   "ten": "Công ty TNHH Lắp dựng Kính Viglacera",
+   "loai": "cong_ty",
+   "ngan": "Lắp dựng Kính (LDK)"
+  }
+ ],
+ "quan_he": [
+  {
+   "tu": "gel",
+   "den": "vgc",
+   "loai": "so_huu",
+   "ty_le": 50.21,
+   "ngay": "29/07/2026",
+   "nguon": [
+    "bpl0726ct",
+    "kbsv0226"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Dự kiến nhận khoảng 495 tỷ đồng cổ tức 2025; KBSV 02/2026 ghi 50,2%; Mekong ASEAN ghi \"hơn 50%\"."
+  },
+  {
+   "tu": "bxd",
+   "den": "vgc",
+   "loai": "so_huu",
+   "ty_le": 38.58,
+   "ngay": "29/07/2026",
+   "nguon": [
+    "bpl0726ct",
+    "kbsv0226",
+    "ndt0426"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Dự kiến nhận khoảng 380,5 tỷ đồng cổ tức 2025; thoái vốn lùi sang 2026–2030."
+  },
+  {
+   "tu": "tmh",
+   "den": "vgc",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "25/04/2026",
+   "nguon": [
+    "mk0426",
+    "bpl0426",
+    "tcct0625"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Được bầu Chủ tịch HĐQT sau ĐHĐCĐ 10/06/2025; trước đó là Trưởng Ban kiểm soát.",
+   "chuc": "Chủ tịch HĐQT"
+  },
+  {
+   "tu": "tna",
+   "den": "vgc",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "01/08/2026",
+   "nguon": [
+    "bpl0826"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Trước đó là Thành viên HĐQT kiêm Phó Tổng Giám đốc.",
+   "chuc": "Tổng Giám đốc"
+  },
+  {
+   "tu": "nat",
+   "den": "vgc",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "01/08/2026",
+   "nguon": [
+    "bpl0826",
+    "mk0426"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Thôi chức Tổng Giám đốc và người đại diện theo pháp luật từ 01/08/2026 theo nguyện vọng cá nhân.",
+   "chuc": "Tổng Giám đốc đến hết 31/07/2026"
+  },
+  {
+   "tu": "dvh",
+   "den": "vgc",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "25/04/2026",
+   "nguon": [
+    "mk0426",
+    "ndt0426"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Do Hạ tầng GELEX đề cử, thay ông Nguyễn Trọng Hiền; là Tổng Giám đốc CTCP Đầu tư KCN Dầu khí Long Sơn từ 02/2026.",
+   "chuc": "Thành viên HĐQT độc lập (nhiệm kỳ 2024–2029)"
+  },
+  {
+   "tu": "ntc",
+   "den": "vgc",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "16/07/2026",
+   "nguon": [
+    "bpl0826"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Trước đó là Giám đốc Ban Phát triển dự án bất động sản; bài không ghi rõ năm bổ nhiệm.",
+   "chuc": "Phó Tổng Giám đốc"
+  },
+  {
+   "tu": "vgc",
+   "den": "vfg",
+   "loai": "so_huu",
+   "ty_le": 100,
+   "ngay": "31/03/2026",
+   "nguon": [
+    "bpl0626",
+    "bpl0726pfg",
+    "kbsv0226"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "VGC góp thêm 660,1 tỷ, vốn điều lệ VFG từ hơn 512 lên hơn 1.172 tỷ (06/2026); nguồn chưa nêu tỷ lệ sau tăng vốn."
+  },
+  {
+   "tu": "vfg",
+   "den": "pfg",
+   "loai": "so_huu",
+   "ty_le": 65,
+   "ngay": "15/07/2026",
+   "nguon": [
+    "bpl0726pfg",
+    "bpl0626"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "VFG nhận toàn bộ 65% vốn PFG từ VGC (giá trị sổ sách 575,9 tỷ), hoàn tất 15/07/2026; PFG không còn là công ty con trực tiếp của VGC."
+  },
+  {
+   "tu": "vgc",
+   "den": "dsg",
+   "loai": "so_huu",
+   "ty_le": 86.4,
+   "ngay": "31/03/2026",
+   "nguon": [
+    "bpl0626",
+    "kbsv0226"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "DSG có vốn chủ sở hữu âm hơn 7 tỷ (BCTC kiểm toán 2025); giữa 05/2026 không còn đáp ứng điều kiện công ty đại chúng."
+  },
+  {
+   "tu": "vgc",
+   "den": "ldk",
+   "loai": "so_huu",
+   "ty_le": 100,
+   "ngay": "12/2025",
+   "nguon": [
+    "kbsv0226"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "KBSV ghi 100%; theo phương án tái cấu trúc 06/2026, DSG phải chuyển nhượng LDK ra ngoài hoặc cho VFG, nên chủ sở hữu trực tiếp chưa rõ."
+  }
+ ],
+ "tai_chinh": {
+  "chinh": [
+   {
+    "chi_tieu": "Doanh thu thuần hợp nhất",
+    "gia_tri": 11531,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1025",
+     "zn1024",
+     "vb1024"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+24%; đạt hơn 75% kế hoạch 15.300 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế hợp nhất",
+    "gia_tri": 1769,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1025",
+     "zn1024",
+     "vb1024"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Gần 1.769 tỷ\"; +85%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 26610,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1025",
+     "zn1024",
+     "vb1024"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+174 tỷ so với đầu năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vay và nợ thuê tài chính",
+    "gia_tri": 5251,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1025",
+     "zn1024"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"; −335 tỷ so với đầu năm",
+    "cach_tinh": ""
+   }
+  ],
+  "quy": [
+   {
+    "ky": "Q4/2025",
+    "gia_tri": 3978.0,
+    "nguon": [
+     "qr_q4"
+    ],
+    "ghi": "+6,7% (tự tính)"
+   },
+   {
+    "ky": "Q1/2026",
+    "gia_tri": 3274.2,
+    "nguon": [
+     "qr_q1",
+     "bsc0626"
+    ],
+    "ghi": "+15%"
+   },
+   {
+    "ky": "Q2/2026",
+    "gia_tri": 4462.5,
+    "nguon": [
+     "thcl0826",
+     "mk0726"
+    ],
+    "ghi": "+38%, cao kỷ lục"
+   },
+   {
+    "ky": "Q3/2026",
+    "gia_tri": 3795,
+    "nguon": [
+     "bpl1025",
+     "zn1024"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi": "\"Gần 3.795 tỷ\"; +17%"
+   }
+  ],
+  "kqkd": [
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 3795,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1025",
+     "zn1024"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "Cùng kỳ 3.254 tỷ; +17%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận gộp",
+    "gia_tri": 1209,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1025",
+     "zn1024"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+75%; biên gộp từ 21,3% lên 31,9%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận khác",
+    "gia_tri": 93.1,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1025",
+     "zn1024"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Cùng kỳ lỗ 1,28 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 616,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1025",
+     "zn1024",
+     "vb1024"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn 616 tỷ\"; gấp 5,2 lần (cùng kỳ 118 tỷ)",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu cho thuê hạ tầng KCN",
+    "gia_tri": 3271,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1025",
+     "zn1024"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "+40%; lãi gộp khoảng 1.855 tỷ, gần 54% tổng lãi gộp",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu gạch ốp lát",
+    "gia_tri": 3075,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1025",
+     "zn1024",
+     "vb1024"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+12%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu kính và gương",
+    "gia_tri": 2109,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1025",
+     "zn1024",
+     "vb1024"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+49%; từ lỗ gộp hơn 33 tỷ sang lãi gộp gần 186 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu sứ, sen vòi, phụ kiện",
+    "gia_tri": 983,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "vb1024"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu gạch, ngói",
+    "gia_tri": 730,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1025",
+     "zn1024"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"; −15%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 4462.5,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "thcl0826",
+     "mk0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+38%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 1036,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "mk0726",
+     "nqs0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+42%; lần đầu vượt 1.000 tỷ một quý",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 831.2,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "thcl0826",
+     "mk0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+54%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "LNST cổ đông công ty mẹ",
+    "gia_tri": 562.6,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "thcl0826",
+     "bpl0726q"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+28%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 1452.5,
+    "don_vi": "tỷ đồng",
+    "ky": "6T/2026",
+    "nguon": [
+     "thcl0826",
+     "mk0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+27%; 80% kế hoạch 1.820 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 1152,
+    "don_vi": "tỷ đồng",
+    "ky": "6T/2026",
+    "nguon": [
+     "thcl0826",
+     "mk0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+37%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "LNST cổ đông công ty mẹ",
+    "gia_tri": 778.3,
+    "don_vi": "tỷ đồng",
+    "ky": "6T/2026",
+    "nguon": [
+     "thcl0826",
+     "bpl0726q"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+3%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 416.0,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1/2026",
+    "nguon": [
+     "qr_q1"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Cùng kỳ 412,8 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "LNST cổ đông công ty mẹ",
+    "gia_tri": 215.7,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1/2026",
+    "nguon": [
+     "qr_q1",
+     "bsc0626"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "BSC: −33% so với cùng kỳ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 13315,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "kbsv0226",
+     "tgd26"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+10,5%; kế hoạch 14.437 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 2202,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "tgd26",
+     "bpl0426"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Đã kiểm toán; vượt 26% kế hoạch 1.743 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 1595,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "kbsv0226"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+34,3%; cổ đông mẹ 1.403 tỷ (+27%)",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Kế hoạch doanh thu hợp nhất",
+    "gia_tri": 15300,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2026",
+    "nguon": [
+     "tgd26",
+     "mk0426",
+     "ndt0426"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+15% so với 2025",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Kế hoạch lợi nhuận trước thuế hợp nhất",
+    "gia_tri": 1820,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2026",
+    "nguon": [
+     "tgd26",
+     "mk0426",
+     "bpl0426"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−17% so với 2025; công ty mẹ 1.200 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Cổ tức tiền mặt năm 2025",
+    "gia_tri": 22,
+    "don_vi": "%",
+    "ky": "Năm 2025",
+    "nguon": [
+     "bpl0726ct",
+     "ndt0426"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "2.200 đồng/cp, khoảng 986 tỷ; trả từ 28/08/2026",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Kế hoạch cổ tức tiền mặt",
+    "gia_tri": 10,
+    "don_vi": "%",
+    "ky": "Năm 2026",
+    "nguon": [
+     "mk0426"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   }
+  ],
+  "can_doi": [
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 26610,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1025",
+     "zn1024",
+     "vb1024"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Hàng tồn kho",
+    "gia_tri": 10413,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1025",
+     "zn1024"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn\"; +9%; khoảng 39% tổng tài sản; xem đối chiếu",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tiền và tương đương tiền",
+    "gia_tri": 918,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1025",
+     "zn1024"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"; đầu năm gần 2.374 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tiền gửi có kỳ hạn",
+    "gia_tri": 2600,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1025",
+     "zn1024"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn 2.600 tỷ\"",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng nợ phải trả",
+    "gia_tri": 14499,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1025",
+     "zn1024",
+     "vb1024"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−367 tỷ so với đầu năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vay và nợ thuê tài chính",
+    "gia_tri": 5251,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1025",
+     "zn1024"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 27670,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "mk0726",
+     "nqs0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+4,6% so với đầu năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Hàng tồn kho",
+    "gia_tri": 9851,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "mk0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Dở dang 7.149,5 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Đầu tư tài chính ngắn hạn",
+    "gia_tri": 2990,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "mk0726",
+     "nqs0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng nợ phải trả",
+    "gia_tri": 15929,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "mk0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+7%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu chưa thực hiện dài hạn",
+    "gia_tri": 2578,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "mk0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   }
+  ],
+  "tinh_ra": [
+   {
+    "chi_tieu": "Vốn chủ sở hữu suy ra",
+    "gia_tri": 12111,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1025",
+     "zn1024"
+    ],
+    "tin_cay": "trung_binh",
+    "cong_thuc": "26.610 − 14.499"
+   },
+   {
+    "chi_tieu": "Vay / vốn chủ sở hữu",
+    "gia_tri": 0.43,
+    "don_vi": "lần",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1025",
+     "zn1024"
+    ],
+    "tin_cay": "trung_binh",
+    "cong_thuc": "5.251 / 12.111"
+   },
+   {
+    "chi_tieu": "LNTT Q2/2026 suy ra",
+    "gia_tri": 1036.5,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "thcl0826",
+     "qr_q1"
+    ],
+    "tin_cay": "cao",
+    "cong_thuc": "6T 1.452,5 − Q1 416,0; khớp số 1.036 tỷ Mekong ASEAN nêu"
+   },
+   {
+    "chi_tieu": "Tỷ lệ hoàn thành kế hoạch doanh thu 9T/2026",
+    "gia_tri": 75.4,
+    "don_vi": "%",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1025",
+     "tgd26"
+    ],
+    "tin_cay": "cao",
+    "cong_thuc": "11.531 / 15.300"
+   },
+   {
+    "chi_tieu": "Doanh thu Q4/2025 kiểm tra",
+    "gia_tri": 3978,
+    "don_vi": "tỷ đồng",
+    "ky": "Q4/2025",
+    "nguon": [
+     "kbsv0226",
+     "bpl0126"
+    ],
+    "tin_cay": "cao",
+    "cong_thuc": "Năm 2025 13.315 − 9T/2025 9.337 = 3.978; khớp Quartr"
+   }
+  ],
+  "ten_quy": "Doanh thu thuần hợp nhất"
+ },
+ "hoat_dong": [
+  {
+   "chi_tieu": "Số khu công nghiệp",
+   "gia_tri": 19,
+   "don_vi": "KCN",
+   "ky": "07/2026",
+   "nguon": [
+    "nqs0726"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Tổng quỹ đất hơn 6.000 ha; KBSV 02/2026 ghi 20 KCN, hơn 5.966 ha",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Đất KCN đã cho thuê (ký)",
+   "gia_tri": 111,
+   "don_vi": "ha",
+   "ky": "04/2026",
+   "nguon": [
+    "bpl0726ct",
+    "bpl0726q"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Kế hoạch 125 ha, phấn đấu 150 ha năm 2026",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Đất KCN thương phẩm còn lại (11 KCN đang vận hành)",
+   "gia_tri": 707,
+   "don_vi": "ha",
+   "ky": "06/2026",
+   "nguon": [
+    "bsc0626"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "\"Khoảng\"; 6 KCN mới thêm khoảng 1.474 ha",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "KCN dự kiến khởi công",
+   "gia_tri": 900,
+   "don_vi": "ha",
+   "ky": "04/2026",
+   "nguon": [
+    "bpl0426"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Tây Phổ Yên 500 ha, Phù Ninh GĐ1 150 ha, KCN số 1 Hưng Yên 217 ha",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Chi phí dở dang KCN Thuận Thành GĐ I",
+   "gia_tri": 1724,
+   "don_vi": "tỷ đồng",
+   "ky": "30/06/2026",
+   "nguon": [
+    "nqs0726"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "\"Hơn\"",
+   "cach_tinh": ""
+  }
+ ],
+ "su_kien": [
+  {
+   "ngay": "2025-06-10",
+   "noi_dung": "ĐHĐCĐ bầu bổ sung ông Trần Mạnh Hữu vào HĐQT; sau đó ông được bầu làm Chủ tịch HĐQT",
+   "loai": "quan_tri",
+   "nguon": [
+    "tcct0625"
+   ]
+  },
+  {
+   "ngay": "2026-01-28",
+   "noi_dung": "CTCP Hạ tầng GELEX (cổ đông mẹ) được chấp thuận niêm yết 890 triệu cổ phiếu trên HOSE",
+   "loai": "co_dong",
+   "nguon": [
+    "gel_bpl"
+   ]
+  },
+  {
+   "ngay": "2026-04-25",
+   "noi_dung": "ĐHĐCĐ 2026: kế hoạch doanh thu 15.300 tỷ, LNTT 1.820 tỷ; cổ tức 2025 tiền mặt 22%; bầu ông Đinh Văn Hiệp vào HĐQT; đề xuất lùi thoái vốn nhà nước",
+   "loai": "quan_tri",
+   "nguon": [
+    "mk0426",
+    "ndt0426",
+    "bpl0426"
+   ]
+  },
+  {
+   "ngay": "2026-06-10",
+   "noi_dung": "HĐQT duyệt góp thêm 660,1 tỷ vào VFG để VFG nhận 65% vốn PFG",
+   "loai": "tai_cau_truc",
+   "nguon": [
+    "bpl0626"
+   ]
+  },
+  {
+   "ngay": "2026-07-15",
+   "noi_dung": "Hoàn tất chuyển 65% vốn PFG sang VFG",
+   "loai": "tai_cau_truc",
+   "nguon": [
+    "bpl0726pfg"
+   ]
+  },
+  {
+   "ngay": "2026-07-27",
+   "noi_dung": "Công bố BCTC Q2/2026: LNTT 1.036 tỷ, lần đầu vượt 1.000 tỷ một quý",
+   "loai": "ket_qua",
+   "nguon": [
+    "mk0726",
+    "nqs0726"
+   ]
+  },
+  {
+   "ngay": "2026-07-29",
+   "noi_dung": "Chốt danh sách nhận cổ tức tiền mặt 22% (khoảng 986 tỷ), trả từ 28/08/2026",
+   "loai": "co_tuc",
+   "nguon": [
+    "bpl0726ct"
+   ]
+  },
+  {
+   "ngay": "2026-08-01",
+   "noi_dung": "Ông Trần Ngọc Anh làm Tổng Giám đốc thay ông Nguyễn Anh Tuấn",
+   "loai": "quan_tri",
+   "nguon": [
+    "bpl0826"
+   ]
+  },
+  {
+   "ngay": "2026-10-24",
+   "noi_dung": "KQKD Q3/2026: doanh thu khoảng 3.795 tỷ, LNST hơn 616 tỷ, gấp 5,2 lần cùng kỳ",
+   "loai": "ket_qua",
+   "nguon": [
+    "bpl1025",
+    "zn1024",
+    "vb1024"
+   ]
+  },
+  {
+   "ngay": "2026-11-26",
+   "noi_dung": "HĐQT chấm dứt hoạt động chi nhánh Công ty Sứ Viglacera Mỹ Xuân (sau chi nhánh Đà Nẵng và Công ty Xây dựng Viglacera)",
+   "loai": "tai_cau_truc",
+   "nguon": [
+    "bpl1126"
+   ]
+  }
+ ],
+ "doi_chieu": [
+  {
+   "chi_tieu": "Kế hoạch doanh thu hợp nhất 2026",
+   "cac_so": [
+    [
+     "13.299 tỷ (dự thảo)",
+     "Báo Pháp luật 02/01/2026",
+     "bpl0126"
+    ],
+    [
+     "15.300 tỷ",
+     "Báo cáo Ban TGĐ tại ĐHĐCĐ 2026",
+     "tgd26"
+    ]
+   ],
+   "ket_luan": "Số 13.299 tỷ là kế hoạch sơ bộ đầu năm; ĐHĐCĐ 25/04/2026 thông qua 15.300 tỷ. Dùng 15.300 tỷ."
+  },
+  {
+   "chi_tieu": "Hàng tồn kho 30/09/2026",
+   "cac_so": [
+    [
+     "hơn 10.413 tỷ",
+     "Báo Pháp luật, Znews",
+     "zn1024"
+    ],
+    [
+     "10.245 tỷ (dở dang 7.291 tỷ)",
+     "Việt Báo theo VietTimes",
+     "vb1024"
+    ]
+   ],
+   "ket_luan": "Có thể khác nhau giữa giá gốc và giá trị thuần sau dự phòng; chưa có BCTC để xác nhận."
+  },
+  {
+   "chi_tieu": "Lợi nhuận trước thuế 2025",
+   "cac_so": [
+    [
+     "2.201 tỷ",
+     "KBSV",
+     "kbsv0226"
+    ],
+    [
+     "2.202 tỷ",
+     "Báo cáo Ban TGĐ",
+     "tgd26"
+    ]
+   ],
+   "ket_luan": "Lệch do làm tròn; dùng 2.202 tỷ."
+  },
+  {
+   "chi_tieu": "Tỷ lệ hoàn thành kế hoạch lợi nhuận 9T/2026",
+   "cac_so": [
+    [
+     "vượt khoảng 25% chỉ tiêu năm",
+     "Znews",
+     "zn1024"
+    ],
+    [
+     "80% sau 6 tháng (LNTT 1.452,5 / 1.820)",
+     "Người Quan sát",
+     "nqs0726"
+    ]
+   ],
+   "ket_luan": "Nguồn chưa nêu LNTT 9T/2026; \"vượt 25%\" ngụ ý LNTT 9T khoảng 2.275 tỷ nhưng chưa xác nhận, không đưa vào số chính."
+  }
+ ],
+ "chua_co": [
+  "Lợi nhuận trước thuế và LNST cổ đông công ty mẹ quý III và 9T/2026.",
+  "Vốn chủ sở hữu công bố tại 30/09/2026 (đang dùng số suy ra 12.111 tỷ).",
+  "Tỷ lệ GELEX (GEX) sở hữu tại CTCP Hạ tầng GELEX.",
+  "Danh sách đầy đủ HĐQT, Ban kiểm soát và Ban Tổng giám đốc 2026.",
+  "Danh sách công ty con, liên kết kèm tỷ lệ cập nhật 2026 (các công ty KCN, Viglacera Tiên Sơn, Hạ Long, Thăng Long…).",
+  "Lưu chuyển tiền tệ 9T/2026."
+ ],
+ "rui_ro": [
+  {
+   "muc": "Lợi nhuận theo chu kỳ bàn giao đất KCN",
+   "noi_dung": "Mảng cho thuê hạ tầng KCN tạo gần 54% lãi gộp 9 tháng; quý I/2026 bàn giao ít (khoảng 22 ha) làm doanh thu BĐS KCN giảm 41% và LNST cổ đông mẹ giảm 33%.",
+   "nguon": [
+    "zn1024",
+    "bsc0626"
+   ]
+  },
+  {
+   "muc": "Vốn đọng ở dự án dở dang",
+   "noi_dung": "Tồn kho hơn 10.000 tỷ (khoảng 39% tài sản), phần lớn là chi phí dở dang KCN như Thuận Thành, Sông Công II, Dốc Đá Trắng, Phú Hà, Vimariel (Cuba).",
+   "nguon": [
+    "zn1024",
+    "nqs0726",
+    "vb1024"
+   ]
+  },
+  {
+   "muc": "Cạnh tranh vật liệu xây dựng",
+   "noi_dung": "Gạch, kính, sứ chịu cạnh tranh từ doanh nghiệp trong nước và hàng nhập từ Trung Quốc, Ấn Độ, và phụ thuộc chu kỳ bất động sản; mảng gạch ngói 9 tháng giảm 15%.",
+   "nguon": [
+    "kbsv0226",
+    "bpl1025"
+   ]
+  },
+  {
+   "muc": "Thương mại toàn cầu và FDI",
+   "noi_dung": "Căng thẳng thương mại có thể làm chậm nhu cầu thuê đất KCN về dài hạn.",
+   "nguon": [
+    "kbsv0226"
+   ]
+  },
+  {
+   "muc": "Thoái vốn nhà nước kéo dài",
+   "noi_dung": "Kế hoạch thoái 38,58% vốn nhà nước chưa thực hiện, lùi sang 2026–2030; khó định giá dự án tại Cuba.",
+   "nguon": [
+    "ndt0426",
+    "mk0426"
+   ]
+  },
+  {
+   "muc": "Công ty con ngành kính yếu",
+   "noi_dung": "Kính Đáp Cầu (86,4%) có vốn chủ âm hơn 7 tỷ cuối 2025; đang tái cấu trúc mảng kính qua VFG.",
+   "nguon": [
+    "bpl0626"
+   ]
+  }
+ ],
+ "gioi_thieu": "Tổng công ty vật liệu xây dựng và hạ tầng khu công nghiệp ở Hà Nội, có 19–20 khu công nghiệp với tổng quỹ đất khoảng 6.000 ha, chủ yếu ở phía Bắc, cùng các mảng gạch ốp lát, kính, sứ vệ sinh, gạch ngói và nhà ở. CTCP Hạ tầng GELEX nắm 50,21% và là cổ đông chi phối; Bộ Xây dựng còn giữ 38,58%, việc thoái vốn nhà nước đã lùi sang giai đoạn 2026–2030. Năm 2026 lợi nhuận tăng mạnh nhờ bàn giao đất khu công nghiệp và mảng kính có lãi trở lại.",
+ "kiem_soat": {
+  "nhom": [
+   "gel"
+  ],
+  "ten_nhom": "CTCP Hạ tầng GELEX",
+  "chu_thich_co_dong": "Danh sách cổ đông nhận cổ tức 2025, ngày đăng ký cuối cùng 29/07/2026.",
+  "nguon_co_dong": [
+   "bpl0726ct",
+   "kbsv0226"
+  ],
+  "ghi_chu": "Hạ tầng GELEX nắm 50,21% nên chi phối; Bộ Xây dựng nắm 38,58%; cổ đông khác khoảng 11,2% (KBSV). Thoái vốn nhà nước theo kế hoạch 2024–2025 chưa làm, Bộ Xây dựng đề xuất xem xét lại trong 2026–2030, một phần vì khó định giá các dự án tại Cuba.",
+  "nguon": [
+   "bpl0726ct",
+   "kbsv0226",
+   "ndt0426"
+  ]
+ },
+ "no_vay": {
+  "tieu_de": "Nợ vay",
+  "chu_thich": "Nợ vay khoảng 5.250 tỷ, chia gần đều ngắn và dài hạn, giảm nhẹ trong 2026; vay/vốn chủ khoảng 0,43–0,48 lần.",
+  "co_cau": {
+   "ky": "30/09/2026",
+   "chu_thich": "Theo BCTC hợp nhất do báo chí và KBSV thuật lại.",
+   "nguon": [
+    "bpl1025",
+    "zn1024",
+    "mk0726",
+    "kbsv0226"
+   ],
+   "dong": [
+    [
+     "Vay và nợ thuê tài chính 30/09/2026",
+     "khoảng 5.251 tỷ (−335 tỷ từ đầu năm)",
+     [
+      "bpl1025",
+      "zn1024"
+     ],
+     "trung_binh",
+     false
+    ],
+    [
+     "Vay và nợ thuê tài chính 30/06/2026",
+     "5.539 tỷ (ngắn hạn 2.908, dài hạn 2.631)",
+     [
+      "mk0726"
+     ],
+     "cao",
+     false
+    ],
+    [
+     "Vay 31/12/2025",
+     "5.585 tỷ (ngắn hạn 2.713, dài hạn 2.872)",
+     [
+      "kbsv0226"
+     ],
+     "cao",
+     false
+    ],
+    [
+     "Nợ vay / vốn chủ sở hữu 31/12/2025",
+     "0,48 lần",
+     [
+      "kbsv0226"
+     ],
+     "cao",
+     false
+    ],
+    [
+     "Nợ vay / vốn chủ sở hữu 30/09/2026 (tự tính)",
+     "khoảng 0,43 lần",
+     [
+      "bpl1025"
+     ],
+     "trung_binh",
+     false
+    ]
+   ]
+  },
+  "chu_thich_tp": "Chưa thấy trái phiếu đang lưu hành trong nguồn đã đọc.",
+  "nguon_tp": [
+   "kbsv0226"
+  ],
+  "trai_phieu": []
+ }
+}
