@@ -1,0 +1,577 @@
+{
+ "phien_ban": "2026-12-22",
+ "ten": "Ngân hàng TMCP Kỹ Thương Việt Nam",
+ "ma": "TCB",
+ "san": "HOSE",
+ "luu_y": "Chỉ dùng thông tin đã công bố công khai. Không phải khuyến nghị đầu tư.",
+ "nguon": {
+  "tcb_q3": {
+   "ten": "Techcombank — Thông cáo kết quả kinh doanh quý 3/2026",
+   "ngay": "10/2026",
+   "url": "https://techcombank.com/thong-tin/thong-bao/ket-qua-kinh-doanh-quy-3-nam-2026",
+   "loai": "Doanh nghiệp tự công bố"
+  },
+  "dbnd1026": {
+   "ten": "Đại biểu Nhân dân — Lợi nhuận 9 tháng tiến sát 29.000 tỷ, Techcombank tiếp tục bứt phá",
+   "ngay": "21/10/2026",
+   "url": "https://daibieunhandan.vn/loi-nhuan-9-thang-tien-sat-29-000-ty-dong-techcombank-tiep-tuc-but-pha-10434999.html",
+   "loai": "Báo chí"
+  },
+  "dnhn0826": {
+   "ten": "Doanh nghiệp và Hội nhập — Cơ cấu cổ đông của Techcombank hiện ra sao",
+   "ngay": "28/08/2026",
+   "url": "https://doanhnghiephoinhap.vn/co-cau-co-dong-cua-techcombank-hien-ra-sao-147429.html",
+   "loai": "Báo chí"
+  },
+  "bpl0426": {
+   "ten": "Báo Pháp luật — ĐHĐCĐ Techcombank 2026",
+   "ngay": "25/04/2026",
+   "url": "https://doanhnhan.baophapluat.vn/dhdcd-techcombank-tcb-2026-von-dieu-le-lap-dinh-he-thong-quy-1-lai-8-900-ty-cung-muc-chia-co-tuc-khung-len-toi-67.html",
+   "loai": "Báo chí"
+  },
+  "tcb_q2": {
+   "ten": "Techcombank — Thông cáo kết quả kinh doanh quý 2/2026",
+   "ngay": "07/2026",
+   "url": "https://techcombank.com/content/dam/techcombank/public-site/documents/2q26-press-release-vie.pdf",
+   "loai": "Doanh nghiệp tự công bố"
+  },
+  "tcb_ar25": {
+   "ten": "Techcombank — Báo cáo thường niên 2025",
+   "ngay": "2026",
+   "url": "https://techcombank.com/content/dam/techcombank/public-site/documents/techcombank-bao-cao-thuong-nien-2025-vie-update.pdf",
+   "loai": "Doanh nghiệp tự công bố"
+  }
+ },
+ "thuc_the": [
+  {
+   "id": "tcb",
+   "ten": "Ngân hàng TMCP Kỹ Thương Việt Nam",
+   "loai": "ngan_hang",
+   "ma": "TCB",
+   "san": "HOSE",
+   "ngan": "Techcombank",
+   "trungtam": true,
+   "mo_ta": "ĐHĐCĐ 25/04/2026 duyệt tăng vốn điều lệ lên 113.738 tỷ đồng."
+  },
+  {
+   "id": "hha",
+   "ten": "Hồ Hùng Anh",
+   "loai": "ca_nhan",
+   "vai": "Chủ tịch HĐQT"
+  },
+  {
+   "id": "nttt",
+   "ten": "Nguyễn Thị Thanh Thủy",
+   "loai": "ca_nhan",
+   "vai": "Vợ ông Hồ Hùng Anh; cổ đông",
+   "an_vai": true
+  },
+  {
+   "id": "ham",
+   "ten": "Hồ Anh Minh",
+   "loai": "ca_nhan",
+   "vai": "Con ông Hồ Hùng Anh; cổ đông",
+   "an_vai": true
+  },
+  {
+   "id": "hta",
+   "ten": "Hồ Thủy Anh",
+   "loai": "ca_nhan",
+   "vai": "Con ông Hồ Hùng Anh; cổ đông",
+   "an_vai": true
+  },
+  {
+   "id": "masan",
+   "ten": "Nhóm Masan (CTCP Tập đoàn Masan và bên liên quan)",
+   "loai": "holding",
+   "ngan": "Nhóm Masan",
+   "mo_ta": "Gồm công ty thuộc Masan và ông Nguyễn Đăng Quang (Phó Chủ tịch HĐQT Techcombank)."
+  },
+  {
+   "id": "ndq",
+   "ten": "Nguyễn Đăng Quang",
+   "loai": "ca_nhan",
+   "vai": "Phó Chủ tịch HĐQT; Chủ tịch Masan"
+  },
+  {
+   "id": "ncs",
+   "ten": "Nguyễn Cảnh Sơn",
+   "loai": "ca_nhan",
+   "vai": "Phó Chủ tịch HĐQT",
+   "an_vai": true
+  },
+  {
+   "id": "jl",
+   "ten": "Jens Lottner",
+   "loai": "ca_nhan",
+   "vai": "Tổng Giám đốc"
+  },
+  {
+   "id": "tcbs",
+   "ten": "CTCP Chứng khoán Kỹ Thương (TCBS)",
+   "loai": "cong_ty",
+   "nganh": "Chứng khoán",
+   "ngan": "TCBS"
+  }
+ ],
+ "quan_he": [
+  {
+   "tu": "hha",
+   "den": "tcb",
+   "loai": "so_huu",
+   "ty_le": 1.1,
+   "ngay": "30/06/2026",
+   "nguon": [
+    "dnhn0826"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "nttt",
+   "den": "tcb",
+   "loai": "so_huu",
+   "ty_le": 4.9,
+   "ngay": "30/06/2026",
+   "nguon": [
+    "dnhn0826"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "ham",
+   "den": "tcb",
+   "loai": "so_huu",
+   "ty_le": 4.8,
+   "ngay": "30/06/2026",
+   "nguon": [
+    "dnhn0826"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "hta",
+   "den": "tcb",
+   "loai": "so_huu",
+   "ty_le": 4.8,
+   "ngay": "30/06/2026",
+   "nguon": [
+    "dnhn0826"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "masan",
+   "den": "tcb",
+   "loai": "so_huu",
+   "ty_le": 15.2,
+   "ngay": "07/2024",
+   "nguon": [
+    "dnhn0826"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Công bố cuối 07/2024 (lần cuối công bố cổ đông trên 1% trước Luật Các TCTD sửa đổi). SSI ghi 14,8%."
+  },
+  {
+   "tu": "ndq",
+   "den": "masan",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "",
+   "nguon": [
+    "dnhn0826"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Chủ tịch HĐQT Masan"
+  },
+  {
+   "tu": "ncs",
+   "den": "tcb",
+   "loai": "so_huu",
+   "ty_le": 0.5,
+   "ngay": "30/06/2026",
+   "nguon": [
+    "dnhn0826"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Vợ ông Sơn (bà Nguyễn Phương Hoa) nắm 2,14%."
+  },
+  {
+   "tu": "nttt",
+   "den": "hha",
+   "loai": "gia_dinh",
+   "ty_le": null,
+   "ngay": "",
+   "nguon": [
+    "dnhn0826"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Vợ"
+  },
+  {
+   "tu": "ham",
+   "den": "hha",
+   "loai": "gia_dinh",
+   "ty_le": null,
+   "ngay": "",
+   "nguon": [
+    "dnhn0826"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Con"
+  },
+  {
+   "tu": "hta",
+   "den": "hha",
+   "loai": "gia_dinh",
+   "ty_le": null,
+   "ngay": "",
+   "nguon": [
+    "dnhn0826"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Con"
+  },
+  {
+   "tu": "hha",
+   "den": "tcb",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "25/04/2026",
+   "nguon": [
+    "bpl0426"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Chủ tịch HĐQT"
+  },
+  {
+   "tu": "jl",
+   "den": "tcb",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "25/04/2026",
+   "nguon": [
+    "bpl0426"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Tổng Giám đốc"
+  },
+  {
+   "tu": "ndq",
+   "den": "tcb",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "",
+   "nguon": [
+    "dnhn0826"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Phó Chủ tịch HĐQT"
+  },
+  {
+   "tu": "ncs",
+   "den": "tcb",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "",
+   "nguon": [
+    "dnhn0826"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Phó Chủ tịch HĐQT"
+  },
+  {
+   "tu": "tcb",
+   "den": "tcbs",
+   "loai": "so_huu",
+   "ty_le": null,
+   "ngay": "2026",
+   "nguon": [
+    "dbnd1026"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Công ty con; tỷ lệ chưa có từ nguồn đã đọc. TCBS lãi trước thuế 5.700 tỷ trong 9 tháng 2026."
+  }
+ ],
+ "tai_chinh": {
+  "chinh": [
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 28900,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "dbnd1026",
+     "tcb_q3"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+23,7%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 1300000,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "dbnd1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+16,7% so với cùng kỳ; khoảng 1,3 triệu tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tiền gửi khách hàng",
+    "gia_tri": 692100,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "dbnd1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "CASA 35,5%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tỷ lệ nợ xấu",
+    "gia_tri": 1.36,
+    "don_vi": "%",
+    "ky": "30/09/2026",
+    "nguon": [
+     "dbnd1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Gồm ảnh hưởng CIC; không tính là 1,26%",
+    "cach_tinh": ""
+   }
+  ],
+  "quy": [
+   {
+    "ky": "Q1/2026",
+    "gia_tri": 8900,
+    "nguon": [
+     "bpl0426"
+    ],
+    "ghi": "+22,6%"
+   },
+   {
+    "ky": "Q2/2026",
+    "gia_tri": 9600,
+    "nguon": [
+     "dbnd1026",
+     "bpl0426"
+    ],
+    "cach_tinh": "= 9T (28.900) − Q1 (8.900) − Q3 (10.400)",
+    "tin_cay": "trung_binh"
+   },
+   {
+    "ky": "Q3/2026",
+    "gia_tri": 10400,
+    "nguon": [
+     "dbnd1026"
+    ],
+    "ghi": "+25,8%; cao nhất lịch sử"
+   }
+  ],
+  "kqkd": [
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 10400,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "dbnd1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+25,8%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "NIM",
+    "gia_tri": 3.5,
+    "don_vi": "%",
+    "ky": "Q3/2026",
+    "nguon": [
+     "dbnd1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Q2: 3,4%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng thu nhập hoạt động (TOI)",
+    "gia_tri": 45200,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "dbnd1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+17,1%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 28900,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "dbnd1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+23,7%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Hệ số an toàn vốn (CAR)",
+    "gia_tri": 15.0,
+    "don_vi": "%",
+    "ky": "30/09/2026",
+    "nguon": [
+     "dbnd1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   }
+  ],
+  "can_doi": [
+   {
+    "chi_tieu": "Cho vay khách hàng doanh nghiệp",
+    "gia_tri": 542400,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "dbnd1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+20% từ đầu năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Cho vay bán lẻ và SME",
+    "gia_tri": 419000,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "dbnd1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+12,7% từ đầu năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "CASA",
+    "gia_tri": 245900,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "dbnd1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "35,5% tiền gửi",
+    "cach_tinh": ""
+   }
+  ],
+  "tinh_ra": [
+   {
+    "chi_tieu": "Tổng cho vay khách hàng",
+    "cong_thuc": "542.400 + 419.000",
+    "ket_qua": 961400,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026"
+   }
+  ],
+  "ten_quy": "Lợi nhuận trước thuế"
+ },
+ "hoat_dong": [],
+ "su_kien": [
+  {
+   "ngay": "2026-04-25",
+   "noi_dung": "ĐHĐCĐ: cổ tức tiền 7% và cổ phiếu 60%, tăng vốn điều lệ lên 113.738 tỷ",
+   "loai": "quan_tri",
+   "nguon": [
+    "bpl0426"
+   ]
+  },
+  {
+   "ngay": "2026-10-21",
+   "noi_dung": "KQKD 9 tháng: LNTT 28.900 tỷ; Q3 lập kỷ lục 10.400 tỷ",
+   "loai": "ket_qua",
+   "nguon": [
+    "dbnd1026"
+   ]
+  }
+ ],
+ "doi_chieu": [
+  {
+   "chi_tieu": "Tỷ lệ của nhóm Masan",
+   "cac_so": [
+    [
+     "15,2%",
+     "Công bố của ngân hàng 07/2024",
+     "dnhn0826"
+    ],
+    [
+     "14,8%",
+     "SSI (dẫn lại)",
+     "dnhn0826"
+    ]
+   ],
+   "ket_luan": "Khác cách tính bên liên quan; chưa có số mới hơn 07/2024."
+  }
+ ],
+ "chua_co": [
+  "Danh sách cổ đông trên 1% sau 07/2024 (luật không còn bắt buộc công bố).",
+  "Tỷ lệ sở hữu tại TCBS sau IPO và tại Techcom Life, Techcom Capital.",
+  "Danh sách đầy đủ HĐQT 2026 (xem báo cáo thường niên 2025).",
+  "Kế hoạch lợi nhuận 2026 bằng số tuyệt đối."
+ ],
+ "rui_ro": [
+  {
+   "muc": "Nợ xấu tăng",
+   "noi_dung": "Tỷ lệ nợ xấu lên 1,36% cuối Q3/2026 từ 1,15% cuối Q2.",
+   "nguon": [
+    "dbnd1026"
+   ]
+  },
+  {
+   "muc": "Tập trung cho vay doanh nghiệp lớn",
+   "noi_dung": "Cho vay doanh nghiệp tăng 20% từ đầu năm, nhanh hơn bán lẻ; báo chí nêu giải ngân mạnh cho dự án hạ tầng và bên liên quan hệ sinh thái.",
+   "nguon": [
+    "dbnd1026",
+    "dnhn0826"
+   ]
+  }
+ ],
+ "gioi_thieu": "Ngân hàng tư nhân lớn nhất về lợi nhuận, mạnh về tiền gửi không kỳ hạn (CASA) và hệ sinh thái chứng khoán TCBS. Gia đình Chủ tịch Hồ Hùng Anh nắm gần 20%; nhóm Masan khoảng 15%. Năm 2026 tăng vốn mạnh qua cổ tức cổ phiếu 60%.",
+ "kiem_soat": {
+  "nhom": [
+   "hha",
+   "nttt",
+   "ham",
+   "hta"
+  ],
+  "ten_nhom": "Gia đình ông Hồ Hùng Anh",
+  "chu_thich_co_dong": "Tỷ lệ tại 30/06/2026.",
+  "nguon_co_dong": [
+   "dnhn0826"
+  ],
+  "ghi_chu": "Cả gia đình ông Hồ Hùng Anh (gồm thêm con Hồ Minh Anh khoảng 2% và em vợ khoảng 1,9%) nắm khoảng 19,75%. Cộng nhóm Masan (≈15%) thì hai nhóm sáng lập nắm khoảng 35%. Từ 07/2024 ngân hàng không còn phải công bố danh sách cổ đông trên 1%.",
+  "nguon": [
+   "dnhn0826"
+  ]
+ },
+ "no_vay": null
+}

@@ -1,0 +1,278 @@
+{
+ "phien_ban": "2026-12-22",
+ "ten": "CTCP Vincom Retail",
+ "ma": "VRE",
+ "san": "HOSE",
+ "luu_y": "Chỉ dùng thông tin đã công bố công khai. Không phải khuyến nghị đầu tư.",
+ "nguon": {
+  "tcbs0926": {
+   "ten": "TCBS — Báo cáo phân tích lần đầu VIC (cơ cấu sở hữu công ty con tại 31/03/2026)",
+   "ngay": "29/09/2026",
+   "url": "https://www.tcbs.com.vn/wp-content/uploads/2026/09/20260929_VIC_Initiation_Report.pdf",
+   "loai": "Công ty chứng khoán"
+  },
+  "bpl1026": {
+   "ten": "Báo Pháp luật — Vincom Retail báo lãi 9 tháng 4.737 tỷ, hoàn thành 88% chỉ tiêu 2026",
+   "ngay": "30/10/2026",
+   "url": "https://doanhnhan.baophapluat.vn/vincom-retail-vre-bao-lai-9-thang-dat-4-737-ty-dong-hoan-thanh-88-chi-tieu-nam-2026.html",
+   "loai": "Báo chí"
+  },
+  "tcbs_vre": {
+   "ten": "TCBS — Báo cáo phân tích chi tiết VRE",
+   "ngay": "06/2026",
+   "url": "https://www.tcbs.com.vn/wp-content/uploads/2026/06/VRE_Bao_cao_phan_tich_chi_tiet_EN.pdf",
+   "loai": "Công ty chứng khoán"
+  }
+ },
+ "thuc_the": [
+  {
+   "id": "vic",
+   "ten": "Tập đoàn Vingroup – CTCP",
+   "loai": "holding",
+   "ma": "VIC",
+   "ngan": "Vingroup"
+  },
+  {
+   "id": "pnv",
+   "ten": "Phạm Nhật Vượng",
+   "loai": "ca_nhan",
+   "vai": "Chủ tịch HĐQT Vingroup; người sáng lập"
+  },
+  {
+   "id": "vre",
+   "ten": "CTCP Vincom Retail",
+   "loai": "cong_ty",
+   "ma": "VRE",
+   "san": "HOSE",
+   "nganh": "Cho thuê trung tâm thương mại",
+   "ngan": "Vincom Retail",
+   "trungtam": true
+  }
+ ],
+ "quan_he": [
+  {
+   "tu": "pnv",
+   "den": "vic",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "",
+   "nguon": [
+    "tcbs0926"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Chủ tịch HĐQT Vingroup"
+  },
+  {
+   "tu": "vic",
+   "den": "vre",
+   "loai": "so_huu",
+   "ty_le": 18.8,
+   "ngay": "31/03/2026",
+   "nguon": [
+    "tcbs0926"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Theo bảng công ty con trong báo cáo TCBS về VIC; chưa đối chiếu được với danh sách cổ đông của VRE. Tỷ lệ này thấp hơn nhiều so với các năm trước, có thể chỉ tính sở hữu trực tiếp."
+  }
+ ],
+ "tai_chinh": {
+  "chinh": [
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 7041,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+7,9%; 72% kế hoạch",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 4737,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+25,1%; 88% kế hoạch",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu cho thuê và dịch vụ",
+    "gia_tri": 2285,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Hơn 96% doanh thu",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lượt khách trung tâm thương mại",
+    "gia_tri": 171.1,
+    "don_vi": "triệu lượt",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+8,5%",
+    "cach_tinh": ""
+   }
+  ],
+  "quy": [
+   {
+    "ky": "6T/2026",
+    "gia_tri": 4667,
+    "so_quy": 2,
+    "nguon": [
+     "bpl1026"
+    ],
+    "cach_tinh": "= 9T (7.041) − Q3 (2.374)",
+    "tin_cay": "trung_binh"
+   },
+   {
+    "ky": "Q3/2026",
+    "gia_tri": 2374,
+    "nguon": [
+     "bpl1026"
+    ],
+    "ghi": "+5,5%"
+   }
+  ],
+  "kqkd": [
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 2374,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+5,5%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 1522,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+10,6%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 7041,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 4737,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   }
+  ],
+  "can_doi": [],
+  "tinh_ra": [
+   {
+    "chi_tieu": "Biên lợi nhuận ròng 9 tháng",
+    "cong_thuc": "4.737 / 7.041",
+    "ket_qua": 67.3,
+    "don_vi": "%",
+    "ky": "9T/2026"
+   }
+  ]
+ },
+ "hoat_dong": [
+  {
+   "chi_tieu": "Lượt khách trung tâm thương mại",
+   "gia_tri": 171.1,
+   "don_vi": "triệu lượt",
+   "ky": "9T/2026",
+   "nguon": [
+    "bpl1026"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "+8,5%",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Lượt khách khối phố thương mại",
+   "gia_tri": 20.4,
+   "don_vi": "triệu lượt",
+   "ky": "9T/2026",
+   "nguon": [
+    "bpl1026"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "+14,5%",
+   "cach_tinh": ""
+  }
+ ],
+ "su_kien": [
+  {
+   "ngay": "2026-10-30",
+   "noi_dung": "KQKD 9 tháng: LNST 4.737 tỷ, đạt 88% kế hoạch",
+   "loai": "ket_qua",
+   "nguon": [
+    "bpl1026"
+   ]
+  }
+ ],
+ "doi_chieu": [],
+ "chua_co": [
+  "Tỷ lệ sở hữu của Vingroup đối chiếu từ báo cáo quản trị VRE.",
+  "Tổng tài sản, số trung tâm thương mại, tỷ lệ lấp đầy.",
+  "Lãnh đạo 2026."
+ ],
+ "rui_ro": [
+  {
+   "muc": "Phụ thuộc hệ sinh thái",
+   "noi_dung": "Mặt bằng mới chủ yếu nằm trong các đại dự án của Vinhomes.",
+   "nguon": [
+    "bpl1026"
+   ]
+  }
+ ],
+ "gioi_thieu": "Chủ sở hữu và vận hành chuỗi trung tâm thương mại Vincom, doanh thu cho thuê chiếm hơn 96%. Lợi nhuận ổn định, tăng 25% trong 9 tháng 2026.",
+ "kiem_soat": {
+  "nhom": [
+   "vic"
+  ],
+  "ten_nhom": "Tập đoàn Vingroup",
+  "chu_thich_co_dong": "Theo TCBS, tại 31/03/2026.",
+  "nguon_co_dong": [
+   "tcbs0926"
+  ],
+  "ghi_chu": "Cần đối chiếu tỷ lệ Vingroup (trực tiếp và gián tiếp) với báo cáo quản trị VRE.",
+  "nguon": [
+   "tcbs0926"
+  ]
+ },
+ "no_vay": null
+}

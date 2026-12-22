@@ -1,0 +1,352 @@
+{
+ "phien_ban": "2026-12-22",
+ "ten": "CTCP Vinhomes",
+ "ma": "VHM",
+ "san": "HOSE",
+ "luu_y": "Chỉ dùng thông tin đã công bố công khai. Không phải khuyến nghị đầu tư.",
+ "nguon": {
+  "tcbs0926": {
+   "ten": "TCBS — Báo cáo phân tích lần đầu VIC (cơ cấu sở hữu công ty con tại 31/03/2026)",
+   "ngay": "29/09/2026",
+   "url": "https://www.tcbs.com.vn/wp-content/uploads/2026/09/20260929_VIC_Initiation_Report.pdf",
+   "loai": "Công ty chứng khoán"
+  },
+  "bpl1026": {
+   "ten": "Báo Pháp luật — Vinhomes: lợi nhuận 9 tháng vượt 75.000 tỷ, gấp gần 5 lần",
+   "ngay": "30/10/2026",
+   "url": "https://doanhnhan.baophapluat.vn/vinhomes-vhm-loi-nhuan-9-thang-vuot-75-000-ty-dong-gap-gan-5-lan-cung-ky.html",
+   "loai": "Báo chí"
+  },
+  "cafef1226": {
+   "ten": "CafeF — Vinhomes lên kế hoạch phát hành 9.000 tỷ trái phiếu",
+   "ngay": "12/2026",
+   "url": "https://cafef.vn/vinhomes-len-ke-hoach-phat-hanh-9000-ty-dong-trai-phieu-188261214115711942.chn",
+   "loai": "Báo chí"
+  },
+  "vb_cc": {
+   "ten": "Vietbao — Vinhomes lập công ty con gần 3.700 tỷ để kinh doanh bất động sản",
+   "ngay": "12/2026",
+   "url": "https://vietbao.vn/vinhomes-lap-cong-ty-con-gan-3700-ty-de-kinh-doanh-bat-dong-san-617628.html",
+   "loai": "Báo chí"
+  }
+ },
+ "thuc_the": [
+  {
+   "id": "vic",
+   "ten": "Tập đoàn Vingroup – CTCP",
+   "loai": "holding",
+   "ma": "VIC",
+   "ngan": "Vingroup"
+  },
+  {
+   "id": "pnv",
+   "ten": "Phạm Nhật Vượng",
+   "loai": "ca_nhan",
+   "vai": "Chủ tịch HĐQT Vingroup; người sáng lập"
+  },
+  {
+   "id": "vhm",
+   "ten": "CTCP Vinhomes",
+   "loai": "cong_ty",
+   "ma": "VHM",
+   "san": "HOSE",
+   "nganh": "Bất động sản nhà ở, khu đô thị",
+   "ngan": "Vinhomes",
+   "trungtam": true
+  }
+ ],
+ "quan_he": [
+  {
+   "tu": "pnv",
+   "den": "vic",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "",
+   "nguon": [
+    "tcbs0926"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Chủ tịch HĐQT Vingroup"
+  },
+  {
+   "tu": "vic",
+   "den": "vhm",
+   "loai": "so_huu",
+   "ty_le": 73.5,
+   "ngay": "31/03/2026",
+   "nguon": [
+    "tcbs0926"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  }
+ ],
+ "tai_chinh": {
+  "chinh": [
+   {
+    "chi_tieu": "Doanh thu thuần hợp nhất",
+    "gia_tri": 202586,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+302%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế hợp nhất",
+    "gia_tri": 75059,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+390%; vượt kế hoạch lợi nhuận năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 1339199,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+69% từ đầu năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh số chưa ghi nhận",
+    "gia_tri": 185600,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   }
+  ],
+  "quy": [
+   {
+    "ky": "6T/2026",
+    "gia_tri": 117222,
+    "so_quy": 2,
+    "nguon": [
+     "bpl1026"
+    ],
+    "cach_tinh": "= 9T (202.586) − Q3 (85.364)",
+    "tin_cay": "trung_binh"
+   },
+   {
+    "ky": "Q3/2026",
+    "gia_tri": 85364,
+    "nguon": [
+     "bpl1026"
+    ],
+    "ghi": "+420%"
+   }
+  ],
+  "kqkd": [
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 85364,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+420%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận gộp",
+    "gia_tri": 51490,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Biên gộp 60,3%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 23021,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+419%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu gồm hợp tác kinh doanh và bán buôn",
+    "gia_tri": 232593,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "≈82% kế hoạch năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 75059,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   }
+  ],
+  "can_doi": [
+   {
+    "chi_tieu": "Vốn chủ sở hữu",
+    "gia_tri": 307792,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+24%",
+    "cach_tinh": ""
+   }
+  ],
+  "tinh_ra": []
+ },
+ "hoat_dong": [
+  {
+   "chi_tieu": "Doanh số bán hàng",
+   "gia_tri": 219600,
+   "don_vi": "tỷ đồng",
+   "ky": "9T/2026",
+   "nguon": [
+    "bpl1026"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "+35%",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Doanh số bán hàng",
+   "gia_tri": 71500,
+   "don_vi": "tỷ đồng",
+   "ky": "Q3/2026",
+   "nguon": [
+    "bpl1026"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "cach_tinh": ""
+  }
+ ],
+ "su_kien": [
+  {
+   "ngay": "2026-10-30",
+   "noi_dung": "KQKD 9 tháng: LNST 75.059 tỷ, gấp gần 5 lần",
+   "loai": "ket_qua",
+   "nguon": [
+    "bpl1026"
+   ]
+  },
+  {
+   "ngay": "2026-12",
+   "noi_dung": "Kế hoạch phát hành 9.000 tỷ trái phiếu; lập công ty con gần 3.700 tỷ",
+   "loai": "von",
+   "nguon": [
+    "cafef1226",
+    "vb_cc"
+   ]
+  }
+ ],
+ "doi_chieu": [],
+ "chua_co": [
+  "Lợi nhuận sau thuế thuộc cổ đông công ty mẹ.",
+  "Kế hoạch 2026 bằng số tuyệt đối.",
+  "Cổ đông khác ngoài Vingroup (khối ngoại, quỹ).",
+  "Chủ tịch HĐQT, Tổng Giám đốc 2026.",
+  "Danh sách trái phiếu đang lưu hành."
+ ],
+ "rui_ro": [
+  {
+   "muc": "Tổng tài sản phình nhanh",
+   "noi_dung": "Tổng tài sản tăng 69% trong 9 tháng, phần lớn là hàng tồn kho và phải thu dự án.",
+   "nguon": [
+    "bpl1026"
+   ]
+  },
+  {
+   "muc": "Giao dịch với hệ sinh thái Vingroup",
+   "noi_dung": "Doanh thu có phần hợp tác kinh doanh và bán buôn; cần thuyết minh bên liên quan để đánh giá.",
+   "nguon": [
+    "bpl1026"
+   ]
+  }
+ ],
+ "gioi_thieu": "Nhà phát triển bất động sản nhà ở lớn nhất Việt Nam, công ty con của Vingroup (73,5%). Năm 2026 lợi nhuận tăng gần 5 lần nhờ bàn giao các đại dự án; doanh số đã bán chưa ghi nhận 185.600 tỷ.",
+ "kiem_soat": {
+  "nhom": [
+   "vic"
+  ],
+  "ten_nhom": "Tập đoàn Vingroup",
+  "chu_thich_co_dong": "Theo TCBS, tại 31/03/2026.",
+  "nguon_co_dong": [
+   "tcbs0926"
+  ],
+  "ghi_chu": "Vingroup nắm 73,5%; ông Phạm Nhật Vượng kiểm soát Vingroup. Xem hồ sơ VIC để biết chuỗi sở hữu phía trên.",
+  "nguon": [
+   "tcbs0926"
+  ]
+ },
+ "no_vay": {
+  "chu_thich": "Nợ vay chủ yếu là trái phiếu và vay ngân hàng, 99% bằng VND.",
+  "co_cau": {
+   "ky": "30/09/2026",
+   "chu_thich": "Theo công bố KQKD.",
+   "nguon": [
+    "bpl1026"
+   ],
+   "dong": [
+    [
+     "Nợ vay / tổng tài sản",
+     "0,18 lần",
+     [
+      "bpl1026"
+     ]
+    ],
+    [
+     "Khả năng trả lãi (EBIT/lãi vay)",
+     "11,3 lần",
+     [
+      "bpl1026"
+     ]
+    ],
+    [
+     "Kế hoạch trái phiếu mới",
+     "9.000 tỷ (12/2026)",
+     [
+      "cafef1226"
+     ]
+    ]
+   ]
+  },
+  "trai_phieu": []
+ }
+}

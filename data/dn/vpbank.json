@@ -1,0 +1,331 @@
+{
+ "phien_ban": "2026-12-22",
+ "ten": "Ngân hàng TMCP Việt Nam Thịnh Vượng",
+ "ma": "VPB",
+ "san": "HOSE",
+ "luu_y": "Chỉ dùng thông tin đã công bố công khai. Không phải khuyến nghị đầu tư.",
+ "nguon": {
+  "vpb_q3": {
+   "ten": "VPBank — Thông cáo: Lợi nhuận gần 30.000 tỷ sau 9 tháng, tăng gần 47%",
+   "ngay": "19/10/2026",
+   "url": "https://www.vpbank.com.vn/tin-tuc/thong-cao-bao-chi/2026/vpbank-dat-loi-nhuan-gan-30000-ty-dong-sau-9-thang-tang-gan-47-so-voi-cung-ky-nam-ngoai",
+   "loai": "Doanh nghiệp tự công bố"
+  },
+  "vnf0726": {
+   "ten": "VietnamFinance — VPBank đón thêm cổ đông cá nhân nắm trên 1% vốn",
+   "ngay": "27/07/2026",
+   "url": "https://vietnamfinance.vn/vpbank-don-them-co-dong-ca-nhan-nam-giu-tren-1-von-dieu-le-d148161.html",
+   "loai": "Báo chí"
+  },
+  "vpb_ar25": {
+   "ten": "VPBank — Báo cáo thường niên 2025 (Vietstock lưu)",
+   "ngay": "30/03/2026",
+   "url": "https://static2.vietstock.vn/vietstock/2026/3/30/20260330___vpb___bao_cao_thuong_nien_2025.pdf",
+   "loai": "Doanh nghiệp tự công bố"
+  }
+ },
+ "thuc_the": [
+  {
+   "id": "vpb",
+   "ten": "Ngân hàng TMCP Việt Nam Thịnh Vượng",
+   "loai": "ngan_hang",
+   "ma": "VPB",
+   "san": "HOSE",
+   "ngan": "VPBank",
+   "trungtam": true,
+   "mo_ta": "Vốn điều lệ 100.000 tỷ đồng (10/2026); dự kiến lên 106.244 tỷ sau đợt phát hành riêng lẻ hơn 624 triệu cổ phiếu cho một nhà đầu tư nước ngoài."
+  },
+  {
+   "id": "ncd",
+   "ten": "Ngô Chí Dũng",
+   "loai": "ca_nhan",
+   "vai": "Chủ tịch HĐQT"
+  },
+  {
+   "id": "ncd_lq",
+   "ten": "Người liên quan của ông Ngô Chí Dũng",
+   "loai": "holding",
+   "ngan": "Người liên quan ông Dũng",
+   "mo_ta": "Nhóm cá nhân và tổ chức liên quan theo công bố của ngân hàng; không phải một pháp nhân."
+  },
+  {
+   "id": "smbc",
+   "ten": "Sumitomo Mitsui Banking Corporation (SMBC)",
+   "loai": "ngan_hang",
+   "ngan": "SMBC",
+   "nuoc_ngoai": true,
+   "nganh": "Ngân hàng Nhật Bản"
+  },
+  {
+   "id": "fec",
+   "ten": "Công ty Tài chính TNHH MTV Ngân hàng Việt Nam Thịnh Vượng (FE Credit)",
+   "loai": "cong_ty",
+   "nganh": "Tài chính tiêu dùng",
+   "ngan": "FE Credit"
+  }
+ ],
+ "quan_he": [
+  {
+   "tu": "ncd",
+   "den": "vpb",
+   "loai": "so_huu",
+   "ty_le": 4.14,
+   "ngay": "08/07/2026",
+   "nguon": [
+    "vnf0726"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "328,5 triệu cổ phiếu."
+  },
+  {
+   "tu": "ncd_lq",
+   "den": "vpb",
+   "loai": "so_huu",
+   "ty_le": 29.5,
+   "ngay": "08/07/2026",
+   "nguon": [
+    "vnf0726"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "2,34 tỷ cổ phiếu; cộng ông Dũng là 33,64%."
+  },
+  {
+   "tu": "ncd_lq",
+   "den": "ncd",
+   "loai": "gia_dinh",
+   "ty_le": null,
+   "ngay": "",
+   "nguon": [
+    "vnf0726"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Người liên quan"
+  },
+  {
+   "tu": "smbc",
+   "den": "vpb",
+   "loai": "so_huu",
+   "ty_le": 15.0,
+   "ngay": "08/07/2026",
+   "nguon": [
+    "vnf0726"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Gần 1,2 tỷ cổ phiếu; cổ đông tổ chức lớn nhất."
+  },
+  {
+   "tu": "ncd",
+   "den": "vpb",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "07/2026",
+   "nguon": [
+    "vnf0726"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Chủ tịch HĐQT"
+  },
+  {
+   "tu": "vpb",
+   "den": "fec",
+   "loai": "so_huu",
+   "ty_le": null,
+   "ngay": "2026",
+   "nguon": [
+    "vpb_ar25"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Công ty con; VPBank đã bán 49% cho SMBC Consumer Finance năm 2021 (tỷ lệ hiện tại cần đối chiếu báo cáo thường niên)."
+  }
+ ],
+ "tai_chinh": {
+  "chinh": [
+   {
+    "chi_tieu": "Lợi nhuận trước thuế hợp nhất",
+    "gia_tri": 30000,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "vpb_q3"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "Ngân hàng công bố \"gần 30.000 tỷ\"; +47%; đạt 72,4% kế hoạch.",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản hợp nhất",
+    "gia_tri": 1600000,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vpb_q3"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn 1,6 triệu tỷ\"; +27,8% từ đầu năm.",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Dư nợ tín dụng (ngân hàng mẹ)",
+    "gia_tri": 1100000,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vpb_q3"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"1,1 triệu tỷ\"; +gần 30%.",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tỷ lệ nợ xấu (ngân hàng mẹ, TT31)",
+    "gia_tri": 2.0,
+    "don_vi": "%",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vpb_q3"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng 2%\"; hợp nhất dưới 3%.",
+    "cach_tinh": ""
+   }
+  ],
+  "quy": [
+   {
+    "ky": "Q3/2026",
+    "gia_tri": 11000,
+    "nguon": [
+     "vpb_q3"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi": "\"Hơn 11.000 tỷ\"; quý kỷ lục thứ hai liên tiếp"
+   }
+  ],
+  "kqkd": [
+   {
+    "chi_tieu": "Lợi nhuận trước thuế hợp nhất",
+    "gia_tri": 11000,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "vpb_q3"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn 11.000 tỷ\"",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng thu nhập hoạt động (ngân hàng mẹ)",
+    "gia_tri": 48900,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "vpb_q3"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+32,6%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận ngân hàng mẹ",
+    "gia_tri": 25200,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "vpb_q3"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "+gần 48%; thông cáo không ghi rõ trước hay sau thuế.",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Hệ số an toàn vốn (CAR, Basel II)",
+    "gia_tri": 13.0,
+    "don_vi": "%",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vpb_q3"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Trên 13%\"",
+    "cach_tinh": ""
+   }
+  ],
+  "can_doi": [
+   {
+    "chi_tieu": "Tiền gửi khách hàng và giấy tờ có giá",
+    "gia_tri": 987000,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vpb_q3"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+34,2% từ đầu năm",
+    "cach_tinh": ""
+   }
+  ],
+  "tinh_ra": [],
+  "ten_quy": "Lợi nhuận trước thuế"
+ },
+ "hoat_dong": [],
+ "su_kien": [
+  {
+   "ngay": "2026-07-08",
+   "noi_dung": "Cập nhật danh sách cổ đông trên 1%: thêm một cá nhân nắm 1,24%",
+   "loai": "von",
+   "nguon": [
+    "vnf0726"
+   ]
+  },
+  {
+   "ngay": "2026-10-19",
+   "noi_dung": "KQKD 9 tháng: LNTT hợp nhất gần 30.000 tỷ, vốn điều lệ lên 100.000 tỷ",
+   "loai": "ket_qua",
+   "nguon": [
+    "vpb_q3"
+   ]
+  }
+ ],
+ "doi_chieu": [],
+ "chua_co": [
+  "Tên nhà đầu tư nước ngoài trong đợt phát hành riêng lẻ hơn 624 triệu cổ phiếu (báo nước ngoài 09/2026 đưa tin SMBC đang đàm phán tăng sở hữu, chưa xác nhận).",
+  "Tỷ lệ sở hữu tại FE Credit, VPBankS, OPES.",
+  "Tên 4 cổ đông tổ chức còn lại trên 1%.",
+  "Tổng Giám đốc và danh sách HĐQT 2026."
+ ],
+ "rui_ro": [
+  {
+   "muc": "Tăng trưởng tín dụng nhanh",
+   "noi_dung": "Dư nợ ngân hàng mẹ tăng gần 30% trong 9 tháng, gấp đôi mức chung của ngành.",
+   "nguon": [
+    "vpb_q3"
+   ]
+  },
+  {
+   "muc": "Nợ xấu hợp nhất",
+   "noi_dung": "Nợ xấu hợp nhất gần 3%, cao hơn ngân hàng mẹ do FE Credit.",
+   "nguon": [
+    "vpb_q3"
+   ]
+  }
+ ],
+ "gioi_thieu": "Ngân hàng tư nhân có quy mô tín dụng lớn nhất nhóm tư nhân, sở hữu FE Credit (tài chính tiêu dùng), chứng khoán VPBankS và bảo hiểm OPES. Gia đình Chủ tịch Ngô Chí Dũng và người liên quan nắm hơn một phần ba vốn; SMBC (Nhật Bản) giữ 15%.",
+ "kiem_soat": {
+  "nhom": [
+   "ncd",
+   "ncd_lq"
+  ],
+  "ten_nhom": "Ông Ngô Chí Dũng và người liên quan",
+  "chu_thich_co_dong": "Danh sách cổ đông trên 1% hiệu lực 08/07/2026.",
+  "nguon_co_dong": [
+   "vnf0726"
+  ],
+  "ghi_chu": "Nhóm ông Dũng nắm 33,64%, đủ quyền phủ quyết các nghị quyết cần 65% phiếu. Có 5 cổ đông tổ chức trên 1% nhưng báo chỉ nêu tên SMBC.",
+  "nguon": [
+   "vnf0726"
+  ]
+ },
+ "no_vay": null
+}

@@ -1,0 +1,490 @@
+{
+ "phien_ban": "2026-12-22",
+ "ten": "CTCP Tập đoàn Masan",
+ "ma": "MSN",
+ "san": "HOSE",
+ "luu_y": "Chỉ dùng thông tin đã công bố công khai. Không phải khuyến nghị đầu tư.",
+ "nguon": {
+  "bpl1026": {
+   "ten": "Báo Pháp luật — Masan báo lãi 9 tháng vượt 10.300 tỷ, hoàn thành sớm kế hoạch năm",
+   "ngay": "22/10/2026",
+   "url": "https://doanhnhan.baophapluat.vn/tap-doan-masan-msn-bao-lai-9-thang-vuot-moc-10-300-ty-dong-hoan-thanh-som-ke-hoach-nam.html",
+   "loai": "Báo chí"
+  },
+  "vnb1024": {
+   "ten": "VnBusiness — Cổ đông nào nắm nhiều cổ phiếu Masan Group nhất",
+   "ngay": "25/10/2024",
+   "url": "https://vnbusiness.vn/co-dong-nao-nam-giu-nhieu-nhat-co-phieu-cua-masan-group.html",
+   "loai": "Báo chí"
+  },
+  "vnb1126": {
+   "ten": "VnBusiness — Vừa đón thêm cổ đông ngoại, người nội bộ Masan có động thái gây chú ý",
+   "ngay": "11/11/2026",
+   "url": "https://vnbusiness.vn/vua-don-them-co-dong-ngoai-nguoi-noi-bo-masan-co-dong-thai-gay-chu-y.html",
+   "loai": "Báo chí"
+  },
+  "bpl_mch": {
+   "ten": "Báo Pháp luật — Masan nâng sở hữu tại Masan Consumer lên gần 75%",
+   "ngay": "25/10/2026",
+   "url": "https://doanhnhan.baophapluat.vn/masan-group-msn-nang-so-huu-tai-masan-consumer-mch-len-gan-75-loi-nhuan-9-thang-vuot-5-200-ty-dong.html",
+   "loai": "Báo chí"
+  },
+  "dnhn0826": {
+   "ten": "Doanh nghiệp và Hội nhập — Cơ cấu cổ đông Techcombank",
+   "ngay": "28/08/2026",
+   "url": "https://doanhnghiephoinhap.vn/co-cau-co-dong-cua-techcombank-hien-ra-sao-147429.html",
+   "loai": "Báo chí"
+  }
+ },
+ "thuc_the": [
+  {
+   "id": "msn",
+   "ten": "CTCP Tập đoàn Masan",
+   "loai": "holding",
+   "ma": "MSN",
+   "san": "HOSE",
+   "ngan": "Masan Group",
+   "trungtam": true
+  },
+  {
+   "id": "masancorp",
+   "ten": "CTCP Masan",
+   "loai": "holding",
+   "ngan": "CTCP Masan",
+   "mo_ta": "Công ty qua đó ông Nguyễn Đăng Quang nắm phần lớn cổ phần Masan Group."
+  },
+  {
+   "id": "ndq",
+   "ten": "Nguyễn Đăng Quang",
+   "loai": "ca_nhan",
+   "vai": "Chủ tịch HĐQT"
+  },
+  {
+   "id": "nhy",
+   "ten": "Nguyễn Hoàng Yến",
+   "loai": "ca_nhan",
+   "vai": "Vợ ông Nguyễn Đăng Quang; cổ đông"
+  },
+  {
+   "id": "mch",
+   "ten": "CTCP Hàng tiêu dùng Masan (Masan Consumer)",
+   "loai": "cong_ty",
+   "ma": "MCH",
+   "ngan": "Masan Consumer"
+  },
+  {
+   "id": "lepus",
+   "ten": "Lepus Investment",
+   "loai": "cong_ty",
+   "ngan": "Lepus",
+   "mo_ta": "Công ty con 98% của Masan Group."
+  },
+  {
+   "id": "wcm",
+   "ten": "CTCP WinCommerce",
+   "loai": "cong_ty",
+   "ngan": "WinCommerce",
+   "nganh": "Bán lẻ (WinMart)"
+  },
+  {
+   "id": "mml",
+   "ten": "CTCP Masan MEATLife",
+   "loai": "cong_ty",
+   "ma": "MML",
+   "ngan": "Masan MEATLife"
+  },
+  {
+   "id": "mht",
+   "ten": "CTCP Masan High-Tech Materials",
+   "loai": "cong_ty",
+   "ma": "MSR",
+   "ngan": "Masan High-Tech Materials"
+  },
+  {
+   "id": "tcb",
+   "ten": "Ngân hàng TMCP Kỹ Thương Việt Nam",
+   "loai": "ngan_hang",
+   "ma": "TCB",
+   "ngan": "Techcombank"
+  }
+ ],
+ "quan_he": [
+  {
+   "tu": "masancorp",
+   "den": "msn",
+   "loai": "so_huu",
+   "ty_le": 31.19,
+   "ngay": "07/2024",
+   "nguon": [
+    "vnb1024"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Báo cáo quản trị 07/2024; chưa có số mới hơn."
+  },
+  {
+   "tu": "nhy",
+   "den": "msn",
+   "loai": "so_huu",
+   "ty_le": 3.35,
+   "ngay": "11/2026",
+   "nguon": [
+    "vnb1126"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Danh sách 07/2024 ghi 3,36%."
+  },
+  {
+   "tu": "ndq",
+   "den": "masancorp",
+   "loai": "gop_von",
+   "ty_le": null,
+   "ngay": "2024",
+   "nguon": [
+    "vnb1024"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Ông Quang nắm Masan Group chủ yếu gián tiếp qua CTCP Masan; tỷ lệ trong CTCP Masan chưa công bố."
+  },
+  {
+   "tu": "nhy",
+   "den": "ndq",
+   "loai": "gia_dinh",
+   "ty_le": null,
+   "ngay": "",
+   "nguon": [
+    "vnb1024"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Vợ"
+  },
+  {
+   "tu": "ndq",
+   "den": "msn",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "",
+   "nguon": [
+    "vnb1024",
+    "vnb1126"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Chủ tịch HĐQT"
+  },
+  {
+   "tu": "msn",
+   "den": "mch",
+   "loai": "so_huu",
+   "ty_le": 74.9,
+   "ngay": "23/10/2026",
+   "nguon": [
+    "bpl_mch"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Từ 69,4%; gồm 5,58% qua Lepus."
+  },
+  {
+   "tu": "msn",
+   "den": "lepus",
+   "loai": "so_huu",
+   "ty_le": 98,
+   "ngay": "10/2026",
+   "nguon": [
+    "bpl_mch"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "lepus",
+   "den": "mch",
+   "loai": "so_huu",
+   "ty_le": 5.58,
+   "ngay": "23/10/2026",
+   "nguon": [
+    "bpl_mch"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "msn",
+   "den": "wcm",
+   "loai": "so_huu",
+   "ty_le": null,
+   "ngay": "2026",
+   "nguon": [
+    "bpl1026"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Công ty con; tỷ lệ chưa có từ nguồn đã đọc."
+  },
+  {
+   "tu": "msn",
+   "den": "mml",
+   "loai": "so_huu",
+   "ty_le": null,
+   "ngay": "2026",
+   "nguon": [
+    "bpl1026"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Công ty con; tỷ lệ chưa có từ nguồn đã đọc."
+  },
+  {
+   "tu": "msn",
+   "den": "mht",
+   "loai": "so_huu",
+   "ty_le": null,
+   "ngay": "2026",
+   "nguon": [
+    "bpl1026"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Công ty con; tỷ lệ chưa có từ nguồn đã đọc."
+  },
+  {
+   "tu": "msn",
+   "den": "tcb",
+   "loai": "so_huu",
+   "ty_le": 15.2,
+   "ngay": "07/2024",
+   "nguon": [
+    "dnhn0826"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Nhóm Masan (gồm bên liên quan) theo công bố 07/2024; SSI ghi 14,8%."
+  }
+ ],
+ "tai_chinh": {
+  "chinh": [
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 89118,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+52,7%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "LNST trước lợi ích cổ đông thiểu số",
+    "gia_tri": 10325,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Gấp 2,3 lần; vượt kế hoạch cơ sở 10.000 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "LNST thuộc cổ đông công ty mẹ",
+    "gia_tri": 8042,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Gấp 3,1 lần",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Nợ ròng / EBITDA",
+    "gia_tri": 2.0,
+    "don_vi": "lần",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Từ 2,4 lần ở Q2",
+    "cach_tinh": ""
+   }
+  ],
+  "quy": [
+   {
+    "ky": "6T/2026",
+    "gia_tri": 52137,
+    "so_quy": 2,
+    "nguon": [
+     "bpl1026"
+    ],
+    "cach_tinh": "= 9T (89.118) − Q3 (36.981)",
+    "tin_cay": "trung_binh"
+   },
+   {
+    "ky": "Q3/2026",
+    "gia_tri": 36981,
+    "nguon": [
+     "bpl1026"
+    ],
+    "ghi": "+74,7%"
+   }
+  ],
+  "kqkd": [
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 36981,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+74,7%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "LNST trước lợi ích CĐTS",
+    "gia_tri": 4552,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Gấp 2,4 lần",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "LNST thuộc cổ đông công ty mẹ",
+    "gia_tri": 3671,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Gấp 3 lần",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "EBITDA",
+    "gia_tri": 19500,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng 19.500 tỷ\"",
+    "cach_tinh": ""
+   }
+  ],
+  "can_doi": [],
+  "tinh_ra": []
+ },
+ "hoat_dong": [
+  {
+   "chi_tieu": "Doanh thu WinCommerce",
+   "gia_tri": 12775,
+   "don_vi": "tỷ đồng",
+   "ky": "Q3/2026",
+   "nguon": [
+    "bpl1026"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "+21,2%; 5.486 cửa hàng",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Doanh thu Masan High-Tech Materials",
+   "gia_tri": 14557,
+   "don_vi": "tỷ đồng",
+   "ky": "Q3/2026",
+   "nguon": [
+    "bpl1026"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Gấp 7,1 lần",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Lãi từ Techcombank (công ty liên kết)",
+   "gia_tri": 1410,
+   "don_vi": "tỷ đồng",
+   "ky": "Q3/2026",
+   "nguon": [
+    "bpl1026"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "+13,5%",
+   "cach_tinh": ""
+  }
+ ],
+ "su_kien": [
+  {
+   "ngay": "2026-10-09",
+   "noi_dung": "Lepus mua 73 triệu cổ phiếu MCH (đến 23/10), Masan nâng sở hữu MCH lên 74,9%",
+   "loai": "von",
+   "nguon": [
+    "bpl_mch"
+   ]
+  },
+  {
+   "ngay": "2026-10-22",
+   "noi_dung": "KQKD 9 tháng: LNST trước CĐTS 10.325 tỷ",
+   "loai": "ket_qua",
+   "nguon": [
+    "bpl1026"
+   ]
+  },
+  {
+   "ngay": "2026-11-13",
+   "noi_dung": "Con gái Chủ tịch đăng ký bán gần 8,5 triệu cổ phiếu MSN",
+   "loai": "von",
+   "nguon": [
+    "vnb1126"
+   ]
+  }
+ ],
+ "doi_chieu": [],
+ "chua_co": [
+  "Tỷ lệ của CTCP Masan sau 07/2024.",
+  "Tỷ lệ tại WinCommerce, MML, MHT, Phúc Long.",
+  "Nợ vay, trái phiếu chi tiết.",
+  "Cổ đông nước ngoài lớn (SK, Alibaba, Bain...)."
+ ],
+ "rui_ro": [
+  {
+   "muc": "Đòn bẩy tài chính",
+   "noi_dung": "Nợ ròng/EBITDA 2,0 lần; báo chí nêu nợ ròng vẫn tăng dù lợi nhuận tăng.",
+   "nguon": [
+    "bpl1026"
+   ]
+  },
+  {
+   "muc": "Lợi nhuận một phần từ khoáng sản",
+   "noi_dung": "MHT đóng góp 2.148 tỷ LNST quý III nhờ giá vonfram; mảng này biến động theo giá hàng hóa.",
+   "nguon": [
+    "bpl1026"
+   ]
+  }
+ ],
+ "gioi_thieu": "Tập đoàn tiêu dùng – bán lẻ của ông Nguyễn Đăng Quang: Masan Consumer (MCH), chuỗi WinMart/WinCommerce, thịt Masan MEATLife, khoáng sản Masan High-Tech Materials và khoản đầu tư lớn vào Techcombank. Lợi nhuận 9 tháng 2026 gấp 2,3 lần, vượt kế hoạch năm.",
+ "kiem_soat": {
+  "nhom": [
+   "ndq",
+   "masancorp",
+   "nhy"
+  ],
+  "ten_nhom": "Ông Nguyễn Đăng Quang, vợ và CTCP Masan",
+  "chu_thich_co_dong": "Báo cáo quản trị 07/2024; tỷ lệ bà Yến cập nhật 11/2026.",
+  "nguon_co_dong": [
+   "vnb1024",
+   "vnb1126"
+  ],
+  "ghi_chu": "CTCP Masan 31,19% cộng bà Yến khoảng 3,4% là khoảng 34,5%. Ông Quang chỉ nắm trực tiếp 18 cổ phiếu.",
+  "nguon": [
+   "vnb1024"
+  ]
+ },
+ "no_vay": null
+}

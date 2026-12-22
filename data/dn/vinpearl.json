@@ -1,0 +1,260 @@
+{
+ "phien_ban": "2026-12-22",
+ "ten": "CTCP Vinpearl",
+ "ma": "VPL",
+ "san": "HOSE",
+ "luu_y": "Chỉ dùng thông tin đã công bố công khai. Không phải khuyến nghị đầu tư.",
+ "nguon": {
+  "tcbs0926": {
+   "ten": "TCBS — Báo cáo phân tích lần đầu VIC (cơ cấu sở hữu công ty con tại 31/03/2026)",
+   "ngay": "29/09/2026",
+   "url": "https://www.tcbs.com.vn/wp-content/uploads/2026/09/20260929_VIC_Initiation_Report.pdf",
+   "loai": "Công ty chứng khoán"
+  },
+  "bpl1026": {
+   "ten": "Báo Pháp luật — Vinpearl: lợi nhuận 9 tháng tăng gấp 6,6 lần",
+   "ngay": "30/10/2026",
+   "url": "https://doanhnhan.baophapluat.vn/vinpearl-vpl-loi-nhuan-9-thang-tang-gap-6-6-lan-he-lo-sieu-quan-the-du-lich-tai-can-gio.html",
+   "loai": "Báo chí"
+  },
+  "bpl_ceo": {
+   "ten": "Báo Pháp luật — Vinpearl miễn nhiệm Tổng Giám đốc Đặng Thanh Thủy",
+   "ngay": "2026",
+   "url": "https://doanhnhan.baophapluat.vn/vinpearl-mien-nhiem-tong-giam-doc-dang-thanh-thuy-lai-9-thang-dat-hon-400-ty-dong.html",
+   "loai": "Báo chí"
+  },
+  "cfl_ny": {
+   "ten": "CafeLand — Cổ phiếu Vinpearl tăng trần phiên đầu tiên, vốn hóa tiệm cận 6 tỷ USD",
+   "ngay": "2025",
+   "url": "https://cafeland.vn/tin-tuc/co-phieu-vinpearl-tang-tran-phien-giao-dich-dau-tien-von-hoa-tiem-can-6-ty-usd-138223.html",
+   "loai": "Báo chí"
+  }
+ },
+ "thuc_the": [
+  {
+   "id": "vic",
+   "ten": "Tập đoàn Vingroup – CTCP",
+   "loai": "holding",
+   "ma": "VIC",
+   "ngan": "Vingroup"
+  },
+  {
+   "id": "pnv",
+   "ten": "Phạm Nhật Vượng",
+   "loai": "ca_nhan",
+   "vai": "Chủ tịch HĐQT Vingroup; người sáng lập"
+  },
+  {
+   "id": "vpl",
+   "ten": "CTCP Vinpearl",
+   "loai": "cong_ty",
+   "ma": "VPL",
+   "san": "HOSE",
+   "nganh": "Khách sạn, nghỉ dưỡng, vui chơi, golf",
+   "ngan": "Vinpearl",
+   "trungtam": true
+  }
+ ],
+ "quan_he": [
+  {
+   "tu": "pnv",
+   "den": "vic",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "",
+   "nguon": [
+    "tcbs0926"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Chủ tịch HĐQT Vingroup"
+  },
+  {
+   "tu": "vic",
+   "den": "vpl",
+   "loai": "so_huu",
+   "ty_le": 85.6,
+   "ngay": "31/03/2026",
+   "nguon": [
+    "tcbs0926"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  }
+ ],
+ "tai_chinh": {
+  "chinh": [
+   {
+    "chi_tieu": "Doanh thu",
+    "gia_tri": 10686,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+19%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 2829,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Gấp 6,6 lần; 94% kế hoạch năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 129009,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+49% từ cuối 2025",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vốn chủ sở hữu",
+    "gia_tri": 46010,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+26%",
+    "cach_tinh": ""
+   }
+  ],
+  "quy": [
+   {
+    "ky": "6T/2026",
+    "gia_tri": 6794,
+    "so_quy": 2,
+    "nguon": [
+     "bpl1026"
+    ],
+    "cach_tinh": "= 9T (10.686) − Q3 (3.892)",
+    "tin_cay": "trung_binh"
+   },
+   {
+    "ky": "Q3/2026",
+    "gia_tri": 3892,
+    "nguon": [
+     "bpl1026"
+    ],
+    "ghi": "+26%"
+   }
+  ],
+  "kqkd": [
+   {
+    "chi_tieu": "Doanh thu",
+    "gia_tri": 3892,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+26%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 649,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+283%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu",
+    "gia_tri": 10686,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 2829,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   }
+  ],
+  "can_doi": [],
+  "tinh_ra": []
+ },
+ "hoat_dong": [],
+ "su_kien": [
+  {
+   "ngay": "2026",
+   "noi_dung": "Miễn nhiệm Tổng Giám đốc Đặng Thanh Thủy",
+   "loai": "quan_tri",
+   "nguon": [
+    "bpl_ceo"
+   ]
+  },
+  {
+   "ngay": "2026-10-30",
+   "noi_dung": "KQKD 9 tháng: LNST 2.829 tỷ, gấp 6,6 lần",
+   "loai": "ket_qua",
+   "nguon": [
+    "bpl1026"
+   ]
+  }
+ ],
+ "doi_chieu": [],
+ "chua_co": [
+  "Nợ vay, trái phiếu.",
+  "Công ty con và tỷ lệ.",
+  "Tổng Giám đốc mới; Chủ tịch HĐQT.",
+  "Ngày chào sàn chính xác."
+ ],
+ "rui_ro": [
+  {
+   "muc": "Tài sản tăng nhanh",
+   "noi_dung": "Tổng tài sản tăng 49% trong 9 tháng, gắn với dự án quần thể du lịch Cần Giờ.",
+   "nguon": [
+    "bpl1026"
+   ]
+  }
+ ],
+ "gioi_thieu": "Chuỗi khách sạn, nghỉ dưỡng, vui chơi (VinWonders) và golf của Vingroup, niêm yết trên HOSE. Vingroup nắm 85,6%. Lợi nhuận 9 tháng 2026 gấp 6,6 lần, đạt 94% kế hoạch năm.",
+ "kiem_soat": {
+  "nhom": [
+   "vic"
+  ],
+  "ten_nhom": "Tập đoàn Vingroup",
+  "chu_thich_co_dong": "Theo TCBS, tại 31/03/2026.",
+  "nguon_co_dong": [
+   "tcbs0926"
+  ],
+  "ghi_chu": "Tỷ lệ tự do chuyển nhượng thấp (dưới 15%).",
+  "nguon": [
+   "tcbs0926"
+  ]
+ },
+ "no_vay": null
+}

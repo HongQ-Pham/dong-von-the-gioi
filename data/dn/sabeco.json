@@ -1,0 +1,239 @@
+{
+ "phien_ban": "2026-12-22",
+ "ten": "Tổng CTCP Bia – Rượu – Nước giải khát Sài Gòn",
+ "ma": "SAB",
+ "san": "HOSE",
+ "luu_y": "Chỉ dùng thông tin đã công bố công khai. Không phải khuyến nghị đầu tư.",
+ "nguon": {
+  "inv1026": {
+   "ten": "The Investor — Sabeco do ThaiBev kiểm soát báo lãi 9 tháng tăng 8,9%",
+   "ngay": "30/10/2026",
+   "url": "https://theinvestor.vn/thaibev-controlled-sabeco-posts-89-nine-month-profit-rise-plans-149-mln-cash-dividend-d20335.html",
+   "loai": "Báo chí"
+  },
+  "vcci_tm": {
+   "ten": "VCCI — Sabeco nắm hơn 18.500 tỷ tiền nhàn rỗi",
+   "ngay": "2026",
+   "url": "https://www.vcci.com.vn/news/sabeco-nam-hon-18500-ty-tien-nhan-roi-thu-lai-ngan-hang-hang-tram-ty-dong",
+   "loai": "Báo chí"
+  }
+ },
+ "thuc_the": [
+  {
+   "id": "sab",
+   "ten": "Tổng CTCP Bia – Rượu – Nước giải khát Sài Gòn",
+   "loai": "cong_ty",
+   "ma": "SAB",
+   "san": "HOSE",
+   "nganh": "Bia, đồ uống",
+   "ngan": "Sabeco",
+   "trungtam": true
+  },
+  {
+   "id": "vbc",
+   "ten": "Công ty TNHH Vietnam Beverage",
+   "loai": "holding",
+   "ngan": "Vietnam Beverage",
+   "nuoc_ngoai": true,
+   "mo_ta": "Pháp nhân Việt Nam thuộc ThaiBev (Thái Lan)."
+  },
+  {
+   "id": "scic",
+   "ten": "Tổng Công ty Đầu tư và Kinh doanh vốn Nhà nước (SCIC)",
+   "loai": "nha_nuoc",
+   "ngan": "SCIC"
+  }
+ ],
+ "quan_he": [
+  {
+   "tu": "vbc",
+   "den": "sab",
+   "loai": "so_huu",
+   "ty_le": 53.59,
+   "ngay": "10/2026",
+   "nguon": [
+    "inv1026"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Hơn 687 triệu cổ phiếu."
+  },
+  {
+   "tu": "scic",
+   "den": "sab",
+   "loai": "so_huu",
+   "ty_le": 36.0,
+   "ngay": "10/2026",
+   "nguon": [
+    "inv1026"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Hơn 461 triệu cổ phiếu."
+  }
+ ],
+ "tai_chinh": {
+  "chinh": [
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 20030,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "inv1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+5,1%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 3760,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "inv1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+8,9%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Biên lợi nhuận gộp",
+    "gia_tri": 38.0,
+    "don_vi": "%",
+    "ky": "9T/2026",
+    "nguon": [
+     "inv1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Từ 35,2%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Dòng tiền kinh doanh",
+    "gia_tri": 4120,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "inv1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+23,1%",
+    "cach_tinh": ""
+   }
+  ],
+  "quy": [
+   {
+    "ky": "6T/2026",
+    "gia_tri": 13350,
+    "so_quy": 2,
+    "nguon": [
+     "inv1026"
+    ],
+    "cach_tinh": "= 9T (20.030) − Q3 (6.680)",
+    "tin_cay": "trung_binh"
+   },
+   {
+    "ky": "Q3/2026",
+    "gia_tri": 6680,
+    "nguon": [
+     "inv1026"
+    ],
+    "ghi": "+3,8%"
+   }
+  ],
+  "kqkd": [
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 6680,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "inv1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+3,8%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận gộp",
+    "gia_tri": 2550,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "inv1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+6,7%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận gộp",
+    "gia_tri": 7620,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "inv1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+13,5%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tạm ứng cổ tức tiền mặt",
+    "gia_tri": 3850,
+    "don_vi": "tỷ đồng",
+    "ky": "2026",
+    "nguon": [
+     "inv1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "30% (3.000 đồng/cp); chốt 29/12/2026, trả 02/02/2027",
+    "cach_tinh": ""
+   }
+  ],
+  "can_doi": [],
+  "tinh_ra": []
+ },
+ "hoat_dong": [],
+ "su_kien": [
+  {
+   "ngay": "2026-10-30",
+   "noi_dung": "KQKD 9 tháng: LNST 3.760 tỷ; tạm ứng cổ tức tiền 30%",
+   "loai": "ket_qua",
+   "nguon": [
+    "inv1026"
+   ]
+  }
+ ],
+ "doi_chieu": [],
+ "chua_co": [
+  "Tổng tài sản, tiền gửi 30/09/2026 (báo chí nêu hơn 18.500 tỷ tiền nhàn rỗi ở kỳ trước).",
+  "Lãnh đạo 2026.",
+  "Công ty con và liên kết."
+ ],
+ "rui_ro": [
+  {
+   "muc": "Nhu cầu bia chậm",
+   "noi_dung": "Quy định xử phạt nồng độ cồn và sức mua yếu làm doanh thu tăng chậm.",
+   "nguon": [
+    "inv1026"
+   ]
+  }
+ ],
+ "gioi_thieu": "Hãng bia lớn nhất Việt Nam (Saigon, 333). Vietnam Beverage (thuộc ThaiBev, Thái Lan) nắm 53,59% từ năm 2017; SCIC giữ 36%. Doanh thu tăng chậm do luật nồng độ cồn khi lái xe, biên lãi gộp cải thiện.",
+ "kiem_soat": {
+  "nhom": [
+   "vbc"
+  ],
+  "ten_nhom": "ThaiBev (qua Vietnam Beverage)",
+  "chu_thich_co_dong": "Theo The Investor 10/2026.",
+  "nguon_co_dong": [
+   "inv1026"
+  ],
+  "ghi_chu": "Hai cổ đông nắm 89,6%; tỷ lệ tự do chuyển nhượng khoảng 10%.",
+  "nguon": [
+   "inv1026"
+  ]
+ },
+ "no_vay": null
+}

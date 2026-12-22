@@ -1,0 +1,373 @@
+{
+ "phien_ban": "2026-12-22",
+ "ten": "CTCP Chứng khoán SSI",
+ "ma": "SSI",
+ "san": "HOSE",
+ "luu_y": "Chỉ dùng thông tin đã công bố công khai. Không phải khuyến nghị đầu tư.",
+ "nguon": {
+  "vnf1026": {
+   "ten": "VietnamFinance — SSI đã hoàn thành 77% kế hoạch kinh doanh cả năm",
+   "ngay": "21/10/2026",
+   "url": "https://vietnamfinance.vn/ssi-da-hoan-thanh-77-ke-hoach-kinh-doanh-ca-nam-d152365.html",
+   "loai": "Báo chí"
+  },
+  "vnb0325": {
+   "ten": "VnBusiness — Gia đình Chủ tịch Nguyễn Duy Hưng tiếp tục củng cố quyền kiểm soát tại SSI",
+   "ngay": "31/03/2025",
+   "url": "https://vnbusiness.vn/gia-dinh-chu-tich-nguyen-duy-hung-tiep-tuc-cung-co-quyen-kiem-soat-tai-ssi.html",
+   "loai": "Báo chí"
+  },
+  "ssi_ir": {
+   "ten": "SSI — Cơ cấu cổ đông (trang nhà đầu tư)",
+   "ngay": "",
+   "url": "https://www.ssi.com.vn/en/investor-relation/shareholder-structure",
+   "loai": "Doanh nghiệp tự công bố"
+  }
+ },
+ "thuc_the": [
+  {
+   "id": "ssi",
+   "ten": "CTCP Chứng khoán SSI",
+   "loai": "cong_ty",
+   "ma": "SSI",
+   "san": "HOSE",
+   "nganh": "Chứng khoán",
+   "ngan": "SSI",
+   "trungtam": true,
+   "mo_ta": "Vốn điều lệ hơn 30.032 tỷ đồng (09/2026)."
+  },
+  {
+   "id": "ndh",
+   "ten": "Nguyễn Duy Hưng",
+   "loai": "ca_nhan",
+   "vai": "Chủ tịch HĐQT"
+  },
+  {
+   "id": "ndhinv",
+   "ten": "Công ty TNHH Đầu tư NDH",
+   "loai": "holding",
+   "ngan": "NDH Invest",
+   "mo_ta": "Do ông Nguyễn Duy Hưng làm Chủ tịch."
+  },
+  {
+   "id": "ndk",
+   "ten": "Nguyễn Duy Khánh",
+   "loai": "ca_nhan",
+   "vai": "Con trai ông Hưng; thành viên HĐQT",
+   "an_vai": true
+  },
+  {
+   "id": "nhn",
+   "ten": "Nguyễn Hồng Nam",
+   "loai": "ca_nhan",
+   "vai": "Em ông Hưng; Tổng Giám đốc"
+  },
+  {
+   "id": "daiwa",
+   "ten": "Daiwa Securities Group Inc.",
+   "loai": "holding",
+   "ngan": "Daiwa",
+   "nuoc_ngoai": true
+  }
+ ],
+ "quan_he": [
+  {
+   "tu": "ndhinv",
+   "den": "ssi",
+   "loai": "so_huu",
+   "ty_le": 8.364,
+   "ngay": "03/2025",
+   "nguon": [
+    "vnb0325"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "ndh",
+   "den": "ssi",
+   "loai": "so_huu",
+   "ty_le": 0.773,
+   "ngay": "cuối 2024",
+   "nguon": [
+    "vnb0325"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "ndk",
+   "den": "ssi",
+   "loai": "so_huu",
+   "ty_le": 0.232,
+   "ngay": "03/2025",
+   "nguon": [
+    "vnb0325"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "nhn",
+   "den": "ssi",
+   "loai": "so_huu",
+   "ty_le": 0.135,
+   "ngay": "03/2025",
+   "nguon": [
+    "vnb0325"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "ndh",
+   "den": "ndhinv",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "",
+   "nguon": [
+    "vnb0325"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Chủ tịch"
+  },
+  {
+   "tu": "ndk",
+   "den": "ndh",
+   "loai": "gia_dinh",
+   "ty_le": null,
+   "ngay": "",
+   "nguon": [
+    "vnb0325"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Con trai"
+  },
+  {
+   "tu": "nhn",
+   "den": "ndh",
+   "loai": "gia_dinh",
+   "ty_le": null,
+   "ngay": "",
+   "nguon": [
+    "vnb0325"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Em trai"
+  },
+  {
+   "tu": "ndh",
+   "den": "ssi",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "",
+   "nguon": [
+    "vnb0325"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Chủ tịch HĐQT"
+  },
+  {
+   "tu": "nhn",
+   "den": "ssi",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "",
+   "nguon": [
+    "vnb0325"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Tổng Giám đốc"
+  },
+  {
+   "tu": "daiwa",
+   "den": "ssi",
+   "loai": "so_huu",
+   "ty_le": null,
+   "ngay": "03/2025",
+   "nguon": [
+    "vnb0325"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Cổ đông lớn nhất ngoài nhóm nội bộ; tỷ lệ chưa có trong nguồn đã đọc."
+  }
+ ],
+ "tai_chinh": {
+  "chinh": [
+   {
+    "chi_tieu": "Doanh thu hợp nhất",
+    "gia_tri": 9871,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "vnf1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+5%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế hợp nhất",
+    "gia_tri": 4510,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "vnf1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+11%; ≈77% kế hoạch",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản (công ty mẹ)",
+    "gia_tri": 92441,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnf1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Dư nợ ký quỹ và ứng trước",
+    "gia_tri": 38294,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnf1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   }
+  ],
+  "quy": [
+   {
+    "ky": "Q3/2026",
+    "gia_tri": 1295,
+    "nguon": [
+     "vnf1026"
+    ],
+    "ghi": "Công ty mẹ"
+   }
+  ],
+  "kqkd": [
+   {
+    "chi_tieu": "Lợi nhuận trước thuế (công ty mẹ)",
+    "gia_tri": 1295,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "vnf1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu tự doanh",
+    "gia_tri": 1414,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "vnf1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "≈46% doanh thu hoạt động",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lãi cho vay ký quỹ và ứng trước",
+    "gia_tri": 1115,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "vnf1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+11%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Thị phần môi giới HOSE",
+    "gia_tri": 11.09,
+    "don_vi": "%",
+    "ky": "Q3/2026",
+    "nguon": [
+     "vnf1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   }
+  ],
+  "can_doi": [
+   {
+    "chi_tieu": "Vốn chủ sở hữu (công ty mẹ)",
+    "gia_tri": 38057,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnf1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+22,5%",
+    "cach_tinh": ""
+   }
+  ],
+  "tinh_ra": [],
+  "ten_quy": "Lợi nhuận trước thuế"
+ },
+ "hoat_dong": [],
+ "su_kien": [
+  {
+   "ngay": "2026-10-21",
+   "noi_dung": "KQKD 9 tháng: LNTT hợp nhất 4.510 tỷ, 77% kế hoạch",
+   "loai": "ket_qua",
+   "nguon": [
+    "vnf1026"
+   ]
+  }
+ ],
+ "doi_chieu": [],
+ "chua_co": [
+  "Tỷ lệ sở hữu của Daiwa.",
+  "Danh sách cổ đông 2026.",
+  "Công ty con (SSIAM, SSI Digital...)."
+ ],
+ "rui_ro": [
+  {
+   "muc": "Phụ thuộc tự doanh",
+   "noi_dung": "Doanh thu tự doanh chiếm gần một nửa doanh thu hoạt động quý III, biến động theo thị trường.",
+   "nguon": [
+    "vnf1026"
+   ]
+  }
+ ],
+ "gioi_thieu": "Công ty chứng khoán lớn nhất Việt Nam theo vốn và thị phần môi giới (11,09% HOSE quý III/2026). Gia đình ông Nguyễn Duy Hưng và NDH Invest nắm khoảng 10%; Daiwa (Nhật Bản) là cổ đông lớn bên ngoài.",
+ "kiem_soat": {
+  "nhom": [
+   "ndh",
+   "ndhinv",
+   "ndk",
+   "nhn"
+  ],
+  "ten_nhom": "Ông Nguyễn Duy Hưng, NDH Invest và người liên quan",
+  "chu_thich_co_dong": "Theo VnBusiness 03/2025.",
+  "nguon_co_dong": [
+   "vnb0325"
+  ],
+  "ghi_chu": "Nhóm NDH và người liên quan nắm khoảng 10,03% (gồm cả ông Nguyễn Mạnh Hùng 0,531%). Tỷ lệ không lớn nhưng nắm vị trí Chủ tịch và Tổng Giám đốc.",
+  "nguon": [
+   "vnb0325"
+  ]
+ },
+ "no_vay": null
+}

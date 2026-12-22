@@ -1,0 +1,370 @@
+{
+ "phien_ban": "2026-12-22",
+ "ten": "CTCP Đầu tư Thế Giới Di Động",
+ "ma": "MWG",
+ "san": "HOSE",
+ "luu_y": "Chỉ dùng thông tin đã công bố công khai. Không phải khuyến nghị đầu tư.",
+ "nguon": {
+  "bpl1226": {
+   "ten": "Báo Pháp luật — Thế Giới Di Động vượt kế hoạch lợi nhuận năm sau 9 tháng",
+   "ngay": "07/12/2026",
+   "url": "https://doanhnhan.baophapluat.vn/the-gioi-di-dong-mwg-vuot-ke-hoach-loi-nhuan-nam-sau-9-thang-doanh-thu-10-thang-dat-hon-167-200-ty-dong.html",
+   "loai": "Báo chí"
+  },
+  "vb1026": {
+   "ten": "Vietbao — Bức tranh tài sản hơn 107.000 tỷ của Thế Giới Di Động",
+   "ngay": "29/10/2026",
+   "url": "https://vietbao.vn/buc-tranh-tai-san-hon-107000-ty-dong-cua-the-gioi-di-dong-co-gi-dang-chu-y-613623.html",
+   "loai": "Báo chí"
+  },
+  "bpl0426": {
+   "ten": "Báo Pháp luật — Dragon Capital trở lại ghế cổ đông lớn MWG",
+   "ngay": "01/04/2026",
+   "url": "https://doanhnhan.baophapluat.vn/quy-ngoai-dragon-capital-tro-lai-ghe-co-dong-lon-the-gioi-di-dong-mwg-chot-phuong-an-chia-3-000-ty-dong-tien-mat.html",
+   "loai": "Báo chí"
+  }
+ },
+ "thuc_the": [
+  {
+   "id": "mwg",
+   "ten": "CTCP Đầu tư Thế Giới Di Động",
+   "loai": "cong_ty",
+   "ma": "MWG",
+   "san": "HOSE",
+   "nganh": "Bán lẻ",
+   "ngan": "Thế Giới Di Động",
+   "trungtam": true
+  },
+  {
+   "id": "dc",
+   "ten": "Nhóm quỹ Dragon Capital",
+   "loai": "holding",
+   "ngan": "Dragon Capital",
+   "nuoc_ngoai": true
+  },
+  {
+   "id": "bhx",
+   "ten": "CTCP Thương mại Bách Hóa Xanh",
+   "loai": "cong_ty",
+   "ngan": "Bách Hóa Xanh",
+   "nganh": "Bán lẻ thực phẩm"
+  },
+  {
+   "id": "erablue",
+   "ten": "EraBlue (Indonesia)",
+   "loai": "cong_ty",
+   "ngan": "EraBlue",
+   "nganh": "Bán lẻ điện máy"
+  }
+ ],
+ "quan_he": [
+  {
+   "tu": "dc",
+   "den": "mwg",
+   "loai": "so_huu",
+   "ty_le": 5.0,
+   "ngay": "26/03/2026",
+   "nguon": [
+    "bpl0426"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "73,53 triệu cổ phiếu, \"hơn 5%\"."
+  },
+  {
+   "tu": "mwg",
+   "den": "bhx",
+   "loai": "so_huu",
+   "ty_le": null,
+   "ngay": "2026",
+   "nguon": [
+    "bpl1226"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Công ty con; tỷ lệ chưa có từ nguồn đã đọc."
+  },
+  {
+   "tu": "mwg",
+   "den": "erablue",
+   "loai": "gop_von",
+   "ty_le": null,
+   "ngay": "2026",
+   "nguon": [
+    "bpl1226"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Liên doanh tại Indonesia; tỷ lệ chưa có."
+  }
+ ],
+ "tai_chinh": {
+  "chinh": [
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 147827,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1226"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+30,1%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 9634,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1226"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+93,1%; 104,7% kế hoạch năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 107392,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vb1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+28%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vay ngắn hạn",
+    "gia_tri": 27774,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vb1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Giảm từ 29.931 tỷ",
+    "cach_tinh": ""
+   }
+  ],
+  "quy": [
+   {
+    "ky": "6T/2026",
+    "gia_tri": 95213,
+    "so_quy": 2,
+    "nguon": [
+     "bpl1226"
+    ],
+    "cach_tinh": "= 9T (147.827) − Q3 (52.614)",
+    "tin_cay": "trung_binh"
+   },
+   {
+    "ky": "Q3/2026",
+    "gia_tri": 52614,
+    "nguon": [
+     "bpl1226"
+    ],
+    "ghi": "+32%"
+   }
+  ],
+  "kqkd": [
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 52614,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1226"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+32%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 3521,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1226"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+97,4%; kỷ lục",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Biên lợi nhuận gộp",
+    "gia_tri": 21.6,
+    "don_vi": "%",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1226"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Từ 19,6%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu",
+    "gia_tri": 167235,
+    "don_vi": "tỷ đồng",
+    "ky": "10T/2026",
+    "nguon": [
+     "bpl1226"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "90,4% kế hoạch",
+    "cach_tinh": ""
+   }
+  ],
+  "can_doi": [
+   {
+    "chi_tieu": "Tiền và tương đương tiền",
+    "gia_tri": 6456,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vb1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Hàng tồn kho",
+    "gia_tri": 35054,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vb1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vốn chủ sở hữu",
+    "gia_tri": 52395,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vb1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+58%",
+    "cach_tinh": ""
+   }
+  ],
+  "tinh_ra": []
+ },
+ "hoat_dong": [
+  {
+   "chi_tieu": "Doanh thu Điện Máy Xanh, Thế Giới Di Động",
+   "gia_tri": 112100,
+   "don_vi": "tỷ đồng",
+   "ky": "10T/2026",
+   "nguon": [
+    "bpl1226"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "\"Khoảng\"; +28%",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Doanh thu Bách Hóa Xanh",
+   "gia_tri": 52000,
+   "don_vi": "tỷ đồng",
+   "ky": "10T/2026",
+   "nguon": [
+    "bpl1226"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "\"Khoảng\"; +35%; 4.318 cửa hàng",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Doanh thu EraBlue",
+   "gia_tri": 5289,
+   "don_vi": "tỷ đồng",
+   "ky": "10T/2026",
+   "nguon": [
+    "bpl1226"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "+85%",
+   "cach_tinh": ""
+  }
+ ],
+ "su_kien": [
+  {
+   "ngay": "2026-03-26",
+   "noi_dung": "Dragon Capital trở lại ghế cổ đông lớn (trên 5%)",
+   "loai": "von",
+   "nguon": [
+    "bpl0426"
+   ]
+  },
+  {
+   "ngay": "2026-10",
+   "noi_dung": "KQKD 9 tháng: LNST 9.634 tỷ, vượt kế hoạch năm",
+   "loai": "ket_qua",
+   "nguon": [
+    "bpl1226"
+   ]
+  }
+ ],
+ "doi_chieu": [],
+ "chua_co": [
+  "Sở hữu của nhóm sáng lập (ông Nguyễn Đức Tài, ông Trần Lê Quân...).",
+  "Tỷ lệ tại Bách Hóa Xanh và kế hoạch IPO.",
+  "Danh sách HĐQT 2026."
+ ],
+ "rui_ro": [
+  {
+   "muc": "Hàng tồn kho tăng",
+   "noi_dung": "Tồn kho tăng từ 27.267 lên 35.054 tỷ trong 9 tháng; dự phòng giảm giá 776 tỷ.",
+   "nguon": [
+    "vb1026"
+   ]
+  }
+ ],
+ "gioi_thieu": "Nhà bán lẻ lớn nhất Việt Nam: Thế Giới Di Động, Điện Máy Xanh, Bách Hóa Xanh và EraBlue (Indonesia). Lợi nhuận 9 tháng 2026 gần gấp đôi, vượt kế hoạch năm. Sở hữu phân tán, không có cổ đông chi phối công bố.",
+ "kiem_soat": {
+  "nhom": [],
+  "ten_nhom": "Không có cổ đông chi phối công bố",
+  "chu_thich_co_dong": "Dragon Capital là cổ đông lớn duy nhất có công bố mới (03/2026).",
+  "nguon_co_dong": [
+   "bpl0426"
+  ],
+  "ghi_chu": "Nhóm sáng lập (ông Nguyễn Đức Tài và cộng sự) nắm tỷ lệ nhỏ; cần báo cáo quản trị để có số.",
+  "nguon": [
+   "bpl0426"
+  ]
+ },
+ "no_vay": {
+  "chu_thich": "Nợ vay chủ yếu ngắn hạn tài trợ hàng tồn kho.",
+  "co_cau": {
+   "ky": "30/09/2026",
+   "chu_thich": "BCTC hợp nhất Q3/2026 theo Vietbao.",
+   "nguon": [
+    "vb1026"
+   ],
+   "dong": [
+    [
+     "Vay ngắn hạn",
+     "27.774 tỷ",
+     [
+      "vb1026"
+     ]
+    ],
+    [
+     "Hàng tồn kho",
+     "35.054 tỷ",
+     [
+      "vb1026"
+     ]
+    ]
+   ]
+  },
+  "trai_phieu": []
+ }
+}

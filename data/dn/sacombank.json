@@ -1,0 +1,335 @@
+{
+ "phien_ban": "2026-12-22",
+ "ten": "Ngân hàng TMCP Sài Gòn Thương Tín",
+ "ma": "STB",
+ "san": "HOSE",
+ "luu_y": "Chỉ dùng thông tin đã công bố công khai. Không phải khuyến nghị đầu tư.",
+ "nguon": {
+  "bpl1026": {
+   "ten": "Báo Pháp luật — Sacombank: tài sản vượt 1 triệu tỷ, lợi nhuận 9 tháng gần 5.900 tỷ",
+   "ngay": "28/10/2026",
+   "url": "https://doanhnhan.baophapluat.vn/sacombank-stb-tai-san-vuot-moc-1-trieu-ty-dong-loi-nhuan-9-thang-dat-gan-5-900-ty-dong.html",
+   "loai": "Báo chí"
+  },
+  "dnse1225": {
+   "ten": "DNSE — Chủ tịch Dương Công Minh và người liên quan nắm bao nhiêu cổ phiếu Sacombank",
+   "ngay": "26/12/2025",
+   "url": "https://www.dnse.com.vn/senses/tin-tuc/chu-tich-duong-cong-minh-va-nguoi-lien-quan-nam-bao-nhieu-co-phieu-sacombank-35174201",
+   "loai": "Tổng hợp thị trường"
+  },
+  "ndt0426": {
+   "ten": "Nhà Đầu tư — Tổng giám đốc Nguyễn Đức Thụy ứng cử vào HĐQT Sacombank",
+   "ngay": "21/04/2026",
+   "url": "https://nhadautu.vn/tong-giam-doc-nguyen-duc-thuy-ung-cu-vao-hdqt-sacombank-co-phieu-stb-tang-manh-d104460.html",
+   "loai": "Báo chí"
+  },
+  "vb_giam": {
+   "ten": "Vietbao — Thấy gì từ đà giảm lợi nhuận của Sacombank",
+   "ngay": "11/2026",
+   "url": "https://vietbao.vn/thay-gi-tu-da-giam-loi-nhuan-cua-sacombank-614047.html",
+   "loai": "Báo chí"
+  }
+ },
+ "thuc_the": [
+  {
+   "id": "stb",
+   "ten": "Ngân hàng TMCP Sài Gòn Thương Tín",
+   "loai": "ngan_hang",
+   "ma": "STB",
+   "san": "HOSE",
+   "ngan": "Sacombank",
+   "trungtam": true
+  },
+  {
+   "id": "dcm",
+   "ten": "Dương Công Minh",
+   "loai": "ca_nhan",
+   "vai": "Chủ tịch HĐQT"
+  },
+  {
+   "id": "dtl",
+   "ten": "Dương Thị Liêm",
+   "loai": "ca_nhan",
+   "vai": "Em gái ông Dương Công Minh; cổ đông",
+   "an_vai": true
+  },
+  {
+   "id": "ndt",
+   "ten": "Nguyễn Đức Thụy",
+   "loai": "ca_nhan",
+   "vai": "Tổng Giám đốc (từ 03/03/2026)"
+  },
+  {
+   "id": "pyn",
+   "ten": "PYN Elite Fund",
+   "loai": "holding",
+   "ngan": "PYN Elite",
+   "nuoc_ngoai": true
+  }
+ ],
+ "quan_he": [
+  {
+   "tu": "dcm",
+   "den": "stb",
+   "loai": "so_huu",
+   "ty_le": 3.32,
+   "ngay": "10/2025",
+   "nguon": [
+    "dnse1225"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Hơn 62,57 triệu cổ phiếu."
+  },
+  {
+   "tu": "dtl",
+   "den": "stb",
+   "loai": "so_huu",
+   "ty_le": 0.63,
+   "ngay": "06/2025",
+   "nguon": [
+    "dnse1225"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Khoảng 11,9 triệu cổ phiếu."
+  },
+  {
+   "tu": "dtl",
+   "den": "dcm",
+   "loai": "gia_dinh",
+   "ty_le": null,
+   "ngay": "",
+   "nguon": [
+    "dnse1225"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Em gái"
+  },
+  {
+   "tu": "pyn",
+   "den": "stb",
+   "loai": "so_huu",
+   "ty_le": 4.86,
+   "ngay": "09/12/2025",
+   "nguon": [
+    "dnse1225"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Bán 4 triệu cổ phiếu ngày 09/12/2025, từ 5,07%."
+  },
+  {
+   "tu": "dcm",
+   "den": "stb",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "04/2026",
+   "nguon": [
+    "ndt0426"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Chủ tịch HĐQT"
+  },
+  {
+   "tu": "ndt",
+   "den": "stb",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "03/03/2026",
+   "nguon": [
+    "ndt0426"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Tổng Giám đốc; ứng cử HĐQT tại ĐHĐCĐ 2026"
+  }
+ ],
+ "tai_chinh": {
+  "chinh": [
+   {
+    "chi_tieu": "Lợi nhuận trước thuế hợp nhất",
+    "gia_tri": 5893,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "≈73% kế hoạch năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 1060000,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Gần 1,06 triệu tỷ\"; +15,3%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Cho vay khách hàng",
+    "gia_tri": 700346,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+11,8%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tiền gửi khách hàng",
+    "gia_tri": 775422,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+25,4%",
+    "cach_tinh": ""
+   }
+  ],
+  "quy": [],
+  "kqkd": [
+   {
+    "chi_tieu": "Thu nhập lãi thuần",
+    "gia_tri": 17517,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−17,8% do giảm lãi suất cho vay",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lãi thuần dịch vụ",
+    "gia_tri": 8206,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "≈3,5 lần cùng kỳ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chi phí hoạt động",
+    "gia_tri": 9053,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−19,3%; CIR 32,6%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Dự phòng lũy kế",
+    "gia_tri": 12848,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế hợp nhất",
+    "gia_tri": 5893,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   }
+  ],
+  "can_doi": [],
+  "tinh_ra": [],
+  "ten_quy": "Lợi nhuận trước thuế"
+ },
+ "hoat_dong": [],
+ "su_kien": [
+  {
+   "ngay": "2025-12-09",
+   "noi_dung": "PYN Elite bán 4 triệu cổ phiếu STB, còn 4,86%",
+   "loai": "von",
+   "nguon": [
+    "dnse1225"
+   ]
+  },
+  {
+   "ngay": "2026-03-03",
+   "noi_dung": "NHNN chấp thuận ông Nguyễn Đức Thụy làm Tổng Giám đốc",
+   "loai": "quan_tri",
+   "nguon": [
+    "ndt0426"
+   ]
+  },
+  {
+   "ngay": "2026-04-21",
+   "noi_dung": "Tài liệu ĐHĐCĐ: đề cử ông Nguyễn Đức Thụy vào HĐQT",
+   "loai": "quan_tri",
+   "nguon": [
+    "ndt0426"
+   ]
+  },
+  {
+   "ngay": "2026-10-28",
+   "noi_dung": "KQKD 9 tháng: LNTT 5.893 tỷ; tổng tài sản vượt 1 triệu tỷ",
+   "loai": "ket_qua",
+   "nguon": [
+    "bpl1026"
+   ]
+  }
+ ],
+ "doi_chieu": [],
+ "chua_co": [
+  "Tỷ lệ nợ xấu 30/09/2026.",
+  "Kết quả bầu HĐQT tại ĐHĐCĐ 2026.",
+  "Tình trạng khối 32,5% cổ phần bị thu giữ liên quan ông Trầm Bê.",
+  "Tỷ lệ sở hữu tại công ty con (SBS, Sacombank Leasing...).",
+  "Lợi nhuận từng quý 2026."
+ ],
+ "rui_ro": [
+  {
+   "muc": "Tái cơ cấu chưa xong",
+   "noi_dung": "Đề án tái cơ cấu sau sáp nhập chưa hoàn tất; lợi nhuận 2026 giảm mạnh do trích lập và giảm biên cho vay.",
+   "nguon": [
+    "bpl1026",
+    "vb_giam"
+   ]
+  }
+ ],
+ "gioi_thieu": "Ngân hàng đang hoàn tất đề án tái cơ cấu sau sáp nhập Phương Nam (2015), gồm xử lý khối cổ phần bị thu giữ liên quan ông Trầm Bê. Năm 2026 lợi nhuận giảm mạnh vì giảm lãi suất cho vay và trích lập; ông Nguyễn Đức Thụy (cựu Chủ tịch LPBank) làm Tổng Giám đốc từ 03/2026.",
+ "kiem_soat": {
+  "nhom": [
+   "dcm",
+   "dtl"
+  ],
+  "ten_nhom": "Ông Dương Công Minh và người liên quan",
+  "chu_thich_co_dong": "Theo danh sách cổ đông trên 1% đầu 10/2025 và báo cáo quản trị bán niên 2025.",
+  "nguon_co_dong": [
+   "dnse1225"
+  ],
+  "ghi_chu": "Nhóm Chủ tịch chỉ nắm khoảng 3,95% công khai. Cơ cấu sở hữu thực phụ thuộc vào khối cổ phần bị thu giữ đang được xử lý theo đề án tái cơ cấu; chưa có số công khai sau đấu giá.",
+  "nguon": [
+   "dnse1225"
+  ]
+ },
+ "no_vay": null
+}

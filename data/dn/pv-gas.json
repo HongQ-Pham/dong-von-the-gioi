@@ -1,0 +1,241 @@
+{
+ "phien_ban": "2026-12-22",
+ "ten": "Tổng Công ty Khí Việt Nam – CTCP",
+ "ma": "GAS",
+ "san": "HOSE",
+ "luu_y": "Chỉ dùng thông tin đã công bố công khai. Không phải khuyến nghị đầu tư.",
+ "nguon": {
+  "bpl1126": {
+   "ten": "Báo Pháp luật — PV GAS lãi ròng quý 3 tăng 80%, nắm hơn 50.800 tỷ tiền mặt",
+   "ngay": "04/11/2026",
+   "url": "https://doanhnhan.baophapluat.vn/pvgas-gas-lai-rong-quy-3-tang-vot-80-nam-giu-khoi-tien-mat-khong-lo-hon-50-800-ty-dong.html",
+   "loai": "Báo chí"
+  },
+  "sb0526": {
+   "ten": "Stockbiz (Nhịp sống thị trường) — PV GAS không đáp ứng điều kiện công ty đại chúng",
+   "ngay": "25/05/2026",
+   "url": "https://stockbiz.vn/tin-tuc/gas-pv-gas-khong-dap-ung-dieu-kien-cong-ty-dai-chung-chu-tich-hdqt-noi-gi/40135200",
+   "loai": "Tổng hợp thị trường"
+  },
+  "nqs_kh": {
+   "ten": "Người Quan sát — PV GAS báo lãi 9 tháng gấp đôi kế hoạch cả năm",
+   "ngay": "11/2026",
+   "url": "https://nguoiquansat.vn/pv-gas-bao-lai-9-thang-gap-doi-ke-hoach-ca-nam-321947.html",
+   "loai": "Báo chí"
+  }
+ },
+ "thuc_the": [
+  {
+   "id": "gas",
+   "ten": "Tổng Công ty Khí Việt Nam – CTCP",
+   "loai": "cong_ty",
+   "ma": "GAS",
+   "san": "HOSE",
+   "nganh": "Khí",
+   "ngan": "PV GAS",
+   "trungtam": true
+  },
+  {
+   "id": "pvn",
+   "ten": "Tập đoàn Công nghiệp – Năng lượng Quốc gia Việt Nam (Petrovietnam)",
+   "loai": "nha_nuoc",
+   "ngan": "Petrovietnam"
+  },
+  {
+   "id": "ntb",
+   "ten": "Nguyễn Thanh Bình",
+   "loai": "ca_nhan",
+   "vai": "Chủ tịch HĐQT"
+  }
+ ],
+ "quan_he": [
+  {
+   "tu": "pvn",
+   "den": "gas",
+   "loai": "so_huu",
+   "ty_le": 95.76,
+   "ngay": "05/2026",
+   "nguon": [
+    "sb0526"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "ntb",
+   "den": "gas",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "05/2026",
+   "nguon": [
+    "sb0526"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Chủ tịch HĐQT"
+  }
+ ],
+ "tai_chinh": {
+  "chinh": [
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 121000,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1126"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Gần 121.000 tỷ\"; +32%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 13400,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1126"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Gần 13.400 tỷ\"; +33%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 105000,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1126"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn 105.000 tỷ\"; +12%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tiền và tiền gửi",
+    "gia_tri": 50800,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1126"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn 50.800 tỷ\"; ≈48% tổng tài sản",
+    "cach_tinh": ""
+   }
+  ],
+  "quy": [
+   {
+    "ky": "6T/2026",
+    "gia_tri": 81300,
+    "so_quy": 2,
+    "nguon": [
+     "bpl1126"
+    ],
+    "cach_tinh": "= 9T (≈121.000) − Q3 (≈39.700)",
+    "tin_cay": "trung_binh"
+   },
+   {
+    "ky": "Q3/2026",
+    "gia_tri": 39700,
+    "nguon": [
+     "bpl1126"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi": "+11%"
+   }
+  ],
+  "kqkd": [
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 39700,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1126"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn\"; +11%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận gộp",
+    "gia_tri": 6200,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1126"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "+52%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 4580,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1126"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Gần\"; +80%",
+    "cach_tinh": ""
+   }
+  ],
+  "can_doi": [],
+  "tinh_ra": []
+ },
+ "hoat_dong": [],
+ "su_kien": [
+  {
+   "ngay": "2026-11-04",
+   "noi_dung": "KQKD 9 tháng: LNST gần 13.400 tỷ; Q3 +80%",
+   "loai": "ket_qua",
+   "nguon": [
+    "bpl1126"
+   ]
+  }
+ ],
+ "doi_chieu": [],
+ "chua_co": [
+  "Kế hoạch 2026 bằng số tuyệt đối.",
+  "Tổng Giám đốc.",
+  "Công ty con (PV GAS D, PV GAS South, PV GAS LPG...) và tỷ lệ.",
+  "Nợ vay."
+ ],
+ "rui_ro": [
+  {
+   "muc": "Nguồn khí nội địa suy giảm",
+   "noi_dung": "Nguồn khí trong nước giảm; doanh nghiệp chuyển sang LNG nhập khẩu, biên lợi nhuận phụ thuộc giá dầu và giá LNG.",
+   "nguon": [
+    "nqs_kh"
+   ]
+  },
+  {
+   "muc": "Thanh khoản cổ phiếu",
+   "noi_dung": "Tỷ lệ tự do chuyển nhượng 4,24%, không đạt chuẩn công ty đại chúng.",
+   "nguon": [
+    "sb0526"
+   ]
+  }
+ ],
+ "gioi_thieu": "Doanh nghiệp khí lớn nhất Việt Nam, vận hành hệ thống đường ống và kinh doanh LNG, LPG. Petrovietnam nắm 95,76%, nên tỷ lệ tự do chuyển nhượng chỉ 4,24% (không đạt điều kiện công ty đại chúng). Nắm hơn 50.800 tỷ tiền và tiền gửi.",
+ "kiem_soat": {
+  "nhom": [
+   "pvn"
+  ],
+  "ten_nhom": "Petrovietnam (Nhà nước)",
+  "chu_thich_co_dong": "05/2026.",
+  "nguon_co_dong": [
+   "sb0526"
+  ],
+  "ghi_chu": "17.494 cổ đông khác chỉ nắm 4,24%, dưới ngưỡng 10% của Luật Chứng khoán sửa đổi; PV GAS công bố không còn đáp ứng điều kiện công ty đại chúng từ cuối 2025.",
+  "nguon": [
+   "sb0526"
+  ]
+ },
+ "no_vay": null
+}

@@ -1,0 +1,344 @@
+{
+ "phien_ban": "2026-12-22",
+ "ten": "CTCP Tập đoàn Hóa chất Đức Giang",
+ "ma": "DGC",
+ "san": "HOSE",
+ "luu_y": "Chỉ dùng thông tin đã công bố công khai. Không phải khuyến nghị đầu tư.",
+ "nguon": {
+  "inv1126": {
+   "ten": "The Investor — Hóa chất Đức Giang giữ đà xuất khẩu, lợi nhuận bắt đầu hồi phục",
+   "ngay": "01/11/2026",
+   "url": "https://theinvestor.vn/duc-giang-chemicals-maintains-export-momentum-as-profits-begin-to-recover-d20343.html",
+   "loai": "Báo chí"
+  },
+  "dnhn0526": {
+   "ten": "Doanh nghiệp và Hội nhập — Ông Đào Hữu Kha giữ chức Chủ tịch DGC",
+   "ngay": "11/05/2026",
+   "url": "https://doanhnghiephoinhap.vn/ong-dao-huu-kha-giu-chuc-chu-tich-dgc-hoa-chat-duc-giang-ky-vong-phuc-hoi-sau-bien-co-135079.html",
+   "loai": "Báo chí"
+  },
+  "ndt_em": {
+   "ten": "Nhà Đầu tư — Em trai ông Đào Hữu Huyền được đề cử vào HĐQT DGC, cổ phiếu vào diện kiểm soát",
+   "ngay": "2026",
+   "url": "https://nhadautu.vn/em-trai-ong-dao-huu-huyen-duoc-de-cu-vao-hdqt-dgc-co-phieu-vao-dien-kiem-soat-d104833.html",
+   "loai": "Báo chí"
+  },
+  "bpl_dhcd": {
+   "ten": "Báo Pháp luật — ĐHĐCĐ DGC: gấp rút tìm kiếm phương án gỡ kiểm soát cổ phiếu",
+   "ngay": "2026",
+   "url": "https://doanhnhan.baophapluat.vn/dhdcd-hoa-chat-duc-giang-dgc-khang-dinh-khong-mo-rong-sang-bat-dong-san-gap-rut-tim-kiem-toan-go-an-kiem-soat-co-phieu.html",
+   "loai": "Báo chí"
+  }
+ },
+ "thuc_the": [
+  {
+   "id": "dgc",
+   "ten": "CTCP Tập đoàn Hóa chất Đức Giang",
+   "loai": "cong_ty",
+   "ma": "DGC",
+   "san": "HOSE",
+   "nganh": "Hóa chất",
+   "ngan": "Hóa chất Đức Giang",
+   "trungtam": true
+  },
+  {
+   "id": "dhk",
+   "ten": "Đào Hữu Kha",
+   "loai": "ca_nhan",
+   "vai": "Chủ tịch HĐQT (từ 08/05/2026)"
+  },
+  {
+   "id": "ntnl",
+   "ten": "Ngô Thị Ngọc Lan",
+   "loai": "ca_nhan",
+   "vai": "Vợ ông Đào Hữu Kha; cổ đông",
+   "an_vai": true
+  },
+  {
+   "id": "dhh",
+   "ten": "Đào Hữu Huyền",
+   "loai": "ca_nhan",
+   "vai": "Cựu Chủ tịch HĐQT; bị khởi tố 2026"
+  }
+ ],
+ "quan_he": [
+  {
+   "tu": "dhk",
+   "den": "dgc",
+   "loai": "so_huu",
+   "ty_le": 5.97,
+   "ngay": "05/2026",
+   "nguon": [
+    "dnhn0526"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "22,7 triệu cổ phiếu."
+  },
+  {
+   "tu": "ntnl",
+   "den": "dgc",
+   "loai": "so_huu",
+   "ty_le": 6.64,
+   "ngay": "05/2026",
+   "nguon": [
+    "dnhn0526"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "ntnl",
+   "den": "dhk",
+   "loai": "gia_dinh",
+   "ty_le": null,
+   "ngay": "",
+   "nguon": [
+    "dnhn0526"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Vợ"
+  },
+  {
+   "tu": "dhk",
+   "den": "dhh",
+   "loai": "gia_dinh",
+   "ty_le": null,
+   "ngay": "",
+   "nguon": [
+    "dnhn0526"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Em trai"
+  },
+  {
+   "tu": "dhk",
+   "den": "dgc",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "08/05/2026",
+   "nguon": [
+    "dnhn0526"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Chủ tịch HĐQT"
+  },
+  {
+   "tu": "dhh",
+   "den": "dgc",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "đến 2026",
+   "nguon": [
+    "dnhn0526"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "",
+   "chuc": "Cựu Chủ tịch HĐQT"
+  }
+ ],
+ "tai_chinh": {
+  "chinh": [
+   {
+    "chi_tieu": "Doanh thu",
+    "gia_tri": 7009,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "inv1126"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"; −17,7%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận ròng",
+    "gia_tri": 1369,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "inv1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−45,9%; 85,6% kế hoạch",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu",
+    "gia_tri": 2469,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "inv1126"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"; −12,3%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận ròng",
+    "gia_tri": 507,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "inv1126"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Gần\"; −37%; +15% so với Q2",
+    "cach_tinh": ""
+   }
+  ],
+  "quy": [
+   {
+    "ky": "6T/2026",
+    "gia_tri": 4540,
+    "so_quy": 2,
+    "nguon": [
+     "inv1126"
+    ],
+    "cach_tinh": "= 9T (≈7.009) − Q3 (≈2.469)",
+    "tin_cay": "trung_binh"
+   },
+   {
+    "ky": "Q3/2026",
+    "gia_tri": 2469,
+    "nguon": [
+     "inv1126"
+    ],
+    "tin_cay": "trung_binh"
+   }
+  ],
+  "kqkd": [
+   {
+    "chi_tieu": "Doanh thu",
+    "gia_tri": 7009,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "inv1126"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"; −17,7%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận ròng",
+    "gia_tri": 1369,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "inv1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−45,9%; 85,6% kế hoạch",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu",
+    "gia_tri": 2469,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "inv1126"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"; −12,3%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận ròng",
+    "gia_tri": 507,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "inv1126"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Gần\"; −37%; +15% so với Q2",
+    "cach_tinh": ""
+   }
+  ],
+  "can_doi": [],
+  "tinh_ra": []
+ },
+ "hoat_dong": [],
+ "su_kien": [
+  {
+   "ngay": "2026-03",
+   "noi_dung": "Biến động lãnh đạo cấp cao; cựu Chủ tịch Đào Hữu Huyền bị khởi tố",
+   "loai": "quan_tri",
+   "nguon": [
+    "dnhn0526",
+    "inv1126"
+   ]
+  },
+  {
+   "ngay": "2026-05-08",
+   "noi_dung": "Ông Đào Hữu Kha làm Chủ tịch HĐQT",
+   "loai": "quan_tri",
+   "nguon": [
+    "dnhn0526"
+   ]
+  },
+  {
+   "ngay": "2026-11-01",
+   "noi_dung": "KQKD 9 tháng: lợi nhuận 1.369 tỷ, −45,9%",
+   "loai": "ket_qua",
+   "nguon": [
+    "inv1126"
+   ]
+  }
+ ],
+ "doi_chieu": [],
+ "chua_co": [
+  "Tỷ lệ sở hữu của ông Đào Hữu Huyền và con trai sau khi bị khởi tố.",
+  "Tiền và tiền gửi (DGC thường giữ lượng tiền lớn).",
+  "Công ty con."
+ ],
+ "rui_ro": [
+  {
+   "muc": "Điều tra và nguồn quặng",
+   "noi_dung": "Mỏ 25 tạm dừng phục vụ điều tra; phải dùng quặng apatit mua ngoài và nhập khẩu, chi phí phốt pho vàng tăng.",
+   "nguon": [
+    "inv1126"
+   ]
+  },
+  {
+   "muc": "Quản trị",
+   "noi_dung": "Cựu Chủ tịch và con trai bị khởi tố; cổ phiếu vào diện kiểm soát.",
+   "nguon": [
+    "dnhn0526",
+    "ndt_em",
+    "bpl_dhcd"
+   ]
+  },
+  {
+   "muc": "Doanh thu trong nước sụt",
+   "noi_dung": "Doanh thu nội địa quý III giảm gần 51%.",
+   "nguon": [
+    "inv1126"
+   ]
+  }
+ ],
+ "gioi_thieu": "Nhà sản xuất phốt pho vàng và hóa chất xuất khẩu lớn nhất Việt Nam. Năm 2026 cựu Chủ tịch Đào Hữu Huyền và con trai bị khởi tố; em trai ông là Đào Hữu Kha lên làm Chủ tịch từ 08/05/2026. Mỏ 25 tạm dừng phục vụ điều tra, lợi nhuận giảm gần một nửa.",
+ "kiem_soat": {
+  "nhom": [
+   "dhk",
+   "ntnl",
+   "dhh"
+  ],
+  "ten_nhom": "Gia đình họ Đào",
+  "chu_thich_co_dong": "Tỷ lệ của ông Kha và vợ theo bài 05/2026.",
+  "nguon_co_dong": [
+   "dnhn0526"
+  ],
+  "ghi_chu": "Ông Kha và vợ nắm khoảng 12,6%. Tỷ lệ của ông Huyền và con trai chưa có trong nguồn đã đọc. Cổ phiếu DGC vào diện kiểm soát năm 2026.",
+  "nguon": [
+   "dnhn0526",
+   "ndt_em"
+  ]
+ },
+ "no_vay": null
+}

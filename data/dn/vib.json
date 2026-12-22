@@ -1,0 +1,423 @@
+{
+ "phien_ban": "2026-12-22",
+ "ten": "Ngân hàng TMCP Quốc tế Việt Nam",
+ "ma": "VIB",
+ "san": "HOSE",
+ "luu_y": "Chỉ dùng thông tin đã công bố công khai. Không phải khuyến nghị đầu tư.",
+ "nguon": {
+  "vnp1026": {
+   "ten": "VietnamPlus — VIB đạt gần 7.600 tỷ lợi nhuận 9 tháng",
+   "ngay": "28/10/2026",
+   "url": "https://www.vietnamplus.vn/vib-dat-7600-ty-dong-loi-nhuan-9-thang-tiep-tuc-nang-cao-hieu-qua-hoat-dong-post1144805.vnp",
+   "loai": "Báo chí"
+  },
+  "tcct0824": {
+   "ten": "Tạp chí Công thương — Chủ tịch VIB và người liên quan nắm hơn 20% vốn",
+   "ngay": "09/08/2024",
+   "url": "https://tapchicongthuong.vn/ngan-hang-vib--chu-tich-hdqt-va-nguoi-co-lien-quan-nam-hon-20--von-124864.htm",
+   "loai": "Báo chí"
+  },
+  "vnb0325": {
+   "ten": "VnBusiness — CBA rút khỏi VIB sau khi bán 4,4% cổ phần",
+   "ngay": "05/03/2025",
+   "url": "https://vnbusiness.vn/cba-cua-uc-rut-khoi-vib-sau-khi-ban-44-co-phan.html",
+   "loai": "Báo chí"
+  },
+  "tt0325": {
+   "ten": "Tuổi Trẻ — Lộ diện \"cá mập\" mua cổ phiếu VIB khi ngân hàng Úc rút vốn",
+   "ngay": "08/03/2025",
+   "url": "https://tuoitre.vn/lo-dien-ca-map-chi-hang-nghin-ti-dong-mua-co-phieu-vib-khi-ngan-hang-uc-rut-von-20250308220944116.htm",
+   "loai": "Báo chí"
+  }
+ },
+ "thuc_the": [
+  {
+   "id": "vib",
+   "ten": "Ngân hàng TMCP Quốc tế Việt Nam",
+   "loai": "ngan_hang",
+   "ma": "VIB",
+   "san": "HOSE",
+   "ngan": "VIB",
+   "trungtam": true
+  },
+  {
+   "id": "dkv",
+   "ten": "Đặng Khắc Vỹ",
+   "loai": "ca_nhan",
+   "vai": "Chủ tịch HĐQT"
+  },
+  {
+   "id": "tth",
+   "ten": "Trần Thị Thảo Hiền",
+   "loai": "ca_nhan",
+   "vai": "Vợ ông Đặng Khắc Vỹ; cổ đông",
+   "an_vai": true
+  },
+  {
+   "id": "beston",
+   "ten": "CTCP Beston",
+   "loai": "cong_ty",
+   "ngan": "Beston",
+   "mo_ta": "Công ty liên quan ông Đặng Khắc Vỹ."
+  },
+  {
+   "id": "funderra",
+   "ten": "CTCP Funderra",
+   "loai": "cong_ty",
+   "ngan": "Funderra",
+   "mo_ta": "Công ty liên quan ông Đặng Khắc Vỹ."
+  },
+  {
+   "id": "dxh",
+   "ten": "Đỗ Xuân Hoàng",
+   "loai": "ca_nhan",
+   "vai": "Thành viên HĐQT; cổ đông",
+   "an_vai": true
+  },
+  {
+   "id": "pyn",
+   "ten": "PYN Elite Fund",
+   "loai": "holding",
+   "ngan": "PYN Elite",
+   "nuoc_ngoai": true
+  },
+  {
+   "id": "cba",
+   "ten": "Commonwealth Bank of Australia",
+   "loai": "ngan_hang",
+   "ngan": "CBA",
+   "nuoc_ngoai": true,
+   "mo_ta": "Cựu cổ đông chiến lược (2010–03/2025)."
+  }
+ ],
+ "quan_he": [
+  {
+   "tu": "dkv",
+   "den": "vib",
+   "loai": "so_huu",
+   "ty_le": 4.949,
+   "ngay": "28/06/2024",
+   "nguon": [
+    "tcct0824"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "tth",
+   "den": "vib",
+   "loai": "so_huu",
+   "ty_le": 4.928,
+   "ngay": "28/06/2024",
+   "nguon": [
+    "tcct0824"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "beston",
+   "den": "vib",
+   "loai": "so_huu",
+   "ty_le": 4.681,
+   "ngay": "28/06/2024",
+   "nguon": [
+    "tcct0824"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "funderra",
+   "den": "vib",
+   "loai": "so_huu",
+   "ty_le": 4.68,
+   "ngay": "28/06/2024",
+   "nguon": [
+    "tcct0824"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "tth",
+   "den": "dkv",
+   "loai": "gia_dinh",
+   "ty_le": null,
+   "ngay": "",
+   "nguon": [
+    "tcct0824"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Vợ"
+  },
+  {
+   "tu": "dkv",
+   "den": "beston",
+   "loai": "gop_von",
+   "ty_le": null,
+   "ngay": "2024",
+   "nguon": [
+    "tcct0824"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Công bố là bên liên quan; quan hệ sở hữu cụ thể chưa nêu."
+  },
+  {
+   "tu": "dkv",
+   "den": "funderra",
+   "loai": "gop_von",
+   "ty_le": null,
+   "ngay": "2024",
+   "nguon": [
+    "tcct0824"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Công bố là bên liên quan; quan hệ sở hữu cụ thể chưa nêu."
+  },
+  {
+   "tu": "dxh",
+   "den": "vib",
+   "loai": "so_huu",
+   "ty_le": 9.3,
+   "ngay": "28/06/2024",
+   "nguon": [
+    "tcct0824"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Gồm người liên quan."
+  },
+  {
+   "tu": "pyn",
+   "den": "vib",
+   "loai": "so_huu",
+   "ty_le": 1.8,
+   "ngay": "03/2025",
+   "nguon": [
+    "tt0325"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Mua 54 triệu cổ phiếu khi CBA thoái vốn."
+  },
+  {
+   "tu": "cba",
+   "den": "vib",
+   "loai": "so_huu",
+   "ty_le": 0,
+   "ngay": "05/03/2025",
+   "nguon": [
+    "vnb0325"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Đã bán hết; từng nắm 19,84% (06/2024)."
+  },
+  {
+   "tu": "dkv",
+   "den": "vib",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "",
+   "nguon": [
+    "tcct0824",
+    "tt0325"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Chủ tịch HĐQT"
+  }
+ ],
+ "tai_chinh": {
+  "chinh": [
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 7600,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "vnp1026"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Gần 7.600 tỷ\"; +8%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 600000,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnp1026"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Gần 600.000 tỷ\"; +8%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Cho vay khách hàng",
+    "gia_tri": 411000,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnp1026"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn 411.000 tỷ\"; +8%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tỷ lệ nợ xấu",
+    "gia_tri": 2.29,
+    "don_vi": "%",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnp1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   }
+  ],
+  "quy": [],
+  "kqkd": [
+   {
+    "chi_tieu": "Tổng thu nhập hoạt động",
+    "gia_tri": 17300,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "vnp1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+18%; ngoài lãi 23%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chi phí hoạt động",
+    "gia_tri": 5300,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "vnp1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−2%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chi phí dự phòng",
+    "gia_tri": 4300,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "vnp1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "ROE",
+    "gia_tri": 16.2,
+    "don_vi": "%",
+    "ky": "9T/2026",
+    "nguon": [
+     "vnp1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   }
+  ],
+  "can_doi": [
+   {
+    "chi_tieu": "Tiền gửi khách hàng",
+    "gia_tri": 322000,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnp1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+9%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "LDR",
+    "gia_tri": 77,
+    "don_vi": "%",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnp1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   }
+  ],
+  "tinh_ra": [],
+  "ten_quy": "Lợi nhuận trước thuế"
+ },
+ "hoat_dong": [],
+ "su_kien": [
+  {
+   "ngay": "2025-03-05",
+   "noi_dung": "CBA bán nốt 4,4%, chấm dứt vai trò cổ đông chiến lược",
+   "loai": "von",
+   "nguon": [
+    "vnb0325"
+   ]
+  },
+  {
+   "ngay": "2026-10-28",
+   "noi_dung": "KQKD 9 tháng: LNTT gần 7.600 tỷ, +8%",
+   "loai": "ket_qua",
+   "nguon": [
+    "vnp1026"
+   ]
+  }
+ ],
+ "doi_chieu": [],
+ "chua_co": [
+  "Danh sách cổ đông trên 1% sau khi CBA rút (2025–2026).",
+  "Tổng Giám đốc 2026.",
+  "Lợi nhuận từng quý 2026.",
+  "Kế hoạch lợi nhuận 2026."
+ ],
+ "rui_ro": [
+  {
+   "muc": "Nợ xấu",
+   "noi_dung": "Nợ xấu 2,29%, chi phí dự phòng 9 tháng 4.300 tỷ, hơn nửa lợi nhuận trước thuế.",
+   "nguon": [
+    "vnp1026"
+   ]
+  },
+  {
+   "muc": "Mất cổ đông chiến lược nước ngoài",
+   "noi_dung": "CBA rút hết vốn 03/2025; chưa có đối tác nước ngoài thay thế.",
+   "nguon": [
+    "vnb0325"
+   ]
+  }
+ ],
+ "gioi_thieu": "Ngân hàng bán lẻ mạnh về cho vay mua nhà, ô tô và thẻ. Commonwealth Bank of Australia (CBA) rút hết vốn ngày 05/03/2025 sau 15 năm. Gia đình Chủ tịch Đặng Khắc Vỹ và hai công ty liên quan nắm khoảng 20,8% (06/2024).",
+ "kiem_soat": {
+  "nhom": [
+   "dkv",
+   "tth",
+   "beston",
+   "funderra"
+  ],
+  "ten_nhom": "Ông Đặng Khắc Vỹ, vợ và hai công ty liên quan",
+  "chu_thich_co_dong": "Tỷ lệ tại 28/06/2024; chưa có danh sách cổ đông trên 1% sau khi CBA rút.",
+  "nguon_co_dong": [
+   "tcct0824"
+  ],
+  "ghi_chu": "Nhóm ông Vỹ 20,77% (06/2024). Sau khi CBA bán 19,84% (09/2024–03/2025), nhóm này thành cổ đông chi phối duy nhất có công bố.",
+  "nguon": [
+   "tcct0824",
+   "vnb0325"
+  ]
+ },
+ "no_vay": null
+}
