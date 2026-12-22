@@ -1,0 +1,1443 @@
+{
+ "phien_ban": "2026-12-22",
+ "ten": "CTCP Nhựa Bình Minh",
+ "ma": "BMP",
+ "san": "HOSE",
+ "luu_y": "Chỉ dùng thông tin đã công bố công khai. Không phải khuyến nghị đầu tư.",
+ "nguon": {
+  "cafef1026": {
+   "ten": "CafeF — Nhựa Bình Minh gãy chuỗi tăng trưởng lợi nhuận liên tục",
+   "ngay": "18/10/2026",
+   "url": "https://cafef.vn/nhua-binh-minh-gay-chuoi-tang-truong-loi-nhuan-lien-tuc-188261018082526136.chn",
+   "loai": "Báo chí"
+  },
+  "bpl1026": {
+   "ten": "Báo Pháp luật — Giá vốn tăng cao, lợi nhuận Nhựa Bình Minh (BMP) quay đầu giảm trong quý III/2026",
+   "ngay": "19/10/2026",
+   "url": "https://doanhnhan.baophapluat.vn/gia-von-tang-cao-loi-nhuan-nhua-binh-minh-bmp-quay-dau-giam-trong-quy-iii-2026.html",
+   "loai": "Báo chí"
+  },
+  "dnse1026": {
+   "ten": "DNSE — \"Ép chặt\" chi phí, lợi nhuận Nhựa Bình Minh vẫn đi lùi",
+   "ngay": "20/10/2026",
+   "url": "https://www.dnse.com.vn/senses/tin-tuc/ep-chat-chi-phi-loi-nhuan-nhua-binh-minh-van-di-lui-35288760",
+   "loai": "Tổng hợp thị trường"
+  },
+  "tl1026": {
+   "ten": "The Leader — Nhựa Bình Minh co hẹp biên lợi nhuận",
+   "ngay": "21/10/2026",
+   "url": "https://theleader.vn/nhua-binh-minh-co-hep-bien-loi-nhuan-d48171.html",
+   "loai": "Báo chí"
+  },
+  "bpl1026b": {
+   "ten": "Báo Pháp luật — Nhựa Bình Minh (BMP) sắp chi hơn 532 tỷ đồng trả cổ tức tỷ lệ 65%",
+   "ngay": "30/10/2026",
+   "url": "https://doanhnhan.baophapluat.vn/nhua-binh-minh-bmp-sap-chi-hon-532-ty-dong-tien-tra-co-tuc-voi-ty-le-65.html",
+   "loai": "Báo chí"
+  },
+  "bpl1126": {
+   "ten": "Báo Pháp luật — Nhựa Bình Minh (BMP) chi hơn 532 tỷ trả cổ tức, hai tổ chức ngoại thu về hàng trăm tỷ",
+   "ngay": "09/11/2026",
+   "url": "https://doanhnhan.baophapluat.vn/nhua-binh-minh-bmp-chi-hon-532-ty-dong-tra-co-tuc-hai-to-chuc-ngoai-thu-ve-hang-tram-ty.html",
+   "loai": "Báo chí"
+  },
+  "bpl0726": {
+   "ten": "Báo Pháp luật — Nhựa Bình Minh (BMP) báo lãi quý II/2026 tăng 11%, hoàn thành hơn 50% mục tiêu năm",
+   "ngay": "19/07/2026",
+   "url": "https://doanhnhan.baophapluat.vn/nhua-binh-minh-bmp-bao-lai-quy-ii-2026-tang-truong-11-hoan-thanh-hon-50-muc-tieu-de-ra-trong-nam.html",
+   "loai": "Báo chí"
+  },
+  "vcci0726": {
+   "ten": "VCCI — Nhựa Bình Minh (BMP) có quý lãi cao nhất lịch sử, thù lao lãnh đạo cũng tăng mạnh",
+   "ngay": "21/07/2026",
+   "url": "https://vcci.com.vn/tin-tuc/nhua-binh-minh-bmp-co-quy-lai-cao-nhat-lich-su-thu-lao-lanh-dao-cung-tang-manh",
+   "loai": "Báo chí"
+  },
+  "bpl0526": {
+   "ten": "Báo Pháp luật — Nhựa Bình Minh (BMP) chi gần 685 tỷ trả cổ tức 83,6%, lợi nhuận quý I/2026 ổn định",
+   "ngay": "01/05/2026",
+   "url": "https://doanhnhan.baophapluat.vn/nhua-binh-minh-bmp-chi-gan-685-ty-dong-tra-co-tuc-ty-le-83-6-loi-nhuan-quy-i-2026-tang-truong-on-dinh.html",
+   "loai": "Báo chí"
+  },
+  "tcct0526": {
+   "ten": "Tạp chí Công Thương — Nhựa Bình Minh (BMP): Không cạnh tranh bằng giá, tự tin lãi năm nay tiếp tục phá kỷ lục",
+   "ngay": "06/05/2026",
+   "url": "https://tapchicongthuong.vn/nhua-binh-minh--bmp-khong-canh-tranh-bang-gia--tu-tin-lai-nam-nay-tiep-tuc-pha-ky-luc-515643.htm",
+   "loai": "Báo chí"
+  },
+  "tbtc0426": {
+   "ten": "Thời báo Tài chính — Nhựa Bình Minh đặt kế hoạch doanh thu hơn 6.000 tỷ đồng năm 2026",
+   "ngay": "09/04/2026",
+   "url": "https://thoibaotaichinhvietnam.vn/nhua-binh-minh-dat-ke-hoach-doanh-thu-hon-6000-ty-dong-nam-2026-195333.html",
+   "loai": "Báo chí"
+  },
+  "bpl0126": {
+   "ten": "Báo Pháp luật — Nhựa Bình Minh (BMP) báo lãi kỷ lục lịch sử, tiền mặt chiếm hơn 60% tổng tài sản",
+   "ngay": "17/01/2026",
+   "url": "https://doanhnhan.baophapluat.vn/nhua-binh-minh-bmp-bao-lai-ky-luc-lich-su-tien-mat-chat-dong-chiem-hon-60-tong-tai-san.html",
+   "loai": "Báo chí"
+  },
+  "inv0126": {
+   "ten": "The Investor — Plastics major Binh Minh earns record profit in 2025 as revenue, margins expand",
+   "ngay": "18/01/2026",
+   "url": "https://theinvestor.vn/plastics-major-binh-minh-earns-record-profit-in-2025-as-revenue-margins-expand-d18148.html",
+   "loai": "Báo chí"
+  },
+  "dnhn0325": {
+   "ten": "Doanh nghiệp Hội nhập — Nhựa Bình Minh có tân Tổng Giám đốc người Thái Lan",
+   "ngay": "14/03/2025",
+   "url": "https://doanhnghiephoinhap.vn/nhua-binh-minh-co-tan-tong-giam-doc-nguoi-thai-lan-98186.html",
+   "loai": "Báo chí"
+  },
+  "vs1226": {
+   "ten": "Vietstock — Hồ sơ doanh nghiệp BMP (ban lãnh đạo, công ty con)",
+   "ngay": "12/2026",
+   "url": "https://finance.vietstock.vn/BMP/ho-so-doanh-nghiep.htm",
+   "loai": "Tổng hợp thị trường"
+  }
+ },
+ "thuc_the": [
+  {
+   "id": "bmp",
+   "ten": "CTCP Nhựa Bình Minh",
+   "loai": "cong_ty",
+   "ma": "BMP",
+   "san": "HOSE",
+   "nganh": "Ống nhựa xây dựng",
+   "ngan": "Nhựa Bình Minh",
+   "trungtam": true,
+   "mo_ta": "Vốn góp khoảng 818,6 tỷ đồng; 81.860.938 cổ phiếu lưu hành."
+  },
+  {
+   "id": "nawa",
+   "ten": "The Nawaplastic Industries (Saraburi) Co., Ltd.",
+   "loai": "holding",
+   "ngan": "Nawaplastic",
+   "nuoc_ngoai": true,
+   "vai": "Cổ đông mẹ",
+   "mo_ta": "Công ty Thái Lan thuộc Tập đoàn SCG."
+  },
+  {
+   "id": "scg",
+   "ten": "Tập đoàn SCG (Siam Cement Group, Thái Lan)",
+   "loai": "holding",
+   "ngan": "SCG",
+   "nuoc_ngoai": true,
+   "vai": "Tập đoàn mẹ; nguồn cung hạt nhựa chủ yếu"
+  },
+  {
+   "id": "kwe",
+   "ten": "KWE Beteiligungen AG",
+   "loai": "holding",
+   "ngan": "KWE (Thụy Sỹ)",
+   "nuoc_ngoai": true,
+   "vai": "Cổ đông lớn"
+  },
+  {
+   "id": "spp",
+   "ten": "Sakchai Patiparnpreechavud",
+   "loai": "ca_nhan",
+   "vai": "Chủ tịch HĐQT"
+  },
+  {
+   "id": "nhn",
+   "ten": "Nguyễn Hoàng Ngân",
+   "loai": "ca_nhan",
+   "vai": "Phó Chủ tịch HĐQT"
+  },
+  {
+   "id": "niwat",
+   "ten": "Niwat Athiwattananont",
+   "loai": "ca_nhan",
+   "vai": "Tổng Giám đốc (từ 01/06/2025)"
+  },
+  {
+   "id": "asada",
+   "ten": "Asada Boonsrirat",
+   "loai": "ca_nhan",
+   "vai": "Phó Tổng Giám đốc",
+   "an_vai": true
+  },
+  {
+   "id": "ntmg",
+   "ten": "Nguyễn Thị Minh Giang",
+   "loai": "ca_nhan",
+   "vai": "Thành viên HĐQT độc lập",
+   "an_vai": true
+  },
+  {
+   "id": "krit",
+   "ten": "Krit Bunnag",
+   "loai": "ca_nhan",
+   "vai": "Thành viên HĐQT",
+   "an_vai": true
+  },
+  {
+   "id": "chatri",
+   "ten": "Chatri Eamsobhana",
+   "loai": "ca_nhan",
+   "vai": "Thành viên HĐQT",
+   "an_vai": true
+  },
+  {
+   "id": "bmmb",
+   "ten": "Công ty TNHH MTV Nhựa Bình Minh Miền Bắc",
+   "loai": "cong_ty",
+   "ngan": "Bình Minh Miền Bắc"
+  }
+ ],
+ "quan_he": [
+  {
+   "tu": "nawa",
+   "den": "bmp",
+   "loai": "so_huu",
+   "ty_le": 54.99,
+   "ngay": "30/10/2026",
+   "nguon": [
+    "bpl1026b",
+    "cafef1026",
+    "bpl0526"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Hơn 45 triệu cổ phiếu (45.015.911 cp theo Vietstock); dự kiến nhận khoảng 293 tỷ cổ tức đợt 1/2026."
+  },
+  {
+   "tu": "kwe",
+   "den": "bmp",
+   "loai": "so_huu",
+   "ty_le": 11.4,
+   "ngay": "09/11/2026",
+   "nguon": [
+    "bpl1126",
+    "vs1226"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Quỹ đầu tư Thụy Sỹ; khoảng 9,3 triệu cổ phiếu (Vietstock: 9.305.008 cp); dự kiến nhận khoảng 60 tỷ cổ tức đợt 1/2026."
+  },
+  {
+   "tu": "scg",
+   "den": "nawa",
+   "loai": "so_huu",
+   "ty_le": null,
+   "ngay": "09/11/2026",
+   "nguon": [
+    "bpl1126",
+    "tl1026"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Nawaplastic là thành viên Tập đoàn SCG; tỷ lệ chưa có số."
+  },
+  {
+   "tu": "scg",
+   "den": "bmp",
+   "loai": "kinh_doanh",
+   "ty_le": null,
+   "ngay": "21/10/2026",
+   "nguon": [
+    "tl1026"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "SCG là nguồn cung hạt nhựa chủ yếu cho BMP."
+  },
+  {
+   "tu": "spp",
+   "den": "bmp",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "21/07/2026",
+   "nguon": [
+    "vcci0726",
+    "vs1226"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Thù lao 6T/2026 khoảng 2,58 tỷ đồng.",
+   "chuc": "Chủ tịch HĐQT"
+  },
+  {
+   "tu": "nhn",
+   "den": "bmp",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "06/05/2026",
+   "nguon": [
+    "tcct0526",
+    "vcci0726"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Phó Chủ tịch HĐQT"
+  },
+  {
+   "tu": "niwat",
+   "den": "bmp",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "01/06/2025",
+   "nguon": [
+    "dnhn0325",
+    "tcct0526"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Nhiệm kỳ 01/06/2025–31/05/2030; trước đó là Giám đốc Nghiên cứu và Công nghệ của SCG Chemicals. Thay ông Chaowalit Treejak.",
+   "chuc": "Tổng Giám đốc"
+  },
+  {
+   "tu": "asada",
+   "den": "bmp",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "06/05/2026",
+   "nguon": [
+    "tcct0526",
+    "vs1226"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Phó Tổng Giám đốc"
+  },
+  {
+   "tu": "ntmg",
+   "den": "bmp",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "21/07/2026",
+   "nguon": [
+    "vcci0726",
+    "vs1226"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Thành viên HĐQT độc lập"
+  },
+  {
+   "tu": "krit",
+   "den": "bmp",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "21/07/2026",
+   "nguon": [
+    "vcci0726"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Thành viên HĐQT"
+  },
+  {
+   "tu": "chatri",
+   "den": "bmp",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "21/07/2026",
+   "nguon": [
+    "vcci0726"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Thành viên HĐQT"
+  },
+  {
+   "tu": "bmp",
+   "den": "bmmb",
+   "loai": "so_huu",
+   "ty_le": 100,
+   "ngay": "12/2026",
+   "nguon": [
+    "vs1226"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Vietstock liệt kê là công ty con; 100% suy từ loại hình TNHH một thành viên."
+  }
+ ],
+ "tai_chinh": {
+  "chinh": [
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 4239.7,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1026",
+     "cafef1026",
+     "dnse1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+0,4%; 70% kế hoạch 6.053 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 990.4,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1026",
+     "cafef1026",
+     "dnse1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+2,4%; 77,5% kế hoạch 1.278 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 3747.7,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1026",
+     "cafef1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+10,9% từ đầu năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vốn chủ sở hữu",
+    "gia_tri": 3171.3,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1026",
+     "cafef1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+10,2%; nợ vay chỉ 54,9 tỷ",
+    "cach_tinh": ""
+   }
+  ],
+  "quy": [
+   {
+    "ky": "Q4/2025",
+    "gia_tri": 261,
+    "nguon": [
+     "bpl0126",
+     "inv0126"
+    ],
+    "ghi": "+13%"
+   },
+   {
+    "ky": "Q1/2026",
+    "gia_tri": 304,
+    "nguon": [
+     "bpl0526"
+    ],
+    "ghi": "\"Gần\"; +6%",
+    "tin_cay": "trung_binh"
+   },
+   {
+    "ky": "Q2/2026",
+    "gia_tri": 367,
+    "nguon": [
+     "bpl0726",
+     "vcci0726"
+    ],
+    "ghi": "+11%; cao nhất theo quý"
+   },
+   {
+    "ky": "Q3/2026",
+    "gia_tri": 319.3,
+    "nguon": [
+     "bpl1026",
+     "cafef1026"
+    ],
+    "ghi": "−8,9%"
+   }
+  ],
+  "kqkd": [
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 1463,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1026",
+     "cafef1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−4,5%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Giá vốn hàng bán",
+    "gia_tri": 873.2,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1026",
+     "dnse1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+9,4%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận gộp",
+    "gia_tri": 589.6,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1026",
+     "cafef1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−19,7%; biên gộp 40,3% (cùng kỳ 47,9%)",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chi phí bán hàng",
+    "gia_tri": 136.2,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1026",
+     "dnse1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−33,4%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chi phí tài chính",
+    "gia_tri": 42.6,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1026",
+     "cafef1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−46,7%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Các khoản giảm trừ doanh thu",
+    "gia_tri": 26.5,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "tl1026"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Gần\"; chủ yếu chiết khấu thương mại; +50% so quý trước, +21% cùng kỳ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 399,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1026",
+     "cafef1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−9,3%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 319.3,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1026",
+     "cafef1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−8,9%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 1319,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "bpl0726",
+     "vcci0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+1%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chi phí bán hàng",
+    "gia_tri": 110,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "bpl0726",
+     "vcci0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−26%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 459,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "bpl0726"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Gần\"; khoảng +11%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 367,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "bpl0726",
+     "vcci0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+11,3%; biên gộp 46,7%, biên ròng 27,8%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 1457.3,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1/2026",
+    "nguon": [
+     "bpl0526"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn\"; +5,4%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận gộp",
+    "gia_tri": 688.1,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1/2026",
+    "nguon": [
+     "bpl0526"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Gần\"; +16,6%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chi phí bán hàng",
+    "gia_tri": 244.2,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1/2026",
+    "nguon": [
+     "bpl0526"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn\"; +34%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 304,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1/2026",
+    "nguon": [
+     "bpl0526"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Gần\"; +6%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 2777,
+    "don_vi": "tỷ đồng",
+    "ky": "6T/2026",
+    "nguon": [
+     "bpl0726",
+     "vcci0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+3%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 671,
+    "don_vi": "tỷ đồng",
+    "ky": "6T/2026",
+    "nguon": [
+     "bpl0726",
+     "vcci0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+9%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 4239.7,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1026",
+     "cafef1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+0,4%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chi phí tài chính",
+    "gia_tri": 133.8,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "cafef1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−15,1%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 1237.9,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1026",
+     "cafef1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+2,2%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 990.4,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1026",
+     "cafef1026",
+     "tl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+2,4%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu kế hoạch",
+    "gia_tri": 6053,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2026",
+    "nguon": [
+     "tbtc0426",
+     "tcct0526"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+8%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "LNST kế hoạch",
+    "gia_tri": 1278,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2026",
+    "nguon": [
+     "tbtc0426",
+     "tcct0526"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+4%; cao nhất lịch sử nếu đạt",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 1286,
+    "don_vi": "tỷ đồng",
+    "ky": "Q4/2025",
+    "nguon": [
+     "bpl0126",
+     "inv0126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+22%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận gộp",
+    "gia_tri": 604,
+    "don_vi": "tỷ đồng",
+    "ky": "Q4/2025",
+    "nguon": [
+     "bpl0126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+34%; biên gộp 47%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 261,
+    "don_vi": "tỷ đồng",
+    "ky": "Q4/2025",
+    "nguon": [
+     "bpl0126",
+     "inv0126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+13%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 5510,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "bpl0126",
+     "inv0126",
+     "tbtc0426"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+19%; vượt 3% kế hoạch",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 1229,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "bpl0126",
+     "tbtc0426",
+     "inv0126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+24%; kỷ lục; EPS 15.010 đồng",
+    "cach_tinh": ""
+   }
+  ],
+  "can_doi": [
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 3747.7,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1026",
+     "cafef1026",
+     "dnse1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+10,9%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tiền và tương đương tiền",
+    "gia_tri": 713.2,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1026",
+     "cafef1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Gần +140% (đầu năm khoảng 297)",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Đầu tư tài chính ngắn hạn",
+    "gia_tri": 1470.2,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1026",
+     "cafef1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−18%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Phải thu ngắn hạn",
+    "gia_tri": 267,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1026",
+     "dnse1026"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Gần\"; +176,6%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Hàng tồn kho",
+    "gia_tri": 619,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1026",
+     "cafef1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+18%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tài sản cố định",
+    "gia_tri": 336,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "dnse1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Nợ phải trả",
+    "gia_tri": 576.4,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1026",
+     "cafef1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+15%; nợ ngắn hạn 559, dài hạn 17,5",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vay tài chính",
+    "gia_tri": 54.9,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1026",
+     "cafef1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Dưới 1,5% tổng tài sản",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vốn chủ sở hữu",
+    "gia_tri": 3171.3,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1026",
+     "cafef1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+10,2%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "LNST chưa phân phối",
+    "gia_tri": 1149,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1026",
+     "dnse1026"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Gần\"; đầu năm khoảng 855",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 3355,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "bpl0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Giảm nhẹ so đầu năm (sau trả cổ tức 83,6%)",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Hàng tồn kho",
+    "gia_tri": 805.5,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "bpl0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vốn chủ sở hữu",
+    "gia_tri": 2852,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "bpl0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 3815.5,
+    "don_vi": "tỷ đồng",
+    "ky": "31/03/2026",
+    "nguon": [
+     "bpl0526"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn\"; +19,2%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Nợ phải trả",
+    "gia_tri": 634.1,
+    "don_vi": "tỷ đồng",
+    "ky": "31/03/2026",
+    "nguon": [
+     "bpl0526"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn\"; +26,5%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Hàng tồn kho",
+    "gia_tri": 475.8,
+    "don_vi": "tỷ đồng",
+    "ky": "31/03/2026",
+    "nguon": [
+     "bpl0526"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn\"",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 3379,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "bpl0126",
+     "inv0126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tiền và tiền gửi ngân hàng",
+    "gia_tri": 2057,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "bpl0126",
+     "inv0126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Khoảng 61% tổng tài sản; tiền gần 297 tỷ, tiền gửi 1.760 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Nợ phải trả",
+    "gia_tri": 501,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "bpl0126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vay ngắn hạn và thuê tài chính",
+    "gia_tri": 54.9,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "bpl0126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Không có vay dài hạn",
+    "cach_tinh": ""
+   }
+  ],
+  "tinh_ra": [
+   {
+    "chi_tieu": "Tiền và đầu tư ngắn hạn",
+    "cong_thuc": "713,2 + 1.470,2",
+    "ket_qua": 2183.4,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1026",
+     "cafef1026"
+    ],
+    "tin_cay": "cao"
+   },
+   {
+    "chi_tieu": "Tiền và đầu tư ngắn hạn / tổng tài sản",
+    "cong_thuc": "2.183,4 / 3.747,7",
+    "ket_qua": 58.3,
+    "don_vi": "%",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1026",
+     "cafef1026"
+    ],
+    "tin_cay": "cao"
+   },
+   {
+    "chi_tieu": "Vay tài chính / vốn chủ sở hữu",
+    "cong_thuc": "54,9 / 3.171,3",
+    "ket_qua": 1.7,
+    "don_vi": "%",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "cao"
+   },
+   {
+    "chi_tieu": "Biên lợi nhuận ròng Q3/2026",
+    "cong_thuc": "319,3 / 1.463",
+    "ket_qua": 21.8,
+    "don_vi": "%",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "cao"
+   },
+   {
+    "chi_tieu": "Tỷ lệ hoàn thành kế hoạch LNST",
+    "cong_thuc": "990,4 / 1.278",
+    "ket_qua": 77.5,
+    "don_vi": "%",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1026",
+     "tbtc0426"
+    ],
+    "tin_cay": "cao"
+   },
+   {
+    "chi_tieu": "Cổ tức tiền mặt từ lợi nhuận 2025",
+    "cong_thuc": "6.500 + 8.360 đồng/cp",
+    "ket_qua": 14860,
+    "don_vi": "đồng/cổ phiếu",
+    "ky": "Năm 2025",
+    "nguon": [
+     "bpl0526",
+     "tcct0526"
+    ],
+    "tin_cay": "cao"
+   }
+  ],
+  "ten_quy": "Lợi nhuận sau thuế"
+ },
+ "hoat_dong": [
+  {
+   "chi_tieu": "Công suất nhà máy mới miền Bắc",
+   "gia_tri": 60,
+   "don_vi": "%",
+   "ky": "05/2026",
+   "nguon": [
+    "tcct0526"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "\"Khoảng\"; lãnh đạo nêu tại ĐHĐCĐ 2026",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Biên lợi nhuận gộp",
+   "gia_tri": 40.3,
+   "don_vi": "%",
+   "ky": "Q3/2026",
+   "nguon": [
+    "cafef1026",
+    "tl1026"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Cùng kỳ 47,9%; Q2/2026 46,7%",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Cổ tức tiền mặt tạm ứng đợt 1/2026",
+   "gia_tri": 65,
+   "don_vi": "% mệnh giá",
+   "ky": "Năm 2026",
+   "nguon": [
+    "bpl1026b",
+    "bpl1126"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "6.500 đồng/cp, hơn 532 tỷ; chốt 12/11, trả 08/12/2026",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Cổ tức tiền mặt đợt 2/2025",
+   "gia_tri": 83.6,
+   "don_vi": "% mệnh giá",
+   "ky": "Năm 2025",
+   "nguon": [
+    "bpl0526"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "8.360 đồng/cp, khoảng 684,4 tỷ; trả 10/06/2026",
+   "cach_tinh": ""
+  }
+ ],
+ "su_kien": [
+  {
+   "ngay": "2025-06-01",
+   "noi_dung": "Ông Niwat Athiwattananont (SCG Chemicals) nhậm chức Tổng Giám đốc, thay ông Chaowalit Treejak",
+   "loai": "quan_tri",
+   "nguon": [
+    "dnhn0325"
+   ]
+  },
+  {
+   "ngay": "2026-01-17",
+   "noi_dung": "KQKD 2025: doanh thu 5.510 tỷ (+19%), LNST 1.229 tỷ (+24%), kỷ lục",
+   "loai": "ket_qua",
+   "nguon": [
+    "bpl0126",
+    "inv0126"
+   ]
+  },
+  {
+   "ngay": "2026-04-09",
+   "noi_dung": "Công bố tài liệu ĐHĐCĐ 2026: kế hoạch doanh thu 6.053 tỷ, LNST 1.278 tỷ; họp dự kiến 28/04/2026",
+   "loai": "quan_tri",
+   "nguon": [
+    "tbtc0426"
+   ]
+  },
+  {
+   "ngay": "2026-05-01",
+   "noi_dung": "KQKD Q1/2026: LNST gần 304 tỷ (+6%); chốt cổ tức đợt 2/2025 tỷ lệ 83,6% (chốt 20/05, trả 10/06)",
+   "loai": "ket_qua",
+   "nguon": [
+    "bpl0526"
+   ]
+  },
+  {
+   "ngay": "2026-07-19",
+   "noi_dung": "KQKD Q2/2026: LNST 367 tỷ (+11%), quý cao nhất lịch sử",
+   "loai": "ket_qua",
+   "nguon": [
+    "bpl0726",
+    "vcci0726"
+   ]
+  },
+  {
+   "ngay": "2026-10-18",
+   "noi_dung": "KQKD Q3/2026: LNST 319,3 tỷ (−8,9%), dừng chuỗi tăng trưởng; 9 tháng 990 tỷ (+2,4%)",
+   "loai": "ket_qua",
+   "nguon": [
+    "cafef1026",
+    "bpl1026"
+   ]
+  },
+  {
+   "ngay": "2026-11-12",
+   "noi_dung": "Chốt quyền tạm ứng cổ tức đợt 1/2026 bằng tiền 65%; thanh toán dự kiến 08/12/2026",
+   "loai": "co_tuc",
+   "nguon": [
+    "bpl1026b",
+    "bpl1126"
+   ]
+  }
+ ],
+ "doi_chieu": [
+  {
+   "chi_tieu": "LNST 9T/2026",
+   "cac_so": [
+    [
+     "990,4 tỷ",
+     "Báo Pháp luật",
+     "bpl1026"
+    ],
+    [
+     "990,5 tỷ",
+     "CafeF",
+     "cafef1026"
+    ]
+   ],
+   "ket_luan": "Lệch 0,1 tỷ do làm tròn; dùng 990,4."
+  },
+  {
+   "chi_tieu": "Lợi nhuận gộp Q3/2026",
+   "cac_so": [
+    [
+     "589,6 tỷ",
+     "Báo Pháp luật",
+     "bpl1026"
+    ],
+    [
+     "khoảng 590 tỷ",
+     "CafeF",
+     "cafef1026"
+    ],
+    [
+     "589 tỷ",
+     "DNSE",
+     "dnse1026"
+    ]
+   ],
+   "ket_luan": "Khác do làm tròn."
+  },
+  {
+   "chi_tieu": "Doanh thu thuần năm 2025",
+   "cac_so": [
+    [
+     "5.510 tỷ",
+     "Báo Pháp luật",
+     "bpl0126"
+    ],
+    [
+     "5.509 tỷ",
+     "Thời báo Tài chính",
+     "tbtc0426"
+    ]
+   ],
+   "ket_luan": "Khác do làm tròn."
+  }
+ ],
+ "chua_co": [
+  "Lợi nhuận trước thuế Q1/2026, năm 2025; lợi nhuận gộp 6T và 9T/2026 công bố trực tiếp.",
+  "Tỷ lệ BMP nắm CTCP Nhựa Đà Nẵng (DPC) và CTCP Đầu tư Kinh doanh Bất động sản Bình Minh Việt (Vietstock liệt kê nhưng ẩn tỷ lệ, chưa xác minh còn nắm hay không).",
+  "Tỷ lệ SCG nắm gián tiếp tại Nawaplastic; danh sách cổ đông lớn cập nhật 2026 từ BCTN.",
+  "Nghị quyết ĐHĐCĐ 2026 chính thức (ngày họp thực tế, kết quả bầu HĐQT).",
+  "Vốn đầu tư và tiến độ chi tiết nhà máy mới miền Bắc."
+ ],
+ "rui_ro": [
+  {
+   "muc": "Giá hạt nhựa PVC",
+   "noi_dung": "Giá PVC tăng từ 08/2026 khi lệnh ngừng bắn ở Trung Đông hết hạn và eo Hormuz tắc nghẽn; giá vốn quý III tăng 9,4% trong khi doanh thu giảm, biên gộp còn khoảng 40%.",
+   "nguon": [
+    "tl1026",
+    "cafef1026"
+   ]
+  },
+  {
+   "muc": "Chiết khấu bán hàng tăng",
+   "noi_dung": "Chiết khấu thương mại quý III tăng 50% so quý trước; nguồn dẫn ý kiến công ty chứng khoán rằng mức chiết khấu cao có thể kéo dài đến cuối năm để giữ sản lượng.",
+   "nguon": [
+    "tl1026"
+   ]
+  },
+  {
+   "muc": "Doanh thu chững lại",
+   "noi_dung": "Doanh thu 9 tháng chỉ tăng 0,4%, quý III giảm 4,5%; lãnh đạo cho rằng giá PVC là biến số lớn nhất và khó về lại mức thấp trước đây.",
+   "nguon": [
+    "bpl1026",
+    "tcct0526"
+   ]
+  },
+  {
+   "muc": "Phụ thuộc cổ đông mẹ",
+   "noi_dung": "Nawaplastic (SCG) nắm 54,99% và là nguồn cung hạt nhựa chủ yếu; chính sách giá, nguyên liệu và cổ tức gắn với tập đoàn mẹ.",
+   "nguon": [
+    "bpl1026b",
+    "tl1026"
+   ]
+  }
+ ],
+ "gioi_thieu": "Doanh nghiệp đầu ngành ống nhựa xây dựng (PVC, HDPE, PPR) tại Việt Nam, do The Nawaplastic Industries thuộc Tập đoàn SCG (Thái Lan) nắm 54,99% vốn; quỹ Thụy Sỹ KWE Beteiligungen nắm 11,4%. Năm 2025 lãi kỷ lục khoảng 1.229 tỷ; 9 tháng 2026 doanh thu đi ngang (4.240 tỷ), LNST 990 tỷ (+2,4%) nhưng quý III giảm gần 9% vì giá hạt nhựa PVC tăng làm co biên gộp. Gần như không vay nợ; tiền và tiền gửi chiếm khoảng 58% tổng tài sản; chia cổ tức tiền mặt cao.",
+ "kiem_soat": {
+  "nhom": [
+   "nawa"
+  ],
+  "ten_nhom": "The Nawaplastic Industries (Tập đoàn SCG, Thái Lan)",
+  "chu_thich_co_dong": "Tỷ lệ theo Báo Pháp luật 30/10 và 09/11/2026.",
+  "nguon_co_dong": [
+   "bpl1026b",
+   "bpl1126"
+  ],
+  "ghi_chu": "Nawaplastic nắm 54,99%, vượt mức chi phối; Chủ tịch HĐQT, Tổng Giám đốc và nhiều thành viên HĐQT là người Thái Lan. Hai cổ đông ngoại lớn nhất cộng lại khoảng 66,4%.",
+  "nguon": [
+   "bpl1026b",
+   "bpl1126",
+   "vcci0726"
+  ]
+ },
+ "no_vay": {
+  "tieu_de": "Nợ vay và trái phiếu",
+  "chu_thich": "BMP gần như không vay: dư nợ vay chỉ 54,9 tỷ (dưới 1,5% tổng tài sản), không có vay dài hạn; tiền và tiền gửi hơn 2.180 tỷ. Không thấy trái phiếu đang lưu hành trong các nguồn đã đọc.",
+  "co_cau": {
+   "ky": "30/09/2026",
+   "chu_thich": "Theo BCTC Q3/2026 do báo chí thuật lại.",
+   "nguon": [
+    "bpl1026",
+    "cafef1026",
+    "dnse1026"
+   ],
+   "dong": [
+    [
+     "Vay tài chính",
+     "54,9 tỷ",
+     [
+      "bpl1026",
+      "cafef1026"
+     ],
+     "cao",
+     true
+    ],
+    [
+     "Nợ phải trả",
+     "576,4 tỷ (ngắn hạn 559, dài hạn 17,5)",
+     [
+      "bpl1026",
+      "dnse1026"
+     ],
+     "cao",
+     false
+    ],
+    [
+     "Tiền và tương đương tiền",
+     "713,2 tỷ",
+     [
+      "bpl1026"
+     ],
+     "cao",
+     false
+    ],
+    [
+     "Đầu tư tài chính ngắn hạn",
+     "1.470,2 tỷ",
+     [
+      "bpl1026"
+     ],
+     "cao",
+     false
+    ],
+    [
+     "Chi phí tài chính 9T/2026",
+     "133,8 tỷ (−15,1%)",
+     [
+      "cafef1026"
+     ],
+     "cao",
+     false
+    ]
+   ],
+   "ghi": "Vay ngắn hạn 31/12/2025 cũng là 54,9 tỷ, không có vay dài hạn."
+  },
+  "chu_thich_tp": "Không có trái phiếu doanh nghiệp đang lưu hành theo các nguồn đã đọc.",
+  "nguon_tp": [
+   "bpl0126"
+  ],
+  "trai_phieu": []
+ }
+}

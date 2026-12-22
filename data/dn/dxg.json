@@ -1,0 +1,1582 @@
+{
+ "phien_ban": "2026-12-22",
+ "ten": "CTCP Bluemarq Group (Tập đoàn Đất Xanh)",
+ "ma": "DXG",
+ "san": "HOSE",
+ "luu_y": "Chỉ dùng thông tin đã công bố công khai. Không phải khuyến nghị đầu tư.",
+ "nguon": {
+  "bpl1126": {
+   "ten": "Báo Pháp luật — BlueMarq Group (DXG): tiền khách hàng trả trước vượt 9.100 tỷ đồng",
+   "ngay": "01/11/2026",
+   "url": "https://doanhnhan.baophapluat.vn/bluemarq-group-dxg-tien-khach-hang-tra-truoc-vuot-9-100-ty-dong-cung-co-nguon-thu-dai-han.html",
+   "loai": "Báo chí"
+  },
+  "vnb1026": {
+   "ten": "VnBusiness — Lợi nhuận BlueMarq Group lao dốc, dòng tiền thuần âm hơn 1.800 tỷ đồng",
+   "ngay": "30/10/2026",
+   "url": "https://vnbusiness.vn/loi-nhuan-bluemarq-group-lao-doc-dong-tien-thuan-am-hon-1800-ty-dong.html",
+   "loai": "Báo chí"
+  },
+  "mka1126": {
+   "ten": "Mekong ASEAN — DXG báo lãi giảm 98%, hơn 9.000 tỷ đồng người mua trả tiền trước",
+   "ngay": "02/11/2026",
+   "url": "https://mekongasean.vn/dxg-bao-lai-giam-98-hon-9000-ty-dong-nguoi-mua-tra-tien-truoc-61357.html",
+   "loai": "Báo chí"
+  },
+  "dsc1126": {
+   "ten": "Chứng khoán DSC — DXG (Q3/2026): Người mua trả tiền trước tăng mạnh, chờ ghi nhận từ 2027",
+   "ngay": "28/11/2026",
+   "url": "https://dsc.com.vn/bao-cao-phan-tich/dxg-capnhat26q3",
+   "loai": "Công ty chứng khoán"
+  },
+  "bpl1226": {
+   "ten": "Báo Pháp luật — Thành viên HĐQT Bluemarq Group (DXG) mua vào 8,6 triệu cổ phiếu, nâng sở hữu lên 0,71%",
+   "ngay": "06/12/2026",
+   "url": "https://doanhnhan.baophapluat.vn/thanh-vien-hoi-dong-quan-tri-bluemarq-group-dxg-mua-vao-8-6-trieu-co-phieu-nang-so-huu-len-0-71.html",
+   "loai": "Báo chí"
+  },
+  "cafef1226": {
+   "ten": "CafeF — Lãnh đạo Bluemarq Group mua 8,6 triệu cổ phiếu DXG",
+   "ngay": "04/12/2026",
+   "url": "https://cafef.vn/lanh-dao-bluemarq-group-mua-86-trieu-co-phieu-dxg-18826120406572188.chn",
+   "loai": "Báo chí"
+  },
+  "vt1126": {
+   "ten": "VietTimes — Nhóm Dragon Capital trở lại gom cổ phiếu DXG, nâng tỷ lệ sở hữu lên 6,19%",
+   "ngay": "14/11/2026",
+   "url": "https://viettimes.vn/nhom-dragon-capital-tro-lai-gom-co-phieu-dxg-nang-ty-le-so-huu-len-619-post208403.html",
+   "loai": "Báo chí"
+  },
+  "bpl0726": {
+   "ten": "Báo Pháp luật — Vừa bán ra 546.200 cổ phiếu DXG, Dragon Capital không còn là cổ đông lớn tại Bluemarq Group",
+   "ngay": "18/07/2026",
+   "url": "https://doanhnhan.baophapluat.vn/vua-ban-ra-546-200-co-phieu-dxg-quy-ngoai-dragon-capital-khong-con-la-co-dong-lon-tai-bluemarq-group-dxg.html",
+   "loai": "Báo chí"
+  },
+  "nqs0726": {
+   "ten": "Người Quan sát — DXG cập nhật kết quả kinh doanh đáng chú ý trong quý II/2026",
+   "ngay": "31/07/2026",
+   "url": "https://nguoiquansat.vn/dxg-cap-nhat-ket-qua-kinh-doanh-dang-chu-y-trong-quy-ii-2026-307587.html",
+   "loai": "Báo chí"
+  },
+  "mka0826": {
+   "ten": "Mekong ASEAN — Chi phí tăng cao khiến lợi nhuận DXG giảm sâu",
+   "ngay": "01/08/2026",
+   "url": "https://mekongasean.vn/chi-phi-tang-cao-khien-loi-nhuan-dxg-giam-sau-57990.html",
+   "loai": "Báo chí"
+  },
+  "bpl0526": {
+   "ten": "Báo Pháp luật — Tập đoàn Đất Xanh (DXG) hoàn thành 80% kế hoạch lợi nhuận quý I/2026",
+   "ngay": "01/05/2026",
+   "url": "https://doanhnhan.baophapluat.vn/tap-doan-dat-xanh-dxg-hoan-thanh-80-ke-hoach-loi-nhuan-quy-i-2026-xuat-hien-khoan-cho-vay-hon-3-300-ty-dong.html",
+   "loai": "Báo chí"
+  },
+  "bdt0426": {
+   "ten": "Báo Đầu tư — ĐHĐCĐ Đất Xanh 2026 đặt mục tiêu đưa vốn điều lệ lên hơn 12.600 tỷ đồng",
+   "ngay": "17/04/2026",
+   "url": "https://baodautu.vn/dhdcd-dat-xanh-2026-dat-muc-tieu-dua-von-dieu-le-len-hon-12600-ty-dong-d572573.html",
+   "loai": "Báo chí"
+  },
+  "tbtc0426": {
+   "ten": "Thời báo Tài chính — Vừa có tân Chủ tịch, Tập đoàn Đất Xanh đặt mục tiêu doanh thu 5.000 tỷ đồng",
+   "ngay": "17/04/2026",
+   "url": "https://thoibaotaichinhvietnam.vn/vua-co-tan-chu-tich-tap-doan-dat-xanh-dat-muc-tieu-doanh-thu-5000-ty-dong-trong-nam-2026-195883.html",
+   "loai": "Báo chí"
+  },
+  "vne0526": {
+   "ten": "VnEconomy — Tập đoàn Đất Xanh có tên mới Bluemarq Group, giữ nguyên mã DXG",
+   "ngay": "21/05/2026",
+   "url": "https://vneconomy.vn/tap-doan-dat-xanh-co-ten-moi-bluemarq-group-giu-nguyen-ten-ma-dxg.htm",
+   "loai": "Báo chí"
+  },
+  "tl0526": {
+   "ten": "The Leader — Bluemarq khác gì Đất Xanh?",
+   "ngay": "05/2026",
+   "url": "https://theleader.vn/bluemarq-khac-gi-dat-xanh-d46034.html",
+   "loai": "Báo chí"
+  },
+  "bpl0626": {
+   "ten": "Báo Pháp luật — Hoàn tất chia cổ phiếu thưởng, Bluemarq Group (DXG) nâng vốn điều lệ lên gần 12.700 tỷ đồng",
+   "ngay": "05/06/2026",
+   "url": "https://doanhnhan.baophapluat.vn/hoan-tat-chia-co-phieu-thuong-bluemarq-group-dxg-nang-von-dieu-le-len-gan-12-700-ty-dong.html",
+   "loai": "Báo chí"
+  },
+  "bpl0226": {
+   "ten": "Báo Pháp luật — Đất Xanh Group (DXG) chốt ngày họp ĐHĐCĐ 2026, lợi nhuận quý IV sụt giảm 69%",
+   "ngay": "12/02/2026",
+   "url": "https://doanhnhan.baophapluat.vn/dat-xanh-group-dxg-chot-ngay-to-chuc-dhdcd-thuong-nien-2026-loi-nhuan-quy-iv-sut-giam-69.html",
+   "loai": "Báo chí"
+  },
+  "vnb0326": {
+   "ten": "VnBusiness — Đất Xanh đẩy nhanh kế hoạch mở rộng quỹ đất giữa lúc lợi nhuận giảm 69%",
+   "ngay": "03/03/2026",
+   "url": "https://vnbusiness.vn/dat-xanh-day-nhanh-ke-hoach-mo-rong-quy-dat-giua-luc-loi-nhuan-giam-69-ton-kho-phinh-to.html",
+   "loai": "Báo chí"
+  },
+  "vnb1225": {
+   "ten": "VnBusiness — VinaCapital thoái sạch vốn tại Đất Xanh Services",
+   "ngay": "23/12/2025",
+   "url": "https://vnbusiness.vn/giao-dich/vinacapital-thoai-sach-von-tai-dat-xanh-services-1111694.html",
+   "loai": "Báo chí"
+  },
+  "vnd0225": {
+   "ten": "VNDirect — Báo cáo cập nhật DXS",
+   "ngay": "13/02/2025",
+   "url": "https://vndirect.com.vn/cmsupload/beta/DXS_BCCapnhat_20250213.pdf",
+   "loai": "Công ty chứng khoán"
+  },
+  "vs1226": {
+   "ten": "Vietstock — Hồ sơ lãnh đạo Lương Trí Thìn",
+   "ngay": "12/2026",
+   "url": "https://finance.vietstock.vn/lanh-dao-doanh-nghiep/luong-tri-thin/1770.htm",
+   "loai": "Tổng hợp thị trường"
+  },
+  "vti0724": {
+   "ten": "VietTimes — Ông Lương Trí Thìn rời ghế Chủ tịch Tập đoàn Đất Xanh sau 21 năm",
+   "ngay": "03/07/2024",
+   "url": "https://viettimes.vn/ong-luong-tri-thin-roi-ghe-chu-tich-tap-doan-dat-xanh-sau-21-nam-post176186.html",
+   "loai": "Báo chí"
+  },
+  "dnse0824": {
+   "ten": "DNSE — Đất Xanh (DXG) đẩy mạnh \"bơm máu\" cho chủ dự án 5.700 tỷ tại Long Thành",
+   "ngay": "19/08/2024",
+   "url": "https://www.dnse.com.vn/senses/tin-tuc/dat-xanh-dxg-day-manh-bom-mau-cho-chu-du-an-5700-ty-tai-long-thanh-dong-nai-33857011",
+   "loai": "Tổng hợp thị trường"
+  },
+  "vsd0725": {
+   "ten": "VSDC — DXG12102: Mua lại trái phiếu trước hạn",
+   "ngay": "07/2025",
+   "url": "https://vsd.vn/en/ad/184220",
+   "loai": "Cơ quan lưu ký"
+  }
+ },
+ "thuc_the": [
+  {
+   "id": "dxg",
+   "ten": "CTCP Bluemarq Group (Tập đoàn Đất Xanh)",
+   "loai": "holding",
+   "ma": "DXG",
+   "san": "HOSE",
+   "nganh": "Bất động sản",
+   "ngan": "Bluemarq (DXG)",
+   "trungtam": true,
+   "mo_ta": "Vốn điều lệ từ 11.141 tỷ lên gần 12.700 tỷ đồng sau đợt thưởng 155,7 triệu cổ phiếu tỷ lệ 100:14 (05–06/2026). Tổng tài sản khoảng 41.170 tỷ (30/09/2026)."
+  },
+  {
+   "id": "ltt",
+   "ten": "Lương Trí Thìn",
+   "loai": "ca_nhan",
+   "vai": "Nhà sáng lập; Chủ tịch Hội đồng chiến lược; thành viên HĐQT"
+  },
+  {
+   "id": "bnd",
+   "ten": "Bùi Ngọc Đức",
+   "loai": "ca_nhan",
+   "vai": "Chủ tịch HĐQT (từ 16/04/2026)"
+  },
+  {
+   "id": "nts",
+   "ten": "Nguyễn Trường Sơn",
+   "loai": "ca_nhan",
+   "vai": "Tổng Giám đốc (từ 16/04/2026)"
+  },
+  {
+   "id": "hdh",
+   "ten": "Hà Đức Hiếu",
+   "loai": "ca_nhan",
+   "vai": "Thành viên HĐQT",
+   "an_vai": true
+  },
+  {
+   "id": "dragon",
+   "ten": "Nhóm quỹ Dragon Capital",
+   "loai": "holding",
+   "ngan": "Dragon Capital",
+   "nuoc_ngoai": true,
+   "vai": "Cổ đông lớn",
+   "mo_ta": "Gồm Vietnam Enterprise Investments, Norges Bank, Samsung Vietnam Securities Master Investment Trust, Wareham Group, Gates Foundation Trust."
+  },
+  {
+   "id": "dxs",
+   "ten": "CTCP Dịch vụ Bất động sản Đất Xanh",
+   "loai": "cong_ty",
+   "ma": "DXS",
+   "san": "HOSE",
+   "ngan": "Đất Xanh Services (DXS)",
+   "nganh": "Môi giới, dịch vụ bất động sản"
+  },
+  {
+   "id": "haan",
+   "ten": "CTCP Đầu tư Kinh doanh Bất động sản Hà An",
+   "loai": "cong_ty",
+   "ngan": "BĐS Hà An",
+   "vai": "Chủ dự án Gem Sky World (Long Thành)"
+  },
+  {
+   "id": "regal",
+   "ten": "Regal Group",
+   "loai": "cong_ty",
+   "ngan": "Regal Group"
+  }
+ ],
+ "quan_he": [
+  {
+   "tu": "dragon",
+   "den": "dxg",
+   "loai": "so_huu",
+   "ty_le": 6.1906,
+   "ngay": "10/11/2026",
+   "nguon": [
+    "cafef1226",
+    "bpl1226",
+    "vt1126"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Hơn 78,5 triệu cổ phiếu sau khi mua 2,6 triệu ngày 10/11/2026 (trước đó 5,9857%). Từng xuống 4,96% ngày 16/07/2026 rồi trở lại cổ đông lớn từ 06/11/2026."
+  },
+  {
+   "tu": "ltt",
+   "den": "dxg",
+   "loai": "so_huu",
+   "ty_le": 16.94,
+   "ngay": "01/2024",
+   "nguon": [
+    "vti0724"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "122,4 triệu cổ phiếu đầu năm 2024 theo VietTimes; số cũ, đã qua các đợt phát hành 2024–2026 nên tỷ lệ hiện tại có thể khác. Tỷ lệ 2026 chưa có số."
+  },
+  {
+   "tu": "hdh",
+   "den": "dxg",
+   "loai": "so_huu",
+   "ty_le": 0.71,
+   "ngay": "02/12/2026",
+   "nguon": [
+    "cafef1226",
+    "bpl1226"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Gần 9,1 triệu cổ phiếu sau khi mua 8,6 triệu (03/11–02/12/2026)."
+  },
+  {
+   "tu": "ltt",
+   "den": "dxg",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "06/2026",
+   "nguon": [
+    "vne0526",
+    "tl0526",
+    "vs1226"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Nhà sáng lập, Chủ tịch Hội đồng chiến lược, thành viên HĐQT; thôi Chủ tịch HĐQT từ 07/2024"
+  },
+  {
+   "tu": "bnd",
+   "den": "dxg",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "16/04/2026",
+   "nguon": [
+    "tbtc0426",
+    "bdt0426",
+    "tl0526"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Chủ tịch HĐQT"
+  },
+  {
+   "tu": "nts",
+   "den": "dxg",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "16/04/2026",
+   "nguon": [
+    "tbtc0426",
+    "bdt0426",
+    "tl0526"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Tổng Giám đốc; trước là Phó TGĐ đầu tư, Chủ tịch HĐQT Đất Xanh Services"
+  },
+  {
+   "tu": "nts",
+   "den": "dxs",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "17/04/2026",
+   "nguon": [
+    "tbtc0426"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "",
+   "chuc": "Chủ tịch HĐQT (theo bài 04/2026, có thể đã thay đổi)"
+  },
+  {
+   "tu": "hdh",
+   "den": "dxg",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "06/12/2026",
+   "nguon": [
+    "bpl1226",
+    "cafef1226"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Thành viên HĐQT"
+  },
+  {
+   "tu": "dxg",
+   "den": "dxs",
+   "loai": "so_huu",
+   "ty_le": 55.37,
+   "ngay": "31/12/2024",
+   "nguon": [
+    "vnb1225"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Theo Báo cáo thường niên 2024 của DXS do VnBusiness dẫn; VNDirect 02/2025 ghi 55,9%. Tỷ lệ năm 2026 chưa có số."
+  },
+  {
+   "tu": "dxg",
+   "den": "haan",
+   "loai": "so_huu",
+   "ty_le": null,
+   "ngay": "19/08/2024",
+   "nguon": [
+    "dnse0824"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "DXG góp vốn 1.119 tỷ (Q4/2023–Q2/2024) và dự kiến thêm 1.559 tỷ để Hà An trả nợ trái phiếu, nợ vay. Tỷ lệ sở hữu chưa có số."
+  },
+  {
+   "tu": "dxg",
+   "den": "regal",
+   "loai": "so_huu",
+   "ty_le": 55,
+   "ngay": "03/03/2026",
+   "nguon": [
+    "vnb0326"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "55% quyền biểu quyết (không phải tỷ lệ vốn) theo VnBusiness."
+  }
+ ],
+ "tai_chinh": {
+  "chinh": [
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 2823.8,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "vnb1026",
+     "mka1126",
+     "dsc1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+3,5%; 56–57% kế hoạch 5.000 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "LNST thuộc cổ đông công ty mẹ",
+    "gia_tri": 106,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "mka1126",
+     "dsc1126",
+     "bpl1226"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−52%; 40% kế hoạch 268 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 41170.5,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnb1026",
+     "mka1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+8,3% từ đầu năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Người mua trả tiền trước ngắn hạn",
+    "gia_tri": 9057,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "mka1126",
+     "bpl1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+2.880 tỷ (+47%) từ đầu năm",
+    "cach_tinh": ""
+   }
+  ],
+  "quy": [
+   {
+    "ky": "Q1/2026",
+    "gia_tri": 1352.55,
+    "nguon": [
+     "bpl0726",
+     "bpl0526"
+    ],
+    "ghi": "+46,2%"
+   },
+   {
+    "ky": "Q2/2026",
+    "gia_tri": 788,
+    "nguon": [
+     "mka0826",
+     "nqs0726"
+    ],
+    "ghi": "+7%"
+   },
+   {
+    "ky": "Q3/2026",
+    "gia_tri": 682.6,
+    "nguon": [
+     "vnb1026",
+     "dsc1126"
+    ],
+    "ghi": "−36%"
+   }
+  ],
+  "kqkd": [
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 682.6,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "vnb1026",
+     "dsc1126",
+     "mka1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−36,1%; thấp nhất từ Q2/2023",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu bán căn hộ, đất nền",
+    "gia_tri": 156,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1126"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn\"; −54%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu môi giới",
+    "gia_tri": 410,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1126"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn\"; −33%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận gộp",
+    "gia_tri": 329,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1226"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Gần\"; −45%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 17,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "dsc1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−91%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế (hợp nhất)",
+    "gia_tri": 3.2,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "mka1126"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "−98% (cùng kỳ gần 164); VnBusiness ghi khoảng 15,2 — xem đối chiếu",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "LNST thuộc cổ đông công ty mẹ",
+    "gia_tri": 15,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "dsc1126",
+     "bpl1226"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−84%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 788,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "mka0826",
+     "nqs0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+7%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận gộp",
+    "gia_tri": 363,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "nqs0726"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Gần\"; −22%; biên gộp khoảng 46% (cùng kỳ khoảng 64%)",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 53,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "nqs0726"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Gần\"; −80%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế (hợp nhất)",
+    "gia_tri": 35,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "mka0826",
+     "nqs0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−87% (cùng kỳ 269)",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 1352.55,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1/2026",
+    "nguon": [
+     "bpl0726",
+     "bpl0526"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+46,2%; sau khoảng 115 tỷ hàng bán bị trả lại",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận gộp",
+    "gia_tri": 634,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1/2026",
+    "nguon": [
+     "bpl0526"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn\"; +24%; biên gộp 46,9% (cùng kỳ 55,2%)",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế (hợp nhất)",
+    "gia_tri": 214,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1/2026",
+    "nguon": [
+     "bpl0526"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn\"; +173%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "LNST thuộc cổ đông công ty mẹ",
+    "gia_tri": 37.93,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1/2026",
+    "nguon": [
+     "bpl0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−21,6%; 14,2% kế hoạch",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 2140,
+    "don_vi": "tỷ đồng",
+    "ky": "6T/2026",
+    "nguon": [
+     "mka0826",
+     "nqs0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+29%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế (hợp nhất)",
+    "gia_tri": 249,
+    "don_vi": "tỷ đồng",
+    "ky": "6T/2026",
+    "nguon": [
+     "mka0826",
+     "nqs0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−28%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "LNST thuộc cổ đông công ty mẹ",
+    "gia_tri": 91,
+    "don_vi": "tỷ đồng",
+    "ky": "6T/2026",
+    "nguon": [
+     "mka0826"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Giảm gần 30%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận gộp",
+    "gia_tri": 1325,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1226",
+     "vnb1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−16%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế (hợp nhất)",
+    "gia_tri": 253,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "mka1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−51%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "LNST thuộc cổ đông công ty mẹ",
+    "gia_tri": 106,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "mka1126",
+     "dsc1126",
+     "bpl1226"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−52%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu kế hoạch",
+    "gia_tri": 5000,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2026",
+    "nguon": [
+     "bdt0426",
+     "tbtc0426"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "LNST cổ đông mẹ kế hoạch",
+    "gia_tri": 268,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2026",
+    "nguon": [
+     "bdt0426",
+     "bpl0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Khoảng +16%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 4164,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "bpl0226",
+     "vnb0326"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−13%; bán căn hộ, đất nền 2.216 tỷ (−33%)",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế (hợp nhất)",
+    "gia_tri": 574,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "bpl0226",
+     "vnb0326"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+27%, chủ yếu nhờ doanh thu tài chính từ lãi cho vay",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "LNST thuộc cổ đông công ty mẹ",
+    "gia_tri": 231,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "bdt0426",
+     "tbtc0426"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 1437,
+    "don_vi": "tỷ đồng",
+    "ky": "Q4/2025",
+    "nguon": [
+     "bpl0226"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−10%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế (hợp nhất)",
+    "gia_tri": 63,
+    "don_vi": "tỷ đồng",
+    "ky": "Q4/2025",
+    "nguon": [
+     "bpl0226",
+     "vnb0326"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn\"; −69%",
+    "cach_tinh": ""
+   }
+  ],
+  "can_doi": [
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 41170.5,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnb1026",
+     "mka1126"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"; +8,3%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vốn chủ sở hữu",
+    "gia_tri": 21116,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnb1026"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Nợ phải trả",
+    "gia_tri": 20054.4,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnb1026",
+     "bpl1126"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"; +17,1%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Người mua trả tiền trước ngắn hạn",
+    "gia_tri": 9057,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "mka1126",
+     "bpl1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Hàng tồn kho",
+    "gia_tri": 16329,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnb1026",
+     "mka1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+975 tỷ từ đầu năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tiền và tương đương tiền",
+    "gia_tri": 1309.4,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnb1026"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vay và nợ thuê tài chính ngắn hạn",
+    "gia_tri": 2050.9,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnb1026"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vay và nợ thuê tài chính dài hạn",
+    "gia_tri": 3524.9,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnb1026"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Phải thu",
+    "gia_tri": 14600,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1126"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Gần\"; +13%; dự phòng khó đòi gần 586 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Cho vay",
+    "gia_tri": 3200,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1126"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn\"; gấp 2,8 lần đầu năm; trong đó gần 984 tỷ cho một cá nhân không thuyết minh",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Trả trước cho người bán",
+    "gia_tri": 7046.2,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnb1026"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 39769,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "mka0826",
+     "nqs0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+4,6%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Nợ phải trả",
+    "gia_tri": 18656,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "mka0826",
+     "nqs0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Khoảng 47% nguồn vốn",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tiền và tương đương tiền",
+    "gia_tri": 1872,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "mka0826"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−40,5% từ đầu năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Người mua trả tiền trước ngắn hạn",
+    "gia_tri": 8077,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "nqs0726"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn\"; +31%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 38500,
+    "don_vi": "tỷ đồng",
+    "ky": "31/03/2026",
+    "nguon": [
+     "bpl0526"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Gần\"",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Nợ phải trả",
+    "gia_tri": 17400,
+    "don_vi": "tỷ đồng",
+    "ky": "31/03/2026",
+    "nguon": [
+     "bpl0526"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Gần\"",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Dư nợ vay tài chính",
+    "gia_tri": 4800,
+    "don_vi": "tỷ đồng",
+    "ky": "31/03/2026",
+    "nguon": [
+     "bpl0526"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn\"",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 38000,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "bpl0226",
+     "vnb0326"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn\"; tăng gần 9.000 tỷ trong năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Nợ phải trả",
+    "gia_tri": 17200,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "bpl0226",
+     "vnb0326"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Hàng tồn kho",
+    "gia_tri": 15600,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "bpl0226",
+     "vnb0326"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn\"; gần 11.000 tỷ là chi phí SXKD dở dang",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Người mua trả tiền trước ngắn hạn",
+    "gia_tri": 6200,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "bpl0226",
+     "vnb0326"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn\"",
+    "cach_tinh": ""
+   }
+  ],
+  "tinh_ra": [
+   {
+    "chi_tieu": "Tổng vay tài chính",
+    "cong_thuc": "2.050,9 + 3.524,9",
+    "ket_qua": 5575.8,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnb1026"
+    ],
+    "tin_cay": "trung_binh"
+   },
+   {
+    "chi_tieu": "Vay tài chính / vốn chủ sở hữu",
+    "cong_thuc": "5.575,8 / 21.116",
+    "ket_qua": 0.26,
+    "don_vi": "lần",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnb1026"
+    ],
+    "tin_cay": "trung_binh"
+   },
+   {
+    "chi_tieu": "Nợ phải trả / tổng tài sản",
+    "cong_thuc": "20.054,4 / 41.170,5",
+    "ket_qua": 48.7,
+    "don_vi": "%",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnb1026"
+    ],
+    "tin_cay": "trung_binh"
+   },
+   {
+    "chi_tieu": "LNST cổ đông mẹ Q2/2026 suy ra",
+    "cong_thuc": "91 − 37,93",
+    "ket_qua": 53.1,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "mka0826",
+     "bpl0726"
+    ],
+    "tin_cay": "trung_binh"
+   },
+   {
+    "chi_tieu": "LNST hợp nhất Q3/2026 suy ra",
+    "cong_thuc": "253 − 249",
+    "ket_qua": 4,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "mka1126",
+     "mka0826"
+    ],
+    "tin_cay": "trung_binh"
+   },
+   {
+    "chi_tieu": "Biên lợi nhuận gộp 9T/2026",
+    "cong_thuc": "1.325 / 2.823,8",
+    "ket_qua": 46.9,
+    "don_vi": "%",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1226",
+     "vnb1026"
+    ],
+    "tin_cay": "trung_binh"
+   },
+   {
+    "chi_tieu": "Tỷ lệ hoàn thành kế hoạch LNST cổ đông mẹ",
+    "cong_thuc": "106 / 268",
+    "ket_qua": 39.6,
+    "don_vi": "%",
+    "ky": "9T/2026",
+    "nguon": [
+     "mka1126",
+     "bdt0426"
+    ],
+    "tin_cay": "cao"
+   }
+  ]
+ },
+ "hoat_dong": [
+  {
+   "chi_tieu": "Số lô đất Gem Sky World đã có giấy chứng nhận",
+   "gia_tri": 4000,
+   "don_vi": "lô",
+   "ky": "04/2026",
+   "nguon": [
+    "bdt0426"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "\"Hơn\"; hạ tầng hoàn thiện",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Số lô Gem Sky World còn lại dự kiến mở bán",
+   "gia_tri": 1800,
+   "don_vi": "lô",
+   "ky": "Đến cuối 2026",
+   "nguon": [
+    "bdt0426"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "\"Khoảng\"",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Dự án trung tâm TP.HCM chuẩn bị triển khai",
+   "gia_tri": 10,
+   "don_vi": "dự án",
+   "ky": "04/2026",
+   "nguon": [
+    "bdt0426"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "4 dự án đang tính tiền sử dụng đất, 6 dự án thí điểm theo Nghị quyết 171",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Nhân sự",
+   "gia_tri": 3365,
+   "don_vi": "người",
+   "ky": "30/09/2026",
+   "nguon": [
+    "bpl1126"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Giảm 795 người từ đầu năm",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Dự án Dĩ An (nhận chuyển nhượng)",
+   "gia_tri": 8.6,
+   "don_vi": "ha",
+   "ky": "03/2026",
+   "nguon": [
+    "vnb0326"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Khoảng 410.000 m² sàn, hơn 3.800 căn, dự kiến giới thiệu 2026–2027",
+   "cach_tinh": ""
+  }
+ ],
+ "su_kien": [
+  {
+   "ngay": "2026-02-12",
+   "noi_dung": "HĐQT chốt ngày đăng ký họp ĐHĐCĐ 2026 (06/03/2026); KQ 2025: doanh thu 4.164 tỷ, LNST 574 tỷ",
+   "loai": "quan_tri",
+   "nguon": [
+    "bpl0226"
+   ]
+  },
+  {
+   "ngay": "2026-04-16",
+   "noi_dung": "Ông Bùi Ngọc Đức làm Chủ tịch HĐQT, ông Nguyễn Trường Sơn làm Tổng Giám đốc",
+   "loai": "quan_tri",
+   "nguon": [
+    "tbtc0426"
+   ]
+  },
+  {
+   "ngay": "2026-04-17",
+   "noi_dung": "ĐHĐCĐ 2026: kế hoạch doanh thu 5.000 tỷ, LNST cổ đông mẹ 268 tỷ; thưởng cổ phiếu 14%; tái cấu trúc thương hiệu",
+   "loai": "quan_tri",
+   "nguon": [
+    "bdt0426",
+    "tbtc0426"
+   ]
+  },
+  {
+   "ngay": "2026-05-06",
+   "noi_dung": "Nhận giấy chứng nhận đăng ký doanh nghiệp tên mới CTCP Bluemarq Group, giữ mã DXG",
+   "loai": "quan_tri",
+   "nguon": [
+    "vne0526"
+   ]
+  },
+  {
+   "ngay": "2026-05-29",
+   "noi_dung": "Hoàn tất phân bổ hơn 155,7 triệu cổ phiếu thưởng tỷ lệ 100:14, vốn điều lệ lên gần 12.700 tỷ",
+   "loai": "von",
+   "nguon": [
+    "bpl0626"
+   ]
+  },
+  {
+   "ngay": "2026-07-16",
+   "noi_dung": "Dragon Capital bán 546.200 cổ phiếu, xuống 4,96%, không còn là cổ đông lớn",
+   "loai": "co_dong",
+   "nguon": [
+    "bpl0726"
+   ]
+  },
+  {
+   "ngay": "2026-07-31",
+   "noi_dung": "KQKD 6 tháng: doanh thu 2.140 tỷ (+29%), LNST 249 tỷ (−28%)",
+   "loai": "ket_qua",
+   "nguon": [
+    "nqs0726",
+    "mka0826"
+   ]
+  },
+  {
+   "ngay": "2026-10-30",
+   "noi_dung": "KQKD 9 tháng: doanh thu 2.824 tỷ (+3,5%), LNST cổ đông mẹ 106 tỷ (−52%)",
+   "loai": "ket_qua",
+   "nguon": [
+    "vnb1026",
+    "mka1126"
+   ]
+  },
+  {
+   "ngay": "2026-11-10",
+   "noi_dung": "Dragon Capital mua 2,6 triệu cổ phiếu, nâng sở hữu lên 6,19%",
+   "loai": "co_dong",
+   "nguon": [
+    "cafef1226",
+    "vt1126"
+   ]
+  },
+  {
+   "ngay": "2026-11-27",
+   "noi_dung": "Thuế TP.HCM xử phạt, truy thu 507,4 triệu đồng (quyết định 8472/QĐ-XPHC)",
+   "loai": "phap_ly",
+   "nguon": [
+    "bpl1226"
+   ]
+  },
+  {
+   "ngay": "2026-12-02",
+   "noi_dung": "Thành viên HĐQT Hà Đức Hiếu hoàn tất mua 8,6 triệu cổ phiếu, nắm 0,71%",
+   "loai": "co_dong",
+   "nguon": [
+    "cafef1226",
+    "bpl1226"
+   ]
+  }
+ ],
+ "doi_chieu": [
+  {
+   "chi_tieu": "LNST Q3/2026",
+   "cac_so": [
+    [
+     "3,2 tỷ hợp nhất, −98%",
+     "Mekong ASEAN",
+     "mka1126"
+    ],
+    [
+     "khoảng 15,2 tỷ",
+     "VnBusiness",
+     "vnb1026"
+    ],
+    [
+     "15 tỷ cổ đông mẹ, −84%",
+     "Chứng khoán DSC",
+     "dsc1126"
+    ]
+   ],
+   "ket_luan": "Số 15 tỷ là LNST cổ đông mẹ; LNST hợp nhất suy từ 9T (253) trừ 6T (249) khoảng 4 tỷ, gần số Mekong ASEAN. VnBusiness có thể đã ghi nhầm chỉ tiêu."
+  },
+  {
+   "chi_tieu": "LNST 9T/2026",
+   "cac_so": [
+    [
+     "253 tỷ hợp nhất, 106 tỷ cổ đông mẹ",
+     "Mekong ASEAN",
+     "mka1126"
+    ],
+    [
+     "106,2 tỷ \"LNST\", −52,3%",
+     "VnBusiness",
+     "vnb1026"
+    ]
+   ],
+   "ket_luan": "106 tỷ là phần cổ đông mẹ (khớp DSC, Báo Pháp luật); dùng 253 tỷ cho hợp nhất."
+  },
+  {
+   "chi_tieu": "Doanh thu năm 2025",
+   "cac_so": [
+    [
+     "4.164 tỷ (doanh thu thuần)",
+     "Báo Pháp luật",
+     "bpl0226"
+    ],
+    [
+     "4.192 tỷ (doanh thu hợp nhất)",
+     "Báo Đầu tư",
+     "bdt0426"
+    ]
+   ],
+   "ket_luan": "Có thể khác chỉ tiêu (doanh thu thuần và tổng doanh thu); dùng 4.164 tỷ."
+  },
+  {
+   "chi_tieu": "Tỷ lệ DXG nắm DXS",
+   "cac_so": [
+    [
+     "55,37% (BCTN 2024)",
+     "VnBusiness",
+     "vnb1225"
+    ],
+    [
+     "55,9%",
+     "VNDirect 02/2025",
+     "vnd0225"
+    ]
+   ],
+   "ket_luan": "Lệch nhỏ, có thể khác ngày chốt; dùng 55,37% theo báo cáo thường niên."
+  },
+  {
+   "chi_tieu": "Dragon Capital sau giao dịch 16/07/2026",
+   "cac_so": [
+    [
+     "4,96%",
+     "Báo Pháp luật",
+     "bpl0726"
+    ],
+    [
+     "khoảng 4,95%",
+     "VietTimes",
+     "vt1126"
+    ]
+   ],
+   "ket_luan": "Lệch do làm tròn; không ảnh hưởng tỷ lệ hiện tại."
+  }
+ ],
+ "chua_co": [
+  "Tỷ lệ sở hữu năm 2026 của ông Lương Trí Thìn và người có liên quan (số đã dùng là đầu 2024).",
+  "Danh sách cổ đông lớn đầy đủ năm 2026; tỷ lệ DXG nắm DXS năm 2026; tỷ lệ nắm BĐS Hà An và các công ty dự án.",
+  "LNTT và LNST cổ đông mẹ Q1, Q2/2026 công bố trực tiếp; LNTT 9T/2026.",
+  "Vốn chủ sở hữu, vay nợ chi tiết tại 31/12/2025 và 30/06/2026.",
+  "Trái phiếu đang lưu hành năm 2026 (mã, lãi suất, đáo hạn, tài sản bảo đảm).",
+  "Thành viên HĐQT đầy đủ nhiệm kỳ hiện tại."
+ ],
+ "rui_ro": [
+  {
+   "muc": "Lợi nhuận giảm mạnh, phụ thuộc bàn giao",
+   "noi_dung": "LNST cổ đông mẹ 9 tháng giảm 52%, mới đạt 40% kế hoạch; doanh thu bán căn hộ, đất nền quý III giảm 54%, môi giới giảm 33%. Ghi nhận lớn chờ The Privé bàn giao từ 2027.",
+   "nguon": [
+    "bpl1126",
+    "dsc1126",
+    "bdt0426"
+   ]
+  },
+  {
+   "muc": "Dòng tiền âm, tiền mặt giảm",
+   "noi_dung": "Dòng tiền kinh doanh 9 tháng âm khoảng 578 tỷ, dòng tiền đầu tư âm khoảng 2.071 tỷ; tiền và tương đương tiền còn khoảng 1.309 tỷ.",
+   "nguon": [
+    "vnb1026"
+   ]
+  },
+  {
+   "muc": "Khoản cho vay lớn chưa thuyết minh",
+   "noi_dung": "Khoản cho vay hơn 3.200 tỷ, gấp 2,8 lần đầu năm, trong đó gần 984 tỷ cho một cá nhân không được thuyết minh chi tiết.",
+   "nguon": [
+    "bpl1126",
+    "bpl0526"
+   ]
+  },
+  {
+   "muc": "Chi phí tăng, biên gộp giảm",
+   "noi_dung": "Giá vốn 9 tháng tăng khoảng 30%; chi phí quản lý và lãi vay tiếp tục tăng; biên gộp Q2 từ khoảng 64% xuống 46%.",
+   "nguon": [
+    "vnb1026",
+    "dsc1126",
+    "nqs0726"
+   ]
+  },
+  {
+   "muc": "Pháp lý dự án và thanh khoản",
+   "noi_dung": "Nguồn cảnh báo rủi ro thanh khoản nếu pháp lý dự án không có đột phá trong năm 2026; tồn kho hơn 16.300 tỷ, phần lớn là chi phí dở dang.",
+   "nguon": [
+    "vnb0326",
+    "mka1126"
+   ]
+  }
+ ],
+ "gioi_thieu": "Doanh nghiệp phát triển và môi giới bất động sản do ông Lương Trí Thìn sáng lập năm 2003; đổi tên từ CTCP Tập đoàn Đất Xanh thành CTCP Bluemarq Group (giấy chứng nhận mới 06/05/2026, giữ mã DXG), hướng sang mô hình đầu tư, quản lý tài sản và phát triển bất động sản; thương hiệu Đất Xanh giữ cho mảng dịch vụ, nắm công ty con niêm yết Đất Xanh Services (DXS). Năm 2026 doanh thu 9 tháng đi ngang, lợi nhuận cổ đông mẹ giảm 52%, trong khi tiền người mua trả trước lên khoảng 9.057 tỷ đồng chờ ghi nhận từ các dự án The Privé, Gem Sky World.",
+ "kiem_soat": {
+  "nhom": [
+   "ltt"
+  ],
+  "ten_nhom": "Nhà sáng lập Lương Trí Thìn",
+  "chu_thich_co_dong": "Cổ đông lớn công bố: Dragon Capital 6,19% (11/2026); tỷ lệ ông Thìn là số đầu 2024.",
+  "nguon_co_dong": [
+   "cafef1226",
+   "vti0724"
+  ],
+  "ghi_chu": "Ông Lương Trí Thìn sáng lập và từng là cổ đông cá nhân lớn nhất (16,94% đầu 2024); năm 2026 ông là Chủ tịch Hội đồng chiến lược, còn Chủ tịch HĐQT là ông Bùi Ngọc Đức. Tỷ lệ sở hữu hiện tại của ông Thìn và người có liên quan chưa có số.",
+  "nguon": [
+   "vti0724",
+   "tbtc0426",
+   "vne0526"
+  ]
+ },
+ "no_vay": {
+  "tieu_de": "Nợ vay và trái phiếu",
+  "chu_thich": "Vay tài chính khoảng 5.576 tỷ đồng (30/09/2026), khoảng 0,26 lần vốn chủ; nguồn vốn chính của dự án là tiền người mua trả trước (khoảng 9.057 tỷ). Dòng tiền kinh doanh 9 tháng âm khoảng 578 tỷ.",
+  "co_cau": {
+   "ky": "30/09/2026",
+   "chu_thich": "Theo BCTC hợp nhất Q3/2026 do báo chí thuật lại.",
+   "nguon": [
+    "vnb1026",
+    "mka1126"
+   ],
+   "dong": [
+    [
+     "Vay và nợ thuê tài chính ngắn hạn",
+     "khoảng 2.050,9 tỷ",
+     [
+      "vnb1026"
+     ],
+     "trung_binh",
+     false
+    ],
+    [
+     "Vay và nợ thuê tài chính dài hạn",
+     "khoảng 3.524,9 tỷ",
+     [
+      "vnb1026"
+     ],
+     "trung_binh",
+     false
+    ],
+    [
+     "Vay nợ tài chính (Mekong ASEAN)",
+     "5.500 tỷ, +700 tỷ từ đầu năm",
+     [
+      "mka1126"
+     ],
+     "trung_binh",
+     false
+    ],
+    [
+     "Dòng tiền kinh doanh 9T/2026",
+     "khoảng −578,5 tỷ (cùng kỳ −1.133,7 tỷ)",
+     [
+      "vnb1026",
+      "bpl1126"
+     ],
+     "trung_binh",
+     true
+    ],
+    [
+     "Dòng tiền đầu tư 9T/2026",
+     "khoảng −2.070,6 tỷ",
+     [
+      "vnb1026"
+     ],
+     "trung_binh",
+     true
+    ],
+    [
+     "Dòng tiền tài chính 9T/2026",
+     "khoảng +811,9 tỷ",
+     [
+      "vnb1026"
+     ],
+     "trung_binh",
+     false
+    ],
+    [
+     "Lưu chuyển tiền thuần 9T/2026",
+     "khoảng −1.837,1 tỷ",
+     [
+      "vnb1026"
+     ],
+     "trung_binh",
+     true
+    ]
+   ],
+   "ghi": "Dư nợ vay 31/03/2026 hơn 4.800 tỷ theo Báo Pháp luật."
+  },
+  "chu_thich_tp": "Trái phiếu DXG theo các nguồn đã đọc; danh sách trái phiếu đang lưu hành năm 2026 chưa có số.",
+  "nguon_tp": [
+   "vsd0725"
+  ],
+  "trai_phieu": [
+   {
+    "ma": "DXG12102",
+    "loai": "Trái phiếu doanh nghiệp",
+    "quy_mo": 200,
+    "lai": "chưa có số",
+    "dao_han": "chưa có số",
+    "bao_dam": "chưa có số",
+    "trang_thai": "Mua lại trước hạn toàn bộ 2.000 trái phiếu (mệnh giá 100 triệu) ngày 09/07/2025; quy mô 200 tỷ là tự tính",
+    "nguon": [
+     "vsd0725"
+    ]
+   }
+  ]
+ }
+}

@@ -455,93 +455,83 @@
   },
   {
    "ma": "DXG",
-   "ten": "Dat Xanh Real Estate Service Contructions Corp",
-   "nganh": "",
+   "ten": "CTCP Bluemarq Group (Tập đoàn Đất Xanh)",
+   "nganh": "Bất động sản",
    "ro": "Top 100 vốn hóa HOSE",
-   "tep": null,
-   "thu_tu": 32,
-   "ten_tam": true
+   "tep": "dxg.json",
+   "thu_tu": 32
   },
   {
    "ma": "DHG",
-   "ten": "DHG Pharmaceutical JSC",
-   "nganh": "",
+   "ten": "CTCP Dược Hậu Giang",
+   "nganh": "Dược phẩm",
    "ro": "Top 100 vốn hóa HOSE",
-   "tep": null,
-   "thu_tu": 33,
-   "ten_tam": true
+   "tep": "dhg.json",
+   "thu_tu": 33
   },
   {
    "ma": "TCH",
-   "ten": "Hoang Huy Investment Financial",
-   "nganh": "",
+   "ten": "CTCP Đầu tư Dịch vụ Tài chính Hoàng Huy",
+   "nganh": "Bất động sản",
    "ro": "Top 100 vốn hóa HOSE",
-   "tep": null,
-   "thu_tu": 34,
-   "ten_tam": true
+   "tep": "tch.json",
+   "thu_tu": 34
   },
   {
    "ma": "BMP",
-   "ten": "Binh Minh Plastics JSC",
-   "nganh": "",
+   "ten": "CTCP Nhựa Bình Minh",
+   "nganh": "Nhựa xây dựng",
    "ro": "Top 100 vốn hóa HOSE",
-   "tep": null,
-   "thu_tu": 35,
-   "ten_tam": true
+   "tep": "bmp.json",
+   "thu_tu": 35
   },
   {
    "ma": "SJS",
-   "ten": "Song Da Urban & Industrial Zone Investment and Development JSC",
-   "nganh": "",
+   "ten": "CTCP SJ Group",
+   "nganh": "Bất động sản",
    "ro": "Top 100 vốn hóa HOSE",
-   "tep": null,
-   "thu_tu": 36,
-   "ten_tam": true
+   "tep": "sjs.json",
+   "thu_tu": 36
   },
   {
    "ma": "BWE",
-   "ten": "Binh Duong Water Environment JSC",
-   "nganh": "",
+   "ten": "CTCP – Tổng Công ty Nước – Môi trường Bình Dương",
+   "nganh": "Cấp nước, môi trường",
    "ro": "Top 100 vốn hóa HOSE",
-   "tep": null,
-   "thu_tu": 37,
-   "ten_tam": true
+   "tep": "bwe.json",
+   "thu_tu": 37
   },
   {
    "ma": "PVT",
-   "ten": "PetroVietnam Transportation Corp",
-   "nganh": "",
+   "ten": "Tổng Công ty Cổ phần Vận tải Dầu khí",
+   "nganh": "Vận tải biển",
    "ro": "Top 100 vốn hóa HOSE",
-   "tep": null,
-   "thu_tu": 38,
-   "ten_tam": true
+   "tep": "pvt.json",
+   "thu_tu": 38
   },
   {
    "ma": "VCG",
-   "ten": "Vietnam Construction and Import Export JSC",
-   "nganh": "",
+   "ten": "Tổng Công ty cổ phần Xuất nhập khẩu và Xây dựng Việt Nam",
+   "nganh": "Xây dựng",
    "ro": "Top 100 vốn hóa HOSE",
-   "tep": null,
-   "thu_tu": 39,
-   "ten_tam": true
+   "tep": "vcg.json",
+   "thu_tu": 39
   },
   {
    "ma": "VHC",
-   "ten": "Vinh Hoan Corp",
-   "nganh": "",
+   "ten": "CTCP Vĩnh Hoàn",
+   "nganh": "Thủy sản",
    "ro": "Top 100 vốn hóa HOSE",
-   "tep": null,
-   "thu_tu": 40,
-   "ten_tam": true
+   "tep": "vhc.json",
+   "thu_tu": 40
   },
   {
    "ma": "HAH",
-   "ten": "Hai An Transport and Stevedoring JSC",
-   "nganh": "",
+   "ten": "CTCP Vận tải và Xếp dỡ Hải An",
+   "nganh": "Vận tải biển",
    "ro": "Top 100 vốn hóa HOSE",
-   "tep": null,
-   "thu_tu": 41,
-   "ten_tam": true
+   "tep": "hah.json",
+   "thu_tu": 41
   },
   {
    "ma": "NLG",

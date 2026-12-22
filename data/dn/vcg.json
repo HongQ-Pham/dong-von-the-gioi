@@ -1,0 +1,1371 @@
+{
+ "phien_ban": "2026-12-22",
+ "ten": "Tổng Công ty cổ phần Xuất nhập khẩu và Xây dựng Việt Nam",
+ "ma": "VCG",
+ "san": "HOSE",
+ "luu_y": "Chỉ dùng thông tin đã công bố công khai. Không phải khuyến nghị đầu tư.",
+ "nguon": {
+  "bpl1026": {
+   "ten": "Báo Pháp luật — Vinaconex (VCG) báo lãi 9 tháng vượt mốc 1.000 tỷ đồng, hoàn thành 98% mục tiêu lợi nhuận năm",
+   "ngay": "30/10/2026",
+   "url": "https://doanhnhan.baophapluat.vn/vinaconex-vcg-bao-lai-9-thang-vuot-moc-1-000-ty-dong-hoan-thanh-98-muc-tieu-loi-nhuan-nam.html",
+   "loai": "Báo chí"
+  },
+  "vb1026": {
+   "ten": "Việt Báo (theo Người Đưa Tin) — Dòng tiền kinh doanh âm hơn 1.800 tỷ đồng, Vinaconex đang dồn vốn vào đâu?",
+   "ngay": "31/10/2026",
+   "url": "https://vietbao.vn/dong-tien-kinh-doanh-am-hon-1800-ty-dong-vinaconex-dang-don-von-vao-dau-613968.html",
+   "loai": "Báo chí"
+  },
+  "antd1126": {
+   "ten": "An ninh Thủ đô — Vì sao lợi nhuận Vinaconex lao dốc, dòng tiền kinh doanh âm hơn 1.800 tỷ đồng?",
+   "ngay": "04/11/2026",
+   "url": "https://anninhthudo.vn/vi-sao-loi-nhuan-vinaconex-lao-doc-dong-tien-kinh-doanh-am-hon-1800-ty-dong-post674485.antd",
+   "loai": "Báo chí"
+  },
+  "nqs0726": {
+   "ten": "Người Quan sát — Nhà thầu vừa bị nhắc tên trong kết luận thanh tra sân bay Long Thành báo lãi quý II giảm hơn 30%",
+   "ngay": "31/07/2026",
+   "url": "https://nguoiquansat.vn/nha-thau-vua-bi-nhac-ten-trong-ket-luan-thanh-tra-san-bay-long-thanh-bao-lai-quy-ii-giam-hon-30-307549.html",
+   "loai": "Báo chí"
+  },
+  "dnse0726": {
+   "ten": "DNSE — Vinaconex đã phân phối hơn 51,7 triệu cổ phiếu VCG để trả cổ tức năm 2025",
+   "ngay": "22/07/2026",
+   "url": "https://www.dnse.com.vn/senses/tin-tuc/vinaconex-da-phan-phoi-hon-517-trieu-co-phieu-vcg-de-tra-co-tuc-nam-2025-35249510",
+   "loai": "Công ty chứng khoán"
+  },
+  "vne0626": {
+   "ten": "VnEconomy — VCG chi 480 tỷ nắm 24% vốn Giầy Thượng Đình",
+   "ngay": "16/06/2026",
+   "url": "https://vneconomy.vn/vcg-chi-480-ty-nam-24-von-giay-thuong-dinh.htm",
+   "loai": "Báo chí"
+  },
+  "nqs0626": {
+   "ten": "Người Quan sát — Vinaconex (VCG) bán thành công hơn 35 triệu cổ phiếu Viwaseen, chính thức đổi chủ",
+   "ngay": "16/06/2026",
+   "url": "https://nguoiquansat.vn/vinaconex-vcg-ban-thanh-cong-hon-35-trieu-co-phieu-viwaseen-chinh-thuc-doi-chu-298193.html",
+   "loai": "Báo chí"
+  },
+  "bpl0526": {
+   "ten": "Báo Pháp luật — Vừa thâu tóm Viwaseen, Vinaconex (VCG) liên tục thoái vốn cho pháp nhân liên quan Chủ tịch HĐQT",
+   "ngay": "25/05/2026",
+   "url": "https://doanhnhan.baophapluat.vn/vua-thau-tom-viwaseen-vinaconex-vcg-lien-tuc-thoai-von-cho-phap-nhan-lien-quan-chu-tich-hdqt.html",
+   "loai": "Báo chí"
+  },
+  "vne0526": {
+   "ten": "VnEconomy — Ông Nguyễn Xuân Đông giữ chức Chủ tịch Vinaconex",
+   "ngay": "06/05/2026",
+   "url": "https://vneconomy.vn/ong-nguyen-xuan-dong-giu-chuc-chu-tich-vinaconex.htm",
+   "loai": "Báo chí"
+  },
+  "tt0526": {
+   "ten": "Tuổi Trẻ — Biến động chưa dừng, Vinaconex lại vừa có Chủ tịch mới",
+   "ngay": "05/05/2026",
+   "url": "https://tuoitre.vn/bien-dong-chua-dung-vinaconex-lai-vua-co-chu-tich-moi-20260505171433282.htm",
+   "loai": "Báo chí"
+  },
+  "mk0426": {
+   "ten": "Mekong ASEAN — Vinaconex thay tổng giám đốc, báo lãi quý 1 tăng 144%",
+   "ngay": "30/04/2026",
+   "url": "https://mekongasean.vn/vinaconex-thay-to-ng-giam-doc-bao-lai-quy-1-tang-144-54691.html",
+   "loai": "Báo chí"
+  },
+  "nqs0426": {
+   "ten": "Người Quan sát — ĐHĐCĐ Vinaconex (VCG): cổ đông chất vấn về sai phạm đấu thầu, lãi quý I đạt 381 tỷ đồng",
+   "ngay": "25/04/2026",
+   "url": "https://nguoiquansat.vn/dhdcd-vinaconex-vcg-co-dong-chat-van-ve-sai-pham-dau-thau-lai-quy-i-dat-381-ty-dong-288232.html",
+   "loai": "Báo chí"
+  },
+  "vnb0426b": {
+   "ten": "VnBusiness — Vinaconex \"xoay trục\" danh mục: rút vốn khỏi Viwaseen, rót tiền vào y tế và Giầy Thượng Đình",
+   "ngay": "21/04/2026",
+   "url": "https://vnbusiness.vn/vinaconex-xoay-truc-danh-muc-rut-von-khoi-viwaseen-rot-tien-vao-y-te-va-giay-thuong-dinh.html",
+   "loai": "Báo chí"
+  },
+  "bpl0426": {
+   "ten": "Báo Pháp luật — Vinaconex (VCG) đặt mục tiêu lợi nhuận giảm 73%, thay thế nhân sự HĐQT sau vi phạm pháp lý",
+   "ngay": "03/04/2026",
+   "url": "https://doanhnhan.baophapluat.vn/vinaconex-vcg-dat-muc-tieu-loi-nhuan-giam-73-thay-the-nhan-su-hoi-dong-quan-tri-sau-vi-pham-phap-ly.html",
+   "loai": "Báo chí"
+  },
+  "vnb0426": {
+   "ten": "VnBusiness — Sau ánh hào quang lợi nhuận, Vinaconex đối mặt khoảng lặng lớn",
+   "ngay": "03/04/2026",
+   "url": "https://vnbusiness.vn/sau-anh-hao-quang-loi-nhuan-vinaconex-doi-mat-khoang-lang-lon.html",
+   "loai": "Báo chí"
+  },
+  "vnb0126": {
+   "ten": "VnBusiness — Cổ đông lớn nhất của Vinaconex lần đầu tiên điều chỉnh vốn điều lệ",
+   "ngay": "28/01/2026",
+   "url": "https://vnbusiness.vn/co-dong-lon-nhat-cua-vinaconex-lan-dau-tien-dieu-chinh-von-dieu-le.html",
+   "loai": "Báo chí"
+  },
+  "tt0126": {
+   "ten": "Tuổi Trẻ — VCG giảm sàn 2 phiên, ai đang sở hữu Vinaconex?",
+   "ngay": "27/01/2026",
+   "url": "https://tuoitre.vn/vcg-giam-san-2-phien-ai-dang-so-huu-vinaconex-20260127192644314.htm",
+   "loai": "Báo chí"
+  }
+ },
+ "thuc_the": [
+  {
+   "id": "vcg",
+   "ten": "Tổng Công ty cổ phần Xuất nhập khẩu và Xây dựng Việt Nam",
+   "loai": "holding",
+   "ma": "VCG",
+   "san": "HOSE",
+   "nganh": "Xây dựng",
+   "ngan": "Vinaconex",
+   "trungtam": true,
+   "mo_ta": "Vốn điều lệ gần 6.982 tỷ đồng (gần 698,2 triệu cp) sau đợt trả cổ tức cổ phiếu 8% hoàn tất 15/07/2026."
+  },
+  {
+   "id": "pacific",
+   "ten": "CTCP Đầu tư Pacific Holdings",
+   "loai": "holding",
+   "ngan": "Pacific Holdings",
+   "mo_ta": "Thành lập 11/2021 tại Hà Nội; vốn điều lệ giảm từ 7.100 tỷ xuống 4.970 tỷ (công bố 01/2026). Tổng giám đốc là ông Trần Đình Tuấn."
+  },
+  {
+   "id": "aqh",
+   "ten": "Công ty TNHH An Quý Hưng",
+   "loai": "holding",
+   "ngan": "An Quý Hưng (TNHH)"
+  },
+  {
+   "id": "aqhh",
+   "ten": "CTCP An Quý Hưng Holding",
+   "loai": "holding",
+   "ngan": "An Quý Hưng Holding",
+   "mo_ta": "Vốn điều lệ 500 tỷ đồng."
+  },
+  {
+   "id": "nxd",
+   "ten": "Nguyễn Xuân Đông",
+   "loai": "ca_nhan",
+   "vai": "Chủ tịch HĐQT"
+  },
+  {
+   "id": "ptd",
+   "ten": "Phạm Thái Dương",
+   "loai": "ca_nhan",
+   "vai": "Tổng Giám đốc"
+  },
+  {
+   "id": "tdt",
+   "ten": "Trần Đình Tuấn",
+   "loai": "ca_nhan",
+   "vai": "Phó Tổng Giám đốc; TGĐ Pacific Holdings"
+  },
+  {
+   "id": "nhd",
+   "ten": "Nguyễn Hải Đăng",
+   "loai": "ca_nhan",
+   "vai": "Thành viên HĐQT",
+   "an_vai": true
+  },
+  {
+   "id": "lph",
+   "ten": "Lê Phùng Hòa",
+   "loai": "ca_nhan",
+   "vai": "Thành viên HĐQT",
+   "an_vai": true
+  },
+  {
+   "id": "viw",
+   "ten": "Tổng Công ty Đầu tư Nước và Môi trường Việt Nam (Viwaseen, VIW)",
+   "loai": "cong_ty",
+   "ngan": "Viwaseen (liên kết)"
+  },
+  {
+   "id": "gtd",
+   "ten": "CTCP Giầy Thượng Đình (GTD)",
+   "loai": "cong_ty",
+   "ngan": "Giầy Thượng Đình"
+  },
+  {
+   "id": "aegis",
+   "ten": "CTCP Y tế Aegis",
+   "loai": "cong_ty",
+   "ngan": "Y tế Aegis"
+  },
+  {
+   "id": "vietur",
+   "ten": "Liên danh Vietur (gói thầu 5.10 sân bay Long Thành)",
+   "loai": "cong_ty",
+   "ngan": "Liên danh Vietur"
+  }
+ ],
+ "quan_he": [
+  {
+   "tu": "pacific",
+   "den": "vcg",
+   "loai": "so_huu",
+   "ty_le": 45.14,
+   "ngay": "25/04/2026",
+   "nguon": [
+    "nqs0426",
+    "tt0126",
+    "vnb0126"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Cổ đông đề cử 2 ứng viên HĐQT tại ĐHĐCĐ 2026. Tuổi Trẻ (01/2026) ghi khoảng 292 triệu cp (45,15%); từng nắm 62,9% trước khi bán ròng năm 2023."
+  },
+  {
+   "tu": "aqh",
+   "den": "pacific",
+   "loai": "so_huu",
+   "ty_le": 99.92,
+   "ngay": "11/2021",
+   "nguon": [
+    "vnb0126",
+    "tt0126"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Tỷ lệ lúc thành lập; bốn lãnh đạo Vinaconex (Đào Ngọc Thanh, Dương Văn Mậu, Nguyễn Xuân Đông, Nguyễn Hữu Tới) mỗi người 0,02%. Cơ cấu sau khi giảm vốn chưa công bố."
+  },
+  {
+   "tu": "nxd",
+   "den": "aqhh",
+   "loai": "so_huu",
+   "ty_le": 79.2,
+   "ngay": "05/2026",
+   "nguon": [
+    "bpl0526"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Bà Đỗ Thị Thanh 19,2%; ông Nguyễn Xuân Tùng (TGĐ An Quý Hưng Holding) 1,6%."
+  },
+  {
+   "tu": "nxd",
+   "den": "pacific",
+   "loai": "so_huu",
+   "ty_le": 0.02,
+   "ngay": "11/2021",
+   "nguon": [
+    "vnb0126"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Cổ đông sáng lập; tỷ lệ lúc thành lập."
+  },
+  {
+   "tu": "nxd",
+   "den": "vcg",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "05/05/2026",
+   "nguon": [
+    "vne0526",
+    "tt0526"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Nhiệm kỳ 2022–2027; trước đó là Tổng Giám đốc từ cuối 2018 đến 28/04/2026.",
+   "chuc": "Chủ tịch HĐQT"
+  },
+  {
+   "tu": "ptd",
+   "den": "vcg",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "28/04/2026",
+   "nguon": [
+    "mk0426",
+    "tt0526"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Kiêm người đại diện pháp luật, nhiệm kỳ 5 năm; Phó Tổng Giám đốc từ cuối 02/2026.",
+   "chuc": "Tổng Giám đốc"
+  },
+  {
+   "tu": "tdt",
+   "den": "vcg",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "01/2026",
+   "nguon": [
+    "vnb0126",
+    "tt0526"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Làm Chủ tịch HĐQT từ 13/02/2026 rồi từ nhiệm 05/2026; chưa có nguồn xác nhận chức vụ sau đó.",
+   "chuc": "Phó Tổng Giám đốc"
+  },
+  {
+   "tu": "tdt",
+   "den": "pacific",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "28/01/2026",
+   "nguon": [
+    "vnb0126"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Tổng Giám đốc, đại diện pháp luật"
+  },
+  {
+   "tu": "nhd",
+   "den": "vcg",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "25/04/2026",
+   "nguon": [
+    "mk0426",
+    "nqs0426"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Bầu bổ sung tại ĐHĐCĐ 2026, do Pacific Holdings đề cử.",
+   "chuc": "Thành viên HĐQT"
+  },
+  {
+   "tu": "lph",
+   "den": "vcg",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "25/04/2026",
+   "nguon": [
+    "mk0426",
+    "nqs0426"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Bầu bổ sung tại ĐHĐCĐ 2026, do Pacific Holdings đề cử.",
+   "chuc": "Thành viên HĐQT"
+  },
+  {
+   "tu": "vcg",
+   "den": "viw",
+   "loai": "so_huu",
+   "ty_le": 25,
+   "ngay": "10/06/2026",
+   "nguon": [
+    "nqs0626",
+    "bpl1026"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Bán khoảng 35,3 triệu cp (28/05–10/06/2026), từ 86% xuống 25% (14,5 triệu cp); thôi là công ty con. Trước 04/2026 nắm 97,5%."
+  },
+  {
+   "tu": "aqhh",
+   "den": "viw",
+   "loai": "so_huu",
+   "ty_le": 23,
+   "ngay": "28/05/2026",
+   "nguon": [
+    "nqs0626",
+    "bpl0526"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Nhận hơn 13,3 triệu cp VIW ngày 28/05/2026."
+  },
+  {
+   "tu": "vcg",
+   "den": "gtd",
+   "loai": "so_huu",
+   "ty_le": 24.03,
+   "ngay": "12/06/2026",
+   "nguon": [
+    "vne0626",
+    "bpl1026"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "2.235.040 cp, giá 216.000 đ/cp, khoảng 482,8 tỷ (thỏa thuận). GTD có khu đất 36.105 m² tại 277 Nguyễn Trãi, Hà Nội."
+  },
+  {
+   "tu": "vcg",
+   "den": "aegis",
+   "loai": "so_huu",
+   "ty_le": 18,
+   "ngay": "04/2026",
+   "nguon": [
+    "vnb0426b",
+    "vb1026"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "18 triệu cp, khoảng 208,6 tỷ; Việt Báo nêu mua từ chủ tịch và người thân của Aegis."
+  },
+  {
+   "tu": "vcg",
+   "den": "vietur",
+   "loai": "gop_von",
+   "ty_le": null,
+   "ngay": "01/2026",
+   "nguon": [
+    "tt0126",
+    "vnb0426"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Thành viên liên danh trúng gói 5.10 sân bay Long Thành (hơn 35.000 tỷ); tỷ lệ phần việc chưa có nguồn."
+  }
+ ],
+ "tai_chinh": {
+  "chinh": [
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 10536,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "vb1026",
+     "antd1126",
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−7,7%; 74% kế hoạch",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế hợp nhất",
+    "gia_tri": 1015,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "vb1026",
+     "antd1126",
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−73,2%; 98% kế hoạch 1.037 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 28451,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vb1026",
+     "antd1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Khoảng −9% so với đầu năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vay và nợ thuê tài chính",
+    "gia_tri": 6073,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vb1026",
+     "antd1126",
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−18,2% so với đầu năm",
+    "cach_tinh": ""
+   }
+  ],
+  "quy": [
+   {
+    "ky": "Q1/2026",
+    "gia_tri": 3424,
+    "nguon": [
+     "mk0426"
+    ],
+    "ghi": "+32%"
+   },
+   {
+    "ky": "Q2/2026",
+    "gia_tri": 3836,
+    "nguon": [
+     "nqs0726",
+     "mk0426"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi": "Tự tính: 6T 7.260 − Q1 3.424; bài ghi \"hơn 3.800 tỷ\", −12%"
+   },
+   {
+    "ky": "Q3/2026",
+    "gia_tri": 3296,
+    "nguon": [
+     "vb1026",
+     "bpl1026"
+    ],
+    "ghi": "−25,6%"
+   }
+  ],
+  "kqkd": [
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 3296,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "vb1026",
+     "antd1126",
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−25,6%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận gộp",
+    "gia_tri": 438.6,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "vb1026",
+     "antd1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−28,2%; biên gộp 13,3% (cùng kỳ 13,8%)",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu tài chính",
+    "gia_tri": 220,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "vb1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Cùng kỳ 3.186 tỷ (lãi bán vốn Cát Bà Amatina)",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 441.5,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "antd1126"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"; cùng kỳ khoảng 3.098 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 371,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "vb1026",
+     "antd1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−89%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "LNST cổ đông công ty mẹ",
+    "gia_tri": 305.9,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "vb1026",
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−90,7%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 1235,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "antd1126"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"; giảm gần 70%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "LNST cổ đông công ty mẹ",
+    "gia_tri": 877.8,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "vb1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chi phí lãi vay",
+    "gia_tri": 341,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "vb1026",
+     "antd1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+35%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Thu nhập lãi cho vay, tiền gửi",
+    "gia_tri": 670.3,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "vb1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Khoảng gấp 3 cùng kỳ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 7260,
+    "don_vi": "tỷ đồng",
+    "ky": "6T/2026",
+    "nguon": [
+     "nqs0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+4%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 596,
+    "don_vi": "tỷ đồng",
+    "ky": "6T/2026",
+    "nguon": [
+     "nqs0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+25%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 228,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "nqs0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Giảm hơn 30%; lợi nhuận gộp giảm 212 tỷ (−37,6%)",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận gộp",
+    "gia_tri": 432,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1/2026",
+    "nguon": [
+     "mk0426"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+36%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu tài chính",
+    "gia_tri": 234,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1/2026",
+    "nguon": [
+     "mk0426"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Khoảng gấp 5 cùng kỳ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 368.5,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1/2026",
+    "nguon": [
+     "mk0426"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+143%; xem đối chiếu",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 16064,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "vnb0426"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+25%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu tài chính",
+    "gia_tri": 3585,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "vnb0426"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Chủ yếu lãi bán 51% vốn chủ đầu tư Cát Bà Amatina (Q3/2025)",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 3865,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "vnb0426"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Gấp 3,7 lần 2024; sau kiểm toán giảm khoảng 264 tỷ so với báo cáo tự lập",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Kế hoạch doanh thu",
+    "gia_tri": 15423,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2026",
+    "nguon": [
+     "nqs0426",
+     "vb1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−23%; tài liệu trước đại hội ghi 15.430 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Kế hoạch lợi nhuận sau thuế",
+    "gia_tri": 1037,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2026",
+    "nguon": [
+     "nqs0426",
+     "bpl0426"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−73% so với 2025",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Cổ tức năm 2025",
+    "gia_tri": 16,
+    "don_vi": "%",
+    "ky": "Năm 2025",
+    "nguon": [
+     "bpl0426",
+     "nqs0426",
+     "dnse0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "8% tiền mặt (800 đ/cp) và 8% cổ phiếu (51.707.909 cp, hoàn tất 15/07/2026)",
+    "cach_tinh": ""
+   }
+  ],
+  "can_doi": [
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 28451,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vb1026",
+     "antd1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tiền và tương đương tiền",
+    "gia_tri": 1807,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vb1026",
+     "antd1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Giảm hơn 21% so với đầu năm; Báo Pháp luật ghi tiền gửi ngân hàng hơn 2.200 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Đầu tư tài chính ngắn hạn",
+    "gia_tri": 7328,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vb1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Gồm cho vay 6.272 tỷ (khoảng 22% tổng tài sản), dự phòng 112 tỷ; bên vay không được nêu",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Phải thu ngắn hạn",
+    "gia_tri": 5338,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "antd1126"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"; đầu năm khoảng 5.022 tỷ; phải thu khách hàng hơn 2.800 tỷ, trong đó ACV khoảng 530 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chi phí xây dựng cơ bản dở dang",
+    "gia_tri": 1931,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "antd1126"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"; +16,3%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng nợ phải trả",
+    "gia_tri": 15611,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vb1026",
+     "antd1126",
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−17% so với đầu năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vay và nợ thuê tài chính",
+    "gia_tri": 6073,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vb1026",
+     "antd1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 27898,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "nqs0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Giảm hơn 10% so với đầu năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Hàng tồn kho",
+    "gia_tri": 5000,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "nqs0726"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn 5.000 tỷ\"",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng nợ phải trả",
+    "gia_tri": 15472,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "nqs0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Giảm hơn 17%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vay tài chính",
+    "gia_tri": 5700,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "nqs0726"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 30468,
+    "don_vi": "tỷ đồng",
+    "ky": "31/03/2026",
+    "nguon": [
+     "mk0426"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−2,6% so với đầu năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tiền và tương đương tiền",
+    "gia_tri": 2132,
+    "don_vi": "tỷ đồng",
+    "ky": "31/03/2026",
+    "nguon": [
+     "mk0426"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng nợ phải trả",
+    "gia_tri": 17617,
+    "don_vi": "tỷ đồng",
+    "ky": "31/03/2026",
+    "nguon": [
+     "mk0426"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Vay ngắn hạn 5.241, dài hạn 1.845; người mua trả tiền trước ngắn hạn 3.510",
+    "cach_tinh": ""
+   }
+  ],
+  "tinh_ra": [
+   {
+    "chi_tieu": "Vốn chủ sở hữu suy ra",
+    "gia_tri": 12840,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vb1026"
+    ],
+    "tin_cay": "trung_binh",
+    "cong_thuc": "28.451 − 15.611; khớp nợ/vốn chủ 1,22 lần do bài nêu"
+   },
+   {
+    "chi_tieu": "Nợ vay / vốn chủ sở hữu",
+    "gia_tri": 0.47,
+    "don_vi": "lần",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vb1026"
+    ],
+    "tin_cay": "trung_binh",
+    "cong_thuc": "6.073 / 12.840"
+   },
+   {
+    "chi_tieu": "Vốn chủ sở hữu suy ra",
+    "gia_tri": 12851,
+    "don_vi": "tỷ đồng",
+    "ky": "31/03/2026",
+    "nguon": [
+     "mk0426"
+    ],
+    "tin_cay": "trung_binh",
+    "cong_thuc": "30.468 − 17.617"
+   },
+   {
+    "chi_tieu": "Tổng vay suy ra",
+    "gia_tri": 7086,
+    "don_vi": "tỷ đồng",
+    "ky": "31/03/2026",
+    "nguon": [
+     "mk0426"
+    ],
+    "tin_cay": "trung_binh",
+    "cong_thuc": "Vay ngắn hạn 5.241 + dài hạn 1.845"
+   },
+   {
+    "chi_tieu": "Doanh thu thuần Q2/2026 suy ra",
+    "gia_tri": 3836,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "nqs0726",
+     "mk0426"
+    ],
+    "tin_cay": "trung_binh",
+    "cong_thuc": "6T 7.260 − Q1 3.424"
+   },
+   {
+    "chi_tieu": "LNST Q3/2026 suy ra từ lũy kế",
+    "gia_tri": 419,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "vb1026",
+     "nqs0726"
+    ],
+    "tin_cay": "trung_binh",
+    "cong_thuc": "9T 1.015 − 6T 596; báo cáo quý ghi 371 tỷ, xem đối chiếu"
+   }
+  ],
+  "ten_quy": "Doanh thu thuần"
+ },
+ "hoat_dong": [
+  {
+   "chi_tieu": "Doanh thu xây lắp",
+   "gia_tri": 7616,
+   "don_vi": "tỷ đồng",
+   "ky": "9T/2026",
+   "nguon": [
+    "vb1026",
+    "bpl1026"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Hơn 72% doanh thu; −5%",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Doanh thu sản xuất công nghiệp",
+   "gia_tri": 996,
+   "don_vi": "tỷ đồng",
+   "ky": "9T/2026",
+   "nguon": [
+    "vb1026",
+    "bpl1026"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "+24%; lợi nhuận gộp 391 tỷ, biên 39,3%",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Doanh thu bất động sản",
+   "gia_tri": 603,
+   "don_vi": "tỷ đồng",
+   "ky": "9T/2026",
+   "nguon": [
+    "vb1026"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "−52,5%",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Giá trị gói thầu 5.10 sân bay Long Thành (liên danh Vietur)",
+   "gia_tri": 35000,
+   "don_vi": "tỷ đồng",
+   "ky": "04/2026",
+   "nguon": [
+    "vnb0426"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "\"Hơn 35.000 tỷ\"; giá trị cả liên danh",
+   "cach_tinh": ""
+  }
+ ],
+ "su_kien": [
+  {
+   "ngay": "2025-09",
+   "noi_dung": "Thoái toàn bộ 51% vốn CTCP Đầu tư và Phát triển Du lịch Vinaconex (chủ đầu tư Cát Bà Amatina), lãi gần 3.300 tỷ",
+   "loai": "thoai_von",
+   "nguon": [
+    "bpl1026",
+    "vnb0426"
+   ]
+  },
+  {
+   "ngay": "2026-01-27",
+   "noi_dung": "Cổ phiếu VCG giảm sàn hai phiên 26–27/01 giữa tranh chấp kết quả gói thầu 5.10 sân bay Long Thành",
+   "loai": "thi_truong",
+   "nguon": [
+    "tt0126"
+   ]
+  },
+  {
+   "ngay": "2026-01-28",
+   "noi_dung": "Pacific Holdings giảm vốn điều lệ từ 7.100 tỷ xuống 4.970 tỷ",
+   "loai": "co_dong",
+   "nguon": [
+    "vnb0126"
+   ]
+  },
+  {
+   "ngay": "2026-02-13",
+   "noi_dung": "Miễn nhiệm Chủ tịch HĐQT Nguyễn Hữu Tới, bổ nhiệm ông Trần Đình Tuấn",
+   "loai": "quan_tri",
+   "nguon": [
+    "bpl0426",
+    "tt0526"
+   ]
+  },
+  {
+   "ngay": "2026-04-25",
+   "noi_dung": "ĐHĐCĐ 2026: kế hoạch doanh thu 15.423 tỷ, LNST 1.037 tỷ, cổ tức 16%; bầu ông Nguyễn Hải Đăng, Lê Phùng Hòa thay hai thành viên bị tạm giam",
+   "loai": "quan_tri",
+   "nguon": [
+    "nqs0426",
+    "mk0426"
+   ]
+  },
+  {
+   "ngay": "2026-04-28",
+   "noi_dung": "Ông Phạm Thái Dương làm Tổng Giám đốc thay ông Nguyễn Xuân Đông",
+   "loai": "quan_tri",
+   "nguon": [
+    "mk0426",
+    "tt0526"
+   ]
+  },
+  {
+   "ngay": "2026-05-05",
+   "noi_dung": "Ông Nguyễn Xuân Đông làm Chủ tịch HĐQT thay ông Trần Đình Tuấn",
+   "loai": "quan_tri",
+   "nguon": [
+    "vne0526",
+    "tt0526"
+   ]
+  },
+  {
+   "ngay": "2026-06-10",
+   "noi_dung": "Hoàn tất bán khoảng 35,3 triệu cp Viwaseen, sở hữu từ 86% còn 25%",
+   "loai": "thoai_von",
+   "nguon": [
+    "nqs0626"
+   ]
+  },
+  {
+   "ngay": "2026-06-12",
+   "noi_dung": "Mua 24,03% Giầy Thượng Đình giá khoảng 482,8 tỷ",
+   "loai": "mo_rong",
+   "nguon": [
+    "vne0626"
+   ]
+  },
+  {
+   "ngay": "2026-07-15",
+   "noi_dung": "Hoàn tất phân phối 51,7 triệu cp cổ tức, vốn điều lệ lên gần 6.982 tỷ",
+   "loai": "von",
+   "nguon": [
+    "dnse0726"
+   ]
+  },
+  {
+   "ngay": "2026-07-31",
+   "noi_dung": "KQKD Q2/2026: LNST 228 tỷ, giảm hơn 30%; công ty bị nêu trong kết luận thanh tra sân bay Long Thành",
+   "loai": "ket_qua",
+   "nguon": [
+    "nqs0726"
+   ]
+  },
+  {
+   "ngay": "2026-10-30",
+   "noi_dung": "KQKD 9T/2026: doanh thu 10.536 tỷ (−7,7%), LNST 1.015 tỷ (−73%), đạt 98% kế hoạch",
+   "loai": "ket_qua",
+   "nguon": [
+    "bpl1026",
+    "vb1026"
+   ]
+  }
+ ],
+ "doi_chieu": [
+  {
+   "chi_tieu": "LNST Q1/2026",
+   "cac_so": [
+    [
+     "381 tỷ",
+     "Người Quan sát, báo cáo tại ĐHĐCĐ 25/04/2026",
+     "nqs0426"
+    ],
+    [
+     "368,5 tỷ",
+     "Mekong ASEAN, BCTC hợp nhất Q1 công bố 29/04/2026",
+     "mk0426"
+    ]
+   ],
+   "ket_luan": "Số 381 tỷ là số báo cáo tại đại hội trước khi có BCTC; dùng 368,5 tỷ theo BCTC."
+  },
+  {
+   "chi_tieu": "LNST Q3/2026",
+   "cac_so": [
+    [
+     "371 tỷ",
+     "BCTC Q3 (Việt Báo, An ninh Thủ đô)",
+     "vb1026"
+    ],
+    [
+     "khoảng 419 tỷ (9T 1.015 − 6T 596, tự tính)",
+     "Người Quan sát 31/07/2026",
+     "nqs0726"
+    ]
+   ],
+   "ket_luan": "Q1 + Q2 + Q3 theo báo cáo quý = 967,5 tỷ, thấp hơn 9T 1.015 tỷ khoảng 48 tỷ; có thể do BCTC bán niên soát xét điều chỉnh. Cần BCTC để xác nhận."
+  },
+  {
+   "chi_tieu": "Số cổ phiếu VCG của Pacific Holdings",
+   "cac_so": [
+    [
+     "270,2 triệu cp (45,14%) cuối Q2/2025",
+     "VnBusiness 28/01/2026",
+     "vnb0126"
+    ],
+    [
+     "khoảng 292 triệu cp (45,15%)",
+     "Tuổi Trẻ 27/01/2026",
+     "tt0126"
+    ]
+   ],
+   "ket_luan": "Tỷ lệ khớp; số cổ phiếu khác có thể do đợt chia cổ tức cổ phiếu năm 2025. Sau đợt cổ tức 8% tháng 07/2026, số cp chưa có nguồn."
+  },
+  {
+   "chi_tieu": "Kế hoạch doanh thu 2026",
+   "cac_so": [
+    [
+     "15.430 tỷ",
+     "Báo Pháp luật 03/04/2026 (tài liệu trước đại hội)",
+     "bpl0426"
+    ],
+    [
+     "15.423 tỷ",
+     "Người Quan sát 25/04/2026",
+     "nqs0426"
+    ]
+   ],
+   "ket_luan": "Chênh nhỏ do làm tròn; dùng 15.423 tỷ."
+  }
+ ],
+ "chua_co": [
+  "Danh sách cổ đông lớn chốt cùng ngày sau đợt cổ tức cổ phiếu 07/2026 (số cp của Pacific Holdings, các quỹ).",
+  "Cơ cấu cổ đông Pacific Holdings sau khi giảm vốn và quan hệ giữa Công ty TNHH An Quý Hưng với CTCP An Quý Hưng Holding.",
+  "Vốn chủ sở hữu, hàng tồn kho và cơ cấu vay ngắn/dài hạn công bố tại 30/09/2026 (đang dùng số suy ra).",
+  "LNTT các quý Q1, Q2/2026 và LNTT năm 2025; cân đối 31/12/2025.",
+  "Danh sách công ty con, liên kết hiện tại kèm tỷ lệ (Vinaconex 25, các công ty xây lắp, nước sạch…).",
+  "Trái phiếu đang lưu hành (nếu có).",
+  "Kết quả điều tra vụ đấu thầu và ảnh hưởng tài chính."
+ ],
+ "rui_ro": [
+  {
+   "muc": "Pháp lý đấu thầu",
+   "noi_dung": "Hai thành viên HĐQT kiêm Phó TGĐ bị tạm giam điều tra về cáo buộc vi phạm đấu thầu (đầu 2026); kết luận Thanh tra Chính phủ về sân bay Long Thành nêu dấu hiệu chuyển nhượng thầu ở gói 5.6 và 5.10 có Vinaconex tham gia. Công ty cho biết chưa thể đánh giá hết ảnh hưởng.",
+   "nguon": [
+    "bpl0426",
+    "nqs0726",
+    "nqs0426"
+   ]
+  },
+  {
+   "muc": "Lợi nhuận giảm sau khoản một lần",
+   "noi_dung": "Lãi 2025 chủ yếu từ bán vốn dự án Cát Bà Amatina; năm 2026 kế hoạch lãi giảm 73%, lãi Q3/2026 giảm 89% so với cùng kỳ.",
+   "nguon": [
+    "vnb0426",
+    "vb1026"
+   ]
+  },
+  {
+   "muc": "Dòng tiền và cho vay",
+   "noi_dung": "Dòng tiền kinh doanh 9 tháng âm 1.822 tỷ trong khi công ty cho vay ngắn hạn 6.272 tỷ không nêu bên vay; nợ khó đòi gốc khoảng 731 tỷ chỉ thu hồi được khoảng 154 tỷ.",
+   "nguon": [
+    "vb1026",
+    "antd1126"
+   ]
+  },
+  {
+   "muc": "Giao dịch với bên liên quan",
+   "noi_dung": "Cổ phần Viwaseen được bán một phần cho An Quý Hưng Holding, nơi Chủ tịch HĐQT nắm 79,2%; khoản đầu tư Giầy Thượng Đình có giá sổ sách 481 tỷ so với giá thị trường khoảng 214 tỷ.",
+   "nguon": [
+    "bpl0526",
+    "vb1026"
+   ]
+  }
+ ],
+ "gioi_thieu": "Tổng thầu xây dựng lớn tại Hà Nội (thương hiệu Vinaconex), làm hạ tầng giao thông, sân bay Long Thành (liên danh Vietur), sản xuất công nghiệp (nước sạch, vật liệu) và bất động sản. Năm 2025 lãi kỷ lục khoảng 3.865 tỷ nhờ bán 51% chủ đầu tư dự án Cát Bà Amatina; năm 2026 đặt kế hoạch lãi giảm 73% và đến 9 tháng đã đạt 98% kế hoạch. Năm 2026 công ty thay Chủ tịch hai lần sau khi hai lãnh đạo bị tạm giam điều tra về đấu thầu, đồng thời tái cơ cấu danh mục (bán bớt Viwaseen, mua Giầy Thượng Đình, Y tế Aegis). Cổ đông lớn nhất là CTCP Đầu tư Pacific Holdings (khoảng 45,14%).",
+ "kiem_soat": {
+  "nhom": [
+   "pacific"
+  ],
+  "ten_nhom": "CTCP Đầu tư Pacific Holdings",
+  "chu_thich_co_dong": "Tỷ lệ Pacific Holdings theo tài liệu ĐHĐCĐ 25/04/2026; các cổ đông khác chưa có nguồn công khai mới.",
+  "nguon_co_dong": [
+   "nqs0426",
+   "tt0126"
+  ],
+  "ghi_chu": "Pacific Holdings nắm khoảng 45,14%, không còn là công ty mẹ sau khi bán ròng năm 2023. Lúc thành lập, Pacific do Công ty TNHH An Quý Hưng nắm 99,92% và bốn lãnh đạo Vinaconex nắm phần còn lại; cơ cấu sau khi giảm vốn 01/2026 chưa công bố. Chủ tịch Nguyễn Xuân Đông nắm 79,2% CTCP An Quý Hưng Holding (pháp nhân mua 23% Viwaseen); nguồn đã đọc không nói An Quý Hưng Holding và Công ty TNHH An Quý Hưng là cùng một nhóm.",
+  "nguon": [
+   "tt0126",
+   "vnb0126",
+   "bpl0526"
+  ]
+ },
+ "no_vay": {
+  "tieu_de": "Nợ vay",
+  "chu_thich": "Vay tài chính giảm từ khoảng 7.400 tỷ đầu năm xuống 6.073 tỷ tại 30/09/2026 nhờ tiền thu từ thoái vốn và thu hồi cho vay; công ty vẫn cho vay ngắn hạn hơn 6.200 tỷ.",
+  "co_cau": {
+   "ky": "30/09/2026",
+   "chu_thich": "Theo BCTC hợp nhất do báo chí thuật lại.",
+   "nguon": [
+    "vb1026",
+    "antd1126",
+    "nqs0726",
+    "mk0426"
+   ],
+   "dong": [
+    [
+     "Vay và nợ thuê tài chính 30/09/2026",
+     "6.073 tỷ, giảm hơn 1.346 tỷ (−18,2%) từ đầu năm",
+     [
+      "vb1026"
+     ],
+     "cao",
+     false
+    ],
+    [
+     "Nợ vay / vốn chủ sở hữu (tự tính)",
+     "khoảng 0,47 lần",
+     [
+      "vb1026"
+     ],
+     "trung_binh",
+     false
+    ],
+    [
+     "Vay tài chính 30/06/2026",
+     "khoảng 5.700 tỷ",
+     [
+      "nqs0726"
+     ],
+     "trung_binh",
+     false
+    ],
+    [
+     "Vay 31/03/2026",
+     "ngắn hạn 5.241 tỷ, dài hạn 1.845 tỷ",
+     [
+      "mk0426"
+     ],
+     "cao",
+     false
+    ],
+    [
+     "Cho vay ngắn hạn 30/09/2026",
+     "6.272 tỷ, bên vay không được nêu",
+     [
+      "vb1026"
+     ],
+     "cao",
+     true
+    ],
+    [
+     "Lưu chuyển tiền kinh doanh 9T/2026",
+     "âm 1.822 tỷ (cùng kỳ dương khoảng 2.259 tỷ); nộp khoảng 958 tỷ thuế TNDN",
+     [
+      "vb1026",
+      "antd1126"
+     ],
+     "cao",
+     true
+    ]
+   ]
+  },
+  "chu_thich_tp": "Nguồn đã đọc không nêu trái phiếu doanh nghiệp đang lưu hành.",
+  "nguon_tp": [
+   "vb1026"
+  ],
+  "trai_phieu": []
+ }
+}

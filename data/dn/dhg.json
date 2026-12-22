@@ -1,0 +1,1476 @@
+{
+ "phien_ban": "2026-12-22",
+ "ten": "CTCP Dược Hậu Giang",
+ "ma": "DHG",
+ "san": "HOSE",
+ "luu_y": "Chỉ dùng thông tin đã công bố công khai. Không phải khuyến nghị đầu tư.",
+ "nguon": {
+  "bpl1226": {
+   "ten": "Báo Pháp luật — Dược Hậu Giang (DHG) bổ nhiệm Quyền Tổng giám đốc mới",
+   "ngay": "02/12/2026",
+   "url": "https://doanhnhan.baophapluat.vn/duoc-hau-giang-dhg-bo-nhiem-quyen-tong-giam-doc-moi.html",
+   "loai": "Báo chí"
+  },
+  "vb1126": {
+   "ten": "Việt Báo — Taisho và SCIC sắp thu về khoản cổ tức lớn từ Dược Hậu Giang",
+   "ngay": "11/11/2026",
+   "url": "https://vietbao.vn/taisho-va-scic-sap-thu-ve-khoan-co-tuc-lon-tu-duoc-hau-giang-615472.html",
+   "loai": "Báo chí"
+  },
+  "cafef1026": {
+   "ten": "CafeF — Dược Hậu Giang (DHG) báo lãi quý III thấp nhất trong hơn 15 năm",
+   "ngay": "28/10/2026",
+   "url": "https://cafef.vn/duoc-hau-giang-dhg-bao-lai-quy-iii-thap-nhat-trong-hon-15-nam-188261028102416168.chn",
+   "loai": "Báo chí"
+  },
+  "vnb1026": {
+   "ten": "VnBusiness — Dược Hậu Giang báo lãi thấp kỷ lục, tiền mặt giảm gần một nửa",
+   "ngay": "22/10/2026",
+   "url": "https://vnbusiness.vn/duoc-hau-giang-bao-lai-thap-ky-luc-tien-mat-giam-gan-mot-nua-co-phieu-do-day.html",
+   "loai": "Báo chí"
+  },
+  "bpl1026": {
+   "ten": "Báo Pháp luật — Dược Hậu Giang (DHG) báo lãi quý 3 dưới 100 tỷ đồng, duy trì chính sách không nợ vay",
+   "ngay": "21/10/2026",
+   "url": "https://doanhnhan.baophapluat.vn/duoc-hau-giang-dhg-bao-lai-quy-3-duoi-100-ty-dong-duy-tri-chinh-sach-khong-no-vay.html",
+   "loai": "Báo chí"
+  },
+  "vcci0826": {
+   "ten": "VCCI — SCIC xác định 21 doanh nghiệp tiếp tục nắm giữ vốn giai đoạn 2026–2030",
+   "ngay": "14/08/2026",
+   "url": "https://www.vcci.com.vn/tin-tuc/scic-xac-dinh-21-doanh-nghiep-tiep-tuc-nam-giu-von-giai-doan-2026-2030",
+   "loai": "Báo chí"
+  },
+  "dsc0726": {
+   "ten": "Chứng khoán DSC — Báo cáo cập nhật DHG quý 2/2026",
+   "ngay": "31/07/2026",
+   "url": "https://extgw.dsc.com.vn/eback/uploads/DHG_Q2_2026_83ccd27801.pdf",
+   "loai": "Công ty chứng khoán"
+  },
+  "dnhn0726": {
+   "ten": "Doanh nghiệp Hội nhập — Dược Hậu Giang báo lãi quý II tăng 26%, hoàn thành 70% kế hoạch lợi nhuận",
+   "ngay": "28/07/2026",
+   "url": "https://doanhnghiephoinhap.vn/duoc-hau-giang-bao-lai-quy-ii-tang-26-hoan-thanh-70-ke-hoach-loi-nhuan-sau-nua-dau-nam-144524.html",
+   "loai": "Báo chí"
+  },
+  "vb0726": {
+   "ten": "Việt Báo — Án phạt thuế 10 tỷ đồng và thực lực tài chính của Dược Hậu Giang",
+   "ngay": "15/07/2026",
+   "url": "https://vietbao.vn/an-phat-thue-10-ty-dong-va-thuc-luc-tai-chinh-cua-ong-lon-duoc-hau-giang-599035.html",
+   "loai": "Báo chí"
+  },
+  "sb0626": {
+   "ten": "Stockbiz (Asean Times) — Ông Toshifumi Kojima tiếp tục điều hành Dược Hậu Giang đến năm 2028",
+   "ngay": "30/06/2026",
+   "url": "https://stockbiz.vn/tin-tuc/ong-toshifumi-kojima-tiep-tuc-dieu-hanh-duoc-hau-giang-den-nam-2028/40682950",
+   "loai": "Tổng hợp thị trường"
+  },
+  "bpl0526": {
+   "ten": "Báo Pháp luật — Dược Hậu Giang (DHG): lợi nhuận quý I/2026 tăng 18%, chốt quyền cổ tức tiền mặt 50%",
+   "ngay": "05/05/2026",
+   "url": "https://doanhnhan.baophapluat.vn/duoc-hau-giang-dhg-loi-nhuan-quy-i-2026-tang-18-chot-quyen-co-tuc-tien-mat-ty-le-50.html",
+   "loai": "Báo chí"
+  },
+  "vne0526": {
+   "ten": "VnEconomy — DHG bổ nhiệm lãnh đạo mới, chốt cổ tức 50% cho năm 2025",
+   "ngay": "01/05/2026",
+   "url": "https://vneconomy.vn/dhg-bo-nhiem-lanh-dao-moi-chot-co-tuc-50-cho-nam-2025.htm",
+   "loai": "Báo chí"
+  },
+  "vnb0326": {
+   "ten": "VnBusiness — \"Ông lớn\" dược trên sàn có nguy cơ rớt chuẩn đại chúng",
+   "ngay": "26/03/2026",
+   "url": "https://vnbusiness.vn/ong-lon-duoc-tren-san-co-nguy-co-rot-chuan-dai-chung.html",
+   "loai": "Báo chí"
+  },
+  "bpl0326": {
+   "ten": "Báo Pháp luật — Dược Hậu Giang (DHG) giảm 45 tỷ đồng lợi nhuận sau kiểm toán do thuế tối thiểu toàn cầu",
+   "ngay": "24/03/2026",
+   "url": "https://doanhnhan.baophapluat.vn/duoc-hau-giang-dhg-giam-45-ty-dong-loi-nhuan-sau-kiem-toan-do-dong-thue-toi-thieu-toan-cau.html",
+   "loai": "Báo chí"
+  },
+  "inv0326": {
+   "ten": "The Investor — Taisho-controlled pharma giant DHG posts 9.4% net profit surge in 2025",
+   "ngay": "24/03/2026",
+   "url": "https://theinvestor.vn/taisho-controlled-pharma-giant-dhg-posts-94-net-profit-surge-in-2025-d18684.html",
+   "loai": "Báo chí"
+  },
+  "mk0126": {
+   "ten": "Mekong ASEAN — Doanh thu quý cao kỷ lục, Dược Hậu Giang vượt kế hoạch năm 2025",
+   "ngay": "21/01/2026",
+   "url": "https://mekongasean.vn/doanh-thu-quy-cao-ky-luc-duoc-hau-giang-vuot-ke-hoach-nam-2025-51074.html",
+   "loai": "Báo chí"
+  },
+  "nnmt1225": {
+   "ten": "Nông nghiệp và Môi trường — Dược Hậu Giang chính thức sở hữu EU-GMP cho nhà máy Betalactam",
+   "ngay": "22/12/2025",
+   "url": "https://nongnghiepmoitruong.vn/duoc-hau-giang-chinh-thuc-so-huu-thuoc-do-vang-eu-gmp-cho-nha-may-betalactam-d790678.html",
+   "loai": "Báo chí"
+  },
+  "bpl1225": {
+   "ten": "Báo Pháp luật — Kết quả 9 tháng khởi sắc, Dược Hậu Giang (DHG) thay đổi loạt nhân sự cấp cao từ đầu năm 2026",
+   "ngay": "09/12/2025",
+   "url": "https://doanhnhan.baophapluat.vn/ket-qua-kinh-doanh-9-thang-khoi-sac-duoc-hau-giang-dhg-thay-doi-loat-nhan-su-cap-cao-tu-dau-nam-2026-89598.html",
+   "loai": "Báo chí"
+  },
+  "dnse1225": {
+   "ten": "DNSE — Công ty dược Top 3 Việt Nam sắp thay CEO",
+   "ngay": "09/12/2025",
+   "url": "https://www.dnse.com.vn/senses/tin-tuc/cong-ty-duoc-top-3-viet-nam-sap-thay-ceo-35167146",
+   "loai": "Tổng hợp thị trường"
+  }
+ },
+ "thuc_the": [
+  {
+   "id": "dhg",
+   "ten": "CTCP Dược Hậu Giang",
+   "loai": "holding",
+   "ma": "DHG",
+   "san": "HOSE",
+   "nganh": "Dược phẩm",
+   "ngan": "Dược Hậu Giang (DHG Pharma)",
+   "trungtam": true,
+   "mo_ta": "Vốn góp khoảng 1.307 tỷ đồng (30/09/2026), hơn 130,7 triệu cổ phiếu. Hai nhà máy thuốc tại Cần Thơ; nhà máy Betalactam đạt EU-GMP (12/2025)."
+  },
+  {
+   "id": "taisho",
+   "ten": "CTCP Chế tạo Thuốc Taisho (Taisho Pharmaceutical, Nhật Bản)",
+   "loai": "holding",
+   "ngan": "Taisho",
+   "nuoc_ngoai": true,
+   "vai": "Công ty mẹ (51,01%)"
+  },
+  {
+   "id": "scic",
+   "ten": "Tổng Công ty Đầu tư và Kinh doanh vốn Nhà nước (SCIC)",
+   "loai": "nha_nuoc",
+   "ngan": "SCIC",
+   "vai": "Cổ đông lớn thứ hai (43,31%)"
+  },
+  {
+   "id": "nho_le",
+   "ten": "Các cổ đông còn lại (4.183 cổ đông)",
+   "loai": "holding",
+   "ngan": "Cổ đông nhỏ lẻ",
+   "an_vai": true
+  },
+  {
+   "id": "kojima",
+   "ten": "Toshifumi Kojima",
+   "loai": "ca_nhan",
+   "vai": "Quyền Tổng Giám đốc (đến 31/12/2026)"
+  },
+  {
+   "id": "kawata",
+   "ten": "Tomoyuki Kawata",
+   "loai": "ca_nhan",
+   "vai": "Quyền Tổng Giám đốc từ 01/01/2027"
+  },
+  {
+   "id": "fujimori",
+   "ten": "Osamu Fujimori",
+   "loai": "ca_nhan",
+   "vai": "Phó Tổng Giám đốc Tài chính và Chuỗi cung ứng",
+   "an_vai": true
+  },
+  {
+   "id": "ishii",
+   "ten": "Toshiyuki Ishii",
+   "loai": "ca_nhan",
+   "vai": "Thành viên HĐQT, Tổng Giám đốc đến 31/12/2025",
+   "an_vai": true
+  },
+  {
+   "id": "diep",
+   "ten": "Nguyễn Ngọc Diệp",
+   "loai": "ca_nhan",
+   "vai": "Phó Tổng Giám đốc phụ trách sản xuất",
+   "an_vai": true
+  }
+ ],
+ "quan_he": [
+  {
+   "tu": "taisho",
+   "den": "dhg",
+   "loai": "so_huu",
+   "ty_le": 51.01,
+   "ngay": "23/03/2026",
+   "nguon": [
+    "vnb0326",
+    "vb1126",
+    "vb0726",
+    "inv0326"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Hơn 66,69 triệu cp; dự kiến nhận khoảng 400,2 tỷ từ đợt tạm ứng cổ tức 60% năm 2026 (theo Việt Báo 11/11/2026)."
+  },
+  {
+   "tu": "scic",
+   "den": "dhg",
+   "loai": "so_huu",
+   "ty_le": 43.31,
+   "ngay": "23/03/2026",
+   "nguon": [
+    "vnb0326",
+    "vb1126",
+    "vb0726"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Hơn 56,62 triệu cp; thuộc nhóm 21 doanh nghiệp SCIC dự kiến tiếp tục nắm giữ vốn 2026–2030 (VCCI 14/08/2026)."
+  },
+  {
+   "tu": "nho_le",
+   "den": "dhg",
+   "loai": "so_huu",
+   "ty_le": 5.68,
+   "ngay": "23/03/2026",
+   "nguon": [
+    "vnb0326"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "4.183 cổ đông; dưới mức 10% cổ phiếu có quyền biểu quyết do cổ đông không phải cổ đông lớn nắm, nên chưa đạt điều kiện công ty đại chúng."
+  },
+  {
+   "tu": "kojima",
+   "den": "dhg",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "01/01/2026",
+   "nguon": [
+    "bpl1225",
+    "dnse1225",
+    "sb0626",
+    "bpl1226"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Từ 01/01/2026; 29/06/2026 HĐQT gia hạn đến 30/06/2028, nhưng theo nghị quyết công bố 02/12/2026 ông thôi giữ chức từ 01/01/2027 do điều chuyển nội bộ.",
+   "chuc": "Quyền Tổng Giám đốc, người đại diện theo pháp luật"
+  },
+  {
+   "tu": "kawata",
+   "den": "dhg",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "01/01/2027",
+   "nguon": [
+    "bpl1226"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Trước đó là Phó Tổng Giám đốc phụ trách sản xuất và chuyển giao công nghệ (tái bổ nhiệm đến hết 2028).",
+   "chuc": "Quyền Tổng Giám đốc, người đại diện theo pháp luật"
+  },
+  {
+   "tu": "fujimori",
+   "den": "dhg",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "01/05/2026",
+   "nguon": [
+    "vne0526",
+    "bpl1226",
+    "nnmt1225"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Trước 01/05/2026 là Tổng Giám đốc điều hành; nhiệm kỳ mới đến 31/12/2026, được gia hạn đến 28/02/2027.",
+   "chuc": "Phó Tổng Giám đốc Tài chính và Chuỗi cung ứng"
+  },
+  {
+   "tu": "ishii",
+   "den": "dhg",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "01/01/2026",
+   "nguon": [
+    "dnse1225",
+    "bpl1225"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Thôi chức Tổng Giám đốc từ 01/01/2026 khi hết nhiệm kỳ 2023–2025; nguồn ghi vẫn là thành viên HĐQT nhưng cách viết chưa rõ.",
+   "chuc": "Thành viên HĐQT"
+  },
+  {
+   "tu": "diep",
+   "den": "dhg",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "01/01/2026",
+   "nguon": [
+    "bpl1225"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Tái bổ nhiệm nhiệm kỳ 3 năm đến hết 2028.",
+   "chuc": "Phó Tổng Giám đốc phụ trách sản xuất"
+  }
+ ],
+ "tai_chinh": {
+  "chinh": [
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 3584,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "cafef1026",
+     "vnb1026",
+     "vb1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+2%; 64,8% kế hoạch 5.530 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 713,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "cafef1026",
+     "vnb1026",
+     "vb1126",
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Gần như đi ngang (9T/2025: 712 tỷ)",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 4410,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "cafef1026",
+     "bpl1026"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"; −15% so với đầu năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vốn chủ sở hữu",
+    "gia_tri": 3517,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "cafef1026"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn\"; không có nợ vay",
+    "cach_tinh": ""
+   }
+  ],
+  "quy": [
+   {
+    "ky": "Q3/2025",
+    "gia_tri": 1145,
+    "nguon": [
+     "bpl1225"
+    ],
+    "ghi": "+8%"
+   },
+   {
+    "ky": "Q4/2025",
+    "gia_tri": 1742.4,
+    "nguon": [
+     "mk0126"
+    ],
+    "ghi": "+19,5%; quý cao nhất lịch sử"
+   },
+   {
+    "ky": "Q1/2026",
+    "gia_tri": 1198.1,
+    "nguon": [
+     "vb0726",
+     "bpl0526"
+    ],
+    "ghi": "Ngang cùng kỳ"
+   },
+   {
+    "ky": "Q2/2026",
+    "gia_tri": 1363.15,
+    "nguon": [
+     "dnhn0726",
+     "dsc0726"
+    ],
+    "ghi": "+15%"
+   },
+   {
+    "ky": "Q3/2026",
+    "gia_tri": 1023,
+    "nguon": [
+     "cafef1026",
+     "vnb1026"
+    ],
+    "ghi": "−11%"
+   }
+  ],
+  "kqkd": [
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 1023,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "cafef1026",
+     "vnb1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−11%; thành phẩm tự sản xuất 944 tỷ (−9%)",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận gộp",
+    "gia_tri": 520,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "cafef1026",
+     "bpl1026"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"; −7%; biên gộp 50,9% (cùng kỳ 49%)",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chi phí bán hàng",
+    "gia_tri": 314,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "cafef1026",
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+23%; quảng cáo và dịch vụ bán hàng +54%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chi phí quản lý doanh nghiệp",
+    "gia_tri": 96,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "cafef1026",
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+16%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu tài chính",
+    "gia_tri": 28,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "cafef1026",
+     "vnb1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−22%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 134,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1026",
+     "vnb1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−43%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 98.5,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "cafef1026",
+     "vb1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−53% (cùng kỳ khoảng 210 tỷ); thấp nhất theo quý từ Q1/2011",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận gộp",
+    "gia_tri": 1828,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "cafef1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+7%; biên gộp khoảng 51%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 839,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "cafef1026",
+     "vnb1026",
+     "vb1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+5%; 83,3% kế hoạch 1.007 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 1363.15,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "dnhn0726",
+     "dsc0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+15%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận gộp",
+    "gia_tri": 707.8,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "dnhn0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+20,9%; biên gộp khoảng 52%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 298.67,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "dnhn0726",
+     "dsc0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+26%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 705.52,
+    "don_vi": "tỷ đồng",
+    "ky": "6T/2026",
+    "nguon": [
+     "dnhn0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+25%; gần 70% kế hoạch",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 614.34,
+    "don_vi": "tỷ đồng",
+    "ky": "6T/2026",
+    "nguon": [
+     "dnhn0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+22%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 1198.1,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1/2026",
+    "nguon": [
+     "vb0726",
+     "bpl0526"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Ngang cùng kỳ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 347.3,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1/2026",
+    "nguon": [
+     "bpl0526"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "34,5% kế hoạch năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 315.7,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1/2026",
+    "nguon": [
+     "bpl0526",
+     "vb0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+18,6%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 1742.4,
+    "don_vi": "tỷ đồng",
+    "ky": "Q4/2025",
+    "nguon": [
+     "mk0126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+19,5%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 219.8,
+    "don_vi": "tỷ đồng",
+    "ky": "Q4/2025",
+    "nguon": [
+     "mk0126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−17,8%; BCTC tự lập; chi phí bán hàng +72,7%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 5267,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "vnb0326",
+     "bpl0326",
+     "inv0326"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+7,8%; sau kiểm toán không đổi",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 1020.4,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "mk0126"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "BCTC tự lập (trước kiểm toán), +12,8%; số sau kiểm toán chưa có nguồn",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 852,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "bpl0326",
+     "inv0326",
+     "vnb0326"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Sau kiểm toán, +9,4% so với 2024 (779 tỷ); giảm 45 tỷ so với BCTC tự lập",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Kế hoạch doanh thu thuần",
+    "gia_tri": 5530,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2026",
+    "nguon": [
+     "vnb0326",
+     "cafef1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Kế hoạch lợi nhuận trước thuế",
+    "gia_tri": 1007,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2026",
+    "nguon": [
+     "vnb0326",
+     "cafef1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Cổ tức tiền mặt năm 2025",
+    "gia_tri": 100,
+    "don_vi": "%",
+    "ky": "Năm 2025",
+    "nguon": [
+     "vnb0326",
+     "cafef1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Khoảng 1.307 tỷ, trả hai đợt 05 và 09/2026",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tạm ứng cổ tức tiền mặt năm 2026",
+    "gia_tri": 60,
+    "don_vi": "%",
+    "ky": "Năm 2026",
+    "nguon": [
+     "vb1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Khoảng 784,5 tỷ; chốt 25/12/2026, trả dự kiến 14/04/2027; kế hoạch cả năm 70%",
+    "cach_tinh": ""
+   }
+  ],
+  "can_doi": [
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 4410,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "cafef1026",
+     "bpl1026"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"; −15%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tiền và tiền gửi ngân hàng",
+    "gia_tri": 1170,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1026",
+     "vnb1026"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn\"; −47%, chủ yếu do trả cổ tức hơn 1.300 tỷ và tăng tồn kho",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Đầu tư tài chính ngắn hạn",
+    "gia_tri": 1064,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "cafef1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Giảm hơn 1.021 tỷ, chủ yếu tiền gửi có kỳ hạn",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Hàng tồn kho",
+    "gia_tri": 1362,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "cafef1026",
+     "bpl1026"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"; +33%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Phải thu ngắn hạn",
+    "gia_tri": 549.8,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "cafef1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng nợ phải trả",
+    "gia_tri": 893,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "cafef1026",
+     "bpl1026",
+     "vnb1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−14%; chủ yếu phải trả người bán và người lao động",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vốn chủ sở hữu",
+    "gia_tri": 3517,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "cafef1026"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn\"; gồm vốn góp 1.307, quỹ đầu tư phát triển khoảng 1.358, LNST chưa phân phối 845",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 5005.49,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "dnhn0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tiền và tương đương tiền",
+    "gia_tri": 181.91,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "dnhn0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+40% so với đầu năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Hàng tồn kho",
+    "gia_tri": 1236.2,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "dnhn0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng nợ phải trả",
+    "gia_tri": 1586.91,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "dnhn0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+53%, có cổ tức phải trả; nợ ngắn hạn 1.514,29",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vốn chủ sở hữu",
+    "gia_tri": 3418.58,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "dnhn0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Đầu năm 4.137,27 tỷ; giảm do phân phối lợi nhuận",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 5245.7,
+    "don_vi": "tỷ đồng",
+    "ky": "31/03/2026",
+    "nguon": [
+     "vb0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tiền và tương đương tiền",
+    "gia_tri": 703,
+    "don_vi": "tỷ đồng",
+    "ky": "31/03/2026",
+    "nguon": [
+     "vb0726"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn\"; đầu tư tài chính ngắn hạn 1.518,6 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng nợ phải trả",
+    "gia_tri": 802.8,
+    "don_vi": "tỷ đồng",
+    "ky": "31/03/2026",
+    "nguon": [
+     "vb0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−22,6% so với đầu năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vốn chủ sở hữu",
+    "gia_tri": 4442.9,
+    "don_vi": "tỷ đồng",
+    "ky": "31/03/2026",
+    "nguon": [
+     "vb0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 5165.7,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "mk0126"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "BCTC Q4/2025 tự lập; −13,3%; xem đối chiếu",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Đầu tư tài chính ngắn hạn",
+    "gia_tri": 2024,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "mk0126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Hàng tồn kho",
+    "gia_tri": 1024.6,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "mk0126",
+     "dnhn0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tiền và tương đương tiền",
+    "gia_tri": 129.8,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "mk0126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vốn chủ sở hữu",
+    "gia_tri": 4137.27,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "dnhn0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Số đầu năm trong BCTC bán niên 2026",
+    "cach_tinh": ""
+   }
+  ],
+  "tinh_ra": [
+   {
+    "chi_tieu": "Tỷ lệ hoàn thành kế hoạch LNTT 9T/2026",
+    "gia_tri": 83.3,
+    "don_vi": "%",
+    "ky": "9T/2026",
+    "nguon": [
+     "cafef1026"
+    ],
+    "tin_cay": "cao",
+    "cong_thuc": "839 / 1.007"
+   },
+   {
+    "chi_tieu": "LNTT Q2/2026 suy ra",
+    "gia_tri": 358.2,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "dnhn0726",
+     "bpl0526"
+    ],
+    "tin_cay": "trung_binh",
+    "cong_thuc": "6T 705,52 − Q1 347,3; DSC ghi 364 tỷ"
+   },
+   {
+    "chi_tieu": "Nợ phải trả / tổng tài sản",
+    "gia_tri": 20.2,
+    "don_vi": "%",
+    "ky": "30/09/2026",
+    "nguon": [
+     "cafef1026"
+    ],
+    "tin_cay": "trung_binh",
+    "cong_thuc": "893 / 4.410"
+   },
+   {
+    "chi_tieu": "Thuế TNDN và khoản khác 9T/2026 suy ra",
+    "gia_tri": 126,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "cafef1026"
+    ],
+    "tin_cay": "trung_binh",
+    "cong_thuc": "LNTT 839 − LNST 713; thuế suất hiệu dụng khoảng 15%"
+   },
+   {
+    "chi_tieu": "Tổng tài sản 31/12/2025 sau kiểm toán suy ra",
+    "gia_tri": 5173.89,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "dnhn0726"
+    ],
+    "tin_cay": "trung_binh",
+    "cong_thuc": "Nợ đầu năm 1.036,62 + vốn chủ đầu năm 4.137,27"
+   }
+  ],
+  "ten_quy": "Doanh thu thuần"
+ },
+ "hoat_dong": [
+  {
+   "chi_tieu": "Tổng doanh thu bán hàng và cung cấp dịch vụ",
+   "gia_tri": 6137,
+   "don_vi": "tỷ đồng",
+   "ky": "Năm 2025",
+   "nguon": [
+    "bpl0326",
+    "inv0326"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "+7%; lần đầu vượt 6.000 tỷ (trước chiết khấu, giảm trừ)",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Công suất kháng sinh Cephalosporin (nhà máy Betalactam)",
+   "gia_tri": 282,
+   "don_vi": "triệu đơn vị/năm",
+   "ky": "12/2025",
+   "nguon": [
+    "nnmt1225"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Nhà máy Betalactam KCN Tân Phú Thạnh đạt EU-GMP",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Công suất kháng sinh Penicillin (nhà máy Betalactam)",
+   "gia_tri": 420,
+   "don_vi": "triệu đơn vị/năm",
+   "ky": "12/2025",
+   "nguon": [
+    "nnmt1225"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Tỷ trọng công suất nhà máy Dược Hậu Giang",
+   "gia_tri": 80,
+   "don_vi": "%",
+   "ky": "07/2026",
+   "nguon": [
+    "dsc0726"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Đạt EU-GMP và Japan-GMP; nhà máy Non-Betalactam đạt GMP Philippines (12/2025)",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Số cổ đông",
+   "gia_tri": 4185,
+   "don_vi": "cổ đông",
+   "ky": "23/03/2026",
+   "nguon": [
+    "vnb0326"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "cach_tinh": ""
+  }
+ ],
+ "su_kien": [
+  {
+   "ngay": "2025-12-22",
+   "noi_dung": "Nhà máy Betalactam (KCN Tân Phú Thạnh, Cần Thơ) đạt chứng nhận EU-GMP",
+   "loai": "mo_rong",
+   "nguon": [
+    "nnmt1225"
+   ]
+  },
+  {
+   "ngay": "2026-01-01",
+   "noi_dung": "Ông Toshifumi Kojima làm Quyền Tổng Giám đốc thay ông Toshiyuki Ishii hết nhiệm kỳ",
+   "loai": "quan_tri",
+   "nguon": [
+    "bpl1225",
+    "dnse1225"
+   ]
+  },
+  {
+   "ngay": "2026-01-21",
+   "noi_dung": "BCTC Q4/2025 tự lập: doanh thu quý 1.742 tỷ cao nhất lịch sử; năm 2025 LNTT 1.020 tỷ, vượt 8,6% kế hoạch",
+   "loai": "ket_qua",
+   "nguon": [
+    "mk0126"
+   ]
+  },
+  {
+   "ngay": "2026-03-23",
+   "noi_dung": "Chốt danh sách họp ĐHĐCĐ 2026: Taisho 51,01%, SCIC 43,31%; công ty thông báo chưa đạt điều kiện công ty đại chúng",
+   "loai": "co_dong",
+   "nguon": [
+    "vnb0326"
+   ]
+  },
+  {
+   "ngay": "2026-03-24",
+   "noi_dung": "BCTC kiểm toán 2025: LNST 852 tỷ, giảm 45 tỷ so với bản tự lập do thuế tối thiểu toàn cầu",
+   "loai": "ket_qua",
+   "nguon": [
+    "bpl0326",
+    "inv0326"
+   ]
+  },
+  {
+   "ngay": "2026-04-21",
+   "noi_dung": "ĐHĐCĐ 2026 (Cần Thơ): kế hoạch doanh thu 5.530 tỷ, LNTT 1.007 tỷ, cổ tức 2025 bằng tiền 100%",
+   "loai": "quan_tri",
+   "nguon": [
+    "vnb0326",
+    "bpl0526"
+   ]
+  },
+  {
+   "ngay": "2026-05-01",
+   "noi_dung": "Ông Osamu Fujimori chuyển từ Tổng Giám đốc điều hành sang Phó Tổng Giám đốc Tài chính và Chuỗi cung ứng",
+   "loai": "quan_tri",
+   "nguon": [
+    "vne0526"
+   ]
+  },
+  {
+   "ngay": "2026-05-28",
+   "noi_dung": "Trả đợt 1 cổ tức 2025 bằng tiền 50% (chốt 12/05/2026), khoảng 653 tỷ",
+   "loai": "von",
+   "nguon": [
+    "bpl0526",
+    "vne0526"
+   ]
+  },
+  {
+   "ngay": "2026-06-29",
+   "noi_dung": "HĐQT gia hạn nhiệm kỳ Quyền Tổng Giám đốc của ông Kojima đến 30/06/2028",
+   "loai": "quan_tri",
+   "nguon": [
+    "sb0626"
+   ]
+  },
+  {
+   "ngay": "2026-07",
+   "noi_dung": "Công bố quyết định phạt và truy thu thuế hơn 10,4 tỷ đồng",
+   "loai": "phap_ly",
+   "nguon": [
+    "vb0726"
+   ]
+  },
+  {
+   "ngay": "2026-07-28",
+   "noi_dung": "KQKD 6T/2026: doanh thu 2.561 tỷ (+8%), LNST 614 tỷ (+22%)",
+   "loai": "ket_qua",
+   "nguon": [
+    "dnhn0726"
+   ]
+  },
+  {
+   "ngay": "2026-08-14",
+   "noi_dung": "SCIC đưa DHG vào nhóm 21 doanh nghiệp tiếp tục nắm giữ vốn 2026–2030",
+   "loai": "co_dong",
+   "nguon": [
+    "vcci0826"
+   ]
+  },
+  {
+   "ngay": "2026-09",
+   "noi_dung": "Trả đợt 2 cổ tức 2025 bằng tiền (tổng cả năm 100%)",
+   "loai": "von",
+   "nguon": [
+    "cafef1026"
+   ]
+  },
+  {
+   "ngay": "2026-10-21",
+   "noi_dung": "KQKD Q3/2026: LNST 98,5 tỷ (−53%), thấp nhất theo quý từ 2011; 9T LNST 713 tỷ",
+   "loai": "ket_qua",
+   "nguon": [
+    "bpl1026",
+    "cafef1026"
+   ]
+  },
+  {
+   "ngay": "2026-12-02",
+   "noi_dung": "Công bố bổ nhiệm ông Tomoyuki Kawata làm Quyền Tổng Giám đốc từ 01/01/2027, thay ông Kojima",
+   "loai": "quan_tri",
+   "nguon": [
+    "bpl1226"
+   ]
+  },
+  {
+   "ngay": "2026-12-25",
+   "noi_dung": "Ngày chốt quyền tạm ứng cổ tức 2026 bằng tiền 60% (trả dự kiến 14/04/2027)",
+   "loai": "von",
+   "nguon": [
+    "vb1126"
+   ]
+  }
+ ],
+ "doi_chieu": [
+  {
+   "chi_tieu": "Tổng tài sản 31/12/2025",
+   "cac_so": [
+    [
+     "5.165,7 tỷ (BCTC Q4/2025 tự lập)",
+     "Mekong ASEAN 21/01/2026",
+     "mk0126"
+    ],
+    [
+     "khoảng 5.173,9 tỷ (nợ 1.036,62 + vốn chủ 4.137,27, tự tính từ số đầu năm)",
+     "Doanh nghiệp Hội nhập 28/07/2026",
+     "dnhn0726"
+    ]
+   ],
+   "ket_luan": "Chênh khoảng 8 tỷ, nợ phải trả cũng lệch (983,2 so với 1.036,62 tỷ); có thể do điều chỉnh kiểm toán (thuế tối thiểu toàn cầu, dự phòng môi trường). Ưu tiên số sau kiểm toán khi có nguồn trực tiếp."
+  },
+  {
+   "chi_tieu": "LNST năm 2025",
+   "cac_so": [
+    [
+     "khoảng 897 tỷ (tự lập, suy ra)",
+     "Báo Pháp luật 24/03/2026",
+     "bpl0326"
+    ],
+    [
+     "852 tỷ (sau kiểm toán)",
+     "The Investor 24/03/2026",
+     "inv0326"
+    ]
+   ],
+   "ket_luan": "Dùng số kiểm toán 852 tỷ; phần giảm 45 tỷ do thuế bổ sung theo quy định thuế tối thiểu toàn cầu."
+  },
+  {
+   "chi_tieu": "LNTT Q2/2026",
+   "cac_so": [
+    [
+     "364 tỷ (+32%)",
+     "DSC 31/07/2026",
+     "dsc0726"
+    ],
+    [
+     "khoảng 358,2 tỷ (6T 705,52 − Q1 347,3, tự tính)",
+     "Doanh nghiệp Hội nhập; Báo Pháp luật",
+     "dnhn0726"
+    ]
+   ],
+   "ket_luan": "364 tỷ khớp với \"lợi nhuận thuần từ kinh doanh\" 364,3 tỷ (chưa trừ lỗ khác khoảng 6 tỷ); LNTT thực tế gần 358 tỷ."
+  },
+  {
+   "chi_tieu": "Tăng trưởng kế hoạch LNTT 2026",
+   "cac_so": [
+    [
+     "2% ở một đoạn, 18% ở đoạn khác",
+     "VnBusiness 26/03/2026",
+     "vnb0326"
+    ],
+    [
+     "LNTT 2025 tự lập 1.020,4 tỷ",
+     "Mekong ASEAN",
+     "mk0126"
+    ]
+   ],
+   "ket_luan": "Kế hoạch 1.007 tỷ thấp hơn LNTT 2025 tự lập khoảng 1,3%; tỷ lệ tăng trưởng báo nêu chưa nhất quán, không dùng."
+  }
+ ],
+ "chua_co": [
+  "Tên Chủ tịch HĐQT và danh sách HĐQT nhiệm kỳ 2024–2028 sau ĐHĐCĐ 2026 (báo cáo thường niên 2025 không đọc được).",
+  "Danh sách công ty con, liên kết kèm tỷ lệ sở hữu (nguồn có nhắc lợi ích cổ đông thiểu số và Công ty TNHH Taisho Việt Nam nhưng không nêu quan hệ vốn).",
+  "LNTT năm 2025 sau kiểm toán và LNST Q4/2025.",
+  "Tiền và tương đương tiền tách riêng tại 30/09/2026.",
+  "Cơ cấu doanh thu theo kênh ETC, OTC, xuất khẩu và nhóm sản phẩm.",
+  "Phương án khắc phục điều kiện công ty đại chúng (nếu đã công bố)."
+ ],
+ "rui_ro": [
+  {
+   "muc": "Lợi nhuận quý III giảm sâu",
+   "noi_dung": "LNST Q3/2026 chỉ 98,5 tỷ (−53%) do doanh thu giảm 11% trong khi chi phí bán hàng tăng 23% (quảng cáo +54%) và chi phí quản lý tăng 16%.",
+   "nguon": [
+    "cafef1026",
+    "bpl1026"
+   ]
+  },
+  {
+   "muc": "Thuế tối thiểu toàn cầu",
+   "noi_dung": "Áp dụng thuế bổ sung theo Nghị quyết 107/2023/QH15 khiến LNST 2025 sau kiểm toán giảm 45 tỷ và thuế TNDN Q3/2026 tăng 38%.",
+   "nguon": [
+    "bpl0326",
+    "bpl1026"
+   ]
+  },
+  {
+   "muc": "Chưa đạt điều kiện công ty đại chúng",
+   "noi_dung": "Cổ đông nhỏ lẻ chỉ nắm 5,68%, dưới mức 10% Luật Chứng khoán yêu cầu; công ty cho biết đang trao đổi với hai cổ đông lớn để có phương án khắc phục.",
+   "nguon": [
+    "vnb0326"
+   ]
+  },
+  {
+   "muc": "Cạnh tranh kênh bệnh viện và giá nguyên liệu",
+   "noi_dung": "DSC nêu chi phí API đầu vào tăng, cạnh tranh kênh ETC gay gắt hơn khi khoảng 7 nhà máy mới đạt EU-GMP từ 09/2025, và Nghị định 90/2026 có thể làm tăng cạnh tranh.",
+   "nguon": [
+    "dsc0726"
+   ]
+  },
+  {
+   "muc": "Tuân thủ thuế",
+   "noi_dung": "Bị phạt và truy thu hơn 10,4 tỷ đồng (phạt 1,61 tỷ, truy thu hơn 8 tỷ thuế TNCN, TNDN, GTGT, chậm nộp hơn 0,79 tỷ) theo quyết định của Chi cục Thuế doanh nghiệp lớn.",
+   "nguon": [
+    "vb0726",
+    "vnb1026"
+   ]
+  },
+  {
+   "muc": "Tồn kho tăng, tiền giảm",
+   "noi_dung": "Đến 30/09/2026 tồn kho tăng 33% lên khoảng 1.362 tỷ, tiền và tiền gửi giảm 47%; lưu chuyển tiền kinh doanh 9 tháng giảm 65%.",
+   "nguon": [
+    "cafef1026",
+    "bpl1026"
+   ]
+  }
+ ],
+ "gioi_thieu": "Doanh nghiệp dược sản xuất trong nước lớn, trụ sở Cần Thơ, thành lập năm 1974, niêm yết HOSE từ 2006. Công ty mẹ là Taisho Pharmaceutical (Nhật Bản, 51,01%); SCIC nắm 43,31% và dự kiến tiếp tục giữ vốn giai đoạn 2026–2030. Năm 2026 doanh thu 9 tháng đi ngang (3.584 tỷ), lợi nhuận quý III xuống thấp nhất hơn 15 năm do chi phí bán hàng và thuế tối thiểu toàn cầu tăng. Công ty không có nợ vay; tiền giảm mạnh vì trả cổ tức 100% năm 2025. Cổ đông nhỏ lẻ chỉ còn khoảng 5,68% nên DHG thông báo chưa đáp ứng điều kiện công ty đại chúng.",
+ "kiem_soat": {
+  "nhom": [
+   "taisho"
+  ],
+  "ten_nhom": "Taisho Pharmaceutical (Nhật Bản)",
+  "chu_thich_co_dong": "Danh sách chốt ngày 23/03/2026 (họp ĐHĐCĐ 2026); số cổ phiếu theo Việt Báo 11/11/2026.",
+  "nguon_co_dong": [
+   "vnb0326",
+   "vb1126"
+  ],
+  "ghi_chu": "Taisho nắm 51,01% và là công ty mẹ; SCIC nắm 43,31%. Hai cổ đông lớn cộng 94,32%, cổ đông nhỏ lẻ chỉ 5,68%. Ban điều hành do nhân sự Nhật Bản đảm nhiệm. Tên Chủ tịch HĐQT hiện tại chưa có nguồn.",
+  "nguon": [
+   "vnb0326",
+   "vb1126",
+   "bpl1226"
+  ]
+ },
+ "no_vay": {
+  "tieu_de": "Nợ vay và trái phiếu",
+  "chu_thich": "DHG không có nợ vay có lãi tại 30/09/2026; DSC cho biết công ty đã tất toán khoản vay ngắn hạn gần 650 tỷ sau khi nâng cấp nhà máy lên EU-GMP. Nợ phải trả chủ yếu là phải trả người bán, người lao động và cổ tức.",
+  "co_cau": {
+   "ky": "30/09/2026",
+   "chu_thich": "Theo BCTC quý III/2026 do báo chí thuật lại.",
+   "nguon": [
+    "bpl1026",
+    "vnb1026",
+    "dsc0726",
+    "cafef1026"
+   ],
+   "dong": [
+    [
+     "Nợ vay có lãi 30/09/2026",
+     "không có",
+     [
+      "bpl1026",
+      "vnb1026"
+     ],
+     "cao",
+     false
+    ],
+    [
+     "Tổng nợ phải trả 30/09/2026",
+     "893 tỷ (−14%), chủ yếu ngắn hạn",
+     [
+      "cafef1026",
+      "bpl1026"
+     ],
+     "cao",
+     false
+    ],
+    [
+     "Vay ngắn hạn đã tất toán",
+     "gần 650 tỷ (thời điểm chưa nêu rõ)",
+     [
+      "dsc0726"
+     ],
+     "trung_binh",
+     false
+    ],
+    [
+     "Tiền và đầu tư ngắn hạn 30/06/2026",
+     "1.765 tỷ",
+     [
+      "dsc0726"
+     ],
+     "cao",
+     false
+    ],
+    [
+     "Lưu chuyển tiền kinh doanh 9T/2026",
+     "khoảng 269 tỷ (−65%)",
+     [
+      "cafef1026"
+     ],
+     "trung_binh",
+     true
+    ],
+    [
+     "Lưu chuyển tiền tài chính 9T/2026",
+     "âm hơn 1.307 tỷ, chủ yếu cổ tức 100% năm 2025",
+     [
+      "cafef1026"
+     ],
+     "trung_binh",
+     false
+    ]
+   ]
+  },
+  "chu_thich_tp": "Các nguồn đã đọc không nêu trái phiếu đang lưu hành.",
+  "nguon_tp": [
+   "bpl1026"
+  ],
+  "trai_phieu": []
+ }
+}

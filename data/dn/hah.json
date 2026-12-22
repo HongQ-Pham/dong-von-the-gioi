@@ -1,0 +1,1527 @@
+{
+ "phien_ban": "2026-12-22",
+ "ten": "CTCP Vận tải và Xếp dỡ Hải An",
+ "ma": "HAH",
+ "san": "HOSE",
+ "luu_y": "Chỉ dùng thông tin đã công bố công khai. Không phải khuyến nghị đầu tư.",
+ "nguon": {
+  "bpl1026": {
+   "ten": "Báo Pháp luật — Xếp dỡ Hải An (HAH) lãi gần 1.184 tỷ đồng sau 9 tháng, đạt 94,7% kế hoạch năm",
+   "ngay": "26/10/2026",
+   "url": "https://doanhnhan.baophapluat.vn/xep-do-hai-an-hah-lai-gan-1-184-ty-dong-sau-9-thang-dat-94-7-ke-hoach-nam.html",
+   "loai": "Báo chí"
+  },
+  "bpl1126": {
+   "ten": "Báo Pháp luật — Hải An (HAH) vay hợp vốn nước ngoài hơn 121 triệu USD đóng hai tàu 7.100 TEU",
+   "ngay": "30/11/2026",
+   "url": "https://doanhnhan.baophapluat.vn/van-tai-va-xep-do-hai-an-hah-vay-hop-von-nuoc-ngoai-hon-121-trieu-usd-dong-hai-tau-container-7-100-teu.html",
+   "loai": "Báo chí"
+  },
+  "mka0926": {
+   "ten": "Mekong ASEAN — Hải An: Nhóm cổ đông lớn ‘xáo trộn’ giữa cuộc đua mở rộng đội tàu",
+   "ngay": "30/09/2026",
+   "url": "https://mekongasean.vn/hai-an-nhom-co-dong-lon-xao-tron-giua-cuoc-dua-mo-rong-doi-tau-60152.html",
+   "loai": "Báo chí"
+  },
+  "bpl0926": {
+   "ten": "Báo Pháp luật — VietinBank Capital gom mạnh, nắm 17,2% cổ phần Xếp dỡ Hải An (HAH)",
+   "ngay": "26/09/2026",
+   "url": "https://doanhnhan.baophapluat.vn/vietinbank-capital-gom-manh-17-2-co-phan-xep-do-hai-an-hah.md",
+   "loai": "Báo chí"
+  },
+  "bpl0926b": {
+   "ten": "Báo Pháp luật — GELEX (GEX) sang tay toàn bộ 9,7 triệu cổ phiếu HAH chỉ sau một tháng",
+   "ngay": "24/09/2026",
+   "url": "https://doanhnhan.baophapluat.vn/gelex-gex-sang-tay-toan-bo-9-7-trieu-co-phieu-hah-thu-ve-gan-475-ty-dong-chi-sau-mot-thang.html",
+   "loai": "Báo chí"
+  },
+  "dnse0726": {
+   "ten": "DNSE — BCTC quý 2/2026 HAH: LNST công ty mẹ đạt 372,1 tỷ đồng, tăng 2,9%",
+   "ngay": "31/07/2026",
+   "url": "https://www.dnse.com.vn/senses/tin-tuc/bctc-quy-22026-hah-loi-nhuan-sau-thue-cong-ty-me-q22026-tang-29-so-voi-cung-ky-dat-3721-ty-dong-35255338",
+   "loai": "Tổng hợp thị trường"
+  },
+  "bpl0726": {
+   "ten": "Báo Pháp luật — Hải An (HAH) chốt chi 377 tỷ đồng trả cổ tức tiền mặt, Viconship hưởng lợi lớn",
+   "ngay": "02/07/2026",
+   "url": "https://doanhnhan.baophapluat.vn/van-tai-hai-an-hah-chot-chi-377-ty-dong-tra-co-tuc-tien-mat-viconship-huong-loi-lon.html",
+   "loai": "Báo chí"
+  },
+  "mka0626": {
+   "ten": "Mekong ASEAN — Vận tải và Xếp dỡ Hải An phát hành 3,5 triệu cổ phiếu ESOP",
+   "ngay": "17/06/2026",
+   "url": "https://mekongasean.vn/van-tai-va-xep-do-hai-an-phat-hanh-35-trieu-co-phieu-esop-56344.html",
+   "loai": "Báo chí"
+  },
+  "bpl0526b": {
+   "ten": "Báo Pháp luật — Nhóm cổ đông VSC nâng sở hữu tại Hải An (HAH), kế hoạch lợi nhuận 1.250 tỷ đồng",
+   "ngay": "21/05/2026",
+   "url": "https://doanhnhan.baophapluat.vn/nhom-co-dong-vsc-nang-so-huu-tai-hai-an-hah-ke-hoach-loi-nhuan-1-250-ty-dong.html",
+   "loai": "Báo chí"
+  },
+  "bpl0526": {
+   "ten": "Báo Pháp luật — Hải An (HAH) lên kế hoạch huy động gần 1.900 tỷ đồng trái phiếu, mở rộng đội tàu",
+   "ngay": "18/05/2026",
+   "url": "https://doanhnhan.baophapluat.vn/van-tai-va-xep-do-hai-an-hah-len-ke-hoach-huy-dong-gan-1-900-ty-dong-trai-phieu-tiep-tuc-mo-rong-doi-tau-va-logistics.html",
+   "loai": "Báo chí"
+  },
+  "bpl0505": {
+   "ten": "Báo Pháp luật — Xếp dỡ Hải An (HAH) lãi ròng quý I/2026 đạt 300 tỷ đồng, biên gộp cải thiện",
+   "ngay": "05/05/2026",
+   "url": "https://doanhnhan.baophapluat.vn/xep-do-hai-an-hah-lai-rong-quy-i-2026-dat-300-ty-dong-bien-loi-nhuan-gop-cai-thien.html",
+   "loai": "Báo chí"
+  },
+  "bdt0526": {
+   "ten": "Báo Đầu tư — Hải An ghi nhận lãi 350,96 tỷ đồng trong quý đầu năm 2026",
+   "ngay": "01/05/2026",
+   "url": "https://baodautu.vn/hai-an-ghi-nhan-lai-35096-ty-dong-trong-quy-dau-nam-2026-d582025.html",
+   "loai": "Báo chí"
+  },
+  "bctn25": {
+   "ten": "HAH — Báo cáo thường niên năm 2025",
+   "ngay": "06/03/2026",
+   "url": "https://static2.vietstock.vn/vietstock/2026/3/9/20260306___hah___bao_cao_thuong_nien_nam_2025.pdf",
+   "loai": "Doanh nghiệp tự công bố"
+  },
+  "ssv0226": {
+   "ten": "Chứng khoán Shinhan — HAH cập nhật KQKD quý 4/2025",
+   "ngay": "10/02/2026",
+   "url": "https://shinhansec.com.vn/uploads/report/SSV_HAH_Update_Q4_2025_VN.pdf",
+   "loai": "Công ty chứng khoán"
+  },
+  "ndt0925": {
+   "ten": "Nhà Đầu tư — Các nhóm cổ đông lớn tại Hải An",
+   "ngay": "09/09/2025",
+   "url": "https://nhadautu.vn/cac-nhom-co-dong-lon-tai-hai-an-d98856.html",
+   "loai": "Báo chí"
+  },
+  "tcct0724": {
+   "ten": "Tạp chí Công Thương — Công ty liên quan Chủ tịch HĐQT thành cổ đông lớn nhất Xếp dỡ Hải An (HAH)",
+   "ngay": "27/07/2024",
+   "url": "https://tapchicongthuong.vn/cong-ty-lien-quan-den-chu-tich-hdqt-vua-tro-thanh-co-dong-lon-nhat-tai-xep-do-hai-an--hah-124183.htm",
+   "loai": "Báo chí"
+  }
+ },
+ "thuc_the": [
+  {
+   "id": "hah",
+   "ten": "CTCP Vận tải và Xếp dỡ Hải An",
+   "loai": "cong_ty",
+   "ma": "HAH",
+   "san": "HOSE",
+   "nganh": "Vận tải biển container",
+   "ngan": "Hải An",
+   "trungtam": true,
+   "mo_ta": "Thành lập 2009, cổ phần hóa 2011, niêm yết 2015. Vốn điều lệ 1.883,4 tỷ đồng (06/2026), khoảng 188,3 triệu cổ phiếu; ESOP 3,5 triệu cổ phiếu dự kiến đưa vốn lên khoảng 1.918 tỷ."
+  },
+  {
+   "id": "vsc",
+   "ten": "CTCP Container Việt Nam (Viconship)",
+   "loai": "cong_ty",
+   "ma": "VSC",
+   "san": "HOSE",
+   "ngan": "Viconship",
+   "vai": "Cổ đông lớn nhất (nhóm 22,3%)"
+  },
+  {
+   "id": "namhai",
+   "ten": "Công ty TNHH Cảng Nam Hải Đình Vũ",
+   "loai": "cong_ty",
+   "ngan": "Cảng Nam Hải Đình Vũ",
+   "vai": "Nhóm Viconship",
+   "an_vai": true
+  },
+  {
+   "id": "logxanh",
+   "ten": "Công ty Trung tâm Logistics Xanh",
+   "loai": "cong_ty",
+   "ngan": "Logistics Xanh",
+   "vai": "Nhóm Viconship",
+   "an_vai": true
+  },
+  {
+   "id": "dvcangxanh",
+   "ten": "Công ty Dịch vụ Cảng Xanh",
+   "loai": "cong_ty",
+   "ngan": "Dịch vụ Cảng Xanh",
+   "vai": "Nhóm Viconship",
+   "an_vai": true
+  },
+  {
+   "id": "vtbcap",
+   "ten": "Công ty TNHH MTV Quản lý Quỹ Ngân hàng TMCP Công Thương Việt Nam (VietinBank Capital)",
+   "loai": "cong_ty",
+   "ngan": "VietinBank Capital",
+   "vai": "Cổ đông lớn (từ 07/2026)"
+  },
+  {
+   "id": "haiha",
+   "ten": "CTCP Đầu tư và Vận tải Hải Hà",
+   "loai": "holding",
+   "ngan": "Vận tải Hải Hà",
+   "vai": "Cổ đông sáng lập, cổ đông lớn"
+  },
+  {
+   "id": "vth",
+   "ten": "Vũ Thanh Hải",
+   "loai": "ca_nhan",
+   "vai": "Chủ tịch HĐQT"
+  },
+  {
+   "id": "nnt",
+   "ten": "Nguyễn Ngọc Tuấn",
+   "loai": "ca_nhan",
+   "vai": "Tổng Giám đốc"
+  },
+  {
+   "id": "tct",
+   "ten": "Tạ Công Thông",
+   "loai": "ca_nhan",
+   "vai": "Thành viên HĐQT (người của Viconship)",
+   "an_vai": true
+  },
+  {
+   "id": "nxd",
+   "ten": "Nguyễn Xuân Dũng",
+   "loai": "ca_nhan",
+   "vai": "Thành viên HĐQT (người của Viconship)",
+   "an_vai": true
+  },
+  {
+   "id": "sinopac",
+   "ten": "Bank SinoPac (Đài Loan)",
+   "loai": "ngan_hang",
+   "ngan": "SinoPac",
+   "nuoc_ngoai": true,
+   "vai": "Thu xếp vay hợp vốn 121,24 triệu USD"
+  },
+  {
+   "id": "canghaian",
+   "ten": "Công ty TNHH Cảng Hải An",
+   "loai": "cong_ty",
+   "ngan": "Cảng Hải An"
+  },
+  {
+   "id": "hacl",
+   "ten": "Công ty TNHH Vận tải Container Hải An",
+   "loai": "cong_ty",
+   "ngan": "Container Hải An"
+  },
+  {
+   "id": "panhaian",
+   "ten": "Công ty TNHH Pan Hải An",
+   "loai": "cong_ty",
+   "ngan": "Pan Hải An"
+  },
+  {
+   "id": "zimhaian",
+   "ten": "Công ty TNHH Liên doanh Zim Hải An",
+   "loai": "cong_ty",
+   "ngan": "Zim Hải An"
+  },
+  {
+   "id": "luunguyen",
+   "ten": "CTCP Dịch vụ cảng Lưu Nguyên Cái Mép",
+   "loai": "cong_ty",
+   "ngan": "Lưu Nguyên Cái Mép"
+  },
+  {
+   "id": "hagsl",
+   "ten": "Công ty TNHH Hải An Green Shipping Lines",
+   "loai": "cong_ty",
+   "ngan": "Hải An Green Shipping"
+  },
+  {
+   "id": "giaonhan",
+   "ten": "CTCP Giao nhận Vận tải Hải An",
+   "loai": "cong_ty",
+   "ngan": "Giao nhận Hải An"
+  }
+ ],
+ "quan_he": [
+  {
+   "tu": "vsc",
+   "den": "hah",
+   "loai": "so_huu",
+   "ty_le": 15.86,
+   "ngay": "30/06/2026",
+   "nguon": [
+    "mka0926",
+    "bpl0526b",
+    "bpl0926b"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Khoảng 29,8–29,9 triệu cổ phiếu (15,856%). Cùng ba công ty trong hệ sinh thái, nhóm nắm khoảng 42 triệu cổ phiếu, 22,3%."
+  },
+  {
+   "tu": "namhai",
+   "den": "hah",
+   "loai": "so_huu",
+   "ty_le": 0.79,
+   "ngay": "14/05/2026",
+   "nguon": [
+    "bpl0526b",
+    "mka0926"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Mua 1.488.540 cổ phiếu từ 06/05 đến 14/05/2026, từ 0% lên 0,79%."
+  },
+  {
+   "tu": "logxanh",
+   "den": "hah",
+   "loai": "so_huu",
+   "ty_le": 2.18,
+   "ngay": "30/06/2026",
+   "nguon": [
+    "mka0926"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Tỷ lệ do Mekong ASEAN nêu, số cổ phiếu chưa có."
+  },
+  {
+   "tu": "dvcangxanh",
+   "den": "hah",
+   "loai": "so_huu",
+   "ty_le": 3.47,
+   "ngay": "30/06/2026",
+   "nguon": [
+    "mka0926"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Tỷ lệ do Mekong ASEAN nêu, số cổ phiếu chưa có."
+  },
+  {
+   "tu": "vtbcap",
+   "den": "hah",
+   "loai": "so_huu",
+   "ty_le": 17.2,
+   "ngay": "23/09/2026",
+   "nguon": [
+    "bpl0926",
+    "mka0926"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Mua thêm 15 triệu cổ phiếu ngày 23/09/2026, lên 33 triệu cổ phiếu; 30/07/2026 đã tăng từ 4,05% lên 9,56% (18 triệu cổ phiếu)."
+  },
+  {
+   "tu": "haiha",
+   "den": "hah",
+   "loai": "so_huu",
+   "ty_le": 13.84,
+   "ngay": "30/06/2026",
+   "nguon": [
+    "mka0926",
+    "bpl0926b"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Hơn 26,55 triệu cổ phiếu. Shinhan (02/2026) ghi 15,7% khi số cổ phiếu còn khoảng 168,9 triệu."
+  },
+  {
+   "tu": "vth",
+   "den": "hah",
+   "loai": "so_huu",
+   "ty_le": 0.23,
+   "ngay": "27/07/2024",
+   "nguon": [
+    "tcct0724"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Tỷ lệ nắm trực tiếp theo bài 07/2024; số mới hơn chưa có."
+  },
+  {
+   "tu": "vth",
+   "den": "hah",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "30/09/2026",
+   "nguon": [
+    "bctn25",
+    "mka0926"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Chủ tịch HĐQT"
+  },
+  {
+   "tu": "vth",
+   "den": "haiha",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "27/07/2024",
+   "nguon": [
+    "tcct0724"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "",
+   "chuc": "Thành viên HĐQT (theo bài 07/2024)"
+  },
+  {
+   "tu": "nnt",
+   "den": "hah",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "06/03/2026",
+   "nguon": [
+    "bctn25"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Tổng Giám đốc, thành viên HĐQT"
+  },
+  {
+   "tu": "tct",
+   "den": "hah",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "06/03/2026",
+   "nguon": [
+    "bctn25",
+    "ndt0925"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Thành viên HĐQT (từ 26/06/2025)"
+  },
+  {
+   "tu": "tct",
+   "den": "vsc",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "09/09/2025",
+   "nguon": [
+    "ndt0925"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "",
+   "chuc": "Tổng Giám đốc"
+  },
+  {
+   "tu": "nxd",
+   "den": "hah",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "06/03/2026",
+   "nguon": [
+    "bctn25",
+    "ndt0925"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Thành viên HĐQT"
+  },
+  {
+   "tu": "hah",
+   "den": "canghaian",
+   "loai": "so_huu",
+   "ty_le": 100,
+   "ngay": "31/12/2025",
+   "nguon": [
+    "bctn25"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "hah",
+   "den": "hacl",
+   "loai": "so_huu",
+   "ty_le": 55.94,
+   "ngay": "31/12/2025",
+   "nguon": [
+    "bctn25"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Công ty con khai thác tàu container; nắm gián tiếp Công ty TNHH Quản lý hàng hải Hải An (55,94%)."
+  },
+  {
+   "tu": "hah",
+   "den": "panhaian",
+   "loai": "so_huu",
+   "ty_le": 51,
+   "ngay": "31/12/2025",
+   "nguon": [
+    "bctn25",
+    "ssv0226"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Liên doanh với Pantos Holdings (Hàn Quốc)."
+  },
+  {
+   "tu": "hah",
+   "den": "zimhaian",
+   "loai": "so_huu",
+   "ty_le": 51,
+   "ngay": "31/12/2025",
+   "nguon": [
+    "bctn25"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Liên doanh với hãng tàu Zim."
+  },
+  {
+   "tu": "hah",
+   "den": "luunguyen",
+   "loai": "so_huu",
+   "ty_le": 51.54,
+   "ngay": "31/12/2025",
+   "nguon": [
+    "bctn25"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Vẫn là công ty con theo báo cáo thường niên 2025."
+  },
+  {
+   "tu": "hah",
+   "den": "hagsl",
+   "loai": "gop_von",
+   "ty_le": 40,
+   "ngay": "26/09/2026",
+   "nguon": [
+    "bctn25",
+    "ndt0925",
+    "bpl0926"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Liên kết; Viconship góp 60%. Vốn điều lệ ban đầu 1.000 tỷ; Hải An góp thêm hơn 121 tỷ năm 2026, tổng góp dự kiến 914 tỷ."
+  },
+  {
+   "tu": "vsc",
+   "den": "hagsl",
+   "loai": "gop_von",
+   "ty_le": 60,
+   "ngay": "09/09/2025",
+   "nguon": [
+    "ndt0925"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Lập 08/2025 để đóng cặp tàu 7.000 TEU, tổng đầu tư dự kiến khoảng 180 triệu USD."
+  },
+  {
+   "tu": "hah",
+   "den": "giaonhan",
+   "loai": "gop_von",
+   "ty_le": 36.16,
+   "ngay": "31/12/2025",
+   "nguon": [
+    "bctn25"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Công ty liên kết."
+  },
+  {
+   "tu": "sinopac",
+   "den": "hah",
+   "loai": "kinh_doanh",
+   "ty_le": null,
+   "ngay": "30/11/2026",
+   "nguon": [
+    "bpl1126"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Thu xếp khoản vay hợp vốn tối đa 121,24 triệu USD, kỳ hạn 120 tháng, cho hai tàu 7.100 TEU và tái cơ cấu nợ."
+  }
+ ],
+ "tai_chinh": {
+  "chinh": [
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 4217.8,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1026",
+     "bpl1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "\"Hơn\"; +11,2%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 1183.6,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1026",
+     "bpl1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "\"Gần\"; +13,7%; 94,7% kế hoạch 1.250 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 10344,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1026",
+     "bpl1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "\"Hơn\"; +18,7% từ đầu năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vay và nợ thuê tài chính",
+    "gia_tri": 2598.8,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "\"Hơn\"; 67,6% nợ phải trả",
+    "cach_tinh": ""
+   }
+  ],
+  "quy": [
+   {
+    "ky": "Q1/2026",
+    "gia_tri": 1264.96,
+    "nguon": [
+     "bdt0526"
+    ],
+    "ghi": "+8,2%"
+   },
+   {
+    "ky": "Q2/2026",
+    "gia_tri": 1533.55,
+    "nguon": [
+     "dnse0726",
+     "bdt0526"
+    ],
+    "ghi": "Suy ra: 6T 2.798,51 − Q1 1.264,96; DNSE nêu +20,31%",
+    "tin_cay": "trung_binh"
+   },
+   {
+    "ky": "Q3/2026",
+    "gia_tri": 1419.3,
+    "nguon": [
+     "bpl1026",
+     "bpl1126"
+    ],
+    "ghi": "\"Hơn\"; +5,3%"
+   }
+  ],
+  "kqkd": [
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 1419.3,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1026",
+     "bpl1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "\"Hơn\"; +5,3%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận gộp",
+    "gia_tri": 504.3,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "\"Gần\"; tăng nhẹ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chi phí tài chính",
+    "gia_tri": 32.2,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−3,9%; chi phí đi vay gần 30,9 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 366,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1026",
+     "bpl1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "\"Gần\"; +3,7%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "LNST thuộc cổ đông công ty mẹ",
+    "gia_tri": 372.1,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "dnse0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+2,9%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 2798.51,
+    "don_vi": "tỷ đồng",
+    "ky": "6T/2026",
+    "nguon": [
+     "dnse0726",
+     "mka0926"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+14,5%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 817.6,
+    "don_vi": "tỷ đồng",
+    "ky": "6T/2026",
+    "nguon": [
+     "mka0926"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"; +19%; BCTC bán niên soát xét",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "LNST thuộc cổ đông công ty mẹ",
+    "gia_tri": 672.1,
+    "don_vi": "tỷ đồng",
+    "ky": "6T/2026",
+    "nguon": [
+     "dnse0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+12,99%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 1264.96,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1/2026",
+    "nguon": [
+     "bdt0526",
+     "bpl0505"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+8,2%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận gộp",
+    "gia_tri": 494.63,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1/2026",
+    "nguon": [
+     "bdt0526"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+28,5%; biên gộp 39,1% (cùng kỳ 32,9%)",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 350.96,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1/2026",
+    "nguon": [
+     "bdt0526"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+28,3%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu kế hoạch",
+    "gia_tri": 5140,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2026",
+    "nguon": [
+     "bpl0526",
+     "bpl0526b"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "LNST kế hoạch",
+    "gia_tri": 1250,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2026",
+    "nguon": [
+     "bpl0526b",
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−10,8% so với 2025",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 5091,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "bctn25",
+     "ssv0226"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+27,3%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 1723.5,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "bctn25",
+     "ssv0226"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 1400.9,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "bctn25",
+     "ssv0226"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+75%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "LNST thuộc cổ đông công ty mẹ",
+    "gia_tri": 1206,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "bctn25",
+     "ssv0226"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Kế hoạch 1.140 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 359,
+    "don_vi": "tỷ đồng",
+    "ky": "Q4/2025",
+    "nguon": [
+     "ssv0226"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+3,4%; doanh thu quý 1.299 tỷ",
+    "cach_tinh": ""
+   }
+  ],
+  "can_doi": [
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 10344,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1026",
+     "bpl1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "\"Hơn\"; +18,7%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Nợ phải trả",
+    "gia_tri": 3846.4,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1026",
+     "bpl1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "\"Gần\"; +15,9%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vay và nợ thuê tài chính",
+    "gia_tri": 2598.8,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "\"Hơn\"",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tiền và tương đương tiền",
+    "gia_tri": 1162.7,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Đầu năm 533,7",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Đầu tư vào công ty liên kết",
+    "gia_tri": 845.5,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+266 tỷ, chủ yếu góp thêm 245,2 tỷ vào Hải An Green Shipping Lines",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Đầu tư nắm giữ đến ngày đáo hạn",
+    "gia_tri": 371.4,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "\"Gần\"; dự phòng 38 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vốn chủ sở hữu",
+    "gia_tri": 6097,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "mka0926"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"; +703 tỷ từ đầu năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vay và nợ thuê tài chính",
+    "gia_tri": 2661.31,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "dnse0726",
+     "mka0926"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+20,96% từ đầu năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Nguyên giá tài sản cố định",
+    "gia_tri": 7712.67,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "dnse0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 8933.3,
+    "don_vi": "tỷ đồng",
+    "ky": "31/03/2026",
+    "nguon": [
+     "bdt0526"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+2,5%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vay và nợ thuê tài chính",
+    "gia_tri": 1929.9,
+    "don_vi": "tỷ đồng",
+    "ky": "31/03/2026",
+    "nguon": [
+     "bdt0526"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Ngắn hạn 745,5; dài hạn 1.184,4; −12,3%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 8713.6,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "bctn25"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"; hợp nhất",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vay và nợ thuê tài chính",
+    "gia_tri": 2200,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "ssv0226",
+     "bdt0526"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Ngắn hạn 711; dài hạn 1.489; nợ ròng 1.613",
+    "cach_tinh": ""
+   }
+  ],
+  "tinh_ra": [
+   {
+    "chi_tieu": "Vốn chủ sở hữu suy ra",
+    "cong_thuc": "10.344 − 3.846,4",
+    "ket_qua": 6497.6,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "trung_binh"
+   },
+   {
+    "chi_tieu": "Nợ vay / vốn chủ sở hữu",
+    "cong_thuc": "2.598,8 / 6.497,6",
+    "ket_qua": 0.4,
+    "don_vi": "lần",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "trung_binh"
+   },
+   {
+    "chi_tieu": "Biên lợi nhuận gộp",
+    "cong_thuc": "504,3 / 1.419,3",
+    "ket_qua": 35.5,
+    "don_vi": "%",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "trung_binh"
+   },
+   {
+    "chi_tieu": "Doanh thu thuần Q2/2026 suy ra",
+    "cong_thuc": "2.798,51 − 1.264,96",
+    "ket_qua": 1533.55,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "dnse0726",
+     "bdt0526"
+    ],
+    "tin_cay": "trung_binh"
+   },
+   {
+    "chi_tieu": "LNST hợp nhất Q2/2026 suy ra",
+    "cong_thuc": "817,6 − 350,96",
+    "ket_qua": 466.6,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "mka0926",
+     "bdt0526"
+    ],
+    "tin_cay": "trung_binh"
+   },
+   {
+    "chi_tieu": "LNST cổ đông mẹ Q1/2026 suy ra",
+    "cong_thuc": "672,1 − 372,1",
+    "ket_qua": 300,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1/2026",
+    "nguon": [
+     "dnse0726"
+    ],
+    "tin_cay": "trung_binh"
+   },
+   {
+    "chi_tieu": "Tỷ lệ hoàn thành kế hoạch LNST",
+    "cong_thuc": "1.183,6 / 1.250",
+    "ket_qua": 94.7,
+    "don_vi": "%",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1026"
+    ],
+    "tin_cay": "cao"
+   }
+  ]
+ },
+ "hoat_dong": [
+  {
+   "chi_tieu": "Đội tàu container",
+   "gia_tri": 20,
+   "don_vi": "tàu",
+   "ky": "05/2026",
+   "nguon": [
+    "mka0926",
+    "bpl1126"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Tổng sức chở 33.077 TEU, gồm 2 tàu của Hải An Green Shipping Lines; 6 tàu tự khai thác, còn lại chủ yếu cho thuê",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Đội tàu container",
+   "gia_tri": 18,
+   "don_vi": "tàu",
+   "ky": "31/12/2025",
+   "nguon": [
+    "bctn25",
+    "ssv0226"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Khoảng 29.300–29.400 TEU, chủ yếu cỡ 1.800–3.000 TEU",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Kế hoạch sản lượng khai thác",
+   "gia_tri": 1.2,
+   "don_vi": "triệu TEU",
+   "ky": "Năm 2026",
+   "nguon": [
+    "bpl0526",
+    "bpl0526b"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "\"Hơn\"",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Tàu đóng mới đã ký",
+   "gia_tri": 6,
+   "don_vi": "tàu",
+   "ky": "05/2026",
+   "nguon": [
+    "bpl0526"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "4 tàu 3.000 TEU (ký 2025) và 2 tàu 7.100 TEU (ký 20/03/2026), bàn giao từ cuối 2027; chưa gồm cặp 7.000 TEU của Hải An Green Shipping",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Cam kết vốn mua tàu chưa thực hiện",
+   "gia_tri": 6585,
+   "don_vi": "tỷ đồng",
+   "ky": "30/06/2026",
+   "nguon": [
+    "mka0926"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "\"Khoảng\"; +64% so với cuối 2025",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Dòng tiền kinh doanh thuần",
+   "gia_tri": 986.7,
+   "don_vi": "tỷ đồng",
+   "ky": "6T/2026",
+   "nguon": [
+    "mka0926"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Đầu tư âm 1.234 tỷ; mua sắm TSCĐ gần 901 tỷ",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Dòng tiền kinh doanh thuần",
+   "gia_tri": 559,
+   "don_vi": "tỷ đồng",
+   "ky": "Q1/2026",
+   "nguon": [
+    "bpl0505"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "cach_tinh": ""
+  }
+ ],
+ "su_kien": [
+  {
+   "ngay": "2026-02-10",
+   "noi_dung": "KQKD 2025: doanh thu 5.091 tỷ, LNST 1.401 tỷ (+75%), cổ đông mẹ 1.206 tỷ",
+   "loai": "ket_qua",
+   "nguon": [
+    "ssv0226",
+    "bctn25"
+   ]
+  },
+  {
+   "ngay": "2026-03-20",
+   "noi_dung": "Ký hợp đồng đóng hai tàu container 7.100 TEU",
+   "loai": "dau_tu",
+   "nguon": [
+    "bpl1126",
+    "bpl0526"
+   ]
+  },
+  {
+   "ngay": "2026-05-01",
+   "noi_dung": "KQKD quý I: doanh thu 1.265 tỷ (+8,2%), LNST 351 tỷ (+28,3%)",
+   "loai": "ket_qua",
+   "nguon": [
+    "bdt0526"
+   ]
+  },
+  {
+   "ngay": "2026-05-14",
+   "noi_dung": "Cảng Nam Hải Đình Vũ (nhóm Viconship) mua 1,49 triệu cổ phiếu, nhóm lên 22,3%",
+   "loai": "co_dong",
+   "nguon": [
+    "bpl0526b"
+   ]
+  },
+  {
+   "ngay": "2026-05",
+   "noi_dung": "ĐHĐCĐ 2026: kế hoạch doanh thu 5.140 tỷ, LNST 1.250 tỷ; trái phiếu kèm chứng quyền khoảng 1.883 tỷ; ESOP 3,5 triệu cổ phiếu",
+   "loai": "quan_tri",
+   "nguon": [
+    "bpl0526",
+    "bpl0526b"
+   ]
+  },
+  {
+   "ngay": "2026-07-14",
+   "noi_dung": "Chốt quyền cổ tức tiền mặt 2025 tỷ lệ 20%, khoảng 377 tỷ, trả từ 05/08/2026",
+   "loai": "co_tuc",
+   "nguon": [
+    "bpl0726"
+   ]
+  },
+  {
+   "ngay": "2026-07-30",
+   "noi_dung": "VietinBank Capital mua 10,36 triệu cổ phiếu, lên 9,56%",
+   "loai": "co_dong",
+   "nguon": [
+    "bpl0926",
+    "mka0926"
+   ]
+  },
+  {
+   "ngay": "2026-07-31",
+   "noi_dung": "KQKD 6 tháng: doanh thu 2.798,5 tỷ (+14,5%), LNST cổ đông mẹ 672,1 tỷ (+13%)",
+   "loai": "ket_qua",
+   "nguon": [
+    "dnse0726"
+   ]
+  },
+  {
+   "ngay": "2026-08-21",
+   "noi_dung": "GELEX mua thêm 413.600 cổ phiếu, thành cổ đông lớn 5,16%",
+   "loai": "co_dong",
+   "nguon": [
+    "bpl0926b"
+   ]
+  },
+  {
+   "ngay": "2026-09-23",
+   "noi_dung": "GELEX bán hết hơn 9,7 triệu cổ phiếu; VietinBank Capital mua 15 triệu, lên 17,2%",
+   "loai": "co_dong",
+   "nguon": [
+    "bpl0926",
+    "bpl0926b"
+   ]
+  },
+  {
+   "ngay": "2026-09",
+   "noi_dung": "HĐQT duyệt mua tàu cũ Buxmelody 2.702 TEU (hơn 755 tỷ) qua Hải An Green Shipping Lines",
+   "loai": "dau_tu",
+   "nguon": [
+    "bpl0926"
+   ]
+  },
+  {
+   "ngay": "2026-10-26",
+   "noi_dung": "KQKD 9 tháng: doanh thu 4.218 tỷ (+11,2%), LNST 1.184 tỷ (+13,7%), đạt 94,7% kế hoạch",
+   "loai": "ket_qua",
+   "nguon": [
+    "bpl1026"
+   ]
+  },
+  {
+   "ngay": "2026-10",
+   "noi_dung": "HĐQT duyệt đầu tư thêm hai tàu 1.900 TEU",
+   "loai": "dau_tu",
+   "nguon": [
+    "bpl1126"
+   ]
+  },
+  {
+   "ngay": "2026-11-30",
+   "noi_dung": "Công bố vay hợp vốn nước ngoài tối đa 121,24 triệu USD do Bank SinoPac thu xếp",
+   "loai": "no_vay",
+   "nguon": [
+    "bpl1126"
+   ]
+  }
+ ],
+ "doi_chieu": [
+  {
+   "chi_tieu": "LNST quý I/2026",
+   "cac_so": [
+    [
+     "350,96 tỷ (+28,3%)",
+     "Báo Đầu tư",
+     "bdt0526"
+    ],
+    [
+     "300 tỷ (+29%)",
+     "Báo Pháp luật",
+     "bpl0505"
+    ],
+    [
+     "suy ra 300 tỷ cổ đông mẹ (672,1 − 372,1)",
+     "DNSE",
+     "dnse0726"
+    ]
+   ],
+   "ket_luan": "Khác chỉ tiêu: 350,96 là LNST hợp nhất, 300 khớp LNST thuộc cổ đông mẹ. Dùng 350,96 cho LNST hợp nhất."
+  },
+  {
+   "chi_tieu": "Tỷ lệ của Viconship (VSC)",
+   "cac_so": [
+    [
+     "17,6%",
+     "Shinhan 02/2026",
+     "ssv0226"
+    ],
+    [
+     "15,86% (khoảng 29,8 triệu cổ phiếu, 30/06/2026)",
+     "Mekong ASEAN",
+     "mka0926"
+    ]
+   ],
+   "ket_luan": "29,8 triệu / 168,9 triệu ≈ 17,6% và / 188,3 triệu ≈ 15,8%: cùng số cổ phiếu, khác mẫu số do số cổ phiếu lưu hành tăng. Dùng 15,86%."
+  },
+  {
+   "chi_tieu": "Tỷ lệ của Vận tải Hải Hà",
+   "cac_so": [
+    [
+     "15,7%",
+     "Shinhan 02/2026",
+     "ssv0226"
+    ],
+    [
+     "13,84% (hơn 26,55 triệu cổ phiếu, 30/06/2026)",
+     "Mekong ASEAN",
+     "mka0926"
+    ]
+   ],
+   "ket_luan": "Cùng lý do mẫu số: 26,55 / 168,9 ≈ 15,7%. Dùng 13,84%."
+  },
+  {
+   "chi_tieu": "Số cổ phiếu lưu hành",
+   "cac_so": [
+    [
+     "168.861.212 (31/12/2025)",
+     "Báo cáo thường niên 2025",
+     "bctn25"
+    ],
+    [
+     "hơn 188,3 triệu (07/2026)",
+     "Báo Pháp luật",
+     "bpl0726"
+    ]
+   ],
+   "ket_luan": "Tăng khoảng 19,5 triệu cổ phiếu trong nửa đầu 2026; đợt phát hành cụ thể chưa có nguồn."
+  }
+ ],
+ "chua_co": [
+  "Gemadept (GMD): không thấy trong danh sách cổ đông lớn ở các nguồn 2025–2026 và cổ đông sáng lập 2011; chưa có nguồn xác nhận Gemadept từng nắm hoặc đã thoái vốn HAH.",
+  "Tỷ lệ cổ đông lớn sau 30/09/2026 (VSC, Hải Hà) và tỷ lệ ông Vũ Thanh Hải nắm trực tiếp hiện nay.",
+  "Đợt phát hành làm số cổ phiếu tăng từ 168,9 triệu lên 188,3 triệu (2026); kết quả ESOP và cổ tức cổ phiếu 30% năm 2026.",
+  "Kết quả phát hành trái phiếu kèm chứng quyền 1.883 tỷ.",
+  "Lợi nhuận trước thuế và LNST cổ đông mẹ quý III, 9T/2026 công bố trực tiếp; vốn chủ sở hữu, hàng tồn kho 30/09/2026.",
+  "Doanh thu theo mảng (vận tải, cho thuê tàu, cảng, logistics) năm 2026."
+ ],
+ "rui_ro": [
+  {
+   "muc": "Cước vận tải và giá nhiên liệu",
+   "noi_dung": "Biên gộp quý III/2026 còn khoảng 35,5% so với 39,1% quý I khi giá vốn tăng; công ty nêu rủi ro cước biến động, tuyến Biển Đỏ và chi phí nhiên liệu, bảo hiểm.",
+   "nguon": [
+    "bpl1026",
+    "bdt0526",
+    "bctn25"
+   ]
+  },
+  {
+   "muc": "Dư cung đội tàu toàn cầu",
+   "noi_dung": "Báo cáo thường niên 2025 nêu lượng tàu đặt đóng tương đương khoảng 30% đội tàu hiện có, gây áp lực giảm giá cước và giá thuê tàu kéo dài.",
+   "nguon": [
+    "bctn25"
+   ]
+  },
+  {
+   "muc": "Vốn đầu tư đóng tàu lớn",
+   "noi_dung": "Cam kết vốn mua tàu khoảng 6.585 tỷ (30/06/2026), lớn hơn vốn chủ; phụ thuộc vay dài hạn, vay ngoại tệ và phát hành trái phiếu kèm chứng quyền.",
+   "nguon": [
+    "mka0926",
+    "bpl1126",
+    "bpl0526"
+   ]
+  },
+  {
+   "muc": "Tỷ giá và lãi suất",
+   "noi_dung": "Có nợ vay ngoại tệ (USD) và chi phí vay đầu tư tàu; báo cáo thường niên nêu USD/VND tăng khoảng 3,4% năm 2025.",
+   "nguon": [
+    "bctn25",
+    "bpl1126"
+   ]
+  },
+  {
+   "muc": "Quy định môi trường hàng hải",
+   "noi_dung": "Yêu cầu CII/EEXI của IMO làm tăng chi phí cải hoán và nhiên liệu mới cho đội tàu.",
+   "nguon": [
+    "bctn25"
+   ]
+  },
+  {
+   "muc": "Pha loãng cổ phiếu",
+   "noi_dung": "ESOP 3,5 triệu cổ phiếu giá 10.000 đồng và chứng quyền kèm trái phiếu có thể tạo thêm tối đa khoảng 188 triệu cổ phiếu, gần gấp đôi số lưu hành.",
+   "nguon": [
+    "mka0626",
+    "bpl0526"
+   ]
+  }
+ ],
+ "gioi_thieu": "Doanh nghiệp vận tải biển container nội địa và nội Á, kèm cảng, đại lý và logistics tại Hải Phòng; đội tàu khoảng 20 chiếc, hơn 33.000 TEU (2026), phần lớn cho thuê định hạn. Cổ đông lớn gồm ba khối: nhóm Viconship (VSC) 22,3%, VietinBank Capital 17,2% và CTCP Đầu tư và Vận tải Hải Hà (liên quan Chủ tịch Vũ Thanh Hải) 13,84%. 9 tháng 2026 lãi sau thuế gần 1.184 tỷ, đạt 94,7% kế hoạch năm; đang đóng mới nhiều tàu bàn giao 2027–2029.",
+ "kiem_soat": {
+  "nhom": [
+   "vsc",
+   "namhai",
+   "logxanh",
+   "dvcangxanh"
+  ],
+  "ten_nhom": "Nhóm Viconship (VSC)",
+  "chu_thich_co_dong": "Cổ đông lớn theo BCTC bán niên 2026 (30/06) và thông báo giao dịch 09/2026.",
+  "nguon_co_dong": [
+   "mka0926",
+   "bpl0926",
+   "bpl0526b"
+  ],
+  "ghi_chu": "Không có cổ đông nắm chi phối. Nhóm Viconship 22,3% (có hai ghế HĐQT và cùng góp vốn Hải An Green Shipping Lines), VietinBank Capital 17,2% (từ 09/2026) và Vận tải Hải Hà 13,84%, công ty có Chủ tịch Vũ Thanh Hải tham gia HĐQT. Ba khối cộng khoảng 53%. GELEX vừa vượt 5% (21/08/2026) đã bán hết ngày 23/09/2026.",
+  "nguon": [
+   "mka0926",
+   "bpl0926",
+   "bpl0926b",
+   "tcct0724"
+  ]
+ },
+ "no_vay": {
+  "tieu_de": "Nợ vay và trái phiếu",
+  "chu_thich": "Nợ vay khoảng 2.600 tỷ (30/09/2026), khoảng 0,4 lần vốn chủ; tiền mặt hơn 1.160 tỷ. Nhu cầu vốn lớn cho chương trình đóng tàu: cam kết mua tàu khoảng 6.585 tỷ tại 30/06/2026, tài trợ bằng vay dài hạn, vay hợp vốn nước ngoài và phương án trái phiếu kèm chứng quyền.",
+  "co_cau": {
+   "ky": "30/09/2026",
+   "chu_thich": "Theo BCTC quý III/2026 do báo chí thuật lại; cơ cấu ngắn/dài hạn theo số 31/03/2026.",
+   "nguon": [
+    "bpl1026",
+    "bdt0526",
+    "ssv0226"
+   ],
+   "dong": [
+    [
+     "Vay và nợ thuê tài chính 30/09/2026",
+     "hơn 2.598,8 tỷ (67,6% nợ phải trả)",
+     [
+      "bpl1026"
+     ],
+     "cao",
+     true
+    ],
+    [
+     "Vay 30/06/2026",
+     "2.661,31 tỷ (+20,96% từ đầu năm)",
+     [
+      "dnse0726"
+     ],
+     "cao",
+     false
+    ],
+    [
+     "Vay ngắn hạn / dài hạn 31/03/2026",
+     "745,5 tỷ / 1.184,4 tỷ",
+     [
+      "bdt0526"
+     ],
+     "cao",
+     false
+    ],
+    [
+     "Chi phí đi vay Q3/2026",
+     "gần 30,9 tỷ",
+     [
+      "bpl1026"
+     ],
+     "cao",
+     false
+    ],
+    [
+     "Vay mới 6T/2026",
+     "hơn 1.212 tỷ",
+     [
+      "mka0926"
+     ],
+     "trung_binh",
+     false
+    ],
+    [
+     "Vay hợp vốn Bank SinoPac",
+     "tối đa 121,24 triệu USD, 120 tháng; bảo đảm bằng tài khoản dự trữ trả nợ và thư tín dụng dự phòng",
+     [
+      "bpl1126"
+     ],
+     "cao",
+     false
+    ]
+   ],
+   "ghi": "Vay hợp vốn dùng cho hai tàu 7.100 TEU và tái cơ cấu nợ (11/2026)."
+  },
+  "chu_thich_tp": "Phương án trái phiếu đã trình ĐHĐCĐ 2026 theo nguồn đã đọc; chưa thấy công bố kết quả phát hành.",
+  "nguon_tp": [
+   "bpl0526"
+  ],
+  "trai_phieu": [
+   {
+    "ma": "chưa có số",
+    "loai": "Kèm chứng quyền, chào bán cho cổ đông hiện hữu; không chuyển đổi",
+    "quy_mo": 1883,
+    "lai": "Cố định, không quá 8%/năm",
+    "dao_han": "5 năm",
+    "bao_dam": "Không có tài sản bảo đảm",
+    "trang_thai": "Phương án ĐHĐCĐ 2026: tối đa hơn 18,83 triệu trái phiếu; mỗi chứng quyền mua tối đa 10 cổ phiếu giá 20.000 đồng (tối đa khoảng 188,34 triệu cổ phiếu mới). Kết quả phát hành chưa có",
+    "nguon": [
+     "bpl0526"
+    ]
+   }
+  ]
+ }
+}
