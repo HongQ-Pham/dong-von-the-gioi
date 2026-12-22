@@ -1,5 +1,5 @@
 # Mẫu regex (cú pháp JavaScript, cờ "gu"). $1, $2... là nhóm bắt; nhóm chứa tiếng Việt được dịch tiếp,
-# nhóm số được đổi dấu thập phân sang kiểu Anh (84,6 -> 84.6; 1.050 -> 1,050).
+# nhóm số được đổi dấu thập phân sang kiểu Anh (84,6 -> 84.6; 1.050 -> 1,050). Viết $=1 để giữ nguyên nhóm (số dn.js đã đổi sẵn sang kiểu Anh).
 N = r'([\d.,]+)'
 M = r'(\$[\d.,]+[KMBT]?)'
 THANG = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec']
@@ -201,4 +201,10 @@ PAT += [
     # "Nước: sự kiện" — sự kiện có thể chứa dấu hai chấm, nên dịch nguyên phần sau
     [r"^([A-Z][A-Za-z .,'’()-]{1,40}): (.+)$", '$1: $2'],
     [r'([\d.,]+) triệu SDR', 'SDR $1 million'],   # để cuối: mẫu cụ thể ở trên phải chạy trước
+]
+# dn.js ghép câu tiếng Anh với tên hoặc nhãn tiếng Việt lấy từ dữ liệu (Báo cáo 60 giây, biểu đồ theo quý)
+PAT += [
+    [r'^capturing scale, profitability, and operating cash flow for (.+) in the latest disclosed period\.$',
+     'capturing scale, profitability, and operating cash flow for $1 in the latest disclosed period.'],
+    [r'^(.+) by quarter$', '$1 by quarter'],
 ]

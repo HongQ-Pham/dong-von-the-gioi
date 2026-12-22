@@ -135,5 +135,11 @@ for vi, en in ODA:
     PAT_DV.append([rf'(?<=, |^){vi}(?= \d)', en])
 PAT_DV.append([r'(?<=\. |, |^)nắm ([\d.,]+%(?:, [\d.,]+%)*)$', '$1 stake'])
 # Mẫu neo (^...$) chạy TRƯỚC mẫu chung của en.json (khóa "pat_dau"), mẫu thay một phần chạy sau.
+# Báo cáo 60 giây (dn.js): số đã được định dạng kiểu Anh trước khi ghép câu, nên giữ nguyên nhóm số ($=1)
+PAT_DV += [
+    [r'^Cổ đông công ty mẹ: ([\d.,]+) tỷ đồng$', 'Parent shareholders: VND $=1 billion'],
+    [r'^Tiền cuối kỳ: ([\d.,]+) tỷ đồng$', 'Ending cash: VND $=1 billion'],
+    [r'^(.+), (\d+)T/(\d{4})$', '$1, $2M/$3'],   # nhãn mảng kinh doanh: "<tên mảng>, 9T/2026"
+]
 PAT_DAU = [p for p in PAT_DV if p[0].startswith('^')]
 PAT_DV = [p for p in PAT_DV if not p[0].startswith('^')]
