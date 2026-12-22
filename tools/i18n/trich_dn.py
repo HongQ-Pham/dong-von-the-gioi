@@ -1,6 +1,10 @@
-"""Liệt kê chuỗi tiếng Việt cần dịch trong hồ sơ doanh nghiệp (data/dn/*.json) mà tools/i18n/dn.tsv chưa có.
+"""Liệt kê chuỗi tiếng Việt cần dịch trong hồ sơ doanh nghiệp (data/dn/*.json) mà từ điển chưa có.
+Từ điển: tools/i18n/dn/<tệp>.tsv (riêng từng hồ sơ, ví dụ data/dn/fpt.json -> tools/i18n/dn/fpt.tsv)
+         + tools/i18n/dn.tsv (chuỗi dùng chung nhiều hồ sơ và danh-sach.json).
+Hồ sơ mới chỉ ghi vào tệp riêng của mình, nên các PR hồ sơ chạy song song không sửa chung một tệp và không xung đột.
 Bỏ qua: URL, mã, tên cá nhân (giữ nguyên), khóa kỹ thuật.
-Chạy: python3 tools/i18n/trich_dn.py [tệp_ra]   -> in số chuỗi còn thiếu, ghi danh sách có đánh số."""
+Chạy: python3 tools/i18n/trich_dn.py [tệp_ra]   -> in số chuỗi còn thiếu theo từng hồ sơ; tệp_ra ghi dạng
+      <tệp tsv cần thêm>TAB<chuỗi>, mỗi chuỗi một dòng."""
 import json, os, re, sys, glob
 D = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.join(D, '..', '..')
 VI = re.compile(r'[ăâđêôơưạảấầẩẫậắằẳẵặẹẻẽếềểễệỉịọỏốồổỗộớờởỡợụủứừửữựỳỵỷỹàáèéìíòóùúýãĩõũ]', re.I)
@@ -37,24 +41,50 @@ def chuoi(d, giu):
     return out
 
 
-def doc_tsv():
-    p = os.path.join(D, 'dn.tsv'); m = {}
+def _doc(p, m):
     if os.path.exists(p):
         for line in open(p, encoding='utf-8'):
             if '\t' in line and not line.startswith('#'):
-                a, b = line.rstrip('\n').split('\t', 1); m[' '.join(a.split())] = b
+                a, b = line.rstrip('\n').split('\t', 1); m[' '.join(a.split())] = b.strip()
+    return m
+
+
+def tsv_rieng(tep):
+    """data/dn/fpt.json -> tools/i18n/dn/fpt.tsv"""
+    return os.path.join(D, 'dn', tep[:-5] + '.tsv')
+
+
+def doc_chung():
+    return _doc(os.path.join(D, 'dn.tsv'), {})
+
+
+def doc_tsv(tep=None):
+    """Không có tep: gộp mọi tệp (dùng để tra). Có tep: dn.tsv + tệp riêng của hồ sơ đó."""
+    m = doc_chung()
+    for p in ([tsv_rieng(tep)] if tep else sorted(glob.glob(os.path.join(D, 'dn', '*.tsv')))):
+        _doc(p, m)
     return m
 
 
 if __name__ == '__main__':
-    da = doc_tsv(); seen = []; S = set()
+    seen = []; S = set(); theo = {}
     teps = [c['tep'] for c in json.load(open(os.path.join(ROOT, 'data/dn/danh-sach.json')))['cong_ty'] if c.get('tep')]
-    for t in ['danh-sach.json'] + teps:
+    rel = lambda p: os.path.relpath(p, ROOT)
+    viec = []
+    # danh-sach.json: chuỗi của từng công ty ghi vào tệp riêng của công ty đó (nếu có hồ sơ), phần còn lại vào dn.tsv
+    ds = json.load(open(os.path.join(ROOT, 'data/dn/danh-sach.json')))
+    for c in ds.get('cong_ty', []):
+        viec.append((rel(tsv_rieng(c['tep']) if c.get('tep') else os.path.join(D, 'dn.tsv')), c, set(), doc_tsv()))
+    viec.append((rel(os.path.join(D, 'dn.tsv')), {k: v for k, v in ds.items() if k != 'cong_ty'}, set(), doc_tsv()))
+    for t in teps:
         d = json.load(open(os.path.join(ROOT, 'data/dn', t)))
-        giu = ten_ca_nhan(d) if t != 'danh-sach.json' else set()
+        viec.append((rel(tsv_rieng(t)), d, ten_ca_nhan(d), doc_tsv()))
+    for dich, d, giu, da in viec:
         for s in chuoi(d, giu):
-            if s not in S and s not in da:
-                S.add(s); seen.append(s)
-    print(len(seen), 'chuỗi thiếu,', sum(map(len, seen)), 'ký tự')
+            if (dich, s) not in S and s not in da:
+                S.add((dich, s)); seen.append((dich, s)); theo[dich] = theo.get(dich, 0) + 1
+    print(len(seen), 'chuỗi thiếu,', sum(len(s) for _, s in seen), 'ký tự')
+    for f, n in sorted(theo.items()):
+        print('  ', f, n)
     if len(sys.argv) > 1:
-        open(sys.argv[1], 'w').write('\n'.join(f'{i}\t{s}' for i, s in enumerate(seen)))
+        open(sys.argv[1], 'w').write('\n'.join(f'{f}\t{s}' for f, s in seen))
