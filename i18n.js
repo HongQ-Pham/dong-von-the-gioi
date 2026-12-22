@@ -269,11 +269,19 @@
  const norm=s=>s.replace(/\s+/g,' ').trim();
  const numConv=v=>v.replace(/\d{1,3}(?:\.\d{3})+(?:,\d+)?|\d+,\d+/g,m=>m.replace(/\./g,'\u0001').replace(/,/g,'.').replace(/\u0001/g,','));
  const KEPT=new Set(["Côte d'Ivoire",'São Tomé and Príncipe','Curaçao','Réunion','Türkiye','Union Générale','Đổi Mới','Shōwa','pengő','Atlântico']), NAME_RE=/^\p{Lu}\p{L}*(?: \p{Lu}\p{L}*){0,4}$/u;
- function mkRep(rep){return function(){const g=[].slice.call(arguments,1,-2);return rep.replace(/\$(\d)/g,(_,i)=>{const v=g[i-1]||'';if(!VI_RE.test(v))return numConv(v);const t=trCore(v);if((t==null||t===v)&&NAME_RE.test(v))KEPT.add(v);return t??v})}}
+ function mkRep(rep){return function(){const g=[].slice.call(arguments,1,-2);return rep.replace(/\$(=?)(\d)/g,(_,raw,i)=>{const v=g[i-1]||'';if(raw)return v;if(!VI_RE.test(v))return numConv(v);const t=trCore(v);if((t==null||t===v)&&NAME_RE.test(v))KEPT.add(v);return t??v})}}
  function unName(x){for(const n of KEPT)if(x.includes(n))x=x.split(n).join('');return x}
- function addDict(o){if(!o)return;if(o.dict||o.pat||o.pat_dau){Object.assign(EN,o.dict||{});for(const[r,f]of(o.pat_dau||[]).slice().reverse())PAT.unshift([new RegExp(r,'gu'),mkRep(f)]);for(const[r,f]of(o.pat||[]))PAT.push([new RegExp(r,'gu'),mkRep(f)])}else Object.assign(EN,o);CVC.clear();if(cur==='en')sweep()}
+ function addDict(o){if(!o)return;if(o.dict||o.pat||o.pat_dau){Object.assign(EN,o.dict||{});for(const[r,f]of(o.pat_dau||[]).slice().reverse())PAT.unshift([new RegExp(r,'gu'),mkRep(f),1]);for(const[r,f]of(o.pat||[]))PAT.push([new RegExp(r,'gu'),mkRep(f)])}else Object.assign(EN,o);FORM=null;CVC.clear();if(cur==='en')sweep()}
  function addPat(re,rep){PAT.push([re,typeof rep==='string'?mkRep(rep):rep])}
- function look(k){const e=EN[k];return e!=null?e:null}
+ // dn.js (fmtNote) đổi số và kỳ sang kiểu Anh TRƯỚC khi chuỗi tới bộ dịch: "+3,5%; 5.000 tỷ, 9T/2026" -> "+3.5%; 5,000 tỷ, 9M/2026".
+ // Từ điển giữ khóa gốc tiếng Việt, nên lập thêm chỉ mục theo dạng đã đổi. Giữ đúng các phép thay của fmtKy + fmtNumStr trong dn.js.
+ const dnForm=s=>s.replace(/\b(\d+)T\s*NĐ\s*(\d{2}-\d{2})\b/g,'$1M FY$2').replace(/\b(\d+)T\s*NĐ\b/g,'$1M FY').replace(/\bNĐ\s*(\d{2}-\d{2})\b/g,'FY$1').replace(/\bNĐ\b/g,'FY')
+  .replace(/\b(\d+)T\/(\d{4})\b/g,'$1M/$2').replace(/\b(\d+)T\b/g,'$1M').replace(/\bNăm\s+(\d{4})\b/gi,'FY $1')
+  .replace(/(\d)\.(\d{3})(?=\.\d{3}|\b|[^\d])/g,'$1,$2').replace(/(\d)\.(\d{3})(?=\.\d{3}|\b|[^\d])/g,'$1,$2').replace(/(\d),(\d{1,2})(%|\s*lần|\b)/g,'$1.$2$3');
+ let FORM=null;
+ function look(k){const e=EN[k];if(e!=null)return e;if(!/\d/.test(k))return null;
+  if(!FORM){FORM=new Map();for(const kk in EN)if(/\d/.test(kk)){const f=dnForm(kk);if(f!==kk&&!FORM.has(f))FORM.set(f,EN[kk]);if(/^= /.test(f))FORM.set(f.slice(2),EN[kk].replace(/^=\s*/,''))}}
+  const f=FORM.get(k);return f!=null?f:null}
  const SEPS=[' · ',' — ',' – ',' → ',' ← ','; ',': ',' | ',' / ',' = ',', ',' và '];
  function trCore(k,d=0){
   if(d>6)return null;
@@ -282,9 +290,10 @@
   if(KEPT.size&&!VI_RE.test(unName(k)))return k;   // chỉ còn dấu trong tên riêng đã biết (Côte d'Ivoire…)
   if(k.length>4&&k.endsWith('…')){const pre=k.slice(0,-1);for(const kk in EN)if(kk.startsWith(pre)){const v=EN[kk];return v.length>pre.length+2?v.slice(0,pre.length+2).trimEnd()+'…':v}}
   const m=k.match(/^(.*?)([.:;,!?…]+)$/); if(m&&m[1]){e=look(m[1]);if(e!=null)return e+m[2]}
-  let x=k; for(const[re,f]of PAT){re.lastIndex=0;x=x.replace(re,f)} if(!VI_RE.test(x)||(x!==k&&!VN_ONLY.test(unName(x))))return x;
+  let x=k; for(const[re,f,dau]of PAT){re.lastIndex=0;const x0=x;x=x.replace(re,f);if(dau&&x!==x0&&!VI_RE.test(x))break}   // mẫu pat_dau dịch xong cả câu thì dừng, để mẫu chung không đổi số lần nữa
+  if(!VI_RE.test(x)||(x!==k&&!VN_ONLY.test(unName(x))))return x;
   if(x!==k){e=look(x); if(e!=null)return e}
-  for(const y of (x===k?[k]:[k,x])){const pm=y.match(/^(.*\S)\s*\(([^()]*)\)([.:;,]?)$/);   // "X (Y)"
+  for(const y of (x===k?[k]:[k,x])){const pm=y.match(/^(.*\S)\s*\(([^()]*)\)([.:;,]?)$/)||y.match(/^([^()]*\S)\s*\(([^()]*\([^()]*\)[^()]*)\)([.:;,]?)$/);   // "X (Y)", "X (Y (Z))"
   if(pm){const a=VI_RE.test(pm[1])?trCore(pm[1],d+1):pm[1],b=VI_RE.test(pm[2])?trCore(pm[2],d+1):numConv(pm[2]);if(a!=null&&b!=null)return a+' ('+b+')'+pm[3]}}
   if(m&&m[1]){const t2=trCore(m[1],d+1);if(t2!=null)return t2+m[2]}
   for(const y of (x===k?[k]:[k,x]))for(const sep of SEPS){
