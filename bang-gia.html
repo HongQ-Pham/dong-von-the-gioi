@@ -191,6 +191,73 @@ html[data-theme=ivory] #pin-sel[aria-pressed=true]{background:rgba(159,58,30,.1)
 html[data-theme=ivory] .rg{background:#dfd4c1}
 html[data-theme=ivory] #bang{scrollbar-color:#c9bba6 transparent}
 @media(max-width:820px){html[data-theme=ivory] #gnav{background:rgba(255,253,249,.98);box-shadow:0 -8px 20px rgba(24,22,21,.08)}}
+/* ===== Bảng giá phong cách VNDirect DBOARD (Issue #85) ===== */
+:root{--rf:#eab308;--up:#22c55e;--dn:#ef4444;--tran:#c084fc;--san:#38bdf8}
+html[data-theme=ivory]{--rf:#b45309;--up:#15803d;--dn:#dc2626;--tran:#7c3aed;--san:#0284c7}
+.rf{color:var(--rf)!important}
+body{grid-template:auto auto 1fr/minmax(0,1fr)}
+aside{position:fixed;top:54px;right:0;bottom:0;width:min(430px,100%);z-index:27;display:none;box-shadow:-14px 0 40px rgba(0,0,0,.55);background:var(--panel)}
+body.mo aside{display:block}
+#x{display:inline-flex;align-items:center;justify-content:center;position:absolute;top:12px;right:12px;width:34px;height:34px;border-radius:8px;border:1px solid var(--line);background:var(--raise);font-size:16px;color:var(--mute)}
+#x:hover{color:var(--ink);border-color:var(--gold)}
+/* Dải chỉ số VNDirect trên cùng */
+#pulse.vnd-idx{display:grid;grid-template-columns:repeat(4,minmax(0,1fr)) minmax(230px,1.15fr);gap:8px;padding:10px 14px 6px}
+.icard{display:flex;flex-direction:column;gap:4px;padding:8px 10px;border-radius:10px;background:var(--panel);border:1px solid var(--line);text-align:left;cursor:pointer;transition:border-color .15s,background .15s}
+.icard:hover{border-color:rgba(217,119,66,.5);background:var(--raise)}
+.icard.on{border-color:var(--gold);box-shadow:0 0 0 1px rgba(217,119,66,.3)}
+.ic-svg{width:100%;height:52px;display:block}
+.ic-r1{display:flex;align-items:baseline;justify-content:space-between;gap:6px;font-family:var(--mono);font-size:12px;line-height:1.25}
+.ic-nm{font-family:"Be Vietnam Pro",sans-serif;font-weight:700;font-size:12px;color:var(--rf);white-space:nowrap}
+.ic-val{font-weight:700;white-space:nowrap}
+.ic-r2{display:flex;align-items:center;justify-content:space-between;gap:6px;font-family:var(--mono);font-size:11px;color:var(--mute);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ic-r3{display:flex;align-items:center;justify-content:space-between;gap:6px;font-family:var(--mono);font-size:11px;color:var(--mute)}
+.ic-br{display:inline-flex;align-items:center;gap:6px}
+.ic-st{font-family:"Be Vietnam Pro",sans-serif;font-size:10.5px;color:var(--mute)}
+.imini{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:6px 8px;display:flex;flex-direction:column;justify-content:space-between;min-width:0}
+.imini table{width:100%;border-collapse:collapse}
+.imini th{position:static;height:22px;padding:0 4px;font-size:10px;background:transparent;border-bottom:1px solid var(--line);text-align:right;color:var(--mute)}
+.imini th:first-child{text-align:left}
+.imini td{height:24px;padding:0 4px;font-size:11.5px;border-bottom:1px solid var(--line);cursor:pointer}
+.imini tr:last-child td{border-bottom:0}
+.imini td:first-child{text-align:left;font-family:"Be Vietnam Pro",sans-serif;font-weight:600;color:var(--rf)}
+.imini tr:hover td{background:var(--raise)}
+/* Bảng giá 2 tầng tiêu đề kiểu VNDirect */
+#bang{padding:6px 14px 20px}
+table.vnd{border-collapse:separate;border-spacing:0;min-width:1180px}
+table.vnd th{position:sticky;background:var(--raise);color:var(--mute);font-size:11px;font-weight:600;letter-spacing:.01em;text-transform:none;padding:0 4px;border-bottom:1px solid var(--line);border-right:1px solid var(--line);text-align:center;vertical-align:middle}
+table.vnd thead tr:first-child th{top:-6px;height:26px;z-index:4}
+table.vnd thead tr:nth-child(2) th{top:20px;height:24px;background:var(--panel);font-size:10.5px;z-index:3;border-bottom:1px solid var(--line-hi)}
+table.vnd th.kl-h{background:rgba(217,119,66,.12);color:var(--ink)}
+html[data-theme=ivory] table.vnd th.kl-h{background:rgba(159,58,30,.09);color:#181615}
+table.vnd th button{height:24px;padding:0 3px;text-align:center;font-size:inherit;font-weight:600;color:inherit;width:100%}
+table.vnd td{height:34px;padding:0 5px;font-size:12.5px;border-bottom:1px solid var(--line);border-right:1px solid rgba(245,242,235,.04);text-align:right}
+html[data-theme=ivory] table.vnd td{border-right-color:rgba(24,22,21,.05)}
+table.vnd tbody tr:nth-child(even) td{background:rgba(255,255,255,.018)}
+html[data-theme=ivory] table.vnd tbody tr:nth-child(even) td{background:rgba(24,22,21,.022)}
+table.vnd td.gb,table.vnd th.gb{border-right:1px solid var(--line-hi)}
+table.vnd td.kl-col{background:rgba(255,255,255,.038)!important}
+html[data-theme=ivory] table.vnd td.kl-col{background:rgba(24,22,21,.035)!important}
+table.vnd tbody tr:hover td{background:rgba(217,119,66,.12)!important}
+table.vnd tr.sel td{background:rgba(217,119,66,.18)!important}
+html[data-theme=ivory] table.vnd tbody tr:hover td{background:rgba(159,58,30,.08)!important}
+html[data-theme=ivory] table.vnd tr.sel td{background:rgba(159,58,30,.12)!important}
+table.vnd th.st-l,table.vnd td.st-l{position:sticky;left:0;z-index:2;background:var(--bg);text-align:left;padding-left:6px;border-right:1px solid var(--line-hi)}
+table.vnd tbody tr:nth-child(even) td.st-l{background:var(--panel)}
+table.vnd thead th.st-l{z-index:5;background:var(--raise)}
+table.vnd td.st-l{display:table-cell}
+.vnd-sym{display:inline-flex;align-items:center;gap:4px;font-family:"Be Vietnam Pro",sans-serif;font-weight:700;font-size:13px}
+.vnd-star{width:20px;height:28px;font-size:13px;color:var(--mute);opacity:.5;padding:0;flex:0 0 auto}
+.vnd-star[aria-pressed=true]{color:var(--rf);opacity:1}
+.vnd-pc-tog{display:inline-flex;align-items:center;justify-content:center;gap:2px;cursor:pointer;color:var(--gold);font-weight:700}
+@media(max-width:1180px){
+ #pulse.vnd-idx{grid-template-columns:repeat(4,230px) 240px;overflow-x:auto;scrollbar-width:none}
+}
+@media(max-width:820px){
+ aside{top:auto;bottom:0;left:0;right:0;width:100%;max-height:86%;border-radius:14px 14px 0 0}
+ #pulse.vnd-idx{padding:8px 10px 4px;grid-template-columns:repeat(4,215px) 225px}
+ #bang{padding:4px 8px calc(76px + env(safe-area-inset-bottom))}
+ table.vnd{min-width:1020px}
+}
 </style></head><body>
 <nav id="gnav" aria-label="Điều hướng chính">
   <a class="brand" href="./" title="Capveyn — Bên trong mọi dòng vốn"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M57.43 26.59A26 26 0 1 1 51.32 14.6 M24.18 48.77L21.01 55.56 M14.41 26.28A18.5 18.5 0 1 1 14.41 37.72 M35.76 21.66L38.33 14.62 M34.66 42.67A11 11 0 1 1 41.71 37.16" fill="none" stroke="currentColor" stroke-width="4.6" stroke-linecap="butt" stroke-linejoin="miter"/></svg><span data-i18n-html="brand.html">Capveyn</span></a>
@@ -227,16 +294,62 @@ const G={q:['Quan trọng',['i:VNINDEX','i:VN30','c:.SPX','c:.IXIC','c:@SP.1','c
 const NH={VN30:['VN30',Object.keys(NV)],NG:['Ngân hàng','VCB BID CTG TCB MBB VPB ACB HDB STB SHB VIB LPB TPB SSB EIB MSB OCB NAB BVB ABB'.split(' ')],CK:['Chứng khoán','SSI TCX VND HCM VCI SHS MBS VIX FTS BSI CTS VDS AGR ORS DSE'.split(' ')],BD:['Bất động sản','VIC VHM VRE VPL NVL KDH NLG PDR DXG DIG KBC BCM IDC SZC TCH HDG CEO'.split(' ')],SX:['Sản xuất, năng lượng','HPG HSG NKG GAS PLX BSR PVD PVS POW REE GEX DGC DCM DPM GVR VGC'.split(' ')],TD:['Tiêu dùng, công nghệ','FPT CMG CTR VGI MWG FRT DGW PNJ VNM SAB MSN MCH VHC ANV DBC VJC HVN GMD ACV'.split(' ')]};
 const PULSE=[['i:VNINDEX','^VNINDEX.VN','VN-Index','HOSE'],['c:VND=','VND=X','USD / VND','Thị trường','m:VCB','Vietcombank'],['c:XAU=','XAU','Vàng thế giới','USD / oz','c:@GC.1','Vàng tương lai'],['c:@LCO.1','BZ=F','Dầu Brent','USD / thùng'],['c:US10Y','^TNX','Mỹ 10 năm','Lợi suất']];
 let MH={},spkTried=new Set();
-let tab=kho.get('tab','q'),nhom=kho.get('nhom','VN30'),sel=null,kh='1D',sap=null,sao=kho.get('sao',['v:FPT','v:VCB','i:VNINDEX','b:BTC','c:XAU=']),TEN=kho.get('ten',{}),ALL=null,R={};
-const ma=new URLSearchParams(location.search).get('ma');if(!G[tab])tab='q';
+let tab=kho.get('tab','v'),nhom=kho.get('nhom','VN30'),sel=null,kh='1D',sap=null,pcMode=kho.get('pcMode','pc'),sao=kho.get('sao',['v:FPT','v:VCB','i:VNINDEX','b:BTC','c:XAU=']),TEN=kho.get('ten',{}),ALL=null,R={};
+const ma=new URLSearchParams(location.search).get('ma');if(!G[tab])tab='v';
 const inf=k=>D[k]||[k.slice(2),NV[k.slice(2)]||TEN[k.slice(2)]||'Cổ phiếu',2],lai=k=>/^c:(US|DE|GB|JP)\d/.test(k);
 const le=(k,v)=>{const d=inf(k)[2];if(d!=null)return d;const a=Math.abs(v);return a>=1000?2:a>=10?2:a>=1?3:a>=.01?4:6},fp=(k,v)=>v==null?'—':nf(v,le(k,v))+(lai(k)?'%':''),fv=v=>!v?'—':v>=1e9?nf(v/1e9,2)+' tỷ':v>=1e6?nf(v/1e6,2)+' triệu':v>=1e4?nf(v/1e3,0)+' nghìn':nf(v);
+const fkl=v=>!v?'':v>=1e3?nf(v/10,2):nf(v*10,0);
+const fvol=v=>!v?'—':nf(v/100,2);
 const mau=(k,x)=>{if(!x)return '';if(k[0]==='v'){if(x.cho)return 'rf';if(x.p>=x.c-1e-9)return 'tr';if(x.p<=x.f+1e-9)return 'sn';if(Math.abs(x.d)<1e-9)return 'rf'}return x.d>0?'up':x.d<0?'dn':''};
+const mauP=(val,x)=>{if(!val||!x||!x.r)return '';if(x.c&&val>=x.c-1e-9)return 'tr';if(x.f&&val<=x.f+1e-9)return 'sn';if(Math.abs(val-x.r)<1e-9)return 'rf';return val>x.r?'up':'dn'};
 const fd=(k,x)=>x.d==null?'—':(x.d>0?'+':'')+nf(x.d,k[0]==='v'?2:le(k,x.p)),fpc=(k,x)=>x.pc==null?'—':lai(k)?(x.d>0?'+':'')+nf(x.d*100,1)+' đcb':(x.pc>0?'+':'')+nf(x.pc,2)+'%';
 const gio=x=>{if(x.cu){const d=new Date(x.t);return [`${d.getDate()}/${d.getMonth()+1}`,'số lưu lần trước']}if(x.cho)return ['chưa khớp lệnh',''];const t=x.t||x.g,d=new Date(t),n=new Date(),hn=d.toDateString()===n.toDateString(),s=x.ng||!hn?`${d.getDate()}/${d.getMonth()+1}`:d.toLocaleTimeString('vi-VN');return [s,x.src==='30'?'30 phút một lần':x.src==='CNBC'&&(Song.st.c.err||0)>1||x.src==='VPS'&&(Song.st.v.err||0)>1?'đang nối lại':x.live?(x.tre?'trễ 10–15 phút':'trực tiếp'):'đóng cửa']};
-function spkMini(arr,cls){if(!arr||arr.length<3){const col=cls==='up'?'#4cd4a9':cls==='dn'?'#f2876e':'rgba(148,176,216,.38)',dy=cls==='up'?'14 L50 6':cls==='dn'?'6 L50 14':'10 L50 10';return `<svg class="ps" viewBox="0 0 54 20" aria-hidden="true"><path d="M4 ${dy}" fill="none" stroke="${col}" stroke-width="1.5" stroke-linecap="round" opacity=".55"/></svg>`}const vs=arr.slice(-24).map(r=>r[1]),a=Math.min(...vs),b=Math.max(...vs),col=cls==='up'?'#4cd4a9':cls==='dn'?'#f2876e':'#93a6c2';return `<svg class="ps" viewBox="0 0 54 20" aria-hidden="true"><path d="M${vs.map((y,i)=>(i/(vs.length-1)*50+2).toFixed(1)+' '+(18-(y-a)/((b-a)||1)*15).toFixed(1)).join('L')}" fill="none" stroke="${col}" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>`}
-function pulseSpk(k,hk){if((MH[hk]&&MH[hk].length>=3)||spkTried.has(hk)||!window.Song||!Song.nen)return;spkTried.add(hk);Song.nen(k,'1M').then(B=>{if(B&&B.length>=3){MH[hk]=B.map(b=>[b[0],b[4]]);vePulse()}}).catch(()=>{})}
-function vePulse(){const el=$('pulse');if(!el)return;el.innerHTML=PULSE.map(([k,hk,ten,sub,altK,altSub])=>{const useAlt=!q[k]&&altK&&q[altK],ak=useAlt?altK:k,x=q[ak],m=mau(ak,x),val=x?fp(ak,x.p):'—',pct=x?fpc(ak,x):'—',lbl=useAlt?altSub:sub;pulseSpk(ak,hk);return `<button type="button" class="pc${sel===ak?' on':''}" data-pk="${esc(ak)}"><span class="pn">${esc(ten)}</span>${spkMini(MH[hk],m)}<span class="pv">${val}</span><span class="pd"><b class="${m}">${pct}</b><small>${esc(lbl)}</small></span></button>`}).join('');for(const b of el.querySelectorAll('[data-pk]'))b.onclick=()=>chon(b.dataset.pk,true)}
+const VND_IDX=[['i:VNINDEX','VNINDEX','VN-INDEX'],['i:VN30','VN30','VN30'],['i:HNX','HNX','HNX-INDEX'],['i:UPCOM','UPCOM','UPCOM']];
+const VND_MINI=[['c:.SPX','S&P 500'],['c:.IXIC','Nasdaq'],['c:XAU=','Vàng'],['b:BTC','Bitcoin']];
+function idxSvg(arr,ref,cls){
+ const W=180,H=52;
+ if(!arr||arr.length<3){
+  const col=cls==='up'?'var(--up)':cls==='dn'?'var(--dn)':'var(--rf)';
+  const y=cls==='up'?'36 L176 16':cls==='dn'?'16 L176 36':'26 L176 26';
+  return `<svg class="ic-svg" viewBox="0 0 ${W} ${H}" aria-hidden="true"><line x1="2" x2="${W-2}" y1="26" y2="26" stroke="var(--rf)" stroke-dasharray="3 3" stroke-opacity=".55"/><path d="M4 ${y}" fill="none" stroke="${col}" stroke-width="1.6" stroke-linecap="round" opacity=".65"/></svg>`;
+ }
+ const vs=arr.slice(-40).map(r=>r[1]), r0=ref||vs[0];
+ const lo=Math.min(...vs,r0), hi=Math.max(...vs,r0), span=(hi-lo)||1;
+ const py=v=>4+(1-(v-lo)/span)*(H-12), ry=py(r0);
+ const pts=vs.map((v,i)=>[(i/(vs.length-1)*(W-6)+3).toFixed(1),py(v).toFixed(1)]);
+ const col=vs[vs.length-1]>=r0?'var(--up)':'var(--dn)';
+ return `<svg class="ic-svg" viewBox="0 0 ${W} ${H}" aria-hidden="true">
+  <line x1="2" x2="${W-2}" y1="${ry.toFixed(1)}" y2="${ry.toFixed(1)}" stroke="var(--rf)" stroke-dasharray="3 3" stroke-opacity=".7" stroke-width="1"/>
+  <path d="M${pts.map(p=>p.join(' ')).join('L')}" fill="none" stroke="${col}" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+ </svg>`;
+}
+function pulseSpk(k,hk){if((MH[hk]&&MH[hk].length>=3)||spkTried.has(hk)||!window.Song||!Song.nen)return;spkTried.add(hk);Song.nen(k,'1D').then(B=>{if(B&&B.length>=3){MH[hk]=B.map(b=>[b[0],b[4]]);vePulse()}else return Song.nen(k,'1M').then(B2=>{if(B2&&B2.length>=3){MH[hk]=B2.map(b=>[b[0],b[4]]);vePulse()}})}).catch(()=>{})}
+function vePulse(){
+ const el=$('pulse');if(!el)return;
+ el.classList.add('vnd-idx');
+ const en=isEn();
+ const cards=VND_IDX.map(([k,hk,ten])=>{
+  const x=q[k],m=mau(k,x),val=x?fp(k,x.p):'—';
+  const chg=x&&x.d!=null?`${x.d>=0?'▲':'▼'} ${nf(Math.abs(x.d),2)} (${fpc(k,x)})`:'—';
+  const kl=x&&x.v?`${nf(x.v,0)} ${en?'sh':'CP'}`:'—';
+  const gt=x&&x.gt?`${nf(x.gt/1e3,1)} ${en?'bn':'Tỷ'}`:'';
+  const br=x&&(x.up||x.dn||x.eq)?`<span class="ic-br"><span class="up">▲${x.up||0}</span><span class="rf">■${x.eq||0}</span><span class="dn">▼${x.dn||0}</span></span>`:`<span class="ic-br">—</span>`;
+  const st=x?(x.live?(en?'Live':'Đang mở'):(en?'Closed':'Đóng cửa')):'';
+  pulseSpk(k,hk);
+  return `<button type="button" class="icard${sel===k?' on':''}" data-pk="${esc(k)}">
+   ${idxSvg(MH[hk],x?.r,m)}
+   <div class="ic-r1"><span class="ic-nm">${esc(ten)}</span><span class="ic-val ${m}">${val} <small style="font-weight:500">${chg}</small></span></div>
+   <div class="ic-r2"><span>${kl}</span><span>${gt}</span></div>
+   <div class="ic-r3">${br}<span class="ic-st">${st}</span></div>
+  </button>`;
+ }).join('');
+ const mini=`<div class="imini"><table><thead><tr><th>${en?'Global':'Thế giới'}</th><th>${en?'Last':'Điểm'}</th><th>%</th></tr></thead><tbody>${VND_MINI.map(([k,ten])=>{
+  const x=q[k],m=mau(k,x);
+  return `<tr data-pk="${esc(k)}"><td>${esc(ten)}</td><td class="${m}">${x?fp(k,x.p):'—'}</td><td class="${m}">${x?fpc(k,x):'—'}</td></tr>`;
+ }).join('')}</tbody></table></div>`;
+ el.innerHTML=cards+mini;
+ for(const b of el.querySelectorAll('[data-pk]'))b.onclick=()=>chon(b.dataset.pk,true);
+}
 /* số lấy 30 phút một lần: vàng SJC, Vietcombank, vài sàn CNBC không có */
 const q=Song.q;async function cham(){try{const m=/^([\w-]+)\.github\.io$/i.exec(location.hostname),u=m?`https://raw.githubusercontent.com/${m[1]}/${location.pathname.split('/')[1]}/live/market.json?t=${Math.floor(Date.now()/12e4)}`:'data/live/market.json',j=await(await fetch(u)).json(),s=new Set();if(j.h)MH=j.h;for(const [k,x] of Object.entries(j.q)){q['m:'+k]={p:x[0],pc:x[1],d:x[2],r:x[2]!=null?x[0]-x[2]:null,t:x[3]*1e3,src:'30'};s.add('m:'+k);if(k==='^VNINDEX.VN'&&(!q['i:VNINDEX']||q['i:VNINDEX'].cu)){q['i:VNINDEX']={...q['m:'+k]};s.add('i:VNINDEX')}const c=Song.Y[k]&&'c:'+Song.Y[k],o=c&&q[c];if(c&&(!o||o.cu||o.src==='30'||(Song.st.c.err||0)>1&&o.src==='CNBC'&&o.t<x[3]*1e3)){q[c]={...q['m:'+k],h:o&&!o.cu?o.h:null,l:o&&!o.cu?o.l:null};s.add(c)}}ve(s)}catch(e){vePulse()}}
 const isEn=()=>window.DVLang&&DVLang.isEn();
@@ -249,20 +362,113 @@ const nhomLbl=k=>isEn()?NH_EN[k]||NH[k][0]:NH[k][0];
 const ds=()=>tab==='v'?(nhom==='VN30'?NH.VN30[1]:NH[nhom][1]).map(c=>'v:'+c):tab==='s'?sao:G[tab][1];
 function tabs(){$('tabs').innerHTML=Object.entries(G).map(([k,g])=>`<button role="tab" data-t="${k}" aria-selected="${k===tab}">${tabLbl(k)}${k==='s'&&sao.length?` (${sao.length})`:''}</button>`).join('');for(const b of $('tabs').children)b.onclick=()=>{tab=b.dataset.t;sap=null;kho.set('tab',tab);dung()};const c=$('tabs').querySelector('[aria-selected=true]');if(c&&innerWidth<821)c.scrollIntoView({inline:'center',block:'nearest'});
  $('nhom').innerHTML=tab==='v'?Object.entries(NH).map(([k,g])=>`<button data-n="${k}" aria-pressed="${k===nhom}">${nhomLbl(k)}</button>`).join(''):'';for(const b of $('nhom').children)b.onclick=()=>{nhom=b.dataset.n;kho.set('nhom',nhom);dung()}}
-const CV=[['Giá','p',''],['Thay đổi','d','c-x'],['%','pc',''],['Trần','c','c-x'],['Sàn','f','c-x'],['Tham chiếu','r','c-x c-rg'],['Khối lượng','v','c-x'],['Khối ngoại ròng','nn','c-x c-rg']],CG=[['Giá','p',''],['Thay đổi','d','c-x'],['%','pc',''],['Thấp đến cao trong ngày','','c-rg'],['Cập nhật','t','c-t']];
-const cot=()=>tab==='v'?CV:CG;
-function dung(){tabs();R={};const C=cot(),en=isEn();$('th').innerHTML=`<tr><th></th><th>${tab==='v'?(en?'Ticker':'Mã'):(en?'Instrument':'Tên')}</th>${C.map(([n,k,c])=>`<th class="${c}"${sap&&sap[0]===k?` aria-sort="${sap[1]>0?'descending':'ascending'}"`:''}>${k&&k!=='t'?`<button data-s="${k}">${en?COL_EN[n]||n:n}${sap&&sap[0]===k?sap[1]>0?' ▼':' ▲':''}</button>`:`<span>${en?COL_EN[n]||n:n}</span>`}</th>`).join('')}</tr>`;for(const b of $('th').querySelectorAll('[data-s]'))b.onclick=()=>{const k=b.dataset.s;sap=sap&&sap[0]===k?(sap[1]>0?[k,-1]:null):[k,1];dung()};
+const CG=[['Giá','p',''],['Thay đổi','d','c-x'],['%','pc',''],['Thấp đến cao trong ngày','','c-rg'],['Cập nhật','t','c-t']];
+const cot=()=>CG;
+function dung(){
+ tabs();R={};const en=isEn(), tbl=$('bang').querySelector('table');
  let L=[...ds()];if(sap)L.sort((a,b)=>{const x=q[a]?.[sap[0]]??-1e15,y=q[b]?.[sap[0]]??-1e15;return (y-x)*sap[1]});
- $('tb').innerHTML=L.map(k=>{const f=inf(k);return `<tr data-k="${esc(k)}"><td class="s"><button aria-pressed="${sao.includes(k)}" aria-label="Theo dõi ${esc(f[0])}">★</button></td><td class="n"><button>${esc(f[0])}<small>${esc(f[1])}</small></button></td>${C.map(([n,c,cl])=>`<td class="${cl}${c==='p'?' p':c==='t'?' t':''}">—</td>`).join('')}</tr>`}).join('')||`<tr><td colspan="9" style="text-align:left;white-space:normal;padding:24px 6px">${en?'No symbols watched yet. Search above and click ★ to pin.':'Chưa theo dõi mã nào. Tìm mã ở ô phía trên rồi bấm ngôi sao.'}</td></tr>`;
- for(const tr of $('tb').children){const k=tr.dataset.k;if(!k)continue;R[k]=tr;tr.onclick=e=>{if(e.target.closest('.s')){bam(k);return}chon(k,true)}}
- $('ghi').textContent=en?({v:'Prices in thousand VND. Purple: ceiling. Cyan: floor. Gold: reference. Volume in shares. Source: VPS Securities.',b:'Prices in USDT (pegged to USD). 24h change. Source: Binance, fallback Coinbase.',l:'1 bps = 0.01 percentage point. Source: CNBC.'}[tab]||'Delayed 10–15 min labels reflect exchange rules. Sources: CNBC, VPS, Binance; 30-min snapshots from Yahoo, PNJ, Vietcombank.'):({v:'Giá tính bằng nghìn đồng. Tím: trần. Xanh lơ: sàn. Vàng: bằng giá tham chiếu. Khối lượng tính bằng cổ phiếu. Nguồn: hệ thống giá của Chứng khoán VPS.',b:'Giá tính bằng USDT, một đồng neo theo USD. Thay đổi tính trong 24 giờ. Nguồn: Binance, dự phòng Coinbase.',l:'1 đcb là 0,01 điểm phần trăm. Nguồn: CNBC.'}[tab]||'Dòng ghi “trễ 10–15 phút” là do sở giao dịch không cho phát giá tức thời miễn phí. Nguồn: CNBC, VPS, Binance; dòng ghi “30 phút một lần” lấy từ Yahoo, PNJ, Vietcombank.');
- muon();ve(new Set(L))}
-function bam(k){sao=sao.includes(k)?sao.filter(x=>x!==k):[...sao,k];kho.set('sao',sao);if(tab==='s')dung();else{const b=R[k]&&R[k].querySelector('.s button');if(b)b.setAttribute('aria-pressed',sao.includes(k));const st=$('tabs').querySelector('[data-t="s"]');if(st)st.textContent=sao.length?`${tabLbl('s')} (${sao.length})`:tabLbl('s')}if(sel===k)updPinBtn()}
-const muon=()=>Song.want([...new Set([...ds(),...PULSE.map(p=>p[0]),sel,'i:VNINDEX'].filter(Boolean))]);
-function ve(s){for(const k of s){const tr=R[k],x=q[k];if(!tr||!x)continue;const C=cot(),m=mau(k,x);C.forEach(([n,c],i)=>{const td=tr.cells[i+2];let h;if(c==='p'){h=fp(k,x.p);if(td.textContent!==h){const cu=td.dataset.v;td.textContent=h;if(cu&&+cu!==x.p){td.classList.remove('fu','fd');void td.offsetWidth;td.classList.add(x.p>+cu?'fu':'fd')}td.dataset.v=x.p}td.classList.remove('up','dn','tr','sn','rf');if(m)td.classList.add(m);return}
-  if(c==='d'||c==='pc'){h=c==='d'?fd(k,x):fpc(k,x);td.className=(C[i][2]+' '+m).trim()}else if(c==='t'){const g=gio(x);td.innerHTML=g[0]+`<small>${g[1]}</small>`;return}else if(c===''){td.innerHTML=x.h&&x.l&&x.h>x.l?`<span class="rg" title="${fp(k,x.l)} – ${fp(k,x.h)}"><i style="left:${Math.max(0,Math.min(100,(x.p-x.l)/(x.h-x.l)*100))}%"></i></span>`:'';return}else if(c==='c'||c==='f'||c==='r'){h=x[c]!=null?fp(k,x[c]):'—';td.className=(C[i][2]+(k[0]==='v'?{c:' tr',f:' sn',r:' rf'}[c]:'')).trim()}else if(c==='v')h=fv(x.v);else if(c==='nn'){h=x.nn==null?'—':(x.nn>0?'+':'')+nf(x.nn);td.className=C[i][2]+(x.nn>0?' up':x.nn<0?' dn':'')}
-  if(td.textContent!==h)td.textContent=h})}
- vePulse();if(sel&&s.has(sel)){chiTiet();nhay()}trang()}
+ if(tab==='v'){
+  tbl.className='vnd';
+  const srt=k=>sap&&sap[0]===k?(sap[1]>0?' ▼':' ▲'):'';
+  $('th').innerHTML=`<tr>
+   <th rowspan="2" class="st-l"><button data-s="sym">${en?'Ticker':'Mã'}${srt('sym')}</button></th>
+   <th rowspan="2">${en?'Ref':'TC'}</th>
+   <th rowspan="2">${en?'Ceil':'Trần'}</th>
+   <th rowspan="2">${en?'Floor':'Sàn'}</th>
+   <th rowspan="2" class="gb"><button data-s="v">${en?'Total Vol':'Tổng KL'}${srt('v')}</button></th>
+   <th colspan="6" class="gb">${en?'Bid':'Bên mua'}</th>
+   <th colspan="3" class="gb kl-h">${en?'Matched':'Khớp lệnh'}</th>
+   <th colspan="6" class="gb">${en?'Ask':'Bên bán'}</th>
+   <th colspan="3" class="gb">${en?'Price':'Giá'}</th>
+   <th colspan="2">${en?'Foreign':'ĐTNN'}</th>
+  </tr><tr>
+   <th>${en?'Bid 3':'Giá 3'}</th><th>${en?'Vol 3':'KL 3'}</th><th>${en?'Bid 2':'Giá 2'}</th><th>${en?'Vol 2':'KL 2'}</th><th>${en?'Bid 1':'Giá 1'}</th><th class="gb">${en?'Vol 1':'KL 1'}</th>
+   <th class="kl-h"><button data-s="p">${en?'Price':'Giá'}${srt('p')}</button></th><th class="kl-h">${en?'Vol':'KL'}</th><th class="gb kl-h"><button type="button" id="vnd-pc-btn" class="vnd-pc-tog" title="${en?'Toggle % / +/-':'Đổi giữa % và +/-'}">◀ ${pcMode==='pc'?'%':'+/-'} ▶</button></th>
+   <th>${en?'Ask 1':'Giá 1'}</th><th>${en?'Vol 1':'KL 1'}</th><th>${en?'Ask 2':'Giá 2'}</th><th>${en?'Vol 2':'KL 2'}</th><th>${en?'Ask 3':'Giá 3'}</th><th class="gb">${en?'Vol 3':'KL 3'}</th>
+   <th>${en?'High':'Cao'}</th><th>${en?'Avg':'TB'}</th><th class="gb">${en?'Low':'Thấp'}</th>
+   <th><button data-s="nn">${en?'Buy':'Mua'}${srt('nn')}</button></th><th>${en?'Sell':'Bán'}</th>
+  </tr>`;
+  $('tb').innerHTML=L.map(k=>{
+   const f=inf(k);
+   return `<tr data-k="${esc(k)}">
+    <td class="st-l" title="${esc(f[1])}"><span class="vnd-sym"><button type="button" class="vnd-star" aria-pressed="${sao.includes(k)}" aria-label="Theo dõi ${esc(f[0])}">★</button><span class="sym-t">${esc(f[0])}</span></span></td>
+    <td class="rf">—</td><td class="tr">—</td><td class="sn">—</td><td class="gb">—</td>
+    <td></td><td></td><td></td><td></td><td></td><td class="gb"></td>
+    <td class="kl-col p">—</td><td class="kl-col"></td><td class="kl-col gb">—</td>
+    <td></td><td></td><td></td><td></td><td></td><td class="gb"></td>
+    <td></td><td></td><td class="gb"></td>
+    <td></td><td></td>
+   </tr>`;
+  }).join('');
+  for(const b of $('th').querySelectorAll('[data-s]'))b.onclick=()=>{
+   const k=b.dataset.s;
+   if(k==='sym'){sap=sap&&sap[0]==='sym'?(sap[1]>0?['sym',-1]:null):['sym',1];dung();return}
+   sap=sap&&sap[0]===k?(sap[1]>0?[k,-1]:null):[k,1];dung();
+  };
+  const pcb=$('vnd-pc-btn');if(pcb)pcb.onclick=()=>{pcMode=pcMode==='pc'?'d':'pc';kho.set('pcMode',pcMode);dung()};
+  if(sap&&sap[0]==='sym'){const rows=[...$('tb').children];rows.sort((a,b)=>a.dataset.k.localeCompare(b.dataset.k)*sap[1]);rows.forEach(r=>$('tb').append(r))}
+ }else{
+  tbl.className='';
+  const C=cot();
+  $('th').innerHTML=`<tr><th></th><th>${en?'Instrument':'Tên'}</th>${C.map(([n,k,c])=>`<th class="${c}"${sap&&sap[0]===k?` aria-sort="${sap[1]>0?'descending':'ascending'}"`:''}>${k&&k!=='t'?`<button data-s="${k}">${en?COL_EN[n]||n:n}${sap&&sap[0]===k?sap[1]>0?' ▼':' ▲':''}</button>`:`<span>${en?COL_EN[n]||n:n}</span>`}</th>`).join('')}</tr>`;
+  for(const b of $('th').querySelectorAll('[data-s]'))b.onclick=()=>{const k=b.dataset.s;sap=sap&&sap[0]===k?(sap[1]>0?[k,-1]:null):[k,1];dung()};
+  $('tb').innerHTML=L.map(k=>{const f=inf(k);return `<tr data-k="${esc(k)}"><td class="s"><button aria-pressed="${sao.includes(k)}" aria-label="Theo dõi ${esc(f[0])}">★</button></td><td class="n"><button>${esc(f[0])}<small>${esc(f[1])}</small></button></td>${C.map(([n,c,cl])=>`<td class="${cl}${c==='p'?' p':c==='t'?' t':''}">—</td>`).join('')}</tr>`}).join('')||`<tr><td colspan="9" style="text-align:left;white-space:normal;padding:24px 6px">${en?'No symbols watched yet. Search above and click ★ to pin.':'Chưa theo dõi mã nào. Tìm mã ở ô phía trên rồi bấm ngôi sao.'}</td></tr>`;
+ }
+ for(const tr of $('tb').children){const k=tr.dataset.k;if(!k)continue;R[k]=tr;tr.onclick=e=>{if(e.target.closest('.s,.vnd-star')){bam(k);return}chon(k,true)}}
+ $('ghi').textContent=en?({v:'Prices in thousand VND. Volume in 10 shares (Orderbook) / 100 shares (Total Vol). Purple: ceiling · Cyan: floor · Gold: ref. Click any row for intraday chart. Source: VPS / CafeF.',b:'Prices in USDT (pegged to USD). 24h change. Source: Binance, fallback Coinbase.',l:'1 bps = 0.01 percentage point. Source: CNBC.'}[tab]||'Delayed 10–15 min labels reflect exchange rules. Sources: CNBC, VPS, Binance; 30-min snapshots from Yahoo, PNJ, Vietcombank.'):({v:'Giá tính bằng nghìn đồng. Khối lượng đặt lệnh: đơn vị 10 CP; Tổng KL: đơn vị 100 CP. Tím: trần · Xanh lơ: sàn · Vàng: tham chiếu. Bấm vào bất kỳ mã nào để mở biểu đồ chi tiết. Nguồn: VPS / CafeF.',b:'Giá tính bằng USDT, một đồng neo theo USD. Thay đổi tính trong 24 giờ. Nguồn: Binance, dự phòng Coinbase.',l:'1 đcb là 0,01 điểm phần trăm. Nguồn: CNBC.'}[tab]||'Dòng ghi “trễ 10–15 phút” là do sở giao dịch không cho phát giá tức thời miễn phí. Nguồn: CNBC, VPS, Binance; dòng ghi “30 phút một lần” lấy từ Yahoo, PNJ, Vietcombank.');
+ muon();ve(new Set(L))
+}
+function bam(k){sao=sao.includes(k)?sao.filter(x=>x!==k):[...sao,k];kho.set('sao',sao);if(tab==='s')dung();else{const b=R[k]&&R[k].querySelector('.s button,.vnd-star');if(b)b.setAttribute('aria-pressed',sao.includes(k));const st=$('tabs').querySelector('[data-t="s"]');if(st)st.textContent=sao.length?`${tabLbl('s')} (${sao.length})`:tabLbl('s')}if(sel===k)updPinBtn()}
+const muon=()=>Song.want([...new Set([...ds(),...VND_IDX.map(p=>p[0]),...VND_MINI.map(p=>p[0]),sel].filter(Boolean))]);
+function setCell(td,txt,cls,base){if(td.textContent!==txt)td.textContent=txt;const c=(base?base+' ':'')+(cls||'');if(td.className!==c.trim())td.className=c.trim()}
+function ve(s){
+ for(const k of s){
+  const tr=R[k],x=q[k];if(!tr||!x)continue;
+  const m=mau(k,x);
+  if(tab==='v'){
+   const symEl=tr.querySelector('.sym-t');if(symEl)symEl.className='sym-t '+m;
+   setCell(tr.cells[1],x.r!=null?fp(k,x.r):'—','rf');
+   setCell(tr.cells[2],x.c!=null?fp(k,x.c):'—','tr');
+   setCell(tr.cells[3],x.f!=null?fp(k,x.f):'—','sn');
+   setCell(tr.cells[4],x.v?fvol(x.v):'—','','gb');
+   // Bên mua: 3, 2, 1 (x.b = [g1, g2, g3])
+   const B=x.b||[];
+   [[2,5,6],[1,7,8],[0,9,10]].forEach(([bi,pi,vi])=>{
+    const p=B[bi]?.[0]||0, v=B[bi]?.[1]||0, cm=mauP(p,x);
+    setCell(tr.cells[pi],p?fp(k,p):'',cm);
+    setCell(tr.cells[vi],v?nf(v,1):'',cm,vi===10?'gb':'');
+   });
+   // Khớp lệnh: Giá, KL, % hoặc +/-
+   const tdP=tr.cells[11], hp=x.p!=null?fp(k,x.p):'—';
+   if(tdP.textContent!==hp){const cu=tdP.dataset.v;tdP.textContent=hp;if(cu&&+cu!==x.p){tdP.classList.remove('fu','fd');void tdP.offsetWidth;tdP.classList.add(x.p>+cu?'fu':'fd')}tdP.dataset.v=x.p}
+   tdP.className=('kl-col p '+m).trim();
+   setCell(tr.cells[12],x.kv?nf(x.kv/10,1):'',m,'kl-col');
+   setCell(tr.cells[13],pcMode==='pc'?fpc(k,x):fd(k,x),m,'kl-col gb');
+   // Bên bán: 1, 2, 3 (x.s = [g4, g5, g6])
+   const S=x.s||[];
+   [[0,14,15],[1,16,17],[2,18,19]].forEach(([si,pi,vi])=>{
+    const p=S[si]?.[0]||0, v=S[si]?.[1]||0, cm=mauP(p,x);
+    setCell(tr.cells[pi],p?fp(k,p):'',cm);
+    setCell(tr.cells[vi],v?nf(v,1):'',cm,vi===19?'gb':'');
+   });
+   // Giá: Cao, TB, Thấp
+   const avg=x.avg||(x.h&&x.l?(x.h+x.l)/2:null);
+   setCell(tr.cells[20],x.h?fp(k,x.h):'',mauP(x.h,x));
+   setCell(tr.cells[21],avg?fp(k,avg):'',mauP(avg,x));
+   setCell(tr.cells[22],x.l?fp(k,x.l):'',mauP(x.l,x),'gb');
+   // ĐTNN: Mua, Bán (dùng fB/fS khi song.js trả về; dự phòng hiển thị từ nn)
+   const fB=x.fB!=null?x.fB:(x.nn>0?x.nn:0), fS=x.fS!=null?x.fS:(x.nn<0?-x.nn:0);
+   setCell(tr.cells[23],fB?nf(fB/100,2):'','');
+   setCell(tr.cells[24],fS?nf(fS/100,2):'','');
+   continue;
+  }
+  const C=cot();
+  C.forEach(([n,c],i)=>{const td=tr.cells[i+2];let h;if(c==='p'){h=fp(k,x.p);if(td.textContent!==h){const cu=td.dataset.v;td.textContent=h;if(cu&&+cu!==x.p){td.classList.remove('fu','fd');void td.offsetWidth;td.classList.add(x.p>+cu?'fu':'fd')}td.dataset.v=x.p}td.classList.remove('up','dn','tr','sn','rf');if(m)td.classList.add(m);return}
+   if(c==='d'||c==='pc'){h=c==='d'?fd(k,x):fpc(k,x);td.className=(C[i][2]+' '+m).trim()}else if(c==='t'){const g=gio(x);td.innerHTML=g[0]+`<small>${g[1]}</small>`;return}else if(c===''){td.innerHTML=x.h&&x.l&&x.h>x.l?`<span class="rg" title="${fp(k,x.l)} – ${fp(k,x.h)}"><i style="left:${Math.max(0,Math.min(100,(x.p-x.l)/(x.h-x.l)*100))}%"></i></span>`:'';return}else if(c==='c'||c==='f'||c==='r'){h=x[c]!=null?fp(k,x[c]):'—';td.className=(C[i][2]+(k[0]==='v'?{c:' tr',f:' sn',r:' rf'}[c]:'')).trim()}else if(c==='v')h=fv(x.v);else if(c==='nn'){h=x.nn==null?'—':(x.nn>0?'+':'')+nf(x.nn);td.className=C[i][2]+(x.nn>0?' up':x.nn<0?' dn':'')}
+   if(td.textContent!==h)td.textContent=h})
+ }
+ vePulse();if(sel&&s.has(sel)){chiTiet();nhay()}trang()
+}
 /* chi tiết và biểu đồ */
 const KH={'1D':'1 ngày','5D':'5 ngày','1M':'1 tháng','3M':'3 tháng','1Y':'1 năm','5Y':'5 năm'};let ch=null,se=null,cuoi=null,seq=0,buoc=60;
 function updPinBtn(){const b=$('pin-sel');if(!b||!sel)return;const on=sao.includes(sel),en=isEn();b.setAttribute('aria-pressed',on);b.textContent=on?(en?'★ Watching':'★ Đang theo dõi'):(en?'☆ Watch':'☆ Theo dõi')}

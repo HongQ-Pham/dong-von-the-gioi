@@ -994,8 +994,8 @@ const store={get(k,d){try{const v=localStorage.getItem('diacau.'+k);return v==nu
 
 let reduce=store.get('still',false);
 const savedOpt=store.get('opt',null);
-const opt=Object.assign({base:'ne',borders:true,admin1:true,coast:true,rivers:true,lakes:true,grid:false,labels:true,mode:'night',lights:true,clouds:false,atmo:true,lang:'vi',tint:'none',full:false,must:false,cap:true,tq:false,ct:'fdi',cd:'in',cv:'f',ico:false,mk:'y',live:false,hd:true,st:true,move:false},savedOpt||{});if(!opt.gt){opt.mode='real';opt.gt=1}
-if(savedOpt&&savedOpt.cap===undefined&&savedOpt.tq===undefined){opt.cap=true;opt.tq=false}
+const opt=Object.assign({base:'ne',borders:true,admin1:true,coast:true,rivers:true,lakes:true,grid:false,labels:true,mode:'night',lights:true,clouds:false,atmo:true,lang:'vi',tint:'none',full:false,must:false,cap:true,tq:false,ct:'fdi',cd:'in',cv:'d',ico:false,mk:'y',live:false,hd:true,st:true,move:false},savedOpt||{});if(!opt.gt){opt.mode='real';opt.gt=1}
+if(!opt.cvDef){opt.cap=true;opt.tq=false;opt.cv='d';opt.cvDef=2}
 if(savedOpt&&savedOpt.full===undefined){opt.full=false;opt.ico=false;opt.must=false;opt.move=false}
 let flowOpen=false;
 /* ---------- toạ độ ---------- */
@@ -1760,9 +1760,9 @@ const cname=i=>{const c=countries[i];return opt.lang==='vi'?(SHORT[c.a]||c.v||c.
 const CAP_SHORT={fdi:'FDI',eq:'Cổ phiếu',bond:'Trái phiếu',bank:'Ngân hàng',gov:'Chính phủ',rem:'Kiều hối'};
 const CAP_SHORT_EN={fdi:'FDI',eq:'Equity',bond:'Bonds',bank:'Banking',gov:'Official',rem:'Remittances'};
 const capShort=k=>(opt.lang==='en'?CAP_SHORT_EN[k]:CAP_SHORT[k])||'FDI';
-function updFlowBar(){const open=opt.cap&&flowOpen,en=opt.lang==='en';document.body.classList.toggle('flow-open',open);const btn=$('flow-btn'),lbl=$('flow-lbl'),ctx=$('flow-ctx');if(btn)btn.setAttribute('aria-expanded',open);if(lbl)lbl.textContent=open?(en?'Hide Table':'Thu gọn bảng'):(en?'Show Data Table':'Hiện bảng số liệu');if(ctx){const me=capC!=null&&IX[capC]!=null?cname(IX[capC]):(en?'Global':'Thế giới');ctx.textContent=`${me} · ${capShort(opt.ct)}`;ctx.hidden=!opt.cap}}
+function updFlowBar(){const open=opt.cap&&flowOpen,en=opt.lang==='en';document.body.classList.toggle('flow-open',open);const btn=$('flow-btn'),lbl=$('flow-lbl'),ctx=$('flow-ctx');if(btn)btn.setAttribute('aria-expanded',open);if(lbl)lbl.textContent=open?(en?'Hide Table':'Thu gọn bảng'):(en?'Show Data Table':'Hiện bảng số liệu');if(ctx){const me=capC!=null&&IX[capC]!=null?cname(IX[capC]):(en?'Global':'Thế giới');const modeLbl=opt.cv==='d'?(en?'Local':'Địa phương'):opt.cv==='c'?(en?'Investors':'Ai đầu tư'):opt.cv==='s'?(en?'Sectors':'Ngành'):opt.cv==='m'?(en?'Macro':'Vĩ mô'):capShort(opt.ct);ctx.textContent=`${me} · ${modeLbl}`;ctx.hidden=!opt.cap}}
 function setFlowOpen(open){flowOpen=!!open;if(flowOpen&&!opt.cap){setCap(true,true);return}updFlowBar();dirty=true}
-function capInit(){countries.forEach((c,i)=>IX[c.a]=i);klLoad();ppLoad();const hasLenh=/^#lenh=/.test(location.hash);const tq0=!hasLenh&&opt.tq===true;if(tq0)opt.cap=opt.live=false;if(!hasLenh&&opt.cap)setCap(true,false);liveInit();if(tq0)setMod(true,'t');else if(!opt.cap&&!opt.live)shStep();updFlowBar();applyHash()}
+function capInit(){countries.forEach((c,i)=>IX[c.a]=i);klLoad();ppLoad();const hasLenh=/^#lenh=/.test(location.hash);const tq0=!hasLenh&&opt.tq===true;if(tq0)opt.cap=opt.live=false;if(!hasLenh&&opt.cap){setCap(true,false);if(opt.cv==='d'&&capC==='VNM')flyTo(107.2,16.4,1.42)}liveInit();if(tq0)setMod(true,'t');else if(!opt.cap&&!opt.live)shStep();updFlowBar();applyHash()}
 async function capLoad(){const k=opt.ct;if(!capTot)capTot=getJSON('data/cap_totals.json');if(!capD[k])capD[k]=getJSON(`data/cap_${k}.json`);try{[capTot,capD[k]]=await Promise.all([capTot,capD[k],klLoad()])}catch(e){capD[k]=null;capTot=null;throw e}return capD[k]}
 function setCap(on,openDrawer){if(on){hist0(false);lyClose()}if(on&&modOn)setMod(false);if(on&&opt.live)setLive(false);opt.cap=on;if(on)opt.tq=false;store.set('opt',opt);if(typeof openDrawer==='boolean')flowOpen=on&&openDrawer;else if(!on)flowOpen=false;document.body.classList.toggle('capital',on);$('capb').setAttribute('aria-pressed',on);updFlowBar();if(on)capDraw();else{$('cap-lgd')?.classList.remove('show');$('cap-hero')?.classList.remove('show');locMode(false);clearArcs();dirty=true;if(document.body.classList.contains('capyr')){document.body.classList.remove('capyr');if(year!==Y1)setYear(Y1)}}requestAnimationFrame(syncVnPos)}
 $('capb').onclick=()=>{if(!opt.cap)setCap(true,false);else setFlowOpen(!flowOpen)};
