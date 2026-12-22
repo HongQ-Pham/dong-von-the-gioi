@@ -63,9 +63,23 @@ def ghi_dn():
     return thieu
 
 
+def thieu_nam():
+    """Sự kiện lịch sử (data/nam.json, bảng Lịch sử) phải có bản tiếng Anh trong du-lieu.tsv."""
+    import re
+    vi = re.compile(r'[ăâđêôơưạảấầẩẫậắằẳẵặẹẻẽếềểễệỉịọỏốồổỗộớờởỡợụủứừửữựỳỵỷỹàáèéìíòóùúýãĩõũ]', re.I)
+    m = doc('du-lieu.tsv'); d = json.load(open(os.path.join(ROOT, 'data/nam.json')))
+    thieu = sorted({' '.join(x.split()) for L in d.get('e', {}).values() for e in L for x in e
+                    if isinstance(x, str) and vi.search(x) and ' '.join(x.split()) not in m})
+    print('data/nam.json:', len(thieu), 'sự kiện chưa có bản tiếng Anh trong tools/i18n/du-lieu.tsv')
+    for x in thieu[:30]:
+        print('   ', x)
+    return len(thieu)
+
+
 if __name__ == '__main__':
     ghi('en.json', dict(dict=doc('ui.tsv'), pat=PAT))
     ghi('en-du-lieu.json', dict(dict=doc('du-lieu.tsv')))
     ghi('en-dia-danh.json', dict(dict=doc('dia-danh.tsv')))
-    if ghi_dn() and '--chat' in sys.argv:
+    t = ghi_dn() + thieu_nam()
+    if t and '--chat' in sys.argv:
         raise SystemExit(1)

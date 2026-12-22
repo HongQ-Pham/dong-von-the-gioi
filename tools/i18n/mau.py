@@ -110,6 +110,7 @@ PAT += [
     [r'^(\d+) cơ quan lưu ký$', '$1 depository'],
     [r'^(\d+) doanh nghiệp tự công bố$', '$1 company disclosure'],
     [r'^(\d+) bách khoa mở — chỉ dùng cho mốc lịch sử$', '$1 open encyclopedia (history only)'],
+    [r'^(\d+) công bố thông tin chính thức\.?$', '$1 official disclosure'],
     [r'^(.+) theo quý$', '$1 by quarter'],
     [rf'^Vốn chủ sở hữu chiếm {N}% tổng tài sản\.$', 'Equity is $1% of total assets.'],
     [r'^(.+) cũng nắm cổ phiếu nhưng chưa có tỷ lệ mới nhất; nằm trong "Cổ đông khác"\.$',
@@ -155,3 +156,49 @@ PAT += [
     [rf'^Khác {N}%$', 'Other $1%'],
 ]
 PAT = [p for p in PAT if p[0] != r'\$1(?=x)']
+
+# Bảng Lịch sử (index.html modH, nWorld, nRowsC, histRows, qRows) — thêm 22/12/2026
+PAT += [
+    [r'^(.+), sự kiện$', '$1, events'],
+    [r'^Dòng vốn giữa các nước năm (\d{4})$', 'Cross-border capital flows in $1'],
+    [r'^Dòng vốn vào và ra năm (\d{4})$', 'Capital in and out in $1'],
+    [r'^Xem cả thế giới năm (\d{4})$', 'View the whole world in $1'],
+    [r'^Số liệu năm (\d{4})$', 'Data for $1'],
+    [r'^IMF duyệt (\d+) khoản vay mới$', 'IMF approved $1 new loans'],
+    [r'^Lớn nhất: (.+)$', 'Largest: $1'],
+    [r'^Tính từ (\d+) nước có số$', 'Across $1 countries with data'],
+    [r'^năm trước ([+-]?[\d.,]+%)$', 'previous year $1'],
+    [r'^▲ ([\d.,]+) điểm$', '▲ $1 pts'],
+    [r'^▼ ([\d.,]+) điểm$', '▼ $1 pts'],
+    [r'^USD/(thùng|oz|tấn|kg), bình quân (\d+) tháng$', 'USD/$1, average of $2 months'],
+    [r'^USD/(thùng|oz|tấn|kg), bình quân năm$', 'USD/$1, annual average'],
+    [r'^thùng$', 'barrel'], [r'^tấn$', 'tonne'],
+    [r'^([\d.,]+) triệu$', '$1 million'],
+    [r'^([\d.,]+) kWh \(số đo\)$', '$1 kWh (measured)'],
+    [r'^([\d.,]+) kWh \(số gần nhất\)$', '$1 kWh (latest available)'],
+    [r'^([\d.,]+) kWh \(ước tính, chưa có số đo\)$', '$1 kWh (estimate, not measured)'],
+    [r'^dưới 1 kWh \(ước tính, chưa có số đo\)$', 'under 1 kWh (estimate, not measured)'],
+    [r'^([\d.,]+) kWh \(nội suy giữa hai năm có số đo\)$', '$1 kWh (interpolated between measured years)'],
+    [r'^([\d.,]+) kWh \(Tây Đức, cộng ước tính Đông Đức\)$', '$1 kWh (West Germany plus East Germany estimate)'],
+    [r'^Dân có điện \((\d{4})\)$', 'Population with electricity ($1)'],
+    [r'^Dân số \((\d{4})\)$', 'Population ($1)'],
+    [r'^Điện/người \((\d{4})\)$', 'Electricity per person ($1)'],
+    [r'^(.+), (\d{4}) \(có nguồn ghi (\d{4})\)$', '$1, $2 (one source says $3)'],
+    [r'^(.+) và (\d+) nước khác$', '$1 and $2 more'],
+    [r'^(.+)\. Nguồn khác ghi số lệch nhiều$', '$1. Other sources differ widely'],
+    [r'^quý (\d)/(\d{4}), (.+)$', 'Q$1/$2, $3'],
+    [r'^tháng (\d{1,2})/(\d{4}), (.+)$', '$1/$2, $3'],
+    [r'^IMF, cán cân thanh toán$', 'IMF, balance of payments'],
+    [r'^IMF, thương mại hàng hóa$', 'IMF, goods trade'],
+    [r'^BIS, ngân hàng của (\d+) nơi báo cáo$', 'BIS, banks in $1 reporting countries'],
+    [r'^Thông cáo về (.+)$', 'Release on $1'],
+]
+PAT += [
+    [r'^IMF duyệt khoản vay ([\d.,]+) triệu SDR, chương trình (.+)$', 'IMF approved a SDR $1 million loan, $2 programme'],
+    [r'^Gia nhập IMF ngày (\d{1,2}/\d{1,2})$', 'Joined the IMF on $1'],
+    [r'^([\d.,]+) kWh \(suy ra từ công suất nhà máy\)$', '$1 kWh (derived from power-plant capacity)'],
+    [r'^([\d.,]+) kWh \(phân bổ từ số liệu quốc gia tiền thân\)$', '$1 kWh (allocated from predecessor-state data)'],
+    # "Nước: sự kiện" — sự kiện có thể chứa dấu hai chấm, nên dịch nguyên phần sau
+    [r"^([A-Z][A-Za-z .,'’()-]{1,40}): (.+)$", '$1: $2'],
+    [r'([\d.,]+) triệu SDR', 'SDR $1 million'],   # để cuối: mẫu cụ thể ở trên phải chạy trước
+]
