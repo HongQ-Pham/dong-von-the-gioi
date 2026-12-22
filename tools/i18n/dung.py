@@ -48,7 +48,7 @@ def ghi_dn():
     for t in ['danh-sach.json'] + teps:
         d = json.load(open(os.path.join(ROOT, 'data/dn', t)))
         giu = ten_ca_nhan(d) if t != 'danh-sach.json' else set()
-        out = {n: n for n in giu}   # tên người giữ nguyên, để bộ dịch không coi là thiếu
+        out = {n: n for n in sorted(giu)}   # tên người giữ nguyên, để bộ dịch không coi là thiếu
         for s in chuoi(d, giu):
             if s in m:
                 out[s] = m[s]
