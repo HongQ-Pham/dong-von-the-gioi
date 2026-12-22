@@ -8,7 +8,7 @@
 - Issue #53 đã đóng. Không có Issue "Link nguồn hồ sơ doanh nghiệp bị chết" nào đang mở.
 
 Đã kiểm tra:
-- `kiem_tra_dn.py --chat`: 0 lỗi. 10 cảnh báo ở các mã mới, mỗi mã một, đều là quan hệ có độ tin cậy trung bình.
+- `kiem_tra_dn.py --chat`: 0 lỗi. 9 cảnh báo ở 9 mã mới (BSI không có), mỗi mã một, đều là quan hệ có độ tin cậy trung bình (TDM 9, PNJ 6, FTS 6, CTD 5, DBC 5, CTR 3, HDG 3, PHR 2, NT2 1).
 - `dung.py --chat`: 0 chuỗi chưa dịch. `trich_dn.py`: 0 chuỗi thiếu.
 - Playwright, 10 mã × VI/EN × 1440/390 px: không có lỗi JavaScript, không tràn ngang. So với VND, `DVLang.missing` không còn chuỗi riêng nào của hồ sơ. Bản quét `quet_en.js` (giới hạn ở 12 hồ sơ mới cùng index, danh mục, phuong-phap): 15/15 trang đạt.
 - Đổi 4 tên chỉ tiêu có dấu phẩy, ví dụ "Doanh thu (công ty mẹ, sơ bộ)" thành "Doanh thu công ty mẹ (sơ bộ)". Lý do: giao diện ghép "<chỉ tiêu>, <kỳ>" rồi tách theo dấu phẩy, nên bản EN không dịch được tên có dấu phẩy. Bỏ ngày khỏi vai trò của Phó Chủ tịch HĐQT CTR, vì nhãn rút gọn không dịch được; ngày vẫn còn ở quan hệ lãnh đạo.
