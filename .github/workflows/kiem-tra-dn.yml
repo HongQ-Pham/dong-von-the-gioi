@@ -1,0 +1,47 @@
+name: Kiểm tra hồ sơ doanh nghiệp
+
+# 1) Mỗi PR sửa data/dn/: chặn PR nếu hồ sơ vi phạm quy tắc dữ liệu (số không nguồn, nguồn không URL,
+#    tổng sở hữu > 100%, tham chiếu hỏng). Cảnh báo (dữ liệu cũ, thiếu lãnh đạo...) chỉ in ra, không chặn.
+# 2) Thứ Hai hằng tuần: thử mọi link nguồn; nếu có link chết (404/410) thì mở hoặc cập nhật Issue nhãn `claude`.
+on:
+  pull_request:
+    paths: ['data/dn/**', 'tools/dn/**', 'scripts/kiem_tra_dn.py']
+  schedule:
+    - cron: '17 2 * * 1'   # 09:17 giờ Việt Nam, thứ Hai
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  quy-tac:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Kiểm tra quy tắc dữ liệu
+        run: python3 scripts/kiem_tra_dn.py --chat
+
+  link-nguon:
+    if: github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Thử link nguồn
+        id: thu
+        run: |
+          python3 scripts/kiem_tra_link.py /tmp/link.md | tee /tmp/kq.txt
+          echo "chet=$(grep -o 'CHET=[0-9]*' /tmp/kq.txt | cut -d= -f2)" >> "$GITHUB_OUTPUT"
+      - name: Mở hoặc cập nhật Issue khi có link chết
+        if: steps.thu.outputs.chet != '0'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TITLE="Link nguồn hồ sơ doanh nghiệp bị chết"
+          NUM=$(gh issue list --state open --search "\"$TITLE\" in:title" --json number --jq '.[0].number')
+          if [ -n "$NUM" ]; then
+            gh issue comment "$NUM" --body-file /tmp/link.md
+          else
+            gh issue create --title "$TITLE" --label claude --body-file /tmp/link.md
+          fi

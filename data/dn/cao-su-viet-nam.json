@@ -22,6 +22,12 @@
    "ngay": "06/2026",
    "url": "https://acbs.com.vn/acbsmedia/2026/06/GVR_2026-AGM-VN.pdf",
    "loai": "Công ty chứng khoán"
+  },
+  "tbtc0626": {
+   "ten": "Thời báo Tài chính — Tập đoàn Công nghiệp Cao su Việt Nam báo lãi 5 tháng tăng hơn 30%",
+   "ngay": "18/06/2026",
+   "url": "https://thoibaotaichinhvietnam.vn/tap-doan-cong-nghiep-cao-su-viet-nam-bao-lai-5-thang-tang-hon-30-nho-3-dong-luc-tang-truong-chinh-199297.html",
+   "loai": "Báo chí"
   }
  },
  "thuc_the": [
@@ -40,6 +46,18 @@
    "ten": "Bộ Tài chính",
    "loai": "nha_nuoc",
    "ngan": "Bộ Tài chính"
+  },
+  {
+   "id": "dkp",
+   "ten": "Đỗ Khắc Phước",
+   "loai": "ca_nhan",
+   "vai": "Thành viên HĐQT, Phó Tổng giám đốc thường trực"
+  },
+  {
+   "id": "ttp",
+   "ten": "Trần Thanh Phụng",
+   "loai": "ca_nhan",
+   "vai": "Phó Tổng giám đốc"
   }
  ],
  "quan_he": [
@@ -54,6 +72,32 @@
    ],
    "tin_cay": "cao",
    "ghi_chu": ""
+  },
+  {
+   "tu": "dkp",
+   "den": "gvr",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "18/06/2026",
+   "nguon": [
+    "tbtc0626"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Thành viên HĐQT, Phó Tổng giám đốc thường trực"
+  },
+  {
+   "tu": "ttp",
+   "den": "gvr",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "18/06/2026",
+   "nguon": [
+    "tbtc0626"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Phó Tổng giám đốc"
   }
  ],
  "tai_chinh": {
@@ -221,7 +265,7 @@
  "chua_co": [
   "BCTC hợp nhất Q3/2026 (số hiện tại là ước).",
   "Danh sách hơn 80 công ty con và tỷ lệ.",
-  "Lãnh đạo 2026.",
+  "Chủ tịch HĐQT và Tổng Giám đốc 2026 (mới có hai lãnh đạo phát biểu tại ĐHĐCĐ 06/2026).",
   "Tổng tài sản, nợ vay."
  ],
  "rui_ro": [

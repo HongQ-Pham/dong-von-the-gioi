@@ -22,6 +22,12 @@
    "ngay": "2026",
    "url": "https://theinvestor.vn/vinamilk-board-member-alain-cany-to-step-down-following-jccs-ownership-reduction-d18320.html",
    "loai": "Báo chí"
+  },
+  "ndt0426": {
+   "ten": "Nhà Đầu tư — Tăng trưởng quý I khởi sắc, Vinamilk vẫn giữ kế hoạch 2026 thận trọng",
+   "ngay": "23/04/2026",
+   "url": "https://nhadautu.vn/tang-truong-quy-i-khoi-sac-vinamilk-van-giu-ke-hoach-2026-than-trong-d104512.html",
+   "loai": "Báo chí"
   }
  },
  "thuc_the": [
@@ -56,6 +62,12 @@
    "ngan": "Platinum Victory",
    "nuoc_ngoai": true,
    "mo_ta": "Thuộc Jardine Cycle & Carriage."
+  },
+  {
+   "id": "mkl",
+   "ten": "Mai Kiều Liên",
+   "loai": "ca_nhan",
+   "vai": "Thành viên HĐQT, Tổng Giám đốc"
   }
  ],
  "quan_he": [
@@ -94,6 +106,19 @@
    ],
    "tin_cay": "trung_binh",
    "ghi_chu": "Đăng ký bán toàn bộ 125,76 triệu cổ phiếu 28/01–26/02/2026; kết quả chưa xác nhận trong nguồn đã đọc."
+  },
+  {
+   "tu": "mkl",
+   "den": "vnm",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "23/04/2026",
+   "nguon": [
+    "ndt0426"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Thành viên HĐQT, Tổng Giám đốc"
   }
  ],
  "tai_chinh": {
@@ -287,7 +312,7 @@
  "doi_chieu": [],
  "chua_co": [
   "Kết quả đợt bán của Platinum Victory (02/2026).",
-  "Chủ tịch HĐQT, Tổng Giám đốc 2026.",
+  "Chủ tịch HĐQT 2026 (đã có Tổng Giám đốc).",
   "Tỷ lệ tại công ty con (Mộc Châu Milk, Driftwood, Angkor Milk...)."
  ],
  "rui_ro": [

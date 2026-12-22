@@ -1,0 +1,287 @@
+{
+ "cap_nhat": "2026-12-22",
+ "do_phu": {
+  "co_ho_so": 30,
+  "tong": 101
+ },
+ "ho_so": {
+  "ACB": {
+   "so_huu_moi_nhat": "2026-12-31",
+   "tai_chinh_moi_nhat": "2026-12-31",
+   "so_nguon": 15,
+   "so_canh_bao": 1,
+   "canh_bao": [
+    "6 quan hệ có độ tin cậy dưới \"cao\""
+   ]
+  },
+  "BID": {
+   "so_huu_moi_nhat": "2026-07-28",
+   "tai_chinh_moi_nhat": "2026-12-09",
+   "so_nguon": 14,
+   "so_canh_bao": 1,
+   "canh_bao": [
+    "1 quan hệ có độ tin cậy dưới \"cao\""
+   ]
+  },
+  "CTG": {
+   "so_huu_moi_nhat": "2026-09-30",
+   "tai_chinh_moi_nhat": "2026-09-30",
+   "so_nguon": 16,
+   "so_canh_bao": 1,
+   "canh_bao": [
+    "1 quan hệ có độ tin cậy dưới \"cao\""
+   ]
+  },
+  "DGC": {
+   "so_huu_moi_nhat": "2026-05-28",
+   "tai_chinh_moi_nhat": "2026-09-28",
+   "so_nguon": 4,
+   "so_canh_bao": 1,
+   "canh_bao": [
+    "1 quan hệ có độ tin cậy dưới \"cao\""
+   ]
+  },
+  "FPT": {
+   "so_huu_moi_nhat": "2026-06-30",
+   "tai_chinh_moi_nhat": "2026-09-28",
+   "so_nguon": 13,
+   "so_canh_bao": 0,
+   "canh_bao": []
+  },
+  "GAS": {
+   "so_huu_moi_nhat": "2026-05-28",
+   "tai_chinh_moi_nhat": "2026-09-30",
+   "so_nguon": 3,
+   "so_canh_bao": 0,
+   "canh_bao": []
+  },
+  "GVR": {
+   "so_huu_moi_nhat": "2026-06-28",
+   "tai_chinh_moi_nhat": "2026-12-31",
+   "so_nguon": 4,
+   "so_canh_bao": 1,
+   "canh_bao": [
+    "nguồn acbs_agm khai báo nhưng không dùng"
+   ]
+  },
+  "HDB": {
+   "so_huu_moi_nhat": "2026-12-31",
+   "tai_chinh_moi_nhat": "2026-12-31",
+   "so_nguon": 4,
+   "so_canh_bao": 1,
+   "canh_bao": [
+    "3 quan hệ có độ tin cậy dưới \"cao\""
+   ]
+  },
+  "HPG": {
+   "so_huu_moi_nhat": "2026-12-31",
+   "tai_chinh_moi_nhat": "2026-12-31",
+   "so_nguon": 15,
+   "so_canh_bao": 1,
+   "canh_bao": [
+    "6 quan hệ có độ tin cậy dưới \"cao\""
+   ]
+  },
+  "LPB": {
+   "so_huu_moi_nhat": "2026-07-28",
+   "tai_chinh_moi_nhat": "2026-12-31",
+   "so_nguon": 4,
+   "so_canh_bao": 1,
+   "canh_bao": [
+    "1 quan hệ có độ tin cậy dưới \"cao\""
+   ]
+  },
+  "MBB": {
+   "so_huu_moi_nhat": "2026-08-28",
+   "tai_chinh_moi_nhat": "2026-12-31",
+   "so_nguon": 6,
+   "so_canh_bao": 3,
+   "canh_bao": [
+    "nguồn ma_ceo không có ngày công bố",
+    "nguồn vnba_ct không có ngày công bố",
+    "5 quan hệ có độ tin cậy dưới \"cao\""
+   ]
+  },
+  "MCH": {
+   "so_huu_moi_nhat": "2026-10-28",
+   "tai_chinh_moi_nhat": "2026-09-28",
+   "so_nguon": 2,
+   "so_canh_bao": 1,
+   "canh_bao": [
+    "nguồn vnb_vh khai báo nhưng không dùng"
+   ]
+  },
+  "MSN": {
+   "so_huu_moi_nhat": "2026-12-31",
+   "tai_chinh_moi_nhat": "2026-09-28",
+   "so_nguon": 5,
+   "so_canh_bao": 1,
+   "canh_bao": [
+    "6 quan hệ có độ tin cậy dưới \"cao\""
+   ]
+  },
+  "MWG": {
+   "so_huu_moi_nhat": "2026-12-31",
+   "tai_chinh_moi_nhat": "2026-10-28",
+   "so_nguon": 4,
+   "so_canh_bao": 1,
+   "canh_bao": [
+    "2 quan hệ có độ tin cậy dưới \"cao\""
+   ]
+  },
+  "SAB": {
+   "so_huu_moi_nhat": "2026-10-28",
+   "tai_chinh_moi_nhat": "2026-12-31",
+   "so_nguon": 3,
+   "so_canh_bao": 1,
+   "canh_bao": [
+    "nguồn vcci_tm khai báo nhưng không dùng"
+   ]
+  },
+  "SHB": {
+   "so_huu_moi_nhat": "2024-10-28",
+   "tai_chinh_moi_nhat": "2026-09-30",
+   "so_nguon": 4,
+   "so_canh_bao": 2,
+   "canh_bao": [
+    "số liệu sở hữu mới nhất là 28/10/2024, cũ hơn 365 ngày",
+    "2 quan hệ có độ tin cậy dưới \"cao\""
+   ]
+  },
+  "SSB": {
+   "so_huu_moi_nhat": "2026-09-28",
+   "tai_chinh_moi_nhat": "2026-09-30",
+   "so_nguon": 4,
+   "so_canh_bao": 1,
+   "canh_bao": [
+    "nguồn ssb_dh26 khai báo nhưng không dùng"
+   ]
+  },
+  "SSI": {
+   "so_huu_moi_nhat": "2025-03-28",
+   "tai_chinh_moi_nhat": "2026-09-30",
+   "so_nguon": 3,
+   "so_canh_bao": 4,
+   "canh_bao": [
+    "nguồn ssi_ir không có ngày công bố",
+    "nguồn ssi_ir khai báo nhưng không dùng",
+    "số liệu sở hữu mới nhất là 28/03/2025, cũ hơn 365 ngày",
+    "1 quan hệ có độ tin cậy dưới \"cao\""
+   ]
+  },
+  "STB": {
+   "so_huu_moi_nhat": "2025-12-09",
+   "tai_chinh_moi_nhat": "2026-09-30",
+   "so_nguon": 4,
+   "so_canh_bao": 1,
+   "canh_bao": [
+    "số liệu sở hữu mới nhất là 09/12/2025, cũ hơn 365 ngày"
+   ]
+  },
+  "TCB": {
+   "so_huu_moi_nhat": "2026-12-31",
+   "tai_chinh_moi_nhat": "2026-09-30",
+   "so_nguon": 6,
+   "so_canh_bao": 3,
+   "canh_bao": [
+    "nguồn tcb_q2 khai báo nhưng không dùng",
+    "nguồn tcb_ar25 khai báo nhưng không dùng",
+    "2 quan hệ có độ tin cậy dưới \"cao\""
+   ]
+  },
+  "TCX": {
+   "so_huu_moi_nhat": "2025-10-28",
+   "tai_chinh_moi_nhat": "2026-09-30",
+   "so_nguon": 3,
+   "so_canh_bao": 2,
+   "canh_bao": [
+    "số liệu sở hữu mới nhất là 28/10/2025, cũ hơn 365 ngày",
+    "2 quan hệ có độ tin cậy dưới \"cao\""
+   ]
+  },
+  "VCB": {
+   "so_huu_moi_nhat": "2026-12-31",
+   "tai_chinh_moi_nhat": "2026-12-31",
+   "so_nguon": 16,
+   "so_canh_bao": 1,
+   "canh_bao": [
+    "9 quan hệ có độ tin cậy dưới \"cao\""
+   ]
+  },
+  "VHM": {
+   "so_huu_moi_nhat": "2026-03-31",
+   "tai_chinh_moi_nhat": "2026-09-30",
+   "so_nguon": 4,
+   "so_canh_bao": 0,
+   "canh_bao": []
+  },
+  "VIB": {
+   "so_huu_moi_nhat": "2025-03-28",
+   "tai_chinh_moi_nhat": "2026-09-30",
+   "so_nguon": 4,
+   "so_canh_bao": 2,
+   "canh_bao": [
+    "số liệu sở hữu mới nhất là 28/03/2025, cũ hơn 365 ngày",
+    "3 quan hệ có độ tin cậy dưới \"cao\""
+   ]
+  },
+  "VIC": {
+   "so_huu_moi_nhat": "2026-09-29",
+   "tai_chinh_moi_nhat": "2026-09-30",
+   "so_nguon": 42,
+   "so_canh_bao": 3,
+   "canh_bao": [
+    "nguồn nhdt0226 khai báo nhưng không dùng",
+    "sở hữu vic→vinmotion không ghi ngày số liệu",
+    "10 quan hệ có độ tin cậy dưới \"cao\""
+   ]
+  },
+  "VJC": {
+   "so_huu_moi_nhat": "2025-12-31",
+   "tai_chinh_moi_nhat": "2026-09-30",
+   "so_nguon": 2,
+   "so_canh_bao": 1,
+   "canh_bao": [
+    "1 quan hệ có độ tin cậy dưới \"cao\""
+   ]
+  },
+  "VNM": {
+   "so_huu_moi_nhat": "2026-01-28",
+   "tai_chinh_moi_nhat": "2026-09-30",
+   "so_nguon": 4,
+   "so_canh_bao": 2,
+   "canh_bao": [
+    "nguồn inv_ac khai báo nhưng không dùng",
+    "2 quan hệ có độ tin cậy dưới \"cao\""
+   ]
+  },
+  "VPB": {
+   "so_huu_moi_nhat": "2026-12-31",
+   "tai_chinh_moi_nhat": "2026-09-30",
+   "so_nguon": 3,
+   "so_canh_bao": 1,
+   "canh_bao": [
+    "1 quan hệ có độ tin cậy dưới \"cao\""
+   ]
+  },
+  "VPL": {
+   "so_huu_moi_nhat": "2026-03-31",
+   "tai_chinh_moi_nhat": "2026-09-30",
+   "so_nguon": 4,
+   "so_canh_bao": 1,
+   "canh_bao": [
+    "nguồn cfl_ny khai báo nhưng không dùng"
+   ]
+  },
+  "VRE": {
+   "so_huu_moi_nhat": "2026-03-31",
+   "tai_chinh_moi_nhat": "2026-09-28",
+   "so_nguon": 3,
+   "so_canh_bao": 2,
+   "canh_bao": [
+    "nguồn tcbs_vre khai báo nhưng không dùng",
+    "1 quan hệ có độ tin cậy dưới \"cao\""
+   ]
+  }
+ }
+}
