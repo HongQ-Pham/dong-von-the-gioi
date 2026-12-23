@@ -1,0 +1,1752 @@
+{
+ "phien_ban": "2026-12-22",
+ "ten": "Tổng Công ty Cổ phần Dịch vụ Tổng hợp Dầu khí (PETROSETCO)",
+ "ma": "PET",
+ "san": "HOSE",
+ "luu_y": "Chỉ dùng thông tin đã công bố công khai. Không phải khuyến nghị đầu tư.",
+ "nguon": {
+  "vnb1126": {
+   "ten": "VnBusiness — Petrosetco đối mặt áp lực dòng tiền, chi phí lãi vay tăng 73%",
+   "ngay": "03/11/2026",
+   "url": "https://vnbusiness.vn/petrosetco-doi-mat-ap-luc-dong-tien-chi-phi-lai-vay-tang-73.html",
+   "loai": "Báo chí"
+  },
+  "vnf1126": {
+   "ten": "VietnamFinance — Petrosetco mở rộng đầu tư chứng khoán, áp lực lãi vay gấp 4 lần",
+   "ngay": "03/11/2026",
+   "url": "https://vietnamfinance.vn/petrosetco-mo-rong-dau-tu-chung-khoan-ap-luc-lai-vay-gap-4-lan-d153107.html",
+   "loai": "Báo chí"
+  },
+  "bpl1126": {
+   "ten": "Báo Pháp luật — Petrosetco (PET) lãi 9 tháng vượt 300 tỷ đồng, dòng tiền kinh doanh thâm hụt nặng",
+   "ngay": "01/11/2026",
+   "url": "https://doanhnhan.baophapluat.vn/tong-cong-ty-petrosetco-pet-lai-9-thang-vuot-300-ty-dong-dong-tien-kinh-doanh-tham-hut-nang.html",
+   "loai": "Báo chí"
+  },
+  "bpl0926": {
+   "ten": "Báo Pháp luật — Petrosetco (PET): VietinBank Capital bán ra 7,25 triệu cổ phiếu khi thị giá tăng vọt",
+   "ngay": "25/09/2026",
+   "url": "https://doanhnhan.baophapluat.vn/petrosetco-pet-vietinbank-capital-ban-ra-7-25-trieu-co-phieu-khi-thi-gia-tang-vot.md",
+   "loai": "Báo chí"
+  },
+  "dnse0826": {
+   "ten": "DNSE — VietinBank Capital liên tục tăng sở hữu tại Petrosetco",
+   "ngay": "04/08/2026",
+   "url": "https://www.dnse.com.vn/senses/tin-tuc/vietinbank-capital-lien-tuc-tang-so-huu-tai-petrosetco-35259144",
+   "loai": "Tổng hợp thị trường"
+  },
+  "bpl0826": {
+   "ten": "Báo Pháp luật — Hai quỹ đầu tư gia tăng sở hữu tại Petrosetco (PET) sau đợt phát hành cổ phiếu",
+   "ngay": "03/08/2026",
+   "url": "https://doanhnhan.baophapluat.vn/hai-quy-dau-tu-gia-tang-so-huu-tai-petrosetco-pet-sau-dot-phat-hanh-co-phieu.md",
+   "loai": "Báo chí"
+  },
+  "ndt0726": {
+   "ten": "Nhà Đầu tư — Nửa đầu năm 2026, Petrosetco hoàn thành hơn 63% kế hoạch năm",
+   "ngay": "31/07/2026",
+   "url": "https://nhadautu.vn/nua-dau-nam-2026-petrosetco-hoan-thanh-hon-63-ke-hoach-nam-d106688.html",
+   "loai": "Báo chí"
+  },
+  "bpl0726": {
+   "ten": "Báo Pháp luật — Petrosetco (PET) chốt ngày phát hành 48 triệu cổ phiếu trả cổ tức và thưởng, nâng vốn lên hơn 1.550 tỷ đồng",
+   "ngay": "01/07/2026",
+   "url": "https://doanhnhan.baophapluat.vn/petrosetco-pet-chot-ngay-phat-hanh-48-trieu-co-phieu-de-tra-co-tuc-va-thuong-co-phieu-du-nang-von-len-hon-1-550-ty-dong.md",
+   "loai": "Báo chí"
+  },
+  "vcci0526": {
+   "ten": "VCCI — Petrosetco chi 2.200 tỷ đầu tư hạ tầng, đổ vốn lớn vào hệ sinh thái Gelex",
+   "ngay": "26/05/2026",
+   "url": "https://vcci.com.vn/tin-tuc/petrosetco-chi-2200-ty-dau-tu-ha-tang-do-von-lon-vao-he-sinh-thai-gelex",
+   "loai": "Báo chí"
+  },
+  "bpl0426": {
+   "ten": "Báo Pháp luật — Petrosetco (PET) báo lãi sau thuế quý I/2026 tăng hơn 2 lần, hoàn thành 32% kế hoạch năm",
+   "ngay": "29/04/2026",
+   "url": "https://doanhnhan.baophapluat.vn/petrosetco-pet-bao-lai-sau-thue-quy-i-2026-tang-hon-2-lan-hoan-thanh-32-ke-hoach-nam.html",
+   "loai": "Báo chí"
+  },
+  "bdt0426": {
+   "ten": "Báo Đầu tư — ĐHĐCĐ Petrosetco hé lộ triển khai 3 dự án hạ tầng xử lý nước quy mô tại TP.HCM",
+   "ngay": "24/04/2026",
+   "url": "https://baodautu.vn/dhdcd-petrosetco-he-lo-trien-khai-3-du-an-ha-tang-xu-ly-nuoc-quy-mo-tai-tphcm-d576645.html",
+   "loai": "Báo chí"
+  },
+  "bpl0426psd": {
+   "ten": "Báo Pháp luật — ĐHĐCĐ Phân phối Dầu khí (PSD): lãi quý 1 đạt đỉnh nhiều năm, chốt mục tiêu doanh thu 9.000 tỷ đồng năm 2026",
+   "ngay": "16/04/2026",
+   "url": "https://doanhnhan.baophapluat.vn/dhdcd-phan-phoi-dau-khi-psd-lai-quy-1-dat-dinh-nhieu-nam-chot-muc-tieu-doanh-thu-9-000-ty-dong-nam-2026.html",
+   "loai": "Báo chí"
+  },
+  "inv0426": {
+   "ten": "The Investor — After Petrovietnam divestment, Petrosetco reveals major ambitions, prepares to welcome strategic investors",
+   "ngay": "07/04/2026",
+   "url": "https://theinvestor.vn/after-petrovietnam-divestment-petrosetco-reveals-major-ambitions-prepares-to-welcome-strategic-investors-d18780.html",
+   "loai": "Báo chí"
+  },
+  "bpl0226": {
+   "ten": "Báo Pháp luật — Petrosetco (PET) rót vốn thành lập chuỗi pháp nhân hạ tầng Gelex",
+   "ngay": "15/02/2026",
+   "url": "https://doanhnhan.baophapluat.vn/petrosetco-pet-mo-rong-danh-muc-dau-tu-rot-von-thanh-lap-chuoi-phap-nhan-ha-tang-gelex-don-chu-ky-tang-truong-moi.html",
+   "loai": "Báo chí"
+  },
+  "bpl0126": {
+   "ten": "Báo Pháp luật — Hậu thoái vốn nhà nước, Petrosetco (PET) lên kế hoạch đổi tên và mục tiêu doanh thu hơn 22.500 tỷ đồng",
+   "ngay": "19/01/2026",
+   "url": "https://doanhnhan.baophapluat.vn/hau-thoai-von-nha-nuoc-petrosetco-pet-len-ke-hoach-doi-ten-va-muc-tieu-doanh-thu-hon-22-500-ty-dong.html",
+   "loai": "Báo chí"
+  },
+  "bctn24": {
+   "ten": "PET — Báo cáo thường niên 2024",
+   "ngay": "03/2025",
+   "url": "https://static2.vietstock.vn/data/HOSE/2024/BCTN/VN/PET_Baocaothuongnien_2024.pdf",
+   "loai": "Doanh nghiệp tự công bố"
+  }
+ },
+ "thuc_the": [
+  {
+   "id": "pet",
+   "ten": "Tổng Công ty Cổ phần Dịch vụ Tổng hợp Dầu khí (PETROSETCO)",
+   "loai": "holding",
+   "ma": "PET",
+   "san": "HOSE",
+   "nganh": "Phân phối, dịch vụ",
+   "ngan": "Petrosetco (PET)",
+   "trungtam": true,
+   "mo_ta": "Vốn điều lệ từ 1.073,3 tỷ lên khoảng 1.553,6 tỷ đồng sau đợt phát hành khoảng 48 triệu cổ phiếu cổ tức và thưởng (chốt quyền 10/07/2026). Tổng tài sản hơn 13.165 tỷ đồng (30/09/2026)."
+  },
+  {
+   "id": "hdcap",
+   "ten": "CTCP Quản lý Quỹ HD (HDCapital)",
+   "loai": "cong_ty",
+   "ngan": "HDCapital",
+   "vai": "Cổ đông lớn (18,74%)"
+  },
+  {
+   "id": "vtbcap",
+   "ten": "Công ty TNHH MTV Quản lý Quỹ Ngân hàng TMCP Công Thương Việt Nam (VietinBank Capital)",
+   "loai": "cong_ty",
+   "ngan": "VietinBank Capital",
+   "vai": "Cổ đông lớn (14,31%)"
+  },
+  {
+   "id": "pth",
+   "ten": "Phùng Tuấn Hà",
+   "loai": "ca_nhan",
+   "vai": "Chủ tịch HĐQT"
+  },
+  {
+   "id": "vtd",
+   "ten": "Vũ Tiến Dương",
+   "loai": "ca_nhan",
+   "vai": "Tổng Giám đốc; Chủ tịch HĐQT PSD"
+  },
+  {
+   "id": "pha",
+   "ten": "Phan Hải Âu",
+   "loai": "ca_nhan",
+   "vai": "Giám đốc PSD",
+   "an_vai": true
+  },
+  {
+   "id": "psd",
+   "ten": "CTCP Dịch vụ Phân phối Tổng hợp Dầu khí",
+   "loai": "cong_ty",
+   "ma": "PSD",
+   "ngan": "Phân phối Dầu khí (PSD)",
+   "nganh": "Phân phối điện thoại, máy tính, điện tử"
+  },
+  {
+   "id": "psv",
+   "ten": "Công ty Dịch vụ Tổng hợp Dầu khí Vũng Tàu",
+   "loai": "cong_ty",
+   "ngan": "PSV",
+   "an_vai": true
+  },
+  {
+   "id": "psa",
+   "ten": "Công ty Quản lý và Khai thác Tài sản Dầu khí",
+   "loai": "cong_ty",
+   "ngan": "PSA",
+   "an_vai": true
+  },
+  {
+   "id": "phtd",
+   "ten": "Công ty Phân phối Sản phẩm Công nghệ cao Dầu khí",
+   "loai": "cong_ty",
+   "ngan": "PHTD",
+   "an_vai": true
+  },
+  {
+   "id": "psl",
+   "ten": "Công ty Dịch vụ Logistics Dầu khí Việt Nam",
+   "loai": "cong_ty",
+   "ngan": "PSL",
+   "an_vai": true
+  },
+  {
+   "id": "pots",
+   "ten": "Công ty Thương mại và Dịch vụ Dầu khí biển",
+   "loai": "cong_ty",
+   "ngan": "POTS",
+   "an_vai": true
+  },
+  {
+   "id": "psmt",
+   "ten": "Công ty Thương mại Dịch vụ Dầu khí Miền Trung",
+   "loai": "cong_ty",
+   "ngan": "PSMT",
+   "an_vai": true
+  },
+  {
+   "id": "smartcom",
+   "ten": "Công ty Hội tụ Thông minh (Smartcom)",
+   "loai": "cong_ty",
+   "ngan": "Smartcom",
+   "an_vai": true
+  },
+  {
+   "id": "pedaco",
+   "ten": "Công ty Môi trường Xanh (PEDACO)",
+   "loai": "cong_ty",
+   "ngan": "PEDACO",
+   "an_vai": true
+  },
+  {
+   "id": "gelex",
+   "ten": "Hệ sinh thái Gelex (Gelex, BĐS Viconship)",
+   "loai": "holding",
+   "ngan": "Gelex",
+   "vai": "Đối tác góp vốn hạ tầng nước"
+  },
+  {
+   "id": "bsg1",
+   "ten": "Công ty TNHH Hạ tầng Gelex Bắc Sài Gòn 1",
+   "loai": "cong_ty",
+   "ngan": "Gelex Bắc Sài Gòn 1"
+  },
+  {
+   "id": "bsg2",
+   "ten": "Công ty TNHH Đầu tư Hạ tầng Gelex Bắc Sài Gòn 2",
+   "loai": "cong_ty",
+   "ngan": "Gelex Bắc Sài Gòn 2"
+  },
+  {
+   "id": "taytp",
+   "ten": "Công ty TNHH Hạ tầng Gelex Tây Thành phố",
+   "loai": "cong_ty",
+   "ngan": "Gelex Tây Thành phố"
+  },
+  {
+   "id": "vcb",
+   "ten": "Ngân hàng TMCP Ngoại thương Việt Nam (Vietcombank)",
+   "loai": "ngan_hang",
+   "ngan": "Vietcombank",
+   "an_vai": true
+  },
+  {
+   "id": "bidv",
+   "ten": "Ngân hàng TMCP Đầu tư và Phát triển Việt Nam (BIDV)",
+   "loai": "ngan_hang",
+   "ngan": "BIDV",
+   "an_vai": true
+  },
+  {
+   "id": "msb",
+   "ten": "Ngân hàng TMCP Hàng Hải Việt Nam (MSB)",
+   "loai": "ngan_hang",
+   "ngan": "MSB",
+   "an_vai": true
+  }
+ ],
+ "quan_he": [
+  {
+   "tu": "hdcap",
+   "den": "pet",
+   "loai": "so_huu",
+   "ty_le": 18.74,
+   "ngay": "29/07/2026",
+   "nguon": [
+    "bpl0826",
+    "dnse0826"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "29 triệu cổ phiếu sau khi mua 2,93 triệu ngày 29/07/2026 (trước 16,84%). VietnamFinance ghi 18,67% cuối quý III."
+  },
+  {
+   "tu": "vtbcap",
+   "den": "pet",
+   "loai": "so_huu",
+   "ty_le": 14.31,
+   "ngay": "24/09/2026",
+   "nguon": [
+    "bpl0926",
+    "vnf1126"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Bán 7,25 triệu cổ phiếu ngày 24/09/2026, từ 19% xuống 14,31%. Trước đó mua liên tục: 4,96% → 13,45% (04/06), 17,26% (22/07), 19% (29/07)."
+  },
+  {
+   "tu": "pth",
+   "den": "pet",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "24/04/2026",
+   "nguon": [
+    "bdt0426",
+    "bctn24"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Chủ tịch HĐQT"
+  },
+  {
+   "tu": "vtd",
+   "den": "pet",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "19/01/2026",
+   "nguon": [
+    "bpl0126"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Tổng Giám đốc"
+  },
+  {
+   "tu": "vtd",
+   "den": "psd",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "16/04/2026",
+   "nguon": [
+    "bpl0426psd"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Chủ tịch HĐQT"
+  },
+  {
+   "tu": "pha",
+   "den": "psd",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "16/04/2026",
+   "nguon": [
+    "bpl0426psd"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Giám đốc"
+  },
+  {
+   "tu": "pet",
+   "den": "psd",
+   "loai": "so_huu",
+   "ty_le": 76.93,
+   "ngay": "31/12/2024",
+   "nguon": [
+    "bctn24",
+    "bpl0426psd"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Công ty mẹ của PSD; tỷ lệ theo Báo cáo thường niên 2024 (bố cục bảng bị tách, cần đối chiếu); PSD đã chia cổ tức cổ phiếu 30% năm 2026."
+  },
+  {
+   "tu": "pet",
+   "den": "psv",
+   "loai": "so_huu",
+   "ty_le": 99.79,
+   "ngay": "31/12/2024",
+   "nguon": [
+    "bctn24"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Công ty con theo Báo cáo thường niên 2024; tỷ lệ năm 2026 chưa có số."
+  },
+  {
+   "tu": "pet",
+   "den": "psa",
+   "loai": "so_huu",
+   "ty_le": 55,
+   "ngay": "31/12/2024",
+   "nguon": [
+    "bctn24"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Công ty con theo Báo cáo thường niên 2024; tỷ lệ năm 2026 chưa có số."
+  },
+  {
+   "tu": "pet",
+   "den": "phtd",
+   "loai": "so_huu",
+   "ty_le": 60,
+   "ngay": "31/12/2024",
+   "nguon": [
+    "bctn24"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Công ty con theo Báo cáo thường niên 2024; tỷ lệ năm 2026 chưa có số."
+  },
+  {
+   "tu": "pet",
+   "den": "psl",
+   "loai": "so_huu",
+   "ty_le": 51,
+   "ngay": "31/12/2024",
+   "nguon": [
+    "bctn24"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Công ty con theo Báo cáo thường niên 2024; tỷ lệ năm 2026 chưa có số."
+  },
+  {
+   "tu": "pet",
+   "den": "pots",
+   "loai": "so_huu",
+   "ty_le": 70,
+   "ngay": "31/12/2024",
+   "nguon": [
+    "bctn24"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Công ty con theo Báo cáo thường niên 2024; tỷ lệ năm 2026 chưa có số."
+  },
+  {
+   "tu": "pet",
+   "den": "psmt",
+   "loai": "so_huu",
+   "ty_le": 71.46,
+   "ngay": "31/12/2024",
+   "nguon": [
+    "bctn24"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Công ty con theo Báo cáo thường niên 2024; tỷ lệ năm 2026 chưa có số."
+  },
+  {
+   "tu": "pet",
+   "den": "smartcom",
+   "loai": "so_huu",
+   "ty_le": 44,
+   "ngay": "31/12/2024",
+   "nguon": [
+    "bctn24"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Báo cáo thường niên 2024 xếp vào nhóm công ty con với tỷ lệ 44%."
+  },
+  {
+   "tu": "pet",
+   "den": "pedaco",
+   "loai": "gop_von",
+   "ty_le": 48.5,
+   "ngay": "31/12/2024",
+   "nguon": [
+    "bctn24"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Công ty liên kết, xử lý chất thải."
+  },
+  {
+   "tu": "pet",
+   "den": "bsg1",
+   "loai": "so_huu",
+   "ty_le": 51,
+   "ngay": "13/02/2026",
+   "nguon": [
+    "bpl0226",
+    "vcci0526",
+    "bdt0426"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Vốn điều lệ 10 tỷ, PET góp 5,1 tỷ (nghị quyết HĐQT 13/02/2026)."
+  },
+  {
+   "tu": "pet",
+   "den": "bsg2",
+   "loai": "gop_von",
+   "ty_le": 41,
+   "ngay": "13/02/2026",
+   "nguon": [
+    "bpl0226",
+    "vcci0526",
+    "bdt0426"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Vốn điều lệ 10 tỷ, PET góp 4,1 tỷ."
+  },
+  {
+   "tu": "pet",
+   "den": "taytp",
+   "loai": "gop_von",
+   "ty_le": 41,
+   "ngay": "13/02/2026",
+   "nguon": [
+    "bpl0226",
+    "vcci0526",
+    "bdt0426"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Vốn điều lệ 10 tỷ, PET góp 4,1 tỷ."
+  },
+  {
+   "tu": "gelex",
+   "den": "bsg1",
+   "loai": "gop_von",
+   "ty_le": null,
+   "ngay": "26/05/2026",
+   "nguon": [
+    "vcci0526"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Phần vốn còn lại do Gelex và BĐS Viconship nắm; tỷ lệ từng bên chưa có số."
+  },
+  {
+   "tu": "gelex",
+   "den": "bsg2",
+   "loai": "gop_von",
+   "ty_le": null,
+   "ngay": "26/05/2026",
+   "nguon": [
+    "vcci0526"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Phần vốn còn lại do Gelex và BĐS Viconship nắm; tỷ lệ từng bên chưa có số."
+  },
+  {
+   "tu": "gelex",
+   "den": "taytp",
+   "loai": "gop_von",
+   "ty_le": null,
+   "ngay": "26/05/2026",
+   "nguon": [
+    "vcci0526"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Phần vốn còn lại do Gelex và BĐS Viconship nắm; tỷ lệ từng bên chưa có số."
+  },
+  {
+   "tu": "vcb",
+   "den": "pet",
+   "loai": "kinh_doanh",
+   "ty_le": null,
+   "ngay": "30/06/2026",
+   "nguon": [
+    "ndt0726"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Dư nợ vay ngắn hạn 1.812 tỷ đồng."
+  },
+  {
+   "tu": "bidv",
+   "den": "pet",
+   "loai": "kinh_doanh",
+   "ty_le": null,
+   "ngay": "30/06/2026",
+   "nguon": [
+    "ndt0726"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Dư nợ vay ngắn hạn 1.841 tỷ đồng."
+  },
+  {
+   "tu": "msb",
+   "den": "pet",
+   "loai": "kinh_doanh",
+   "ty_le": null,
+   "ngay": "30/06/2026",
+   "nguon": [
+    "ndt0726"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Dư nợ vay ngắn hạn 1.136 tỷ đồng."
+  }
+ ],
+ "tai_chinh": {
+  "chinh": [
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 20347.98,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1126",
+     "vnb1126",
+     "vnf1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+43,1%; khoảng 88% kế hoạch 23.000 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 305.57,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1126",
+     "vnb1126",
+     "vnf1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+23,5%; 96% kế hoạch 318,4 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 13165.2,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1126",
+     "vnb1126",
+     "vnf1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−1,9% từ đầu năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vay và nợ thuê tài chính ngắn hạn",
+    "gia_tri": 6944.7,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1126",
+     "vnb1126",
+     "vnf1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Bằng 236,5% vốn chủ; đầu năm 7.055,2",
+    "cach_tinh": ""
+   }
+  ],
+  "quy": [
+   {
+    "ky": "Q1/2026",
+    "gia_tri": 6129,
+    "nguon": [
+     "bpl0426"
+    ],
+    "ghi": "\"Hơn\"; +53%",
+    "tin_cay": "trung_binh"
+   },
+   {
+    "ky": "Q2/2026",
+    "gia_tri": 6967.82,
+    "nguon": [
+     "ndt0726"
+    ],
+    "ghi": "+47,6%"
+   },
+   {
+    "ky": "Q3/2026",
+    "gia_tri": 7267.92,
+    "nguon": [
+     "bpl1126",
+     "vnf1126"
+    ],
+    "ghi": "+28,6%"
+   }
+  ],
+  "kqkd": [
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 7267.92,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1126",
+     "vnf1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+28,6%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận gộp",
+    "gia_tri": 439.72,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1126",
+     "vnf1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+69,7%; biên gộp 6,1% (cùng kỳ 4,6%)",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu tài chính",
+    "gia_tri": 75.82,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1126",
+     "vnf1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+25%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chi phí tài chính",
+    "gia_tri": 159.47,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1126",
+     "vnf1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Gấp khoảng 4 lần cùng kỳ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chi phí lãi vay",
+    "gia_tri": 142,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "vnf1126"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn\"",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chi phí bán hàng",
+    "gia_tri": 183,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "vnf1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+33%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chi phí quản lý doanh nghiệp",
+    "gia_tri": 44.1,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "vnf1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−25%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 109.1,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1126",
+     "vnf1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+46,5%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận gộp",
+    "gia_tri": 1198,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "vnb1126"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"; +78,5%; biên gộp 5,89% (cùng kỳ 4,72%)",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu tài chính",
+    "gia_tri": 263.5,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "vnb1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−19,2%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chi phí tài chính",
+    "gia_tri": 410.3,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "vnb1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Gần gấp đôi",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chi phí lãi vay",
+    "gia_tri": 339.5,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "vnb1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+73,2% (cùng kỳ 196,1)",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "LNST thuộc cổ đông công ty mẹ",
+    "gia_tri": 210,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "vnb1126"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"; +12,1%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 6967.82,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "ndt0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+47,6%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận gộp",
+    "gia_tri": 428.99,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "ndt0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+113%; biên gộp 6,16%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 101.24,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "ndt0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+85,3%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 13096.9,
+    "don_vi": "tỷ đồng",
+    "ky": "6T/2026",
+    "nguon": [
+     "ndt0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+50%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 202.08,
+    "don_vi": "tỷ đồng",
+    "ky": "6T/2026",
+    "nguon": [
+     "ndt0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+97,4%; hơn 63% kế hoạch",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 6129,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1/2026",
+    "nguon": [
+     "bpl0426"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn\"; +53%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận gộp",
+    "gia_tri": 360.6,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1/2026",
+    "nguon": [
+     "bpl0426"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+87%; biên gộp 5,9%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chi phí tài chính",
+    "gia_tri": 143.8,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1/2026",
+    "nguon": [
+     "bpl0426"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Gấp 3 lần",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 100.8,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1/2026",
+    "nguon": [
+     "bpl0426"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Gấp 2,2 lần",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu kế hoạch",
+    "gia_tri": 23000,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2026",
+    "nguon": [
+     "bdt0426",
+     "vnf1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+5%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "LNTT kế hoạch",
+    "gia_tri": 398,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2026",
+    "nguon": [
+     "vnf1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "LNST kế hoạch",
+    "gia_tri": 318.4,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2026",
+    "nguon": [
+     "bdt0426",
+     "vnf1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−9% so với 2025",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 21815,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "vcci0526"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "Ước tính 01/2026 là 20.600 tỷ — xem đối chiếu",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế (ước)",
+    "gia_tri": 402,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "bpl0126"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "Số ước tính; +42%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế (ước)",
+    "gia_tri": 322,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "bpl0126"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "Số ước tính; +46%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "LNST thuộc cổ đông công ty mẹ",
+    "gia_tri": 258,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "vcci0526"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   }
+  ],
+  "can_doi": [
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 13165.2,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1126",
+     "vnb1126",
+     "vnf1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−1,9%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Nợ phải trả",
+    "gia_tri": 10228.5,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnb1126",
+     "vnf1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−4,9%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vốn chủ sở hữu",
+    "gia_tri": 2936.7,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnb1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vay và nợ thuê tài chính ngắn hạn",
+    "gia_tri": 6944.7,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1126",
+     "vnb1126",
+     "vnf1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tiền và tương đương tiền",
+    "gia_tri": 1063,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnf1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−28% (đầu năm 1.474)",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Đầu tư nắm giữ đến ngày đáo hạn ngắn hạn",
+    "gia_tri": 2963,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnf1126"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn\"; −27% (đầu năm hơn 4.035)",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Phải thu ngắn hạn",
+    "gia_tri": 5410.2,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1126",
+     "vnb1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+17,8%; 41% tổng tài sản; dự phòng khó đòi 326,8 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Hàng tồn kho (ròng)",
+    "gia_tri": 1898.5,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+16,4%; giá gốc gần 1.963, dự phòng 64,5 (VnBusiness)",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chứng khoán kinh doanh",
+    "gia_tri": 508.4,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1126",
+     "vnf1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Đầu năm 332,6; dự phòng 69,44 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 13944.9,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "ndt0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+3,9%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tiền và tương đương tiền",
+    "gia_tri": 1679.1,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "ndt0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tiền gửi ngắn hạn",
+    "gia_tri": 2510.4,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "ndt0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vay ngắn hạn",
+    "gia_tri": 6805.2,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "ndt0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−3,5% từ đầu năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 13510,
+    "don_vi": "tỷ đồng",
+    "ky": "31/03/2026",
+    "nguon": [
+     "bpl0426"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn\"",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Nợ phải trả",
+    "gia_tri": 10802,
+    "don_vi": "tỷ đồng",
+    "ky": "31/03/2026",
+    "nguon": [
+     "bpl0426"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vốn chủ sở hữu",
+    "gia_tri": 2707,
+    "don_vi": "tỷ đồng",
+    "ky": "31/03/2026",
+    "nguon": [
+     "bpl0426"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "LNST chưa phân phối 571,9 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vay ngắn hạn",
+    "gia_tri": 7222,
+    "don_vi": "tỷ đồng",
+    "ky": "31/03/2026",
+    "nguon": [
+     "bpl0426"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+167 tỷ từ đầu năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vay và nợ thuê tài chính ngắn hạn",
+    "gia_tri": 7055.2,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "vnb1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tiền và tương đương tiền",
+    "gia_tri": 1474,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "vnf1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   }
+  ],
+  "tinh_ra": [
+   {
+    "chi_tieu": "Nợ phải trả / vốn chủ sở hữu",
+    "cong_thuc": "10.228,5 / 2.936,7",
+    "ket_qua": 3.48,
+    "don_vi": "lần",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnb1126"
+    ],
+    "tin_cay": "cao"
+   },
+   {
+    "chi_tieu": "Vay ngắn hạn / vốn chủ sở hữu",
+    "cong_thuc": "6.944,7 / 2.936,7",
+    "ket_qua": 2.36,
+    "don_vi": "lần",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnb1126",
+     "bpl1126"
+    ],
+    "tin_cay": "cao"
+   },
+   {
+    "chi_tieu": "Vay ngắn hạn / tổng tài sản",
+    "cong_thuc": "6.944,7 / 13.165,2",
+    "ket_qua": 52.8,
+    "don_vi": "%",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnb1126"
+    ],
+    "tin_cay": "cao"
+   },
+   {
+    "chi_tieu": "Biên lợi nhuận gộp",
+    "cong_thuc": "439,72 / 7.267,92",
+    "ket_qua": 6.05,
+    "don_vi": "%",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1126"
+    ],
+    "tin_cay": "cao"
+   },
+   {
+    "chi_tieu": "Tỷ lệ hoàn thành kế hoạch LNST",
+    "cong_thuc": "305,57 / 318,4",
+    "ket_qua": 96,
+    "don_vi": "%",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1126",
+     "bdt0426"
+    ],
+    "tin_cay": "cao"
+   },
+   {
+    "chi_tieu": "Tỷ lệ hoàn thành kế hoạch doanh thu",
+    "cong_thuc": "20.347,98 / 23.000",
+    "ket_qua": 88.5,
+    "don_vi": "%",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1126",
+     "bdt0426"
+    ],
+    "tin_cay": "cao"
+   }
+  ]
+ },
+ "hoat_dong": [
+  {
+   "chi_tieu": "Dòng tiền kinh doanh thuần",
+   "gia_tri": -1492.6,
+   "don_vi": "tỷ đồng",
+   "ky": "9T/2026",
+   "nguon": [
+    "bpl1126",
+    "vnb1126"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Cùng kỳ −1.323; đầu tư +1.207,7; tài chính −126,2",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Kế hoạch đầu tư",
+   "gia_tri": 2200,
+   "don_vi": "tỷ đồng",
+   "ky": "Năm 2026",
+   "nguon": [
+    "bdt0426",
+    "vcci0526"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Vào 3 công ty hạ tầng cấp thoát nước cùng Gelex",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Tổng vốn 3 dự án BT xử lý nước thải",
+   "gia_tri": 36700,
+   "don_vi": "tỷ đồng",
+   "ky": "05/2026",
+   "nguon": [
+    "vcci0526",
+    "bdt0426"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Tổng dự án; phần vốn PET chỉ là một phần",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Cổ phiếu chào bán cho cổ đông hiện hữu (kế hoạch)",
+   "gia_tri": 106.7,
+   "don_vi": "triệu cổ phiếu",
+   "ky": "Năm 2026",
+   "nguon": [
+    "bdt0426",
+    "vcci0526"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Tỷ lệ 1:1, giá 10.000 đồng, khoảng 1.067 tỷ; dự kiến quý IV/2026",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Cổ phiếu phát hành trả cổ tức và thưởng",
+   "gia_tri": 48,
+   "don_vi": "triệu cổ phiếu",
+   "ky": "07/2026",
+   "nguon": [
+    "bpl0726",
+    "inv0426"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "\"Khoảng\"; cổ tức 5% (5,3 triệu) và thưởng 40% (42,7 triệu)",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Doanh thu phân phối viễn thông – điện tử",
+   "gia_tri": 14341,
+   "don_vi": "tỷ đồng",
+   "ky": "Năm 2024",
+   "nguon": [
+    "bctn24"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Khoảng 83% doanh thu thuần",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Doanh thu kế hoạch PSD",
+   "gia_tri": 9000,
+   "don_vi": "tỷ đồng",
+   "ky": "Năm 2026",
+   "nguon": [
+    "bpl0426psd"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "+11%; LNST kế hoạch 144 tỷ",
+   "cach_tinh": ""
+  }
+ ],
+ "su_kien": [
+  {
+   "ngay": "2025-12",
+   "noi_dung": "Petrovietnam bán toàn bộ 24,9 triệu cổ phiếu (23,21%) qua đấu giá, thu khoảng 900 tỷ",
+   "loai": "thoai_von",
+   "nguon": [
+    "bpl0126",
+    "inv0426"
+   ]
+  },
+  {
+   "ngay": "2026-02-13",
+   "noi_dung": "HĐQT duyệt góp vốn lập ba công ty hạ tầng cùng Gelex (51%, 41%, 41%)",
+   "loai": "dau_tu",
+   "nguon": [
+    "bpl0226"
+   ]
+  },
+  {
+   "ngay": "2026-04-24",
+   "noi_dung": "ĐHĐCĐ 2026: kế hoạch doanh thu 23.000 tỷ, LNST 318,4 tỷ; đầu tư 2.200 tỷ vào hạ tầng nước; chào bán 106,7 triệu cổ phiếu",
+   "loai": "quan_tri",
+   "nguon": [
+    "bdt0426",
+    "vcci0526"
+   ]
+  },
+  {
+   "ngay": "2026-04-29",
+   "noi_dung": "KQKD quý I: doanh thu hơn 6.129 tỷ (+53%), LNST 100,8 tỷ (gấp 2,2 lần)",
+   "loai": "ket_qua",
+   "nguon": [
+    "bpl0426"
+   ]
+  },
+  {
+   "ngay": "2026-06-04",
+   "noi_dung": "VietinBank Capital mua 9,35 triệu cổ phiếu, từ 4,96% lên 13,45%",
+   "loai": "co_dong",
+   "nguon": [
+    "bpl0726"
+   ]
+  },
+  {
+   "ngay": "2026-07-10",
+   "noi_dung": "Chốt quyền nhận khoảng 48 triệu cổ phiếu cổ tức 5% và thưởng 40%, vốn lên khoảng 1.553,6 tỷ",
+   "loai": "von",
+   "nguon": [
+    "bpl0726",
+    "bpl0826"
+   ]
+  },
+  {
+   "ngay": "2026-07-29",
+   "noi_dung": "HDCapital lên 18,74%; VietinBank Capital lên 19%",
+   "loai": "co_dong",
+   "nguon": [
+    "bpl0826",
+    "dnse0826"
+   ]
+  },
+  {
+   "ngay": "2026-07-31",
+   "noi_dung": "KQKD 6 tháng: doanh thu 13.097 tỷ (+50%), LNST 202 tỷ (+97%)",
+   "loai": "ket_qua",
+   "nguon": [
+    "ndt0726"
+   ]
+  },
+  {
+   "ngay": "2026-09-24",
+   "noi_dung": "VietinBank Capital bán 7,25 triệu cổ phiếu, xuống 14,31%",
+   "loai": "co_dong",
+   "nguon": [
+    "bpl0926"
+   ]
+  },
+  {
+   "ngay": "2026-11-01",
+   "noi_dung": "KQKD 9 tháng: doanh thu 20.348 tỷ (+43%), LNST 305,6 tỷ (+23,5%); dòng tiền kinh doanh âm 1.492,6 tỷ",
+   "loai": "ket_qua",
+   "nguon": [
+    "bpl1126",
+    "vnb1126"
+   ]
+  }
+ ],
+ "doi_chieu": [
+  {
+   "chi_tieu": "Kế hoạch 2026",
+   "cac_so": [
+    [
+     "doanh thu 22.567 tỷ, LNTT 379 tỷ (dự thảo)",
+     "Báo Pháp luật 01/2026",
+     "bpl0126"
+    ],
+    [
+     "doanh thu 23.000 tỷ, LNTT 398 tỷ, LNST 318,4 tỷ (ĐHĐCĐ)",
+     "VietnamFinance",
+     "vnf1126"
+    ]
+   ],
+   "ket_luan": "Số tháng 1 là dự thảo; dùng số ĐHĐCĐ thông qua."
+  },
+  {
+   "chi_tieu": "Doanh thu năm 2025",
+   "cac_so": [
+    [
+     "khoảng 20.600 tỷ (ước)",
+     "Báo Pháp luật",
+     "bpl0126"
+    ],
+    [
+     "21.815 tỷ",
+     "VCCI",
+     "vcci0526"
+    ]
+   ],
+   "ket_luan": "Số 20.600 là ước tính đầu năm; 21.815 có thể là tổng doanh thu. Chưa có số kiểm toán từ nguồn đã đọc."
+  },
+  {
+   "chi_tieu": "Hàng tồn kho 30/09/2026",
+   "cac_so": [
+    [
+     "1.898,5 tỷ",
+     "Báo Pháp luật",
+     "bpl1126"
+    ],
+    [
+     "gần 1.963 tỷ, dự phòng 64,5 tỷ",
+     "VnBusiness",
+     "vnb1126"
+    ]
+   ],
+   "ket_luan": "1.963 − 64,5 ≈ 1.898,5: một bên là giá gốc, một bên là số ròng. Khớp nhau."
+  },
+  {
+   "chi_tieu": "Tỷ lệ VietinBank Capital cuối quý III",
+   "cac_so": [
+    [
+     "14,31% (sau giao dịch 24/09)",
+     "Báo Pháp luật",
+     "bpl0926"
+    ],
+    [
+     "14,26%",
+     "VietnamFinance",
+     "vnf1126"
+    ]
+   ],
+   "ket_luan": "Lệch nhỏ, có thể do mẫu số; dùng 14,31% theo thông báo giao dịch."
+  },
+  {
+   "chi_tieu": "Tỷ lệ HDCapital",
+   "cac_so": [
+    [
+     "16,7% (04/2026)",
+     "Báo Đầu tư",
+     "bdt0426"
+    ],
+    [
+     "18,74% (29/07/2026)",
+     "Báo Pháp luật",
+     "bpl0826"
+    ],
+    [
+     "18,67% cuối quý III",
+     "VietnamFinance",
+     "vnf1126"
+    ]
+   ],
+   "ket_luan": "Tăng sau giao dịch 29/07; lệch 18,74/18,67 có thể do mẫu số. Dùng 18,74%."
+  },
+  {
+   "chi_tieu": "Cộng các quý 2026",
+   "cac_so": [
+    [
+     "6T 13.096,9 + Q3 7.267,92 = 20.364,8 tỷ doanh thu",
+     "Nhà Đầu tư",
+     "ndt0726"
+    ],
+    [
+     "9T 20.347,98 tỷ",
+     "Báo Pháp luật",
+     "bpl1126"
+    ]
+   ],
+   "ket_luan": "Lệch khoảng 17 tỷ doanh thu; LNST 6T 202,08 + Q3 109,1 = 311,2 tỷ, lớn hơn 9T 305,57 tỷ. Có thể số bán niên đã được điều chỉnh sau soát xét; chưa rõ."
+  }
+ ],
+ "chua_co": [
+  "Lợi nhuận trước thuế quý III, 9T/2026; LNST cổ đông mẹ theo quý 2026.",
+  "KQKD năm 2025 đã kiểm toán (doanh thu, LNST hợp nhất); số dùng là ước tính và số VCCI.",
+  "Tỷ lệ sở hữu năm 2026 của PET tại PSD và các công ty con khác (số dùng là Báo cáo thường niên 2024).",
+  "Danh sách HĐQT đầy đủ nhiệm kỳ hiện tại; tên mới nếu đã đổi tên.",
+  "Nợ vay dài hạn và trái phiếu (nếu có).",
+  "Kết quả đợt chào bán 106,7 triệu cổ phiếu dự kiến quý IV/2026."
+ ],
+ "rui_ro": [
+  {
+   "muc": "Dòng tiền kinh doanh âm kéo dài",
+   "noi_dung": "Dòng tiền kinh doanh 9 tháng âm khoảng 1.493 tỷ dù có lãi, do phải thu và tồn kho tăng, phải trả giảm.",
+   "nguon": [
+    "vnb1126",
+    "bpl1126"
+   ]
+  },
+  {
+   "muc": "Chi phí lãi vay tăng mạnh",
+   "noi_dung": "Chi phí lãi vay 9 tháng 339,5 tỷ (+73%); chênh lệch thu chi tài chính chuyển từ dương khoảng 120 tỷ sang âm khoảng 147 tỷ.",
+   "nguon": [
+    "vnb1126",
+    "vnf1126"
+   ]
+  },
+  {
+   "muc": "Đòn bẩy và vay ngắn hạn lớn",
+   "noi_dung": "Nợ phải trả khoảng 3,5 lần vốn chủ; vay ngắn hạn khoảng 2,4 lần vốn chủ.",
+   "nguon": [
+    "vnb1126",
+    "bpl1126"
+   ]
+  },
+  {
+   "muc": "Đầu tư chứng khoán",
+   "noi_dung": "Chứng khoán kinh doanh tăng lên khoảng 508 tỷ, dự phòng hơn 69 tỷ; danh mục cuối 2025 tập trung vào hệ sinh thái Gelex (VIX chiếm 57% giá gốc).",
+   "nguon": [
+    "vnf1126",
+    "vcci0526"
+   ]
+  },
+  {
+   "muc": "Mảng hạ tầng mới, vốn lớn",
+   "noi_dung": "Tham gia ba dự án BT xử lý nước thải tổng khoảng 36.700 tỷ, ngoài ngành truyền thống; liên doanh dự kiến vay ngân hàng.",
+   "nguon": [
+    "vcci0526",
+    "inv0426",
+    "bdt0426"
+   ]
+  },
+  {
+   "muc": "Pha loãng cổ phiếu",
+   "noi_dung": "Sau khi phát hành khoảng 48 triệu cổ phiếu, công ty còn kế hoạch chào bán 106,7 triệu cổ phiếu tỷ lệ 1:1.",
+   "nguon": [
+    "bpl0726",
+    "bdt0426"
+   ]
+  }
+ ],
+ "gioi_thieu": "Doanh nghiệp phân phối và dịch vụ, nguyên là đơn vị của Tập đoàn Dầu khí Việt Nam. Mảng chính là phân phối điện thoại, máy tính và thiết bị điện tử (khoảng 83% doanh thu năm 2024), thêm cung ứng vật tư, hậu cần, dịch vụ đời sống, quản lý tòa nhà và hóa dầu. Petrovietnam thoái hết 23,21% vốn tháng 12/2025; năm 2026 hai cổ đông lớn là HD Capital và VietinBank Capital. Công ty góp vốn cùng Gelex vào ba pháp nhân hạ tầng xử lý nước. Lợi nhuận sau thuế 9 tháng 2026 đạt 305,6 tỷ đồng (96% kế hoạch) nhưng dòng tiền kinh doanh âm gần 1.493 tỷ.",
+ "kiem_soat": {
+  "nhom": [
+   "hdcap"
+  ],
+  "ten_nhom": "HDCapital (cổ đông lớn nhất)",
+  "chu_thich_co_dong": "HDCapital theo giao dịch 29/07/2026; VietinBank Capital theo giao dịch 24/09/2026.",
+  "nguon_co_dong": [
+   "bpl0826",
+   "bpl0926"
+  ],
+  "ghi_chu": "Sau khi Petrovietnam thoái hết 23,21% (12/2025), không còn cổ đông nhà nước chi phối. Hai quỹ HDCapital (18,74%) và VietinBank Capital (14,31%) cộng khoảng 33%; khoảng 67% còn lại là cổ đông khác. Chưa có nguồn nêu cổ đông cá nhân lớn.",
+  "nguon": [
+   "bdt0426",
+   "bpl0826",
+   "bpl0926",
+   "vnf1126"
+  ]
+ },
+ "no_vay": {
+  "tieu_de": "Nợ vay",
+  "chu_thich": "Vay ngắn hạn khoảng 6.945 tỷ đồng (30/09/2026), khoảng 2,4 lần vốn chủ và hơn 50% tổng nguồn vốn, chủ yếu tài trợ vốn lưu động phân phối. Chi phí lãi vay 9 tháng tăng 73%; dòng tiền kinh doanh âm khoảng 1.493 tỷ.",
+  "co_cau": {
+   "ky": "30/09/2026",
+   "chu_thich": "Theo BCTC quý III/2026 do báo chí thuật lại; chủ nợ theo BCTC bán niên 2026.",
+   "nguon": [
+    "vnb1126",
+    "vnf1126",
+    "ndt0726"
+   ],
+   "dong": [
+    [
+     "Vay và nợ thuê tài chính ngắn hạn 30/09/2026",
+     "6.944,7 tỷ (đầu năm 7.055,2)",
+     [
+      "vnb1126",
+      "bpl1126"
+     ],
+     "cao",
+     true
+    ],
+    [
+     "Chi phí lãi vay 9T/2026",
+     "339,5 tỷ (+73,2%)",
+     [
+      "vnb1126"
+     ],
+     "cao",
+     true
+    ],
+    [
+     "Vay BIDV 30/06/2026",
+     "1.841 tỷ",
+     [
+      "ndt0726"
+     ],
+     "cao",
+     false
+    ],
+    [
+     "Vay Vietcombank 30/06/2026",
+     "1.812 tỷ",
+     [
+      "ndt0726"
+     ],
+     "cao",
+     false
+    ],
+    [
+     "Vay MSB 30/06/2026",
+     "1.136 tỷ",
+     [
+      "ndt0726"
+     ],
+     "cao",
+     false
+    ],
+    [
+     "Dòng tiền kinh doanh 9T/2026",
+     "−1.492,6 tỷ",
+     [
+      "bpl1126",
+      "vnb1126"
+     ],
+     "cao",
+     true
+    ]
+   ],
+   "ghi": "Nợ vay dài hạn chưa có số; các nguồn chỉ nêu vay ngắn hạn."
+  },
+  "chu_thich_tp": "Chưa thấy nguồn nêu trái phiếu do PET phát hành đang lưu hành.",
+  "nguon_tp": [],
+  "trai_phieu": []
+ }
+}

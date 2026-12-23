@@ -1,0 +1,1549 @@
+{
+ "phien_ban": "2026-12-22",
+ "ten": "CTCP Tập đoàn PC1",
+ "ma": "PC1",
+ "san": "HOSE",
+ "luu_y": "Chỉ dùng thông tin đã công bố công khai. Không phải khuyến nghị đầu tư.",
+ "nguon": {
+  "dsc1126": {
+   "ten": "Chứng khoán DSC — PC1 (Q3/2026): Chờ tín hiệu từ mảng điện và bộ máy lãnh đạo mới",
+   "ngay": "30/11/2026",
+   "url": "https://www.dsc.com.vn/bao-cao-phan-tich/pc1_capnhat26q3",
+   "loai": "Công ty chứng khoán"
+  },
+  "cafef1226": {
+   "ten": "CafeF — Nhóm CII nâng sở hữu tại PC1 lên hơn 15% vốn",
+   "ngay": "05/12/2026",
+   "url": "https://cafef.vn/nhom-cii-nang-so-huu-tai-pc1-len-hon-15-von-188261205114015861.chn",
+   "loai": "Báo chí"
+  },
+  "bpl1226": {
+   "ten": "Báo Pháp luật — Hạ tầng Kỹ thuật TP.HCM (CII) muốn nâng sở hữu tại Tập đoàn PC1 lên 20,1%",
+   "ngay": "08/12/2026",
+   "url": "https://doanhnhan.baophapluat.vn/ha-tang-ky-thuat-tp-hcm-cii-muon-nang-so-huu-tai-tap-doan-pc1-len-20-1.md",
+   "loai": "Báo chí"
+  },
+  "bpl1126": {
+   "ten": "Báo Pháp luật — Tập đoàn PC1 đính chính nhầm lẫn tại báo cáo thường niên, lợi nhuận 9 tháng vẫn tăng 27%",
+   "ngay": "07/11/2026",
+   "url": "https://doanhnhan.baophapluat.vn/tap-doan-pc1-pc1-dinh-chinh-nham-lan-tai-bao-cao-thuong-nien-loi-nhuan-9-thang-van-tang-vot-27.md",
+   "loai": "Báo chí"
+  },
+  "h24m1126": {
+   "ten": "24hMoney — \"Ông lớn\" ngành điện gánh nợ 10.880 tỷ",
+   "ngay": "01/11/2026",
+   "url": "https://24hmoney.vn/news/ong-lon-nganh-dien-ganh-no-10-880-ty-c1a2852923.html",
+   "loai": "Tổng hợp thị trường"
+  },
+  "vnf1026": {
+   "ten": "VietnamFinance — Doanh thu quý III \"bốc hơi\" gần 660 tỷ đồng, PC1 vẫn báo lãi tăng",
+   "ngay": "30/10/2026",
+   "url": "https://vietnamfinance.vn/doanh-thu-quy-iii-boc-hoi-gan-660-ty-dong-pc1-van-bao-lai-tang-d152923.html",
+   "loai": "Báo chí"
+  },
+  "cafef1026": {
+   "ten": "CafeF — Doanh nghiệp có nữ chủ tịch sinh năm 1999 làm ăn ra sao trong quý 3/2026",
+   "ngay": "30/10/2026",
+   "url": "https://cafef.vn/doanh-nghiep-co-nu-chu-tich-sinh-nam-1999-lam-an-ra-sao-trong-quy-32026-188261030151550142.chn",
+   "loai": "Báo chí"
+  },
+  "cafef1026b": {
+   "ten": "CafeF — PC1 chốt ngày chia cổ tức tỷ lệ 15%, nhóm CII nhận về bao nhiêu?",
+   "ngay": "20/10/2026",
+   "url": "https://cafef.vn/pc1-chot-ngay-chia-co-tuc-ty-le-15-nhom-cii-nhan-ve-bao-nhieu-188261020094517309.chn",
+   "loai": "Báo chí"
+  },
+  "vne0926": {
+   "ten": "VnEconomy — PC1 hoàn tất mua lại 900 tỷ trái phiếu trước hạn",
+   "ngay": "15/09/2026",
+   "url": "https://vneconomy.vn/pc1-hoan-tat-mua-lai-900-ty-trai-phieu-truoc-han.htm",
+   "loai": "Báo chí"
+  },
+  "sb0826": {
+   "ten": "Stockbiz (Người đưa tin) — Nhóm CII nâng sở hữu tại PC1 lên hơn 12%",
+   "ngay": "16/08/2026",
+   "url": "https://stockbiz.vn/tin-tuc/nhom-cii-nang-so-huu-tai-pc1-len-hon-12/41450731",
+   "loai": "Tổng hợp thị trường"
+  },
+  "dnse0826": {
+   "ten": "DNSE — PC1 bổ nhiệm thêm Phó Tổng Giám đốc sau biến cố thượng tầng",
+   "ngay": "06/08/2026",
+   "url": "https://www.dnse.com.vn/senses/tin-tuc/pc1-bo-nhiem-them-pho-tong-giam-doc-sau-bien-co-thuong-tang-35261034",
+   "loai": "Tổng hợp thị trường"
+  },
+  "shs0826": {
+   "ten": "Chứng khoán SHS — PC1: Cập nhật KQKD quý 2/2026",
+   "ngay": "05/08/2026",
+   "url": "https://s3-storage.shs.com.vn/shs-website/PC_1_Cap_nhat_KQKD_Quy_2_2026_a496e6427b.pdf",
+   "loai": "Công ty chứng khoán"
+  },
+  "cafef0726": {
+   "ten": "CafeF — Không chỉ có chủ tịch 27 tuổi, PC1 vừa bổ nhiệm Tổng giám đốc sinh năm 1991",
+   "ngay": "28/07/2026",
+   "url": "https://cafef.vn/khong-chi-co-chu-tich-27-tuoi-pc1-vua-bo-nhiem-tong-giam-doc-sinh-nam-1991-188260728143723128.chn",
+   "loai": "Báo chí"
+  },
+  "sb0726": {
+   "ten": "Stockbiz (Nhịp sống thị trường) — PC1: Cổ đông lớn tiếp tục hành động sau khi đổi chủ tịch",
+   "ngay": "27/07/2026",
+   "url": "https://stockbiz.vn/tin-tuc/pc1-co-dong-lon-tiep-tuc-hanh-dong-sau-khi-doi-chu-tich/41139626",
+   "loai": "Tổng hợp thị trường"
+  },
+  "bpl0726": {
+   "ten": "Báo Pháp luật — VietinBank Capital và nhóm CII trở thành cổ đông lớn tại PC1 trước thềm đại hội bất thường",
+   "ngay": "15/07/2026",
+   "url": "https://doanhnhan.baophapluat.vn/vietinbank-capital-va-nhom-cii-tro-thanh-co-dong-lon-tai-pc1-truoc-them-dai-hoi-bat-thuong.html",
+   "loai": "Báo chí"
+  },
+  "nqs0726": {
+   "ten": "Người Quan sát — UBCKNN ra quyết định buộc PC1 thu hồi lô trái phiếu 900 tỷ đồng",
+   "ngay": "04/07/2026",
+   "url": "https://nguoiquansat.vn/ubcknn-ra-quyet-dinh-buoc-pc1-thu-hoi-lo-trai-phieu-900-ty-dong-301945.html",
+   "loai": "Báo chí"
+  },
+  "vne0526": {
+   "ten": "VnEconomy — PC1 ra báo cáo tài chính, lợi nhuận quý 1/2026 tăng 86%",
+   "ngay": "20/05/2026",
+   "url": "https://vneconomy.vn/pc1-ra-bao-cao-tai-chinh-loi-nhuan-quy-12026-tang-86.htm",
+   "loai": "Báo chí"
+  },
+  "tt0526": {
+   "ten": "Tuổi Trẻ — Khởi tố, bắt tạm giam Chủ tịch, Tổng giám đốc Tập đoàn PC1 cùng nhiều cá nhân khác",
+   "ngay": "16/05/2026",
+   "url": "https://tuoitre.vn/khoi-to-bat-tam-giam-chu-tich-tong-giam-doc-tap-doan-pc1-cung-nhieu-ca-nhan-khac-20260516220522039.htm",
+   "loai": "Báo chí"
+  },
+  "vnb0426": {
+   "ten": "VnBusiness — \"Cú lao dốc\" của cổ phiếu doanh nghiệp hàng đầu ngành điện",
+   "ngay": "24/04/2026",
+   "url": "https://vnbusiness.vn/cu-lao-doc-cua-co-phieu-doanh-nghiep-hang-dau-nganh-dien.html",
+   "loai": "Báo chí"
+  },
+  "bpl0426": {
+   "ten": "Báo Pháp luật — Tập đoàn PC1 đặt mục tiêu kinh doanh năm 2026 thận trọng, muốn phát hành 148 triệu cổ phiếu để tăng vốn",
+   "ngay": "01/04/2026",
+   "url": "https://doanhnhan.baophapluat.vn/tap-doan-pc1-pc1-dat-muc-tieu-kinh-doanh-nam-2026-than-trong-muon-phat-hanh-148-trieu-co-phieu-de-tang-von.html",
+   "loai": "Báo chí"
+  },
+  "bpl0226": {
+   "ten": "Báo Pháp luật — Nhiều lĩnh vực tăng trưởng mạnh, Tập đoàn PC1 báo lãi sau thuế năm 2025 vượt 1.300 tỷ đồng",
+   "ngay": "02/02/2026",
+   "url": "https://doanhnhan.baophapluat.vn/nhieu-linh-vuc-tang-truong-manh-tap-doan-pc1-pc1-bao-lai-sau-thue-nam-2025-vuot-1-300-ty-dong.html",
+   "loai": "Báo chí"
+  },
+  "vs1226": {
+   "ten": "Vietstock — Hồ sơ doanh nghiệp PC1",
+   "ngay": "12/2026",
+   "url": "https://finance.vietstock.vn/PC1/ho-so-doanh-nghiep.htm",
+   "loai": "Tổng hợp thị trường"
+  }
+ },
+ "thuc_the": [
+  {
+   "id": "pc1",
+   "ten": "CTCP Tập đoàn PC1",
+   "loai": "holding",
+   "ma": "PC1",
+   "san": "HOSE",
+   "nganh": "Xây lắp điện, năng lượng",
+   "ngan": "Tập đoàn PC1",
+   "trungtam": true,
+   "mo_ta": "Vốn điều lệ gần 4.113 tỷ đồng, lên khoảng 4.730 tỷ sau đợt trả cổ tức cổ phiếu 15% (chốt 05/11/2026). Tổng tài sản 23.962 tỷ (30/09/2026). Khoảng 29.052 cổ đông."
+  },
+  {
+   "id": "tvt",
+   "ten": "Trịnh Văn Tuấn",
+   "loai": "ca_nhan",
+   "vai": "Nguyên Chủ tịch HĐQT",
+   "mo_ta": "Cổ đông cá nhân lớn nhất."
+  },
+  {
+   "id": "tkl",
+   "ten": "Trịnh Khánh Linh",
+   "loai": "ca_nhan",
+   "vai": "Chủ tịch HĐQT (từ 24/07/2026)"
+  },
+  {
+   "id": "lvd",
+   "ten": "Lê Văn Dũng",
+   "loai": "ca_nhan",
+   "vai": "Tổng Giám đốc (từ 30/07/2026)"
+  },
+  {
+   "id": "hmv",
+   "ten": "Hoàng Mạnh Vũ",
+   "loai": "ca_nhan",
+   "vai": "Phó Tổng Giám đốc (từ 10/08/2026)",
+   "an_vai": true
+  },
+  {
+   "id": "pnh",
+   "ten": "Phan Ngọc Hiếu",
+   "loai": "ca_nhan",
+   "vai": "Phó Chủ tịch HĐQT",
+   "an_vai": true
+  },
+  {
+   "id": "cii",
+   "ten": "CTCP Đầu tư Hạ tầng Kỹ thuật TP.HCM",
+   "loai": "holding",
+   "ma": "CII",
+   "san": "HOSE",
+   "ngan": "CII",
+   "vai": "Cổ đông lớn (nhóm 15,02%)",
+   "nganh": "Hạ tầng giao thông, BOT"
+  },
+  {
+   "id": "cii_inv",
+   "ten": "Công ty TNHH Thương mại Đầu tư CII",
+   "loai": "cong_ty",
+   "ngan": "CII Invest",
+   "vai": "Công ty con của CII"
+  },
+  {
+   "id": "vtbc",
+   "ten": "Công ty TNHH MTV Quản lý Quỹ Ngân hàng TMCP Công thương Việt Nam",
+   "loai": "cong_ty",
+   "ngan": "VietinBank Capital",
+   "vai": "Cổ đông lớn (7,54%)"
+  },
+  {
+   "id": "wp",
+   "ten": "CTCP Western Pacific",
+   "loai": "cong_ty",
+   "ngan": "Western Pacific"
+  },
+  {
+   "id": "tanphat",
+   "ten": "CTCP Khoáng sản Tấn Phát",
+   "loai": "cong_ty",
+   "ngan": "Khoáng sản Tấn Phát",
+   "vai": "Mỏ niken – đồng Tấn Phát (Cao Bằng)"
+  },
+  {
+   "id": "ct2",
+   "ten": "CTCP Đầu tư Bất động sản CT2",
+   "loai": "cong_ty",
+   "ngan": "BĐS CT2",
+   "vai": "Đã thoái vốn (2026)",
+   "an_vai": true
+  }
+ ],
+ "quan_he": [
+  {
+   "tu": "tvt",
+   "den": "pc1",
+   "loai": "so_huu",
+   "ty_le": 21.38,
+   "ngay": "04/2026",
+   "nguon": [
+    "vnb0426",
+    "bpl0726",
+    "vs1226"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Gần 87,94 triệu cổ phiếu (Vietstock, cập nhật 31/12/2025). Nhóm gia đình khoảng 24,24% theo VnBusiness 24/04/2026. Bà Trịnh Khánh Linh được ủy quyền đại diện quản lý số cổ phần này."
+  },
+  {
+   "tu": "tkl",
+   "den": "pc1",
+   "loai": "so_huu",
+   "ty_le": 0.97,
+   "ngay": "24/07/2026",
+   "nguon": [
+    "cafef1026"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "4 triệu cổ phiếu sở hữu trực tiếp khi được bầu Chủ tịch; ngoài ra đại diện quản lý gần 88 triệu cổ phiếu (21,38%)."
+  },
+  {
+   "tu": "tvt",
+   "den": "tkl",
+   "loai": "gia_dinh",
+   "ty_le": null,
+   "ngay": "24/07/2026",
+   "nguon": [
+    "cafef1026"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Con gái"
+  },
+  {
+   "tu": "cii_inv",
+   "den": "pc1",
+   "loai": "so_huu",
+   "ty_le": 8.86,
+   "ngay": "04/12/2026",
+   "nguon": [
+    "cafef1226",
+    "bpl1226",
+    "vs1226"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Hơn 41,9 triệu cổ phiếu sau khi mua 969.100 cổ phiếu phiên 04/12/2026. Bắt đầu thành cổ đông lớn từ 02/06/2026."
+  },
+  {
+   "tu": "cii",
+   "den": "pc1",
+   "loai": "so_huu",
+   "ty_le": 6.15,
+   "ngay": "04/12/2026",
+   "nguon": [
+    "cafef1226"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Hơn 29,1 triệu cổ phiếu. Cả nhóm CII hơn 71 triệu cổ phiếu (15,02%); HĐQT CII đặt chủ trương nâng lên 20,1%."
+  },
+  {
+   "tu": "cii",
+   "den": "cii_inv",
+   "loai": "so_huu",
+   "ty_le": null,
+   "ngay": "12/2026",
+   "nguon": [
+    "cafef1226",
+    "sb0826"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Nguồn gọi CII Invest là công ty con của CII; tỷ lệ chưa có số."
+  },
+  {
+   "tu": "vtbc",
+   "den": "pc1",
+   "loai": "so_huu",
+   "ty_le": 7.54,
+   "ngay": "09/07/2026",
+   "nguon": [
+    "bpl0726",
+    "sb0826",
+    "vs1226"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Mua 14,1 triệu cổ phiếu phiên 09/07/2026 (từ 4,11%), tổng 31 triệu cổ phiếu. Tỷ lệ tính trên vốn trước đợt cổ tức cổ phiếu 11/2026."
+  },
+  {
+   "tu": "tkl",
+   "den": "pc1",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "24/07/2026",
+   "nguon": [
+    "cafef0726",
+    "dnse0826",
+    "cafef1026"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Gia nhập PC1 tháng 04/2026 ở Ban Tài chính.",
+   "chuc": "Chủ tịch HĐQT"
+  },
+  {
+   "tu": "lvd",
+   "den": "pc1",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "30/07/2026",
+   "nguon": [
+    "dnse0826",
+    "cafef0726"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Thay ông Vũ Ánh Dương; trước phụ trách kế toán ở Ban Tài chính.",
+   "chuc": "Tổng Giám đốc, người đại diện theo pháp luật"
+  },
+  {
+   "tu": "hmv",
+   "den": "pc1",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "10/08/2026",
+   "nguon": [
+    "dnse0826"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Trước là Giám đốc Ban EPC.",
+   "chuc": "Phó Tổng Giám đốc"
+  },
+  {
+   "tu": "pnh",
+   "den": "pc1",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "12/2026",
+   "nguon": [
+    "vs1226"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Theo trang hồ sơ Vietstock; chưa thấy bài báo nêu ngày bầu.",
+   "chuc": "Phó Chủ tịch HĐQT"
+  },
+  {
+   "tu": "tvt",
+   "den": "pc1",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "16/05/2026",
+   "nguon": [
+    "tt0526",
+    "bpl1126"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Bị khởi tố, tạm giam để điều tra từ 05/2026; bà Trịnh Khánh Linh thay ghế Chủ tịch.",
+   "chuc": "Nguyên Chủ tịch HĐQT (đến 07/2026)"
+  },
+  {
+   "tu": "pc1",
+   "den": "wp",
+   "loai": "so_huu",
+   "ty_le": 30.08,
+   "ngay": "05/08/2026",
+   "nguon": [
+    "shs0826"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Theo báo cáo SHS."
+  },
+  {
+   "tu": "pc1",
+   "den": "tanphat",
+   "loai": "so_huu",
+   "ty_le": null,
+   "ngay": "05/08/2026",
+   "nguon": [
+    "shs0826",
+    "vs1226"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Công ty con khai thác mỏ niken – đồng Tấn Phát (600.000 tấn quặng thô/năm, Trafigura bao tiêu). SHS nói PC1 không nắm 100%; tỷ lệ chưa có số."
+  },
+  {
+   "tu": "pc1",
+   "den": "ct2",
+   "loai": "so_huu",
+   "ty_le": 0,
+   "ngay": "05/08/2026",
+   "nguon": [
+    "shs0826"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Đã thoái vốn, mang về khoảng 120 tỷ đồng lợi nhuận (6T/2026)."
+  }
+ ],
+ "tai_chinh": {
+  "chinh": [
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 6825.3,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "vnf1026",
+     "dsc1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−15,5%; 44% kế hoạch 15.618 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "LNST thuộc cổ đông công ty mẹ",
+    "gia_tri": 569,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "vnf1026",
+     "cafef1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+14,3% (cùng kỳ 498 tỷ)",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 23962,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnf1026",
+     "h24m1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Giảm khoảng 601 tỷ từ đầu năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Nợ vay và trái phiếu",
+    "gia_tri": 10880,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "h24m1126",
+     "vnf1026",
+     "cafef1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Khoảng 1,14 lần vốn chủ; giảm hơn 826 tỷ từ đầu năm",
+    "cach_tinh": ""
+   }
+  ],
+  "quy": [
+   {
+    "ky": "Q3/2025",
+    "gia_tri": 3278,
+    "nguon": [
+     "vnf1026"
+    ],
+    "ghi": "Số so sánh trong bài Q3/2026"
+   },
+   {
+    "ky": "Q1/2026",
+    "gia_tri": 2168,
+    "nguon": [
+     "vne0526"
+    ],
+    "ghi": "Gần +17%"
+   },
+   {
+    "ky": "Q2/2026",
+    "gia_tri": 2038,
+    "nguon": [
+     "shs0826"
+    ],
+    "ghi": "−30,6%"
+   },
+   {
+    "ky": "Q3/2026",
+    "gia_tri": 2619,
+    "nguon": [
+     "vnf1026",
+     "cafef1026"
+    ],
+    "ghi": "−20,1%"
+   }
+  ],
+  "kqkd": [
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 2619,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "vnf1026",
+     "cafef1026",
+     "h24m1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−20,1%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận gộp",
+    "gia_tri": 723.6,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "vnf1026",
+     "cafef1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+6%; biên gộp 27,6% (cùng kỳ 20,8%)",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu tài chính",
+    "gia_tri": 95,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "cafef1026"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Gần\"; +78%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chi phí lãi vay",
+    "gia_tri": 200,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "cafef1026"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn\"",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 474.7,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "vnf1026",
+     "dsc1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+6,5%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế (hợp nhất)",
+    "gia_tri": 416.4,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "vnf1026",
+     "cafef1026",
+     "h24m1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+5,6%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "LNST thuộc cổ đông công ty mẹ",
+    "gia_tri": 257.8,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "vnf1026",
+     "dsc1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−14,3% (cùng kỳ 300,9 tỷ); cổ đông thiểu số 158,6 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận gộp",
+    "gia_tri": 1659,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "vnf1026"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"; biên gộp khoảng 24,3%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu tài chính",
+    "gia_tri": 364.1,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "vnf1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Cùng kỳ 153,2 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chi phí lãi vay",
+    "gia_tri": 575.3,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "vnf1026",
+     "h24m1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Cùng kỳ 506,4 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 1037.4,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "vnf1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Khoảng +27,9%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế (hợp nhất)",
+    "gia_tri": 894,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "vnf1026",
+     "dsc1126",
+     "cafef1026"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Gần\"; +27%; 85% kế hoạch",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 4206,
+    "don_vi": "tỷ đồng",
+    "ky": "6T/2026",
+    "nguon": [
+     "shs0826"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−12,3%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 590,
+    "don_vi": "tỷ đồng",
+    "ky": "6T/2026",
+    "nguon": [
+     "shs0826"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "+61,6%; lệch số suy từ 9T trừ Q3 — xem đối chiếu",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế (hợp nhất)",
+    "gia_tri": 505,
+    "don_vi": "tỷ đồng",
+    "ky": "6T/2026",
+    "nguon": [
+     "shs0826"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "+63,1%; xem đối chiếu",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "LNST thuộc cổ đông công ty mẹ",
+    "gia_tri": 333,
+    "don_vi": "tỷ đồng",
+    "ky": "6T/2026",
+    "nguon": [
+     "shs0826"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "+68,7%; xem đối chiếu",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế (hợp nhất)",
+    "gia_tri": 235,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "shs0826"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+43%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "LNST thuộc cổ đông công ty mẹ",
+    "gia_tri": 152,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "shs0826"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+6,8%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu tài chính",
+    "gia_tri": 184,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1/2026",
+    "nguon": [
+     "vne0526"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Gấp 5 lần, nhờ thanh lý khoản đầu tư vào công ty liên kết",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế (hợp nhất)",
+    "gia_tri": 270,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1/2026",
+    "nguon": [
+     "vne0526"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Gần\"; +86%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu kế hoạch",
+    "gia_tri": 15618,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2026",
+    "nguon": [
+     "bpl0426",
+     "vnb0426"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+19%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "LNST kế hoạch (hợp nhất)",
+    "gia_tri": 1056,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2026",
+    "nguon": [
+     "bpl0426",
+     "vnb0426"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"; −22%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 13000,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "bpl0226"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Trên\"; +30%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế (hợp nhất)",
+    "gia_tri": 1365,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "bpl0226"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Gần\"; +92%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận gộp",
+    "gia_tri": 1066,
+    "don_vi": "tỷ đồng",
+    "ky": "Q4/2025",
+    "nguon": [
+     "bpl0226"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+77%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế (hợp nhất)",
+    "gia_tri": 660,
+    "don_vi": "tỷ đồng",
+    "ky": "Q4/2025",
+    "nguon": [
+     "bpl0226"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Gấp 5 lần cùng kỳ; doanh thu quý lần đầu trên 5.000 tỷ",
+    "cach_tinh": ""
+   }
+  ],
+  "can_doi": [
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 23962,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnf1026",
+     "h24m1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Ngắn hạn 10.731 tỷ, dài hạn 13.231 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Nợ phải trả",
+    "gia_tri": 14422,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnf1026",
+     "cafef1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Đầu năm 15.685 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vốn chủ sở hữu",
+    "gia_tri": 9539,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnf1026",
+     "h24m1126"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"; +662 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Nợ vay và trái phiếu",
+    "gia_tri": 10880,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "h24m1126",
+     "vnf1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Giảm hơn 826 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tiền và tương đương tiền",
+    "gia_tri": 2490,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnf1026"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"; −1.329 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Đầu tư tài chính ngắn hạn",
+    "gia_tri": 2511,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnf1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Đầu năm 1.713 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Hàng tồn kho",
+    "gia_tri": 1420,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "cafef1026"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn\"; gần như không đổi",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Xây dựng cơ bản dở dang",
+    "gia_tri": 1622,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnf1026",
+     "cafef1026"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"; +472 tỷ (thủy điện Bảo Lạc A, Thượng Hà, KCN Nomura 2)",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 24564,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "bpl0226"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn\"; +17%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vốn chủ sở hữu",
+    "gia_tri": 8888,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "bpl0226"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn\"",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vay nợ tài chính",
+    "gia_tri": 11700,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "bpl0226"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn\"; +925 tỷ trong năm",
+    "cach_tinh": ""
+   }
+  ],
+  "tinh_ra": [
+   {
+    "chi_tieu": "Nợ vay và trái phiếu / vốn chủ sở hữu",
+    "cong_thuc": "10.880 / 9.539",
+    "ket_qua": 1.14,
+    "don_vi": "lần",
+    "ky": "30/09/2026",
+    "nguon": [
+     "h24m1126",
+     "vnf1026"
+    ],
+    "tin_cay": "trung_binh"
+   },
+   {
+    "chi_tieu": "Nợ phải trả / tổng tài sản",
+    "cong_thuc": "14.422 / 23.962",
+    "ket_qua": 60.2,
+    "don_vi": "%",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnf1026"
+    ],
+    "tin_cay": "cao"
+   },
+   {
+    "chi_tieu": "Tỷ lệ hoàn thành kế hoạch LNST",
+    "cong_thuc": "894 / 1.056",
+    "ket_qua": 84.7,
+    "don_vi": "%",
+    "ky": "9T/2026",
+    "nguon": [
+     "vnf1026",
+     "bpl0426"
+    ],
+    "tin_cay": "trung_binh"
+   },
+   {
+    "chi_tieu": "Tỷ lệ hoàn thành kế hoạch doanh thu",
+    "cong_thuc": "6.825,3 / 15.618",
+    "ket_qua": 43.7,
+    "don_vi": "%",
+    "ky": "9T/2026",
+    "nguon": [
+     "vnf1026",
+     "bpl0426"
+    ],
+    "tin_cay": "cao"
+   },
+   {
+    "chi_tieu": "LNST hợp nhất 6T/2026 suy ra",
+    "cong_thuc": "894 − 416,4",
+    "ket_qua": 477.6,
+    "don_vi": "tỷ đồng",
+    "ky": "6T/2026",
+    "nguon": [
+     "vnf1026"
+    ],
+    "tin_cay": "trung_binh"
+   },
+   {
+    "chi_tieu": "LNST cổ đông mẹ 6T/2026 suy ra",
+    "cong_thuc": "569 − 257,8",
+    "ket_qua": 311.2,
+    "don_vi": "tỷ đồng",
+    "ky": "6T/2026",
+    "nguon": [
+     "vnf1026"
+    ],
+    "tin_cay": "trung_binh"
+   }
+  ],
+  "mang": {
+   "ky": "Q3/2026",
+   "ten_loi": "Lãi gộp",
+   "chu_thich": "Doanh thu và lãi gộp theo mảng, tỷ đồng; tăng là doanh thu so cùng kỳ. Bán điện chiếm khoảng 47% lãi gộp.",
+   "nguon": [
+    "vnf1026",
+    "h24m1126"
+   ],
+   "ghi": "Lãi gộp sản xuất công nghiệp chưa có số. Biên gộp tự tính.",
+   "rows": [
+    {
+     "mang": "Xây lắp điện, hạ tầng KCN",
+     "doanh_thu": 1077,
+     "lai_gop": 74.5,
+     "bien": 6.9,
+     "tang": -38
+    },
+    {
+     "mang": "Bán điện",
+     "doanh_thu": 562.1,
+     "lai_gop": 342,
+     "bien": 60.8,
+     "tang": 17.5
+    },
+    {
+     "mang": "Bán tinh quặng (niken, đồng)",
+     "doanh_thu": 376.6,
+     "lai_gop": 199.7,
+     "bien": 53.0,
+     "tang": -15.2
+    },
+    {
+     "mang": "Sản xuất công nghiệp",
+     "doanh_thu": 199.3,
+     "lai_gop": null,
+     "bien": null,
+     "tang": -40.8
+    },
+    {
+     "mang": "Chuyển nhượng bất động sản",
+     "doanh_thu": 163.2,
+     "lai_gop": 36.4,
+     "bien": 22.3,
+     "tang": null
+    }
+   ]
+  }
+ },
+ "hoat_dong": [
+  {
+   "chi_tieu": "Công suất mỏ niken – đồng Tấn Phát",
+   "gia_tri": 600000,
+   "don_vi": "tấn quặng thô/năm",
+   "ky": "08/2026",
+   "nguon": [
+    "shs0826"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Trafigura bao tiêu; giai đoạn 2 dự kiến 2028–2029",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Công suất thủy điện mới (Bảo Lạc A 30 MW và Thượng Hà 13 MW)",
+   "gia_tri": 43,
+   "don_vi": "MW",
+   "ky": "Dự kiến từ 2027",
+   "nguon": [
+    "shs0826",
+    "bpl0426"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Khoảng +12% công suất sở hữu; Bảo Lạc A dự kiến phát điện 11/2026",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "KCN Nomura 2 (Hải Phòng)",
+   "gia_tri": 200,
+   "don_vi": "ha",
+   "ky": "30/06/2026",
+   "nguon": [
+    "shs0826"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "\"Khoảng\"; XDCB dở dang 340 tỷ; dự kiến ghi nhận doanh thu từ 2027",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Phú Thị Riverside",
+   "gia_tri": 182,
+   "don_vi": "căn",
+   "ky": "6T/2026",
+   "nguon": [
+    "shs0826"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Ghi nhận 256 tỷ doanh thu trong 6 tháng",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Số cổ đông",
+   "gia_tri": 29052,
+   "don_vi": "cổ đông",
+   "ky": "04/2026",
+   "nguon": [
+    "vnb0426"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "cach_tinh": ""
+  }
+ ],
+ "su_kien": [
+  {
+   "ngay": "2026-02-02",
+   "noi_dung": "KQ 2025: doanh thu trên 13.000 tỷ (+30%), LNST gần 1.365 tỷ (+92%)",
+   "loai": "ket_qua",
+   "nguon": [
+    "bpl0226"
+   ]
+  },
+  {
+   "ngay": "2026-04-01",
+   "noi_dung": "Tài liệu ĐHĐCĐ: kế hoạch doanh thu 15.618 tỷ, LNST khoảng 1.056 tỷ; phát hành tối đa hơn 148 triệu cổ phiếu (cổ tức 15%, ESOP, chào bán cho cổ đông)",
+   "loai": "quan_tri",
+   "nguon": [
+    "bpl0426"
+   ]
+  },
+  {
+   "ngay": "2026-04-24",
+   "noi_dung": "Cổ phiếu giảm sàn về 22.450 đồng sau ĐHĐCĐ; giảm hơn 11% trong 8 phiên",
+   "loai": "co_dong",
+   "nguon": [
+    "vnb0426"
+   ]
+  },
+  {
+   "ngay": "2026-05-16",
+   "noi_dung": "Cơ quan CSĐT Bộ Công an khởi tố, tạm giam 7 lãnh đạo gồm Chủ tịch HĐQT, Tổng Giám đốc và kế toán trưởng",
+   "loai": "phap_ly",
+   "nguon": [
+    "tt0526"
+   ]
+  },
+  {
+   "ngay": "2026-05-20",
+   "noi_dung": "Công bố BCTC Q1/2026: doanh thu 2.168 tỷ, LNST gần 270 tỷ (+86%)",
+   "loai": "ket_qua",
+   "nguon": [
+    "vne0526"
+   ]
+  },
+  {
+   "ngay": "2026-06-02",
+   "noi_dung": "CII Invest mua 3,88 triệu cổ phiếu, nhóm CII trở thành cổ đông lớn",
+   "loai": "co_dong",
+   "nguon": [
+    "sb0826",
+    "sb0726"
+   ]
+  },
+  {
+   "ngay": "2026-06-23",
+   "noi_dung": "UBCKNN buộc thu hồi lô trái phiếu PC1H2227002 (900 tỷ), phạt 92,5 triệu đồng vì không công bố thay đổi tài sản bảo đảm",
+   "loai": "phap_ly",
+   "nguon": [
+    "nqs0726"
+   ]
+  },
+  {
+   "ngay": "2026-07-09",
+   "noi_dung": "VietinBank Capital mua 14,1 triệu cổ phiếu, lên 7,54%",
+   "loai": "co_dong",
+   "nguon": [
+    "bpl0726"
+   ]
+  },
+  {
+   "ngay": "2026-07-24",
+   "noi_dung": "ĐHĐCĐ bất thường bầu HĐQT mới; bà Trịnh Khánh Linh làm Chủ tịch HĐQT",
+   "loai": "quan_tri",
+   "nguon": [
+    "cafef0726",
+    "sb0726"
+   ]
+  },
+  {
+   "ngay": "2026-07-30",
+   "noi_dung": "Ông Lê Văn Dũng làm Tổng Giám đốc thay ông Vũ Ánh Dương",
+   "loai": "quan_tri",
+   "nguon": [
+    "dnse0826"
+   ]
+  },
+  {
+   "ngay": "2026-08-05",
+   "noi_dung": "KQ 6 tháng: doanh thu 4.206 tỷ (−12,3%), LNST 505 tỷ (+63,1%); thoái vốn CT2",
+   "loai": "ket_qua",
+   "nguon": [
+    "shs0826"
+   ]
+  },
+  {
+   "ngay": "2026-09-08",
+   "noi_dung": "Mua lại trước hạn toàn bộ 900 tỷ trái phiếu PC1H2227002",
+   "loai": "no_vay",
+   "nguon": [
+    "vne0926"
+   ]
+  },
+  {
+   "ngay": "2026-10-30",
+   "noi_dung": "KQ 9 tháng: doanh thu 6.825 tỷ (−15,5%), LNST 894 tỷ (+27%), LNST cổ đông mẹ 569 tỷ (+14,3%)",
+   "loai": "ket_qua",
+   "nguon": [
+    "vnf1026",
+    "cafef1026"
+   ]
+  },
+  {
+   "ngay": "2026-11-05",
+   "noi_dung": "Chốt quyền cổ tức cổ phiếu 15% (gần 61,7 triệu cổ phiếu), vốn điều lệ lên khoảng 4.730 tỷ; đính chính lỗi đánh máy BCTN 2025",
+   "loai": "co_tuc",
+   "nguon": [
+    "cafef1026b",
+    "bpl1126"
+   ]
+  },
+  {
+   "ngay": "2026-12-04",
+   "noi_dung": "CII Invest mua thêm 969.100 cổ phiếu; nhóm CII nắm 15,02%",
+   "loai": "co_dong",
+   "nguon": [
+    "cafef1226"
+   ]
+  },
+  {
+   "ngay": "2026-12-07",
+   "noi_dung": "ĐHĐCĐ bất thường CII: chủ trương nâng sở hữu PC1 lên 20,1% (thêm khoảng 24 triệu cổ phiếu)",
+   "loai": "co_dong",
+   "nguon": [
+    "bpl1226"
+   ]
+  }
+ ],
+ "doi_chieu": [
+  {
+   "chi_tieu": "LNST hợp nhất 6T/2026",
+   "cac_so": [
+    [
+     "505 tỷ",
+     "SHS (BCTC quý 2)",
+     "shs0826"
+    ],
+    [
+     "khoảng 477,6 tỷ (894 − 416,4)",
+     "Suy từ VietnamFinance",
+     "vnf1026"
+    ]
+   ],
+   "ket_luan": "Lệch khoảng 27 tỷ; có thể BCTC bán niên soát xét điều chỉnh so với BCTC quý 2 tự lập. Tương tự LNST cổ đông mẹ: 333 tỷ (SHS) và 311,2 tỷ (suy ra). Dùng số 9T cho kỳ lũy kế."
+  },
+  {
+   "chi_tieu": "Nhóm CII tại PC1 (giữa 08/2026)",
+   "cac_so": [
+    [
+     "12,08% (13/08/2026)",
+     "Stockbiz",
+     "sb0826"
+    ],
+    [
+     "14,21% (trước 20/10/2026)",
+     "CafeF",
+     "cafef1026b"
+    ],
+    [
+     "15,02% (04/12/2026)",
+     "CafeF",
+     "cafef1226"
+    ]
+   ],
+   "ket_luan": "Không mâu thuẫn: nhóm CII mua liên tục; dùng số mới nhất 15,02%."
+  },
+  {
+   "chi_tieu": "Ngày bổ nhiệm Tổng Giám đốc Lê Văn Dũng",
+   "cac_so": [
+    [
+     "Từ 30/07/2026",
+     "DNSE",
+     "dnse0826"
+    ],
+    [
+     "\"vừa bổ nhiệm\", không nêu ngày",
+     "CafeF 28/07/2026",
+     "cafef0726"
+    ]
+   ],
+   "ket_luan": "Bài CafeF đăng trước ngày hiệu lực; dùng 30/07/2026."
+  }
+ ],
+ "chua_co": [
+  "Danh sách thành viên HĐQT đầy đủ do ĐHĐCĐ bất thường 24/07/2026 bầu (chỉ có từ trang hồ sơ Vietstock).",
+  "Tỷ lệ sở hữu của ông Trịnh Văn Tuấn, VietinBank Capital sau đợt cổ tức cổ phiếu 11/2026; tỷ lệ của các thành viên khác trong gia đình.",
+  "Tỷ lệ PC1 nắm các công ty con: Khoáng sản Tấn Phát, các công ty thủy điện và điện gió (Liên Lập, Phong Huy, Phong Nguyên), KCN Nomura 2.",
+  "LNST cổ đông mẹ Q1/2026 và năm 2025; LNTT năm 2025; tổng công suất điện sở hữu (MW).",
+  "Mã, lãi suất của lô trái phiếu khoảng 299 tỷ đáo hạn 2027.",
+  "Kết quả xét xử hoặc kết luận điều tra vụ án liên quan lãnh đạo cũ."
+ ],
+ "rui_ro": [
+  {
+   "muc": "Biến cố quản trị",
+   "noi_dung": "Chủ tịch, Tổng Giám đốc và nhiều lãnh đạo bị khởi tố 05/2026 liên quan vi phạm quy định kế toán và tham ô tài sản; HĐQT chỉ còn một người, chậm công bố BCTC quý I. Ban lãnh đạo mới còn trẻ và vừa nhậm chức.",
+   "nguon": [
+    "tt0526",
+    "cafef0726",
+    "dsc1126"
+   ]
+  },
+  {
+   "muc": "Vi phạm sử dụng vốn trái phiếu",
+   "noi_dung": "UBCKNN kết luận 90 tỷ trong lô 900 tỷ dùng sai mục đích, buộc thu hồi; công ty phải chi 900 tỷ mua lại trước hạn, tạo áp lực thanh khoản.",
+   "nguon": [
+    "nqs0726",
+    "shs0826",
+    "vne0926"
+   ]
+  },
+  {
+   "muc": "Xây lắp suy giảm",
+   "noi_dung": "Doanh thu xây lắp quý III giảm 38%, lãi gộp còn 74,5 tỷ (cùng kỳ 160,3 tỷ); sản xuất công nghiệp giảm 40,8%.",
+   "nguon": [
+    "vnf1026"
+   ]
+  },
+  {
+   "muc": "Phụ thuộc thủy văn, giá niken",
+   "noi_dung": "Mảng điện phụ thuộc thời tiết, thủy văn; khai khoáng có nguy cơ chất lượng quặng giảm và phụ thuộc giá niken thế giới.",
+   "nguon": [
+    "vnb0426",
+    "shs0826"
+   ]
+  },
+  {
+   "muc": "Đòn bẩy và lợi ích thiểu số",
+   "noi_dung": "Nợ vay 1,14 lần vốn chủ, chi phí lãi vay 9 tháng 575 tỷ; phần lợi nhuận của cổ đông thiểu số tăng mạnh nên LNST cổ đông mẹ quý III giảm 14%.",
+   "nguon": [
+    "h24m1126",
+    "vnf1026"
+   ]
+  }
+ ],
+ "gioi_thieu": "Tập đoàn xây lắp điện có tiền thân thành lập năm 1963, nay hoạt động ở bốn mảng: xây lắp điện và hạ tầng khu công nghiệp, sản xuất điện (thủy điện, điện gió), khai thác quặng niken (mỏ Tấn Phát, Cao Bằng) và bất động sản. Tháng 05/2026 Chủ tịch HĐQT, Tổng Giám đốc và nhiều lãnh đạo bị khởi tố; ĐHĐCĐ bất thường 24/07/2026 bầu HĐQT mới, bà Trịnh Khánh Linh làm Chủ tịch. Cùng năm, nhóm CII gom cổ phiếu lên 15,02% (12/2026) và VietinBank Capital lên 7,54%. Doanh thu 9 tháng 2026 giảm 15,5% nhưng LNST tăng 27% nhờ mảng điện, niken và doanh thu tài chính.",
+ "kiem_soat": {
+  "nhom": [
+   "tvt",
+   "tkl"
+  ],
+  "ten_nhom": "Gia đình ông Trịnh Văn Tuấn",
+  "chu_thich_co_dong": "Cổ đông lớn công bố: gia đình ông Tuấn khoảng 22,35% (04–07/2026), nhóm CII 15,02% (04/12/2026), VietinBank Capital 7,54% (09/07/2026).",
+  "nguon_co_dong": [
+   "vnb0426",
+   "cafef1226",
+   "bpl0726"
+  ],
+  "ghi_chu": "Ông Trịnh Văn Tuấn vẫn là cổ đông cá nhân lớn nhất (21,38%), con gái là bà Trịnh Khánh Linh làm Chủ tịch HĐQT và được ủy quyền đại diện số cổ phần này. Nhóm CII là cổ đông lớn thứ hai và tuyên bố không tham gia điều hành; HĐQT CII đặt chủ trương nâng lên 20,1%.",
+  "nguon": [
+   "cafef1026",
+   "bpl1226",
+   "vnb0426"
+  ]
+ },
+ "no_vay": {
+  "tieu_de": "Nợ vay và trái phiếu",
+  "chu_thich": "Nợ vay và trái phiếu 10.880 tỷ đồng (30/09/2026), khoảng 1,14 lần vốn chủ, giảm hơn 826 tỷ từ đầu năm. Vay dài hạn USD từ ADB, Export Finance Australia, JICA bảo đảm bằng tài sản ba dự án điện gió.",
+  "co_cau": {
+   "ky": "30/09/2026",
+   "chu_thich": "Theo BCTC hợp nhất Q3/2026 do 24hMoney thuật lại; bốn dòng cộng đúng 10.880 tỷ.",
+   "nguon": [
+    "h24m1126"
+   ],
+   "dong": [
+    [
+     "Vay ngắn hạn",
+     "2.378 tỷ (VietinBank 1.836 tỷ, BIDV 333 tỷ)",
+     [
+      "h24m1126"
+     ],
+     "cao",
+     false
+    ],
+    [
+     "Vay dài hạn bằng USD",
+     "2.691 tỷ (ADB, EFA, JICA)",
+     [
+      "h24m1126"
+     ],
+     "cao",
+     false
+    ],
+    [
+     "Vay dài hạn bằng VND",
+     "5.512 tỷ",
+     [
+      "h24m1126"
+     ],
+     "cao",
+     false
+    ],
+    [
+     "Trái phiếu đáo hạn 2027",
+     "khoảng 299 tỷ",
+     [
+      "h24m1126"
+     ],
+     "trung_binh",
+     false
+    ],
+    [
+     "Chi phí lãi vay 9T/2026",
+     "575,3 tỷ (cùng kỳ 506,4 tỷ)",
+     [
+      "vnf1026"
+     ],
+     "cao",
+     true
+    ],
+    [
+     "Dòng tiền kinh doanh 9T/2026",
+     "khoảng +1.308 tỷ",
+     [
+      "vnf1026"
+     ],
+     "trung_binh",
+     false
+    ],
+    [
+     "Dòng tiền đầu tư 9T/2026",
+     "khoảng −1.855 tỷ (mua sắm TSCĐ hơn 1.610 tỷ)",
+     [
+      "vnf1026"
+     ],
+     "trung_binh",
+     true
+    ],
+    [
+     "Dòng tiền tài chính 9T/2026",
+     "khoảng −772,7 tỷ (trả gốc 7.022 tỷ, vay mới 6.345 tỷ)",
+     [
+      "vnf1026"
+     ],
+     "trung_binh",
+     false
+    ]
+   ],
+   "ghi": "Đầu năm vay nợ tài chính hơn 11.700 tỷ (Báo Pháp luật 02/2026)."
+  },
+  "chu_thich_tp": "Trái phiếu PC1 do báo chí nêu năm 2026. Lô PC1H2227002 đã mua lại trước hạn; mã của lô khoảng 299 tỷ còn lại chưa có.",
+  "nguon_tp": [
+   "nqs0726",
+   "vne0926",
+   "h24m1126"
+  ],
+  "trai_phieu": [
+   {
+    "ma": "PC1H2227002",
+    "loai": "Trái phiếu riêng lẻ, có bảo đảm",
+    "ky_han": "5 năm",
+    "quy_mo": "900 tỷ",
+    "lai": "10%/năm, trả 6 tháng một lần",
+    "dao_han": "19/05/2027",
+    "bao_dam": "Có (PC1 bị phạt vì không công bố thay đổi tài sản bảo đảm)",
+    "trang_thai": "Đã mua lại. UBCKNN buộc thu hồi (23/06/2026) vì 90 tỷ dùng trả nợ vay ngắn hạn VietinBank, sai mục đích; đã mua lại toàn bộ 900 tỷ ngày 08/09/2026",
+    "nguon": [
+     "nqs0726",
+     "vne0926"
+    ]
+   },
+   {
+    "ma": "chưa có số",
+    "loai": "Trái phiếu",
+    "quy_mo": "khoảng 299 tỷ",
+    "lai": "chưa có số",
+    "dao_han": "2027",
+    "bao_dam": "chưa có số",
+    "trang_thai": "Đang lưu hành tại 30/09/2026 (khoảng 299 tỷ)",
+    "nguon": [
+     "h24m1126"
+    ]
+   }
+  ]
+ }
+}

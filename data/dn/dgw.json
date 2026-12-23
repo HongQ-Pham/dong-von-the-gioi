@@ -1,0 +1,1545 @@
+{
+ "phien_ban": "2026-12-22",
+ "ten": "CTCP Thế Giới Số (Digiworld)",
+ "ma": "DGW",
+ "san": "HOSE",
+ "luu_y": "Chỉ dùng thông tin đã công bố công khai. Không phải khuyến nghị đầu tư.",
+ "nguon": {
+  "mka1026": {
+   "ten": "Mekong ASEAN — Digiworld bán hết HPG, khoản đầu tư KBC lỗ hơn 30 tỷ",
+   "ngay": "31/10/2026",
+   "url": "https://mekongasean.vn/digiworld-ban-het-hpg-khoan-dau-tu-kbc-lo-hon-30-ty-61323.html",
+   "loai": "Báo chí"
+  },
+  "vb1026": {
+   "ten": "Việt Báo — \"Đại gia\" phân phối hàng công nghệ mạnh tay rút 570 tỷ đồng khỏi danh mục chứng khoán",
+   "ngay": "31/10/2026",
+   "url": "https://vietbao.vn/dai-gia-phan-phoi-hang-cong-nghe-manh-tay-rut-570-ty-dong-khoi-danh-muc-chung-khoan-613882.html",
+   "loai": "Báo chí"
+  },
+  "nqs1026": {
+   "ten": "Người Quan sát — Digiworld lập kỷ lục doanh thu quý, 9 tháng vượt mốc 1 tỷ USD",
+   "ngay": "05/10/2026",
+   "url": "https://nguoiquansat.vn/digiworld-lap-ky-luc-doanh-thu-quy-9-thang-vuot-moc-1-ty-usd-320270.html",
+   "loai": "Báo chí"
+  },
+  "bpl0926": {
+   "ten": "Báo Pháp luật — Digiworld (DGW) công bố kế hoạch trả cổ tức năm 2026, dự kiến trả hết trong nửa đầu 2027",
+   "ngay": "18/09/2026",
+   "url": "https://doanhnhan.baophapluat.vn/digiworld-dgw-cong-bo-ke-hoach-tra-co-tuc-nam-2026-du-kien-tra-het-trong-nua-dau-2027.html",
+   "loai": "Báo chí"
+  },
+  "bpl0926b": {
+   "ten": "Báo Pháp luật — Công ty liên quan Chủ tịch Digiworld (DGW) mua 2 triệu cổ phiếu khi lợi nhuận bán niên vượt 510 tỷ đồng",
+   "ngay": "11/09/2026",
+   "url": "https://doanhnhan.baophapluat.vn/cong-ty-lien-quan-chu-tich-digiworld-dgw-mua-2-trieu-co-phieu-khi-loi-nhuan-ban-nien-vuot-510-ty-dong.html",
+   "loai": "Báo chí"
+  },
+  "vne0926": {
+   "ten": "VnEconomy — Cổ đông lớn nâng sở hữu tại DGW lên 32,06%",
+   "ngay": "10/09/2026",
+   "url": "https://vneconomy.vn/co-dong-lon-nang-so-huu-tai-dgw-len-3206.htm",
+   "loai": "Báo chí"
+  },
+  "abs0826": {
+   "ten": "Chứng khoán ABS — DGW: cập nhật KQKD quý 2/2026",
+   "ngay": "05/08/2026",
+   "url": "https://www.abs.vn/wp-content/uploads/2026/08/DGW_260805_Note.pdf",
+   "loai": "Công ty chứng khoán"
+  },
+  "vnd0426": {
+   "ten": "VNDirect — DGW: Báo cáo KQKD quý 1/2026",
+   "ngay": "29/04/2026",
+   "url": "https://www.vndirect.com.vn/cmsupload/beta/DGW_BCKQKD_1Q26_20260429.pdf",
+   "loai": "Công ty chứng khoán"
+  },
+  "bpl0426b": {
+   "ten": "Báo Pháp luật — Cổ đông của Digiworld (DGW) sắp nhận được hơn 220 tỷ đồng tiền trả cổ tức",
+   "ngay": "24/04/2026",
+   "url": "https://doanhnhan.baophapluat.vn/co-dong-cua-digiworld-dgw-sap-nhan-duoc-hon-220-ty-dong-tien-tra-co-tuc.html",
+   "loai": "Báo chí"
+  },
+  "bpl0426": {
+   "ten": "Báo Pháp luật — ĐHĐCĐ Digiworld (DGW) 2026: lãi quý 1 vượt 200 tỷ đồng, chọn kinh doanh dầu nhớt trước xe điện",
+   "ngay": "23/04/2026",
+   "url": "https://doanhnhan.baophapluat.vn/dhdcd-digiworld-dgw-2026-lai-quy-1-vuot-200-ty-dong-he-lo-ly-do-chua-ban-xe-dien-ma-chon-kinh-doanh-dau-nhot.html",
+   "loai": "Báo chí"
+  },
+  "vne0426": {
+   "ten": "VnEconomy — Digiworld cán mốc doanh thu 1 tỷ USD, đặt mục tiêu 31.500 tỷ đồng năm 2026",
+   "ngay": "22/04/2026",
+   "url": "https://vneconomy.vn/digiworld-can-moc-doanh-thu-1-ty-usd-dat-muc-tieu-31500-ty-dong-nam-2026.htm",
+   "loai": "Báo chí"
+  },
+  "zn0426": {
+   "ten": "Znews — Digiworld lấn sân phân phối dầu nhớt, chưa vội bán xe điện",
+   "ngay": "22/04/2026",
+   "url": "https://znews.vn/digiworld-lan-san-phan-phoi-dau-nhot-chua-voi-ban-xe-dien-post1645809.html",
+   "loai": "Báo chí"
+  },
+  "bctn25": {
+   "ten": "DGW — Báo cáo thường niên 2025",
+   "ngay": "13/04/2026",
+   "url": "https://static2.vietstock.vn/vietstock/2026/4/14/20260413___dgw___bao_cao_thuong_nien_2025__signed_.pdf",
+   "loai": "Doanh nghiệp tự công bố"
+  },
+  "bpl0326": {
+   "ten": "Báo Pháp luật — Trình chỉ tiêu doanh thu 31.500 tỷ đồng, Digiworld (DGW) đề trình phương án chuyển đổi sang mô hình holdings",
+   "ngay": "26/03/2026",
+   "url": "https://doanhnhan.baophapluat.vn/trinh-chi-tieu-doanh-thu-31-500-ty-dong-digiworld-dgw-de-trinh-phuong-an-chuyen-doi-sang-mo-hinh-holdings.html",
+   "loai": "Báo chí"
+  }
+ },
+ "thuc_the": [
+  {
+   "id": "dgw",
+   "ten": "CTCP Thế Giới Số (Digiworld)",
+   "loai": "holding",
+   "ma": "DGW",
+   "san": "HOSE",
+   "nganh": "Phân phối thiết bị công nghệ",
+   "ngan": "Digiworld (DGW)",
+   "trungtam": true,
+   "mo_ta": "Vốn điều lệ 2.213,2 tỷ đồng, 221.320.169 cổ phiếu (31/12/2025). Tổng tài sản hơn 11.881 tỷ đồng (30/09/2026)."
+  },
+  {
+   "id": "cf",
+   "ten": "Công ty TNHH Created Future",
+   "loai": "holding",
+   "ngan": "Created Future",
+   "vai": "Cổ đông lớn nhất (32,06%)"
+  },
+  {
+   "id": "dhv",
+   "ten": "Đoàn Hồng Việt",
+   "loai": "ca_nhan",
+   "vai": "Chủ tịch HĐQT"
+  },
+  {
+   "id": "dkp",
+   "ten": "Đặng Kiện Phương",
+   "loai": "ca_nhan",
+   "vai": "Thành viên HĐQT, Tổng Giám đốc"
+  },
+  {
+   "id": "dkpco",
+   "ten": "Công ty TNHH MTV DKP",
+   "loai": "holding",
+   "ngan": "DKP",
+   "vai": "Tổ chức liên quan bà Đặng Kiện Phương",
+   "an_vai": true
+  },
+  {
+   "id": "tht",
+   "ten": "Tô Hồng Trang",
+   "loai": "ca_nhan",
+   "vai": "Thành viên HĐQT, Phó Tổng Giám đốc",
+   "an_vai": true
+  },
+  {
+   "id": "pvtg",
+   "ten": "Phạm Vũ Thanh Giang",
+   "loai": "ca_nhan",
+   "vai": "Thành viên HĐQT độc lập (từ 04/2026)",
+   "an_vai": true
+  },
+  {
+   "id": "nexta",
+   "ten": "Công ty Nexta Capital",
+   "loai": "cong_ty",
+   "ngan": "Nexta Capital"
+  },
+  {
+   "id": "dtech",
+   "ten": "Công ty Digital Technology",
+   "loai": "cong_ty",
+   "ngan": "Digital Technology"
+  },
+  {
+   "id": "dpharma",
+   "ten": "Công ty Dpharma",
+   "loai": "cong_ty",
+   "ngan": "Dpharma"
+  },
+  {
+   "id": "b2x",
+   "ten": "Công ty Tập đoàn B2X",
+   "loai": "cong_ty",
+   "ngan": "B2X"
+  },
+  {
+   "id": "bellvina",
+   "ten": "Công ty Bellvina",
+   "loai": "cong_ty",
+   "ngan": "Bellvina"
+  },
+  {
+   "id": "achison",
+   "ten": "Công ty A Chi Son",
+   "loai": "cong_ty",
+   "ngan": "A Chi Son"
+  },
+  {
+   "id": "daitin",
+   "ten": "Công ty Dược phẩm Đại Tín",
+   "loai": "cong_ty",
+   "ngan": "Dược phẩm Đại Tín"
+  },
+  {
+   "id": "dwv",
+   "ten": "Công ty Digiworld Venture",
+   "loai": "cong_ty",
+   "ngan": "Digiworld Venture",
+   "vai": "Đã thoái 81% (2025)"
+  }
+ ],
+ "quan_he": [
+  {
+   "tu": "dgw",
+   "den": "nexta",
+   "loai": "so_huu",
+   "ty_le": 100,
+   "ngay": "31/12/2025",
+   "nguon": [
+    "bctn25"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Công ty con theo Báo cáo thường niên 2025."
+  },
+  {
+   "tu": "dgw",
+   "den": "dtech",
+   "loai": "so_huu",
+   "ty_le": 100,
+   "ngay": "31/12/2025",
+   "nguon": [
+    "bctn25"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Công ty con theo Báo cáo thường niên 2025."
+  },
+  {
+   "tu": "dgw",
+   "den": "dpharma",
+   "loai": "so_huu",
+   "ty_le": 100,
+   "ngay": "31/12/2025",
+   "nguon": [
+    "bctn25"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Công ty con theo Báo cáo thường niên 2025."
+  },
+  {
+   "tu": "dgw",
+   "den": "b2x",
+   "loai": "so_huu",
+   "ty_le": 90,
+   "ngay": "31/12/2025",
+   "nguon": [
+    "bctn25"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Công ty con theo Báo cáo thường niên 2025."
+  },
+  {
+   "tu": "dgw",
+   "den": "bellvina",
+   "loai": "so_huu",
+   "ty_le": 76.99,
+   "ngay": "31/12/2025",
+   "nguon": [
+    "bctn25"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Công ty con theo Báo cáo thường niên 2025."
+  },
+  {
+   "tu": "dgw",
+   "den": "achison",
+   "loai": "so_huu",
+   "ty_le": 76.99,
+   "ngay": "31/12/2025",
+   "nguon": [
+    "bctn25"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Công ty con theo Báo cáo thường niên 2025."
+  },
+  {
+   "tu": "cf",
+   "den": "dgw",
+   "loai": "so_huu",
+   "ty_le": 32.06,
+   "ngay": "08/09/2026",
+   "nguon": [
+    "vne0926",
+    "bpl0926b"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "71.600.960 cổ phiếu sau khi mua 2 triệu cổ phiếu từ 13/08 đến 08/09/2026 (trước đó 31,47%)."
+  },
+  {
+   "tu": "dkpco",
+   "den": "dgw",
+   "loai": "so_huu",
+   "ty_le": 4.99,
+   "ngay": "03/2026",
+   "nguon": [
+    "bctn25"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "11.033.100 cổ phiếu; bảng cổ đông lớn trong Báo cáo thường niên 2025 không ghi rõ ngày chốt."
+  },
+  {
+   "tu": "dkp",
+   "den": "dgw",
+   "loai": "so_huu",
+   "ty_le": 0.08,
+   "ngay": "03/2026",
+   "nguon": [
+    "bctn25"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "180.000 cổ phiếu; cả nhóm liên quan nắm 11.213.100 cổ phiếu (5,07%)."
+  },
+  {
+   "tu": "tht",
+   "den": "dgw",
+   "loai": "so_huu",
+   "ty_le": 3.11,
+   "ngay": "31/12/2025",
+   "nguon": [
+    "bctn25"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Tỷ lệ trong mục sở hữu của HĐQT; báo cáo không tách rõ trực tiếp hay gián tiếp."
+  },
+  {
+   "tu": "dhv",
+   "den": "cf",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "10/09/2026",
+   "nguon": [
+    "vne0926",
+    "bpl0926b"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Báo cáo thường niên 2025 ghi ông Việt sở hữu 35,90% (gồm phần gián tiếp); cơ cấu vốn của Created Future chưa có nguồn.",
+   "chuc": "Chủ tịch HĐQT Created Future"
+  },
+  {
+   "tu": "dhv",
+   "den": "dgw",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "22/04/2026",
+   "nguon": [
+    "bctn25",
+    "vne0426",
+    "zn0426"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Chủ tịch HĐQT"
+  },
+  {
+   "tu": "dkp",
+   "den": "dkpco",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "03/2026",
+   "nguon": [
+    "bctn25"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "",
+   "chuc": "Người có liên quan (nguồn gộp chung nhóm sở hữu)"
+  },
+  {
+   "tu": "dkp",
+   "den": "dgw",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "13/04/2026",
+   "nguon": [
+    "bctn25"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Báo cáo thường niên có chỗ ghi chức danh phụ trách Kế toán – Tài chính; chức danh cần đối chiếu thêm.",
+   "chuc": "Thành viên HĐQT, Tổng Giám đốc"
+  },
+  {
+   "tu": "tht",
+   "den": "dgw",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "13/04/2026",
+   "nguon": [
+    "bctn25"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Thành viên HĐQT, Phó Tổng Giám đốc phụ trách ngoại thương"
+  },
+  {
+   "tu": "pvtg",
+   "den": "dgw",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "22/04/2026",
+   "nguon": [
+    "bpl0426"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Thành viên HĐQT độc lập nhiệm kỳ 2026–2030"
+  },
+  {
+   "tu": "dgw",
+   "den": "daitin",
+   "loai": "gop_von",
+   "ty_le": 36.01,
+   "ngay": "31/12/2025",
+   "nguon": [
+    "bctn25"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Công ty liên kết."
+  },
+  {
+   "tu": "dgw",
+   "den": "dwv",
+   "loai": "gop_von",
+   "ty_le": 19,
+   "ngay": "31/12/2025",
+   "nguon": [
+    "bctn25",
+    "bpl0326"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Sau khi thoái 81% năm 2025, qua đó gián tiếp rời nền tảng Vietmoney."
+  }
+ ],
+ "tai_chinh": {
+  "chinh": [
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 26796,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "mka1026",
+     "vb1026"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Gần\"; +45%; khoảng 85% kế hoạch 31.500 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 789,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "mka1026",
+     "vb1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "\"Hơn\"; gấp đôi cùng kỳ (393 tỷ); vượt kế hoạch 660 tỷ gần 20%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 11881,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "mka1026"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn\"; +6% từ đầu năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vay và nợ thuê tài chính ngắn hạn",
+    "gia_tri": 3866,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "mka1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+33% từ đầu năm",
+    "cach_tinh": ""
+   }
+  ],
+  "quy": [
+   {
+    "ky": "Q1/2026",
+    "gia_tri": 8500,
+    "nguon": [
+     "vnd0426",
+     "vne0426"
+    ],
+    "ghi": "+54%"
+   },
+   {
+    "ky": "Q2/2026",
+    "gia_tri": 7273.33,
+    "nguon": [
+     "bpl0926",
+     "abs0826"
+    ],
+    "ghi": "+26,9%"
+   },
+   {
+    "ky": "Q3/2026",
+    "gia_tri": 11022,
+    "nguon": [
+     "mka1026",
+     "vb1026"
+    ],
+    "ghi": "\"Hơn\"; +49%; quý cao nhất từ trước"
+   }
+  ],
+  "kqkd": [
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 11022,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "mka1026",
+     "vb1026"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn\"; +49%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận gộp",
+    "gia_tri": 922,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "vb1026"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"; +42%; biên gộp khoảng 8,4% (cùng kỳ 8,8%)",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chi phí tài chính",
+    "gia_tri": 127,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "vb1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+62%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 278,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "mka1026",
+     "vb1026"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn\"; +65%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận gộp",
+    "gia_tri": 2668,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "vb1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Gần +65%; biên gộp khoảng 10% (cùng kỳ 8,7%)",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chi phí tài chính",
+    "gia_tri": 261,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "vb1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Gần +61%, chủ yếu do lãi vay",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lỗ thanh lý chứng khoán kinh doanh",
+    "gia_tri": 37,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "vb1026"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"; thêm dự phòng 34 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 7273.33,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "bpl0926",
+     "abs0826"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+26,9%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận gộp",
+    "gia_tri": 943.21,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "bpl0926",
+     "abs0826"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+93,5%; biên gộp 13% (cùng kỳ 8,5%)",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chi phí bán hàng và quản lý",
+    "gia_tri": 594.9,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "bpl0926"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+37,5%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 387.5,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "abs0826"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+194,5%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 309.05,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "bpl0926",
+     "bpl0926b"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+160,6%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "LNST thuộc cổ đông công ty mẹ",
+    "gia_tri": 309.3,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "abs0826"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+167,2%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 15773.5,
+    "don_vi": "tỷ đồng",
+    "ky": "6T/2026",
+    "nguon": [
+     "bpl0926",
+     "abs0826"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+40,2%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận gộp",
+    "gia_tri": 1747,
+    "don_vi": "tỷ đồng",
+    "ky": "6T/2026",
+    "nguon": [
+     "abs0826"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+80,4%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 644.3,
+    "don_vi": "tỷ đồng",
+    "ky": "6T/2026",
+    "nguon": [
+     "abs0826"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+139,8%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 510.93,
+    "don_vi": "tỷ đồng",
+    "ky": "6T/2026",
+    "nguon": [
+     "bpl0926",
+     "bpl0926b"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+127,1%; 77,4% kế hoạch",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "LNST thuộc cổ đông công ty mẹ",
+    "gia_tri": 509.5,
+    "don_vi": "tỷ đồng",
+    "ky": "6T/2026",
+    "nguon": [
+     "abs0826"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+129,9%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 8500,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1/2026",
+    "nguon": [
+     "vnd0426",
+     "vne0426"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+54%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận gộp",
+    "gia_tri": 803,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1/2026",
+    "nguon": [
+     "vnd0426"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+67,1%; biên gộp 9,5%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 257,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1/2026",
+    "nguon": [
+     "vnd0426"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+87,3%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 202,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1/2026",
+    "nguon": [
+     "vnd0426",
+     "bpl0426"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+89,8%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu kế hoạch",
+    "gia_tri": 31500,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2026",
+    "nguon": [
+     "vne0426",
+     "bpl0426",
+     "bpl0326"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+18%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "LNST kế hoạch",
+    "gia_tri": 660,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2026",
+    "nguon": [
+     "vne0426",
+     "bpl0426",
+     "bpl0326"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+20%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 26632,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "bctn25",
+     "vne0426"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+21%; 105% kế hoạch",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 547,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "bctn25",
+     "vne0426"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+23%; 104,65% kế hoạch",
+    "cach_tinh": ""
+   }
+  ],
+  "can_doi": [
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 11881,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "mka1026"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn\"; +6%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Nợ phải trả",
+    "gia_tri": 8496,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "mka1026",
+     "vb1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+9–10% từ đầu năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vay và nợ thuê tài chính ngắn hạn",
+    "gia_tri": 3866,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "mka1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+33%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tiền và tương đương tiền",
+    "gia_tri": 1115,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vb1026"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"; đầu năm khoảng 1.749",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Phải thu ngắn hạn",
+    "gia_tri": 4797,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "mka1026",
+     "vb1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+40%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Hàng tồn kho",
+    "gia_tri": 4655,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "mka1026",
+     "vb1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+5%; khoảng 40% tổng tài sản",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Phải trả người bán ngắn hạn",
+    "gia_tri": 3007,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vb1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Đầu năm khoảng 3.524",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Đầu tư tài chính ngắn hạn",
+    "gia_tri": 451,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "mka1026",
+     "vb1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−42%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chứng khoán kinh doanh (giá gốc)",
+    "gia_tri": 199.9,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "mka1026",
+     "vb1026"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"; chỉ còn KBC, giá trị hợp lý khoảng 166 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Trái phiếu doanh nghiệp nắm giữ",
+    "gia_tri": 796,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "mka1026"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"; −42% từ đầu năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tiền và tiền gửi",
+    "gia_tri": 2140,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "abs0826"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "17,1% tổng tài sản",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Hàng tồn kho",
+    "gia_tri": 5856,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "abs0826"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "46,7% tổng tài sản",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Phải thu khách hàng",
+    "gia_tri": 3392,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "abs0826"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Nợ vay",
+    "gia_tri": 3215,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "abs0826"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Toàn bộ ngắn hạn; nợ vay/vốn chủ 0,86 lần",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 11259.4,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "bctn25"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "Bảng số liệu ghi 11.256,9 — xem đối chiếu",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vốn chủ sở hữu",
+    "gia_tri": 3472.5,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "bctn25"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Nợ phải trả",
+    "gia_tri": 7787,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "bctn25"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "Bảng số liệu ghi 7.784,4",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vay và nợ thuê tài chính ngắn hạn",
+    "gia_tri": 2899.2,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "bctn25"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Không có vay dài hạn",
+    "cach_tinh": ""
+   }
+  ],
+  "tinh_ra": [
+   {
+    "chi_tieu": "Vốn chủ sở hữu suy ra",
+    "cong_thuc": "11.881 − 8.496",
+    "ket_qua": 3385,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "mka1026"
+    ],
+    "tin_cay": "trung_binh"
+   },
+   {
+    "chi_tieu": "Vay ngắn hạn / vốn chủ sở hữu",
+    "cong_thuc": "3.866 / 3.385",
+    "ket_qua": 1.14,
+    "don_vi": "lần",
+    "ky": "30/09/2026",
+    "nguon": [
+     "mka1026"
+    ],
+    "tin_cay": "trung_binh"
+   },
+   {
+    "chi_tieu": "LNST Q3/2026 suy ra",
+    "cong_thuc": "789 − 510,93",
+    "ket_qua": 278.1,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "mka1026",
+     "bpl0926"
+    ],
+    "tin_cay": "trung_binh"
+   },
+   {
+    "chi_tieu": "Doanh thu Q3/2026 suy ra",
+    "cong_thuc": "26.796 − 15.773,5",
+    "ket_qua": 11022.5,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "mka1026",
+     "bpl0926"
+    ],
+    "tin_cay": "trung_binh"
+   },
+   {
+    "chi_tieu": "Tỷ lệ hoàn thành kế hoạch LNST",
+    "cong_thuc": "789 / 660",
+    "ket_qua": 119.5,
+    "don_vi": "%",
+    "ky": "9T/2026",
+    "nguon": [
+     "mka1026",
+     "vne0426"
+    ],
+    "tin_cay": "cao"
+   },
+   {
+    "chi_tieu": "Tỷ lệ hoàn thành kế hoạch doanh thu",
+    "cong_thuc": "26.796 / 31.500",
+    "ket_qua": 85.1,
+    "don_vi": "%",
+    "ky": "9T/2026",
+    "nguon": [
+     "mka1026",
+     "vne0426"
+    ],
+    "tin_cay": "cao"
+   }
+  ]
+ },
+ "hoat_dong": [
+  {
+   "chi_tieu": "Doanh thu laptop và máy tính bảng",
+   "gia_tri": 3834,
+   "don_vi": "tỷ đồng",
+   "ky": "Q3/2026",
+   "nguon": [
+    "nqs1026"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Số sơ bộ 05/10/2026; +20%",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Doanh thu thiết bị văn phòng",
+   "gia_tri": 3033,
+   "don_vi": "tỷ đồng",
+   "ky": "Q3/2026",
+   "nguon": [
+    "nqs1026"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Số sơ bộ; +101%",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Doanh thu điện thoại di động",
+   "gia_tri": 2771,
+   "don_vi": "tỷ đồng",
+   "ky": "Q3/2026",
+   "nguon": [
+    "nqs1026"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Số sơ bộ; +42%",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Doanh thu vật tư công nghiệp (dầu nhờn Shell và đồ bảo hộ)",
+   "gia_tri": 330,
+   "don_vi": "tỷ đồng",
+   "ky": "Q3/2026",
+   "nguon": [
+    "nqs1026",
+    "mka1026"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Số sơ bộ; +146%; mảng mới",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Doanh thu điện thoại",
+   "gia_tri": 9357,
+   "don_vi": "tỷ đồng",
+   "ky": "Năm 2025",
+   "nguon": [
+    "bpl0326"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "−2%",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Doanh thu laptop và máy tính bảng",
+   "gia_tri": 8397,
+   "don_vi": "tỷ đồng",
+   "ky": "Năm 2025",
+   "nguon": [
+    "bpl0326"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "+34%",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Doanh thu thiết bị gia dụng",
+   "gia_tri": 1741,
+   "don_vi": "tỷ đồng",
+   "ky": "Năm 2025",
+   "nguon": [
+    "bpl0326"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "+75%",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Cổ phiếu ESOP 2026",
+   "gia_tri": 2.2,
+   "don_vi": "triệu cổ phiếu",
+   "ky": "Năm 2026",
+   "nguon": [
+    "zn0426"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Giá 10.000 đồng/cổ phiếu",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Cổ tức tiền mặt kế hoạch năm 2026",
+   "gia_tri": 30,
+   "don_vi": "% mệnh giá",
+   "ky": "Năm 2026",
+   "nguon": [
+    "bpl0926"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "3.000 đồng/cổ phiếu, chia 3 đợt: Q4/2026, Q1/2027, Q2/2027",
+   "cach_tinh": ""
+  }
+ ],
+ "su_kien": [
+  {
+   "ngay": "2026-03-25",
+   "noi_dung": "HĐQT trình ĐHĐCĐ kế hoạch doanh thu 31.500 tỷ, LNST 660 tỷ và phương án chuyển sang mô hình holdings",
+   "loai": "tai_cau_truc",
+   "nguon": [
+    "bpl0326"
+   ]
+  },
+  {
+   "ngay": "2026-04-22",
+   "noi_dung": "ĐHĐCĐ 2026 thông qua kế hoạch, cổ tức 2025 bằng tiền 10%, ESOP 2,2 triệu cổ phiếu; bầu thêm thành viên HĐQT độc lập; mở mảng dầu nhớt",
+   "loai": "quan_tri",
+   "nguon": [
+    "vne0426",
+    "bpl0426",
+    "zn0426"
+   ]
+  },
+  {
+   "ngay": "2026-04-29",
+   "noi_dung": "KQKD quý I: doanh thu 8.500 tỷ (+54%), LNST 202 tỷ (+89,8%)",
+   "loai": "ket_qua",
+   "nguon": [
+    "vnd0426"
+   ]
+  },
+  {
+   "ngay": "2026-05-14",
+   "noi_dung": "Chốt quyền cổ tức tiền mặt 10% năm 2025, khoảng 221,3 tỷ, trả dự kiến 21/05/2026",
+   "loai": "co_tuc",
+   "nguon": [
+    "bpl0426b"
+   ]
+  },
+  {
+   "ngay": "2026-07",
+   "noi_dung": "KQKD 6 tháng: doanh thu 15.773,5 tỷ (+40,2%), LNST 510,9 tỷ (+127%)",
+   "loai": "ket_qua",
+   "nguon": [
+    "bpl0926b",
+    "abs0826"
+   ]
+  },
+  {
+   "ngay": "2026-09-08",
+   "noi_dung": "Created Future hoàn tất mua 2 triệu cổ phiếu, nâng sở hữu lên 32,06%",
+   "loai": "co_dong",
+   "nguon": [
+    "vne0926",
+    "bpl0926b"
+   ]
+  },
+  {
+   "ngay": "2026-09-18",
+   "noi_dung": "Công bố kế hoạch cổ tức tiền mặt năm 2026 tỷ lệ 30%, chia 3 đợt đến quý II/2027",
+   "loai": "co_tuc",
+   "nguon": [
+    "bpl0926"
+   ]
+  },
+  {
+   "ngay": "2026-10-05",
+   "noi_dung": "Công bố doanh thu sơ bộ quý III 10.757 tỷ, 9 tháng hơn 26.500 tỷ",
+   "loai": "ket_qua",
+   "nguon": [
+    "nqs1026"
+   ]
+  },
+  {
+   "ngay": "2026-10-31",
+   "noi_dung": "BCTC quý III: doanh thu 11.022 tỷ (+49%), LNST 278 tỷ (+65%); bán hết HPG",
+   "loai": "ket_qua",
+   "nguon": [
+    "mka1026",
+    "vb1026"
+   ]
+  }
+ ],
+ "doi_chieu": [
+  {
+   "chi_tieu": "Doanh thu Q3/2026",
+   "cac_so": [
+    [
+     "10.757 tỷ (sơ bộ)",
+     "Người Quan sát 05/10",
+     "nqs1026"
+    ],
+    [
+     "hơn 11.022 tỷ (BCTC)",
+     "Mekong ASEAN",
+     "mka1026"
+    ]
+   ],
+   "ket_luan": "Số 10.757 tỷ là báo cáo nhanh đầu tháng 10; dùng 11.022 tỷ theo BCTC quý III."
+  },
+  {
+   "chi_tieu": "Doanh thu Q1/2026",
+   "cac_so": [
+    [
+     "8.500 tỷ",
+     "VNDirect",
+     "vnd0426"
+    ],
+    [
+     "8.595 tỷ",
+     "Znews",
+     "zn0426"
+    ]
+   ],
+   "ket_luan": "Lệch nhỏ, có thể khác cách làm tròn hoặc số sơ bộ; dùng 8.500 tỷ (khớp VnEconomy)."
+  },
+  {
+   "chi_tieu": "Tổng tiền cổ tức năm 2025 (10%)",
+   "cac_so": [
+    [
+     "hơn 221,3 tỷ",
+     "Báo Pháp luật",
+     "bpl0426b"
+    ],
+    [
+     "khoảng 108 tỷ",
+     "Znews",
+     "zn0426"
+    ]
+   ],
+   "ket_luan": "10% × khoảng 221,3 triệu cổ phiếu ≈ 221 tỷ; số 108 tỷ khớp đợt cổ tức 5% năm 2024 trong Báo cáo thường niên. Dùng 221,3 tỷ."
+  },
+  {
+   "chi_tieu": "Mục tiêu quý II/2026 nêu tại ĐHĐCĐ",
+   "cac_so": [
+    [
+     "doanh thu 7.400 tỷ, LNST 160 tỷ",
+     "Báo Pháp luật",
+     "bpl0426"
+    ],
+    [
+     "doanh thu 4.700 tỷ, LNST 116 tỷ",
+     "Znews",
+     "zn0426"
+    ]
+   ],
+   "ket_luan": "Hai báo ghi khác; không dùng số mục tiêu quý."
+  },
+  {
+   "chi_tieu": "Tổng tài sản 31/12/2025",
+   "cac_so": [
+    [
+     "11.256,9 tỷ (bảng)",
+     "Báo cáo thường niên 2025",
+     "bctn25"
+    ],
+    [
+     "11.259,4 tỷ (lời văn)",
+     "Báo cáo thường niên 2025",
+     "bctn25"
+    ]
+   ],
+   "ket_luan": "Lệch 2,5 tỷ trong cùng báo cáo; chưa rõ nguyên nhân."
+  },
+  {
+   "chi_tieu": "Tỷ lệ Created Future trước giao dịch 08/2026",
+   "cac_so": [
+    [
+     "31,45% (31/12/2025)",
+     "Báo Pháp luật",
+     "bpl0426b"
+    ],
+    [
+     "31,47%",
+     "VnEconomy",
+     "vne0926"
+    ]
+   ],
+   "ket_luan": "Cùng 69.600.960 cổ phiếu; lệch do mẫu số (cổ phiếu quỹ, ESOP)."
+  }
+ ],
+ "chua_co": [
+  "Cơ cấu sở hữu của Created Future và tỷ lệ trực tiếp của ông Đoàn Hồng Việt tại DGW năm 2026.",
+  "Lợi nhuận trước thuế và LNST cổ đông mẹ quý III, 9T/2026 công bố trực tiếp.",
+  "Vốn chủ sở hữu và dòng tiền kinh doanh 9T/2026 công bố trực tiếp.",
+  "Doanh thu, lợi nhuận quý IV/2025 riêng.",
+  "Tên đầy đủ, tỷ lệ năm 2026 của các công ty con (Nexta Capital, B2X…) và pháp nhân phân phối dầu nhờn Shell.",
+  "Danh sách cổ đông lớn đầy đủ năm 2026 ngoài Created Future."
+ ],
+ "rui_ro": [
+  {
+   "muc": "Vốn lưu động và nợ vay ngắn hạn tăng",
+   "noi_dung": "Phải thu ngắn hạn tăng 40% và vay ngắn hạn tăng 33% trong 9 tháng; phải thu từ FPT Retail gần gấp đôi đầu năm theo ABS.",
+   "nguon": [
+    "mka1026",
+    "abs0826"
+   ]
+  },
+  {
+   "muc": "Biên lợi nhuận mỏng, chi phí tăng",
+   "noi_dung": "Biên gộp quý III về khoảng 8,4%; chi phí quảng cáo, khuyến mại và chi phí tài chính tăng mạnh.",
+   "nguon": [
+    "vb1026",
+    "abs0826",
+    "vnd0426"
+   ]
+  },
+  {
+   "muc": "Đầu tư tài chính lỗ",
+   "noi_dung": "Lỗ khoảng 37 tỷ khi bán chứng khoán kinh doanh, dự phòng 34 tỷ; cổ phiếu KBC còn lại đang tạm lỗ khoảng 34 tỷ; vẫn nắm khoảng 796 tỷ trái phiếu doanh nghiệp.",
+   "nguon": [
+    "vb1026",
+    "mka1026"
+   ]
+  },
+  {
+   "muc": "Thị trường điện thoại bão hòa, thiếu hụt RAM",
+   "noi_dung": "Nhu cầu điện thoại đi ngang, cạnh tranh giá gay gắt; thiếu RAM làm tăng giá đầu vào.",
+   "nguon": [
+    "vnd0426",
+    "bctn25"
+   ]
+  },
+  {
+   "muc": "Tỷ giá và phụ thuộc đối tác",
+   "noi_dung": "Hàng nhập khẩu chịu ảnh hưởng tỷ giá USD/VND; doanh thu phụ thuộc một số hãng và ngành hàng lớn.",
+   "nguon": [
+    "bctn25"
+   ]
+  }
+ ],
+ "gioi_thieu": "Nhà phân phối thiết bị công nghệ lớn tại Việt Nam: điện thoại, laptop và máy tính bảng, thiết bị văn phòng, gia dụng, hàng tiêu dùng; từ quý II/2026 thêm mảng vật tư công nghiệp (dầu nhờn, đồ bảo hộ). Năm 2026 công ty chuyển dần sang mô hình holdings. Cổ đông lớn nhất là Created Future (32,06%), tổ chức có Chủ tịch HĐQT là ông Đoàn Hồng Việt, cũng là Chủ tịch Digiworld. Doanh thu 9 tháng 2026 khoảng 26.796 tỷ đồng (+45%), lợi nhuận sau thuế 789 tỷ, đã vượt kế hoạch năm.",
+ "kiem_soat": {
+  "nhom": [
+   "cf",
+   "dhv"
+  ],
+  "ten_nhom": "Created Future và ông Đoàn Hồng Việt",
+  "chu_thich_co_dong": "Created Future theo giao dịch 08/09/2026; nhóm bà Đặng Kiện Phương và bà Tô Hồng Trang theo Báo cáo thường niên 2025.",
+  "nguon_co_dong": [
+   "vne0926",
+   "bctn25"
+  ],
+  "ghi_chu": "Created Future nắm 32,06% và có Chủ tịch HĐQT là ông Đoàn Hồng Việt, cũng là Chủ tịch Digiworld. Báo cáo thường niên 2025 ghi ông Việt sở hữu 35,90% gồm phần gián tiếp. Nhóm bà Đặng Kiện Phương nắm 5,07%.",
+  "nguon": [
+   "vne0926",
+   "bpl0926b",
+   "bctn25"
+  ]
+ },
+ "no_vay": {
+  "tieu_de": "Nợ vay",
+  "chu_thich": "Nợ vay toàn bộ là ngắn hạn, phục vụ vốn lưu động phân phối: khoảng 3.866 tỷ đồng (30/09/2026), khoảng 1,1 lần vốn chủ (tự tính). Chi phí tài chính 9 tháng tăng gần 61%.",
+  "co_cau": {
+   "ky": "30/09/2026",
+   "chu_thich": "Theo BCTC quý III/2026 do báo chí thuật lại; số đầu năm theo Báo cáo thường niên 2025.",
+   "nguon": [
+    "mka1026",
+    "bctn25"
+   ],
+   "dong": [
+    [
+     "Vay và nợ thuê tài chính ngắn hạn 30/09/2026",
+     "3.866 tỷ (+33% từ đầu năm)",
+     [
+      "mka1026"
+     ],
+     "cao",
+     true
+    ],
+    [
+     "Nợ vay 30/06/2026",
+     "3.215 tỷ, toàn bộ ngắn hạn; nợ vay/vốn chủ 0,86 lần",
+     [
+      "abs0826"
+     ],
+     "cao",
+     false
+    ],
+    [
+     "Vay ngắn hạn 31/12/2025",
+     "2.899,2 tỷ; không có vay dài hạn",
+     [
+      "bctn25"
+     ],
+     "cao",
+     false
+    ],
+    [
+     "Chi phí tài chính 9T/2026",
+     "261 tỷ (gần +61%)",
+     [
+      "vb1026"
+     ],
+     "cao",
+     true
+    ]
+   ],
+   "ghi": "Nợ vay/vốn chủ 0,83 lần cuối 2025 theo tài liệu ĐHĐCĐ."
+  },
+  "chu_thich_tp": "Chưa thấy nguồn nêu trái phiếu do DGW phát hành. Khoảng 796 tỷ đồng trái phiếu (30/09/2026) là khoản DGW đầu tư (Goldsun, IPA, Lạc Việt Quy Nhơn, Đô thị Du lịch Cần Giờ, Kinh Bắc).",
+  "nguon_tp": [
+   "mka1026"
+  ],
+  "trai_phieu": []
+ }
+}

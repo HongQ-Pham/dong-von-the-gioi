@@ -1,0 +1,1053 @@
+{
+ "phien_ban": "2026-12-22",
+ "ten": "CTCP Chứng khoán Tiên Phong",
+ "ma": "ORS",
+ "san": "HOSE",
+ "luu_y": "Chỉ dùng thông tin đã công bố công khai. Không phải khuyến nghị đầu tư.",
+ "nguon": {
+  "vnf1023": {
+   "ten": "VietnamFinance — Chứng khoán Tiên Phong: Lợi nhuận giảm hơn 35% vì tự doanh",
+   "ngay": "23/10/2026",
+   "url": "https://vietnamfinance.vn/chung-khoan-tien-phong-loi-nhuan-giam-hon-35-vi-tu-doanh-d152520.html",
+   "loai": "Báo chí"
+  },
+  "bpl1025": {
+   "ten": "Báo Pháp luật — Chứng khoán Tiên Phong (TPS) báo lãi quý 3 sụt giảm, dư nợ margin tăng mạnh lên 2.663 tỷ đồng",
+   "ngay": "25/10/2026",
+   "url": "https://doanhnhan.baophapluat.vn/chung-khoan-tien-phong-tps-bao-lai-quy-3-sut-giam-du-no-margin-tang-manh-len-2-663-ty-dong.html",
+   "loai": "Báo chí"
+  },
+  "bpl1106": {
+   "ten": "Báo Pháp luật — Chứng khoán Tiên Phong (ORS) thay ghế Tổng giám đốc chỉ sau 6 tháng, lợi nhuận 9 tháng cao gấp 9 lần",
+   "ngay": "06/11/2026",
+   "url": "https://doanhnhan.baophapluat.vn/chung-khoan-tien-phong-ors-thay-ghe-tong-giam-doc-chi-sau-6-thang-loi-nhuan-9-thang-cao-gap-9-lan.html",
+   "loai": "Báo chí"
+  },
+  "bpl0722": {
+   "ten": "Báo Pháp luật — Chứng khoán Tiên Phong (ORS): doanh thu bán niên đi lùi, dòng tiền mặt bốc hơi 65%",
+   "ngay": "22/07/2026",
+   "url": "https://doanhnhan.baophapluat.vn/chung-khoan-tien-phong-ors-doanh-thu-ban-nien-di-lui-dong-tien-mat-boc-hoi-65.html",
+   "loai": "Báo chí"
+  },
+  "sb0723": {
+   "ten": "Stockbiz (tổng hợp từ VietnamFinance) — ORS: Đảo chiều lợi nhuận, dòng tiền kinh doanh âm 4.348 tỷ đồng",
+   "ngay": "23/07/2026",
+   "url": "https://stockbiz.vn/tin-tuc/ors-dao-chieu-loi-nhuan-dong-tien-kinh-doanh-am-4348-ty-dong/41095465",
+   "loai": "Tổng hợp thị trường"
+  },
+  "dnse0707": {
+   "ten": "DNSE — TPS chưa dùng hết vốn huy động từ đợt chào bán gần 288 triệu cổ phiếu",
+   "ngay": "07/07/2026",
+   "url": "https://www.dnse.com.vn/senses/tin-tuc/tps-chua-dung-het-von-huy-dong-tu-dot-chao-ban-gan-288-trieu-co-phieu-35244082",
+   "loai": "Tổng hợp thị trường"
+  },
+  "bpl0423": {
+   "ten": "Báo Pháp luật — ĐHĐCĐ 2026 Chứng khoán Tiên Phong (ORS): mục tiêu lãi năm 2026 tăng 190%, ra mắt tân Tổng giám đốc",
+   "ngay": "23/04/2026",
+   "url": "https://doanhnhan.baophapluat.vn/dhdcd-2026-chung-khoan-tien-phong-ors-dat-muc-tieu-lai-nam-2026-tang-190-ra-mat-tan-tong-giam-doc.html",
+   "loai": "Báo chí"
+  },
+  "ndt0406": {
+   "ten": "Nhà đầu tư — Năm đầu về với TPBank, Chứng khoán TPS đặt mục tiêu lãi gần gấp 3 lần",
+   "ngay": "06/04/2026",
+   "url": "https://nhadautu.vn/nam-dau-ve-voi-tpbank-chung-khoan-tps-dat-muc-tieu-lai-gan-gap-3-lan-d104087.html",
+   "loai": "Báo chí"
+  },
+  "bpl0121": {
+   "ten": "Báo Pháp luật — Chứng khoán Tiên Phong (ORS) lợi nhuận vượt đích, đón đường về chung nhà với TPBank",
+   "ngay": "21/01/2026",
+   "url": "https://doanhnhan.baophapluat.vn/chung-khoan-tien-phong-ors-loi-nhuan-vuot-dich-don-duong-ve-chung-nha-voi-tpbank.html",
+   "loai": "Báo chí"
+  },
+  "bpl0103": {
+   "ten": "Báo Pháp luật — Hoàn tất chào bán toàn bộ gần 288 triệu cổ phiếu, Chứng khoán Tiên Phong (ORS) chính thức trở thành công ty con của TPBank",
+   "ngay": "03/01/2026",
+   "url": "https://doanhnhan.baophapluat.vn/hoan-tat-chao-ban-toan-bo-gan-288-trieu-co-phieu-chung-khoan-tien-phong-ors-chinh-thuc-tro-thanh-cong-ty-con-cua-tpbank.html",
+   "loai": "Báo chí"
+  },
+  "ndt1226": {
+   "ten": "Nhà đầu tư — Chứng khoán TPS: Vượt kế hoạch lãi năm 2025, đã thu hồi phần lớn khoản phải thu",
+   "ngay": "26/12/2025",
+   "url": "https://nhadautu.vn/chung-khoan-tps-vuot-ke-hoach-lai-nam-2025-da-thu-hoi-phan-lon-khoan-phai-thu-d101877.html",
+   "loai": "Báo chí"
+  },
+  "vne0627": {
+   "ten": "VnEconomy — TPS tăng vốn điều lệ thêm 3.500 tỷ đồng, kiện toàn HĐQT",
+   "ngay": "27/06/2025",
+   "url": "https://vneconomy.vn/tps-tang-von-dieu-le-them-3-500-ty-dong-kien-toan-hdqt.htm",
+   "loai": "Báo chí"
+  },
+  "mk0710": {
+   "ten": "Mekong ASEAN — Chứng khoán Tiên Phong thông tin về việc nguyên chủ tịch bị khởi tố",
+   "ngay": "10/07/2025",
+   "url": "https://mekongasean.vn/chung-khoan-tien-phong-thong-tin-ve-viec-nguyen-chu-tich-bi-khoi-to-43600.html",
+   "loai": "Báo chí"
+  }
+ },
+ "thuc_the": [
+  {
+   "id": "ors",
+   "ten": "CTCP Chứng khoán Tiên Phong",
+   "loai": "cong_ty",
+   "ma": "ORS",
+   "san": "HOSE",
+   "nganh": "Chứng khoán",
+   "ngan": "TPS",
+   "trungtam": true,
+   "mo_ta": "Vốn điều lệ khoảng 6.239 tỷ đồng sau đợt chào bán cho TPBank (31/12/2025)."
+  },
+  {
+   "id": "tpb",
+   "ten": "Ngân hàng TMCP Tiên Phong (TPBank)",
+   "loai": "ngan_hang",
+   "ma": "TPB",
+   "san": "HOSE",
+   "ngan": "TPBank",
+   "vai": "Ngân hàng mẹ"
+  },
+  {
+   "id": "nhq",
+   "ten": "Nguyễn Hồng Quân",
+   "loai": "ca_nhan",
+   "vai": "Chủ tịch HĐQT"
+  },
+  {
+   "id": "ntt",
+   "ten": "Nguyễn Trọng Thanh",
+   "loai": "ca_nhan",
+   "vai": "Quyền Tổng Giám đốc"
+  }
+ ],
+ "quan_he": [
+  {
+   "tu": "tpb",
+   "den": "ors",
+   "loai": "so_huu",
+   "ty_le": 51,
+   "ngay": "31/12/2025",
+   "nguon": [
+    "bpl0103",
+    "ndt0406"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "318,2 triệu cổ phiếu; trước đợt chào bán nắm 30,2 triệu cổ phiếu (9,01%). Cổ phiếu mua mới hạn chế chuyển nhượng 1 năm."
+  },
+  {
+   "tu": "nhq",
+   "den": "ors",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "05/11/2026",
+   "nguon": [
+    "bpl1106",
+    "bpl0423",
+    "vne0627"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Chủ tịch HĐQT, người đại diện theo pháp luật từ 05/11/2026"
+  },
+  {
+   "tu": "ntt",
+   "den": "ors",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "05/11/2026",
+   "nguon": [
+    "bpl1106"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Trước đó là Phó Tổng Giám đốc.",
+   "chuc": "Quyền Tổng Giám đốc"
+  }
+ ],
+ "tai_chinh": {
+  "chinh": [
+   {
+    "chi_tieu": "Doanh thu hoạt động",
+    "gia_tri": 1125,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1025",
+     "bpl1106"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"; +3%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 312.59,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "vnf1023",
+     "bpl1025"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Gấp hơn 9 lần (cùng kỳ 33,82 tỷ); đạt 73% kế hoạch",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Dư nợ cho vay ký quỹ",
+    "gia_tri": 2662.55,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnf1023",
+     "bpl1025"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+86% từ đầu năm (1.435,12 tỷ)",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 17313.57,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnf1023",
+     "bpl1025"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+20,8% từ đầu năm",
+    "cach_tinh": ""
+   }
+  ],
+  "quy": [
+   {
+    "ky": "Q1/2026",
+    "gia_tri": 42.3,
+    "nguon": [
+     "vnf1023",
+     "sb0723"
+    ],
+    "cach_tinh": "= 9T (312,59) − Q2 (161,8) − Q3 (108,5)",
+    "tin_cay": "trung_binh"
+   },
+   {
+    "ky": "Q2/2026",
+    "gia_tri": 161.8,
+    "nguon": [
+     "sb0723"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi": "Cùng kỳ lỗ khoảng 102,1 tỷ"
+   },
+   {
+    "ky": "Q3/2026",
+    "gia_tri": 108.5,
+    "nguon": [
+     "vnf1023",
+     "bpl1025"
+    ],
+    "ghi": "−18,96%"
+   }
+  ],
+  "kqkd": [
+   {
+    "chi_tieu": "Tổng doanh thu",
+    "gia_tri": 490.49,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "vnf1023"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+37,06% (cùng kỳ 357,85 tỷ)",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng chi phí",
+    "gia_tri": 381.99,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "vnf1023"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+70,55%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 108.5,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "vnf1023",
+     "bpl1025"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−18,96%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 86.39,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "vnf1023",
+     "bpl1025"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−35,27% (cùng kỳ 133,46 tỷ)",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lãi/lỗ ròng bán tài sản FVTPL",
+    "gia_tri": -57.72,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "vnf1023"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Lỗ bán 163,29 tỷ, lãi bán 105,57 tỷ; cùng kỳ lãi ròng 94,28 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lãi từ các khoản cho vay và phải thu",
+    "gia_tri": 65.98,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "vnf1023",
+     "bpl1025"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+gần 140%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lãi từ đầu tư nắm giữ đến ngày đáo hạn (HTM)",
+    "gia_tri": 45.24,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "vnf1023",
+     "bpl1025"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Gấp hơn 4 lần",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu môi giới",
+    "gia_tri": 24.72,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "vnf1023",
+     "bpl1025"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+31%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 249.56,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "vnf1023"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Gấp khoảng 12 lần (cùng kỳ 20,76 tỷ)",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng doanh thu",
+    "gia_tri": 1131.45,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "vnf1023"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+gần 3%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu và thu nhập",
+    "gia_tri": 367.6,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "sb0723",
+     "bpl0722"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"; +25,8%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 129.4,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "sb0723"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"; cùng kỳ lỗ khoảng 105,5 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lãi ròng FVTPL",
+    "gia_tri": 136,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "bpl0722",
+     "sb0723"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Cùng kỳ lỗ khoảng 134 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu hoạt động",
+    "gia_tri": 636.2,
+    "don_vi": "tỷ đồng",
+    "ky": "6T/2026",
+    "nguon": [
+     "sb0723",
+     "bpl0722"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−gần 14%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 204,
+    "don_vi": "tỷ đồng",
+    "ky": "6T/2026",
+    "nguon": [
+     "bpl0722"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"; 48% kế hoạch",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 163.2,
+    "don_vi": "tỷ đồng",
+    "ky": "6T/2026",
+    "nguon": [
+     "sb0723",
+     "bpl0722"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Cùng kỳ lỗ khoảng 112,7 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chi phí lãi vay",
+    "gia_tri": 245.4,
+    "don_vi": "tỷ đồng",
+    "ky": "6T/2026",
+    "nguon": [
+     "sb0723"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "Riêng Q2 khoảng 118,4 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng doanh thu",
+    "gia_tri": 1491,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "bpl0121"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn 1.491 tỷ\"",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 147.5,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "bpl0121"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Kế hoạch 139 tỷ; riêng Q4/2025 khoảng 113,7 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 118,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "ndt0406"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−69% so với 2024; kế hoạch 110 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Kế hoạch doanh thu",
+    "gia_tri": 2250,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2026",
+    "nguon": [
+     "bpl0423",
+     "ndt0406"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+50%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Kế hoạch lợi nhuận trước thuế",
+    "gia_tri": 428,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2026",
+    "nguon": [
+     "bpl0423",
+     "bpl1025"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "LNST kế hoạch 343 tỷ",
+    "cach_tinh": ""
+   }
+  ],
+  "can_doi": [
+   {
+    "chi_tieu": "Vốn chủ sở hữu",
+    "gia_tri": 7887.62,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnf1023"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+gần 250 tỷ từ đầu năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Nợ phải trả",
+    "gia_tri": 9425.95,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnf1023",
+     "bpl1025"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Đầu năm 6.698,33 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Dư nợ cho vay (ký quỹ và ứng trước)",
+    "gia_tri": 2790.15,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnf1023",
+     "bpl1025"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+khoảng 91% từ đầu năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Đầu tư nắm giữ đến ngày đáo hạn (HTM)",
+    "gia_tri": 4170.19,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnf1023",
+     "bpl1025"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Đầu năm 1.308,39 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tài sản FVTPL",
+    "gia_tri": 2895.42,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnf1023",
+     "bpl1025"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Giảm gần 48% so với 30/06 (5.526 tỷ)",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tài sản AFS",
+    "gia_tri": 1592.9,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnf1023",
+     "bpl1025"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tiền và tương đương tiền",
+    "gia_tri": 702.03,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnf1023"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Đầu năm 5.981,31 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lưu chuyển tiền thuần từ kinh doanh",
+    "gia_tri": -5946.25,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "vnf1023"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Cùng kỳ −446,08 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 15269,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "bpl0722",
+     "sb0723"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn 15.269 tỷ\"",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vốn chủ sở hữu",
+    "gia_tri": 7801,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "sb0723"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tài sản FVTPL",
+    "gia_tri": 5526,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "bpl0722",
+     "sb0723"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Trái phiếu chưa niêm yết khoảng 3.565 tỷ, chứng chỉ tiền gửi khoảng 1.455 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Phải thu dịch vụ chứng khoán",
+    "gia_tri": 6672,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2025",
+    "nguon": [
+     "ndt1226"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Khoảng 57% tổng tài sản khi đó; Q4/2025 phải thu giảm 51%",
+    "cach_tinh": ""
+   }
+  ],
+  "tinh_ra": [
+   {
+    "chi_tieu": "Tỷ lệ hoàn thành kế hoạch LNTT 9T/2026",
+    "gia_tri": 73.0,
+    "don_vi": "%",
+    "ky": "9T/2026",
+    "nguon": [
+     "vnf1023",
+     "bpl0423"
+    ],
+    "tin_cay": "cao",
+    "cong_thuc": "312,59 / 428 (báo chí ghi khoảng 73%)"
+   },
+   {
+    "chi_tieu": "Tỷ lệ hoàn thành kế hoạch LNST 9T/2026",
+    "gia_tri": 72.8,
+    "don_vi": "%",
+    "ky": "9T/2026",
+    "nguon": [
+     "vnf1023",
+     "bpl0423"
+    ],
+    "tin_cay": "cao",
+    "cong_thuc": "249,56 / 343"
+   },
+   {
+    "chi_tieu": "Nợ phải trả / Vốn chủ sở hữu",
+    "gia_tri": 1.2,
+    "don_vi": "lần",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnf1023"
+    ],
+    "tin_cay": "cao",
+    "cong_thuc": "9.425,95 / 7.887,62"
+   },
+   {
+    "chi_tieu": "LNST Q1/2026 (suy ra)",
+    "gia_tri": 33.8,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1/2026",
+    "nguon": [
+     "sb0723"
+    ],
+    "tin_cay": "trung_binh",
+    "cong_thuc": "6T (163,2) − Q2 (129,4)"
+   },
+   {
+    "chi_tieu": "Dư nợ ký quỹ / Vốn chủ sở hữu",
+    "gia_tri": 33.8,
+    "don_vi": "%",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnf1023"
+    ],
+    "tin_cay": "cao",
+    "cong_thuc": "2.662,55 / 7.887,62"
+   }
+  ],
+  "ten_quy": "Lợi nhuận trước thuế",
+  "chu_thich_quy": "Lợi nhuận trước thuế từng quý 2026, tỷ đồng. Q1 tự tính từ lũy kế."
+ },
+ "hoat_dong": [],
+ "su_kien": [
+  {
+   "ngay": "2025-06-27",
+   "noi_dung": "ĐHĐCĐ 2025 duyệt tăng vốn tối đa 3.500 tỷ bằng phát hành riêng lẻ; kiện toàn HĐQT 5 thành viên do ông Nguyễn Hồng Quân đứng đầu",
+   "loai": "quan_tri",
+   "nguon": [
+    "vne0627"
+   ]
+  },
+  {
+   "ngay": "2025-07-07",
+   "noi_dung": "Nguyên Chủ tịch HĐQT bị khởi tố trong vụ trái phiếu nhóm Bamboo Capital",
+   "loai": "phap_ly",
+   "nguon": [
+    "mk0710"
+   ]
+  },
+  {
+   "ngay": "2025-12-31",
+   "noi_dung": "Hoàn tất chào bán gần 288 triệu cổ phiếu cho TPBank giá 12.500 đồng (gần 3.600 tỷ); TPBank nắm 51%, vốn điều lệ khoảng 6.239 tỷ",
+   "loai": "von",
+   "nguon": [
+    "bpl0103"
+   ]
+  },
+  {
+   "ngay": "2026-01-21",
+   "noi_dung": "Công bố KQKD 2025: LNTT 147,5 tỷ, vượt kế hoạch 139 tỷ",
+   "loai": "ket_qua",
+   "nguon": [
+    "bpl0121"
+   ]
+  },
+  {
+   "ngay": "2026-04-22",
+   "noi_dung": "ĐHĐCĐ 2026: kế hoạch doanh thu 2.250 tỷ, LNTT 428 tỷ; không chia cổ tức 2025; dự kiến chuyển trụ sở ra Hà Nội, mục tiêu vào top 10 trong 3 năm",
+   "loai": "quan_tri",
+   "nguon": [
+    "bpl0423",
+    "ndt0406"
+   ]
+  },
+  {
+   "ngay": "2026-04-23",
+   "noi_dung": "Ông Nguyễn Chí Thành được bổ nhiệm Tổng Giám đốc",
+   "loai": "quan_tri",
+   "nguon": [
+    "bpl1106"
+   ]
+  },
+  {
+   "ngay": "2026-06-30",
+   "noi_dung": "Đã dùng hơn 3.562,7 tỷ trong 3.599,1 tỷ vốn từ đợt chào bán cho TPBank",
+   "loai": "von",
+   "nguon": [
+    "dnse0707"
+   ]
+  },
+  {
+   "ngay": "2026-07-22",
+   "noi_dung": "KQKD 6 tháng: LNST 163,2 tỷ (cùng kỳ lỗ); dòng tiền kinh doanh âm khoảng 4.348 tỷ",
+   "loai": "ket_qua",
+   "nguon": [
+    "bpl0722",
+    "sb0723"
+   ]
+  },
+  {
+   "ngay": "2026-10-23",
+   "noi_dung": "KQKD 9 tháng: LNTT 312,6 tỷ, gấp 9 lần; Q3 LNST −35%",
+   "loai": "ket_qua",
+   "nguon": [
+    "vnf1023",
+    "bpl1025"
+   ]
+  },
+  {
+   "ngay": "2026-11-05",
+   "noi_dung": "Miễn nhiệm Tổng Giám đốc Nguyễn Chí Thành; ông Nguyễn Trọng Thanh làm Quyền Tổng Giám đốc, Chủ tịch HĐQT làm người đại diện theo pháp luật",
+   "loai": "quan_tri",
+   "nguon": [
+    "bpl1106"
+   ]
+  }
+ ],
+ "doi_chieu": [
+  {
+   "chi_tieu": "Kết quả FVTPL Q3/2026",
+   "cac_so": [
+    [
+     "Lãi FVTPL khoảng 195 tỷ, lỗ FVTPL khoảng 191 tỷ",
+     "Báo Pháp luật",
+     "bpl1025"
+    ],
+    [
+     "Lãi bán 105,57 tỷ, lỗ bán 163,29 tỷ",
+     "VietnamFinance",
+     "vnf1023"
+    ]
+   ],
+   "ket_luan": "Hai báo lấy dòng khác nhau (tổng lãi/lỗ FVTPL so với riêng lãi/lỗ bán); cần BCTC gốc để chọn một cách trình bày."
+  },
+  {
+   "chi_tieu": "Doanh thu Q3/2026",
+   "cac_so": [
+    [
+     "khoảng 489 tỷ (doanh thu hoạt động)",
+     "Báo Pháp luật",
+     "bpl1025"
+    ],
+    [
+     "490,49 tỷ (tổng doanh thu)",
+     "VietnamFinance",
+     "vnf1023"
+    ]
+   ],
+   "ket_luan": "Khác phạm vi chỉ tiêu; tương tự 9T: 1.125 tỷ và 1.131,45 tỷ."
+  },
+  {
+   "chi_tieu": "Trái phiếu đang lưu hành",
+   "cac_so": [
+    [
+     "3.000 tỷ (dài hạn, 30/06/2026)",
+     "Stockbiz",
+     "sb0723"
+    ],
+    [
+     "3.328 tỷ (30/09/2026)",
+     "VietnamFinance",
+     "vnf1023"
+    ]
+   ],
+   "ket_luan": "Khác kỳ và có thể khác phạm vi (gồm lãi dự chi hoặc phần ngắn hạn); chưa rõ."
+  },
+  {
+   "chi_tieu": "Mức tăng kế hoạch lợi nhuận 2026",
+   "cac_so": [
+    [
+     "+190%",
+     "Báo Pháp luật, Nhà đầu tư (thân bài)",
+     "bpl0423"
+    ],
+    [
+     "gần gấp 3 (tiêu đề ghi 290%)",
+     "Nhà đầu tư",
+     "ndt0406"
+    ]
+   ],
+   "ket_luan": "LNST kế hoạch 343 tỷ so với LNST 2025 118 tỷ là gấp khoảng 2,9 lần (+190%); hai cách viết cùng một ý."
+  }
+ ],
+ "chua_co": [
+  "Danh sách cổ đông lớn ngoài TPBank (49% còn lại).",
+  "LNTT và LNST Q1/2026 công bố trực tiếp (đang tự tính).",
+  "Tổng tài sản, vốn chủ sở hữu, dư nợ ký quỹ tại 31/12/2025 công bố trực tiếp.",
+  "Mã, lãi suất, đáo hạn từng lô trái phiếu; tiến độ kế hoạch phát hành tối đa 3.000 tỷ trái phiếu năm 2026.",
+  "Danh sách HĐQT đầy đủ năm 2026, Tổng Giám đốc chính thức sau 05/11/2026.",
+  "Công ty con, công ty liên kết (nếu có) và tiến độ chuyển trụ sở ra Hà Nội.",
+  "Thị phần môi giới 2026 (mục tiêu 1,0–1,2%) và tỷ lệ vốn khả dụng."
+ ],
+ "rui_ro": [
+  {
+   "muc": "Biến động tự doanh",
+   "noi_dung": "Quý III/2026 lỗ ròng gần 58 tỷ khi bán tài sản FVTPL (cùng kỳ lãi 94 tỷ), kéo LNST quý giảm 35% dù doanh thu tăng.",
+   "nguon": [
+    "vnf1023",
+    "bpl1025"
+   ]
+  },
+  {
+   "muc": "Dòng tiền kinh doanh âm lớn",
+   "noi_dung": "Lưu chuyển tiền thuần từ kinh doanh 9 tháng âm khoảng 5.946 tỷ; tiền và tương đương tiền giảm từ 5.981 tỷ còn 702 tỷ do dồn vốn vào HTM, FVTPL và cho vay.",
+   "nguon": [
+    "vnf1023",
+    "sb0723"
+   ]
+  },
+  {
+   "muc": "Tăng đòn bẩy cho vay ký quỹ",
+   "noi_dung": "Dư nợ ký quỹ tăng 86% trong 9 tháng; vay ngắn hạn tăng gần 60% chỉ trong quý III.",
+   "nguon": [
+    "bpl1025",
+    "vnf1023"
+   ]
+  },
+  {
+   "muc": "Biến động nhân sự điều hành",
+   "noi_dung": "Tổng Giám đốc bổ nhiệm 23/04/2026 bị miễn nhiệm từ 05/11/2026; hiện có Quyền Tổng Giám đốc.",
+   "nguon": [
+    "bpl1106"
+   ]
+  },
+  {
+   "muc": "Hồ sơ pháp lý cũ",
+   "noi_dung": "Tháng 07/2025, nguyên Chủ tịch HĐQT (đã rời HĐQT 03/2025) bị khởi tố trong vụ trái phiếu nhóm Bamboo Capital, nơi TPS làm tư vấn và đại lý phát hành; công ty cho biết hoạt động vẫn ổn định.",
+   "nguon": [
+    "mk0710"
+   ]
+  },
+  {
+   "muc": "Khoản phải thu lớn trong quá khứ",
+   "noi_dung": "Phải thu dịch vụ chứng khoán từng chiếm khoảng 57% tổng tài sản (30/09/2025); công ty cho biết đã thu hồi phần lớn trong quý IV/2025.",
+   "nguon": [
+    "ndt1226",
+    "bpl0121"
+   ]
+  }
+ ],
+ "gioi_thieu": "Công ty chứng khoán (thương hiệu TPS) thuộc hệ sinh thái TPBank: ngân hàng nắm 51% sau đợt phát hành riêng lẻ gần 288 triệu cổ phiếu hoàn tất 31/12/2025, nâng vốn điều lệ lên khoảng 6.239 tỷ đồng. Năm 2026 công ty mở rộng nhanh cho vay ký quỹ và đầu tư giấy tờ có giá (HTM, trái phiếu); lợi nhuận 9 tháng gấp 9 lần cùng kỳ thấp, nhưng quý III giảm vì tự doanh lỗ, và vị trí Tổng Giám đốc đổi người sau hơn 6 tháng.",
+ "kiem_soat": {
+  "nhom": [
+   "tpb"
+  ],
+  "ten_nhom": "TPBank",
+  "chu_thich_co_dong": "Theo kết quả chào bán riêng lẻ hoàn tất 31/12/2025.",
+  "nguon_co_dong": [
+   "bpl0103"
+  ],
+  "ghi_chu": "TPBank nắm 51%, đủ chi phối và hợp nhất TPS là công ty con. Nguồn đã đọc không nêu các cổ đông lớn khác.",
+  "nguon": [
+   "bpl0103",
+   "ndt0406"
+  ]
+ },
+ "no_vay": {
+  "chu_thich": "Nợ vay gồm vay ngắn hạn ngân hàng (tăng mạnh trong quý III để tài trợ cho vay ký quỹ và HTM) và trái phiếu dài hạn lãi suất 8,3–11%/năm; một lô 1.000 tỷ đã được mua lại trước hạn trong 6 tháng đầu 2026.",
+  "co_cau": {
+   "ky": "30/09/2026",
+   "chu_thich": "Theo BCTC Q3/2026 do báo chí thuật lại; số 30/06 theo BCTC bán niên.",
+   "nguon": [
+    "vnf1023",
+    "bpl1025",
+    "sb0723"
+   ],
+   "dong": [
+    [
+     "Vay ngắn hạn 30/09/2026",
+     "3.740,46 tỷ (30/06: khoảng 2.339 tỷ)",
+     [
+      "vnf1023",
+      "bpl1025"
+     ]
+    ],
+    [
+     "Trái phiếu phát hành 30/09/2026",
+     "3.328 tỷ (giảm 1.000 tỷ từ đầu năm)",
+     [
+      "vnf1023"
+     ]
+    ],
+    [
+     "Tổng nợ phải trả 30/09/2026",
+     "9.425,95 tỷ (đầu năm 6.698,33 tỷ)",
+     [
+      "vnf1023",
+      "bpl1025"
+     ]
+    ],
+    [
+     "Chi phí lãi vay 6T/2026",
+     "khoảng 245,4 tỷ",
+     [
+      "sb0723"
+     ]
+    ]
+   ]
+  },
+  "nguon_tp": [
+   "sb0723",
+   "ndt0406"
+  ],
+  "chu_thich_tp": "Nguồn đã đọc không nêu mã từng lô trái phiếu.",
+  "trai_phieu": [
+   {
+    "ma": "",
+    "loai": "Trái phiếu dài hạn (một lô)",
+    "quy_mo": 1000,
+    "lai": "",
+    "dao_han": "",
+    "bao_dam": "",
+    "trang_thai": "Đã mua lại trước hạn trong 6T/2026",
+    "nguon": [
+     "sb0723"
+    ]
+   },
+   {
+    "ma": "",
+    "loai": "Các lô trái phiếu dài hạn còn lưu hành",
+    "quy_mo": 3000,
+    "lai": "8,3–11%/năm",
+    "dao_han": "",
+    "bao_dam": "",
+    "trang_thai": "Đang lưu hành tại 30/06/2026",
+    "nguon": [
+     "sb0723"
+    ]
+   },
+   {
+    "ma": "",
+    "loai": "Trái phiếu không chuyển đổi (kế hoạch 2026)",
+    "quy_mo": 3000,
+    "lai": "",
+    "dao_han": "Tối đa 5 năm",
+    "bao_dam": "",
+    "trang_thai": "Kế hoạch trình ĐHĐCĐ 2026; chưa có tin phát hành",
+    "nguon": [
+     "ndt0406"
+    ]
+   }
+  ]
+ }
+}

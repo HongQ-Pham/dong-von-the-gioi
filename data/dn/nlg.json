@@ -1,0 +1,1750 @@
+{
+ "phien_ban": "2026-12-22",
+ "ten": "CTCP Đầu tư Nam Long",
+ "ma": "NLG",
+ "san": "HOSE",
+ "luu_y": "Chỉ dùng thông tin đã công bố công khai. Không phải khuyến nghị đầu tư.",
+ "nguon": {
+  "dsc1126": {
+   "ten": "Chứng khoán DSC — Báo cáo cập nhật NLG quý 3/2026",
+   "ngay": "24/11/2026",
+   "url": "https://dsc.com.vn/bao-cao-phan-tich/nlg-capnhat26q3",
+   "loai": "Công ty chứng khoán"
+  },
+  "vnf1126": {
+   "ten": "VietnamFinance — Nam Long: Lãi sau thuế đạt 181 tỷ, có gần 3.200 tỷ tiền người mua trả trước",
+   "ngay": "02/11/2026",
+   "url": "https://vietnamfinance.vn/nam-long-lai-sau-thue-dat-181-ty-co-gan-3200-ty-tien-nguoi-mua-tra-truoc-d153048.html",
+   "loai": "Báo chí"
+  },
+  "cafef1126": {
+   "ten": "CafeF — Loạt đại gia bất động sản Nam Long, Khang Điền, BLUEMARQ, Becamex... báo lợi nhuận lao dốc 35–99% sau 9 tháng",
+   "ngay": "02/11/2026",
+   "url": "https://cafef.vn/loat-dai-gia-bat-dong-san-bao-loi-nhuan-lao-doc-35-99-sau-9-thang-188261102090527403.chn",
+   "loai": "Báo chí"
+  },
+  "cafef0926": {
+   "ten": "CafeF — Một thành viên HĐQT Nam Long từ nhiệm",
+   "ngay": "08/09/2026",
+   "url": "https://cafef.vn/mot-thanh-vien-hdqt-nam-long-tu-nhiem-188260908165623083.chn",
+   "loai": "Báo chí"
+  },
+  "vne0826": {
+   "ten": "VnEconomy — NLG Day 2026: Tích lũy sức bật tài chính, chờ sóng bàn giao nửa cuối năm 2026",
+   "ngay": "06/08/2026",
+   "url": "https://vneconomy.vn/nlg-day-2026-tich-luy-suc-bat-tai-chinh-cho-song-ban-giao-nua-cuoi-nam-2026.htm",
+   "loai": "Báo chí"
+  },
+  "bpl0826": {
+   "ten": "Báo Pháp luật — Gia đình Chủ tịch gia tăng sở hữu, Nam Long (NLG) sẵn sàng nguồn hàng 8.600 tỷ đồng cho chu kỳ mới",
+   "ngay": "03/08/2026",
+   "url": "https://doanhnhan.baophapluat.vn/gia-dinh-chu-tich-gia-tang-so-huu-nam-long-nlg-san-sang-nguon-hang-8-600-ty-dong-cho-chu-ky-moi.html",
+   "loai": "Báo chí"
+  },
+  "nqs0726": {
+   "ten": "Người Quan sát — Nam Long (NLG): doanh số bán hàng vượt 5.000 tỷ đồng sau nửa năm, áp lực nợ vay giảm mạnh",
+   "ngay": "30/07/2026",
+   "url": "https://nguoiquansat.vn/nam-long-nlg-doanh-so-ban-hang-vuot-5-000-ty-dong-sau-nua-nam-ap-luc-no-vay-giam-manh-307392.html",
+   "loai": "Báo chí"
+  },
+  "cafef0726": {
+   "ten": "CafeF — Nam Long bổ nhiệm Quyền Tổng giám đốc có hơn 30 năm kinh nghiệm trong lĩnh vực đầu tư tài chính và bất động sản",
+   "ngay": "28/07/2026",
+   "url": "https://cafef.vn/nam-long-bo-nhiem-quyen-tong-giam-doc-co-co-hon-30-nam-kinh-nghiem-trong-linh-vuc-dau-tu-tai-chinh-va-bat-dong-san-188260728214559704.chn",
+   "loai": "Báo chí"
+  },
+  "vnb0626": {
+   "ten": "VnBusiness — Nam Long bị xử phạt vì trái phiếu, tồn kho bất động sản nghìn tỷ và áp lực lên lợi nhuận",
+   "ngay": "19/06/2026",
+   "url": "https://vnbusiness.vn/nam-long-bi-xu-phat-vi-trai-phieu-ton-kho-bat-dong-san-nghin-ty-va-ap-luc-len-loi-nhuan.html",
+   "loai": "Báo chí"
+  },
+  "bsc0526": {
+   "ten": "BSC — NLG: cập nhật kết quả kinh doanh quý 1/2026",
+   "ngay": "14/05/2026",
+   "url": "https://www.bsc.com.vn/en/bao-cao/15839-x-stock-nlg-36700-39-q1-2026-earnings-update",
+   "loai": "Công ty chứng khoán"
+  },
+  "tcct0426": {
+   "ten": "Tạp chí Công Thương — Kiện toàn HĐQT nhiệm kỳ 2026–2031, Nam Long hướng tới mục tiêu doanh số tăng gấp đôi",
+   "ngay": "28/04/2026",
+   "url": "https://tapchicongthuong.vn/kien-toan-hoi-dong-quan-tri-nhiem-ky-2026-2031--nam-long-huong-toi-muc-tieu-doanh-so-tang-gap-doi-513599.htm",
+   "loai": "Báo chí"
+  },
+  "vsen0426": {
+   "ten": "Vietstock (tiếng Anh) — Nam Long ADC hợp tác với NNR để đẩy nhanh nhà ở vừa túi tiền",
+   "ngay": "26/04/2026",
+   "url": "https://en.vietstock.vn/2026/04/nam-long-adc-partnership-with-nnr-to-accelerate-affordable-housing-973-631701.htm",
+   "loai": "Tổng hợp thị trường"
+  },
+  "nqs0426": {
+   "ten": "Người Quan sát — Nam Long trình ĐHĐCĐ bầu 9 thành viên HĐQT nhiệm kỳ 2026–2031",
+   "ngay": "16/04/2026",
+   "url": "https://nguoiquansat.vn/nam-long-trinh-dhdcd-bau-9-thanh-vien-hdqt-nhiem-ky-2026-2031-287123.html",
+   "loai": "Báo chí"
+  },
+  "bpl0426": {
+   "ten": "Báo Pháp luật — Lợi nhuận công ty mẹ mục tiêu đạt 720 tỷ đồng, Nam Long (NLG) chốt kế hoạch tiến ra phía Bắc",
+   "ngay": "07/04/2026",
+   "url": "https://doanhnhan.baophapluat.vn/loi-nhuan-cong-ty-me-muc-tieu-dat-720-ty-dong-nam-long-nlg-chot-ke-hoach-tien-ra-phia-bac.html",
+   "loai": "Báo chí"
+  },
+  "bctn25": {
+   "ten": "Nam Long — Báo cáo thường niên 2025 (bản công bố thông tin)",
+   "ngay": "03/04/2026",
+   "url": "https://static2.vietstock.vn/vietstock/2026/4/3/20260403___nlg___cbtt_bao_cao_thuong_nien_2025.pdf",
+   "loai": "Doanh nghiệp tự công bố"
+  },
+  "vnb0126": {
+   "ten": "VnBusiness — VinaCapital trở thành cổ đông lớn của Nam Long khi cổ phiếu NLG về vùng đáy 6 tháng",
+   "ngay": "20/01/2026",
+   "url": "https://vnbusiness.vn/vinacapital-tro-thanh-co-dong-lon-cua-nam-long-khi-co-phieu-nlg-ve-vung-day-6-thang.html",
+   "loai": "Báo chí"
+  },
+  "bpl0126": {
+   "ten": "Báo Pháp luật — Nam Long (NLG) huy động thành công 2.500 tỷ đồng và cơ cấu lại tài sản đảm bảo, gia tăng quyền kiểm soát tại Paragon Đại Phước",
+   "ngay": "10/01/2026",
+   "url": "https://doanhnhan.baophapluat.vn/nam-long-nlg-huy-dong-thanh-cong-2-500-ty-dong-va-co-cau-lai-tai-san-dam-bao-gia-tang-quyen-kiem-soat-tai-paragon-dai-phuoc.html",
+   "loai": "Báo chí"
+  },
+  "vnb1025": {
+   "ten": "VnBusiness — Lợi nhuận đảo chiều dương nhưng Nam Long mới đi được nửa chặng đường",
+   "ngay": "30/10/2025",
+   "url": "https://vnbusiness.vn/loi-nhuan-dao-chieu-duong-nhung-nam-long-moi-di-duoc-nua-chang-duong.html",
+   "loai": "Báo chí"
+  },
+  "bpl0825": {
+   "ten": "Báo Pháp luật — Nam Long (NLG): Keppel Land thoái toàn bộ vốn, Dragon Capital trở lại vị thế cổ đông lớn",
+   "ngay": "07/08/2025",
+   "url": "https://doanhnhan.baophapluat.vn/nam-long-nlg-keppel-land-thoai-toan-bo-von-dragon-capital-tro-lai-vi-the-co-dong-lon-85123.html",
+   "loai": "Báo chí"
+  }
+ },
+ "thuc_the": [
+  {
+   "id": "nlg",
+   "ten": "CTCP Đầu tư Nam Long",
+   "loai": "holding",
+   "ma": "NLG",
+   "san": "HOSE",
+   "nganh": "Bất động sản",
+   "ngan": "Nam Long (NLG)",
+   "trungtam": true,
+   "mo_ta": "Vốn điều lệ 4.850,97 tỷ đồng, 485,1 triệu cổ phiếu (BCTN 2025). Tổng tài sản 26.472 tỷ đồng (30/09/2026)."
+  },
+  {
+   "id": "quang",
+   "ten": "Nguyễn Xuân Quang",
+   "loai": "ca_nhan",
+   "vai": "Nhà sáng lập, Chủ tịch HĐQT"
+  },
+  {
+   "id": "hiep",
+   "ten": "Nguyễn Hiệp",
+   "loai": "ca_nhan",
+   "vai": "Con trai Chủ tịch",
+   "an_vai": true
+  },
+  {
+   "id": "nam",
+   "ten": "Nguyễn Nam",
+   "loai": "ca_nhan",
+   "vai": "Con trai Chủ tịch",
+   "an_vai": true
+  },
+  {
+   "id": "phong",
+   "ten": "Trần Thanh Phong",
+   "loai": "ca_nhan",
+   "vai": "Phó Chủ tịch thường trực HĐQT"
+  },
+  {
+   "id": "thuan",
+   "ten": "Nguyễn Đức Thuấn",
+   "loai": "ca_nhan",
+   "vai": "Thành viên HĐQT; Chủ tịch TBS Group",
+   "an_vai": true
+  },
+  {
+   "id": "thach",
+   "ten": "Cao Tấn Thạch",
+   "loai": "ca_nhan",
+   "vai": "Thành viên HĐQT",
+   "an_vai": true
+  },
+  {
+   "id": "huong",
+   "ten": "Nguyễn Thanh Hương",
+   "loai": "ca_nhan",
+   "vai": "Quyền Tổng Giám đốc (từ 28/07/2026)"
+  },
+  {
+   "id": "loh",
+   "ten": "Lucas Ignatius Loh Jen Yuh",
+   "loai": "ca_nhan",
+   "vai": "Tổng Giám đốc đến 31/08/2026",
+   "an_vai": true
+  },
+  {
+   "id": "ibeworth",
+   "ten": "Ibeworth Pte. Ltd (Singapore, thuộc Keppel Land)",
+   "loai": "holding",
+   "ngan": "Ibeworth",
+   "nuoc_ngoai": true
+  },
+  {
+   "id": "vinacap",
+   "ten": "Nhóm quỹ VinaCapital",
+   "loai": "holding",
+   "ngan": "VinaCapital",
+   "nuoc_ngoai": true,
+   "vai": "Cổ đông lớn (01/2026)",
+   "mo_ta": "Gồm Quỹ Đầu tư Cổ phiếu Kinh tế Hiện đại, Quỹ Hưng Thịnh VinaCapital, Asia Value Investment, Vietnam Investment Property Holdings, Vietnam Ventures, Preston Pacific, VOF Investment."
+  },
+  {
+   "id": "nll",
+   "ten": "Công ty TNHH Đầu tư Nam Long Land",
+   "loai": "cong_ty",
+   "ngan": "Nam Long Land"
+  },
+  {
+   "id": "nlcp",
+   "ten": "Công ty TNHH Nam Long Commercial Property",
+   "loai": "cong_ty",
+   "ngan": "Nam Long Commercial Property"
+  },
+  {
+   "id": "adc",
+   "ten": "Công ty TNHH Phát triển Căn hộ Nam Long (Nam Long ADC)",
+   "loai": "cong_ty",
+   "ngan": "Nam Long ADC",
+   "vai": "Nhà ở vừa túi tiền"
+  },
+  {
+   "id": "nnr",
+   "ten": "Nishi-Nippon Railroad (NNR, Nhật Bản)",
+   "loai": "cong_ty",
+   "ngan": "NNR",
+   "nuoc_ngoai": true
+  },
+  {
+   "id": "vcd",
+   "ten": "CTCP Nam Long VCD",
+   "loai": "cong_ty",
+   "ngan": "Nam Long VCD",
+   "vai": "Chủ dự án Waterpoint"
+  },
+  {
+   "id": "southgate",
+   "ten": "CTCP Southgate",
+   "loai": "cong_ty",
+   "ngan": "Southgate"
+  },
+  {
+   "id": "paragon",
+   "ten": "Công ty TNHH Paragon Đại Phước",
+   "loai": "cong_ty",
+   "ngan": "Paragon Đại Phước"
+  },
+  {
+   "id": "mizuki",
+   "ten": "CTCP NNH Mizuki",
+   "loai": "cong_ty",
+   "ngan": "Mizuki Park"
+  },
+  {
+   "id": "waterfront",
+   "ten": "Công ty TNHH Thành phố Waterfront Đồng Nai",
+   "loai": "cong_ty",
+   "ngan": "Izumi City"
+  }
+ ],
+ "quan_he": [
+  {
+   "tu": "quang",
+   "den": "nlg",
+   "loai": "so_huu",
+   "ty_le": 7.86,
+   "ngay": "21/01/2026",
+   "nguon": [
+    "bctn25",
+    "bpl0826"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "38.150.588 cổ phần; Báo Pháp luật 08/2026 vẫn ghi gần 38,2 triệu cổ phiếu (7,86%)."
+  },
+  {
+   "tu": "hiep",
+   "den": "nlg",
+   "loai": "so_huu",
+   "ty_le": 1.61,
+   "ngay": "30/07/2026",
+   "nguon": [
+    "bpl0826"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Hơn 7,8 triệu cổ phiếu sau khi mua 1 triệu (17–30/07/2026)."
+  },
+  {
+   "tu": "nam",
+   "den": "nlg",
+   "loai": "so_huu",
+   "ty_le": 1.6,
+   "ngay": "30/07/2026",
+   "nguon": [
+    "bpl0826"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Khoảng 7,8 triệu cổ phiếu sau khi mua 1 triệu (08–30/07/2026)."
+  },
+  {
+   "tu": "phong",
+   "den": "nlg",
+   "loai": "so_huu",
+   "ty_le": 4.3,
+   "ngay": "21/01/2026",
+   "nguon": [
+    "bctn25"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "20.870.168 cổ phần."
+  },
+  {
+   "tu": "thuan",
+   "den": "nlg",
+   "loai": "so_huu",
+   "ty_le": 3.5,
+   "ngay": "21/01/2026",
+   "nguon": [
+    "bctn25"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "16.966.319 cổ phần; BCTN ghi kèm vai trò đại diện vốn của một pháp nhân, chưa rõ phần sở hữu cá nhân."
+  },
+  {
+   "tu": "thach",
+   "den": "nlg",
+   "loai": "so_huu",
+   "ty_le": 0.9,
+   "ngay": "21/01/2026",
+   "nguon": [
+    "bctn25"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "4.379.054 cổ phần."
+  },
+  {
+   "tu": "huong",
+   "den": "nlg",
+   "loai": "so_huu",
+   "ty_le": 0.03,
+   "ngay": "08/09/2026",
+   "nguon": [
+    "cafef0926"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "135.000 cổ phiếu."
+  },
+  {
+   "tu": "ibeworth",
+   "den": "nlg",
+   "loai": "so_huu",
+   "ty_le": 5.75,
+   "ngay": "21/01/2026",
+   "nguon": [
+    "bctn25",
+    "bpl0825"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "27.896.148 cổ phần theo BCTN 2025; báo chí 08/2025 ghi Ibeworth đã bán hết 7,64% ngày 24/07/2025. Xem đối chiếu."
+  },
+  {
+   "tu": "vinacap",
+   "den": "nlg",
+   "loai": "so_huu",
+   "ty_le": 5.0626,
+   "ngay": "16/01/2026",
+   "nguon": [
+    "vnb0126"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "24.558.518 cổ phiếu cả nhóm sau khi một quỹ mua thêm 340.670 cổ phiếu ngày 16/01/2026."
+  },
+  {
+   "tu": "quang",
+   "den": "hiep",
+   "loai": "gia_dinh",
+   "ty_le": null,
+   "ngay": "",
+   "nguon": [
+    "bpl0826"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Cha – con"
+  },
+  {
+   "tu": "quang",
+   "den": "nam",
+   "loai": "gia_dinh",
+   "ty_le": null,
+   "ngay": "",
+   "nguon": [
+    "bpl0826"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Cha – con"
+  },
+  {
+   "tu": "quang",
+   "den": "nlg",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "25/04/2026",
+   "nguon": [
+    "bctn25",
+    "nqs0426",
+    "cafef0726"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Chủ tịch HĐQT; trực tiếp chỉ đạo mảng phát triển đô thị và nhà ở (Chủ tịch HĐTV Nam Long Land từ 07/2026)"
+  },
+  {
+   "tu": "quang",
+   "den": "nll",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "28/07/2026",
+   "nguon": [
+    "cafef0726"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Chủ tịch Hội đồng thành viên"
+  },
+  {
+   "tu": "phong",
+   "den": "nlg",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "03/04/2026",
+   "nguon": [
+    "bctn25",
+    "bpl0426"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Phó Chủ tịch thường trực HĐQT"
+  },
+  {
+   "tu": "thuan",
+   "den": "nlg",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "03/04/2026",
+   "nguon": [
+    "bctn25",
+    "nqs0426"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Thành viên HĐQT"
+  },
+  {
+   "tu": "thach",
+   "den": "nlg",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "03/04/2026",
+   "nguon": [
+    "bctn25",
+    "nqs0426"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Thành viên HĐQT"
+  },
+  {
+   "tu": "huong",
+   "den": "nlg",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "28/07/2026",
+   "nguon": [
+    "cafef0726",
+    "cafef0926"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Quyền Tổng Giám đốc (thời hạn 1 năm), kiêm Giám đốc Đầu tư"
+  },
+  {
+   "tu": "loh",
+   "den": "nlg",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "08/09/2026",
+   "nguon": [
+    "cafef0726",
+    "cafef0926",
+    "tcct0426"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Thành viên HĐQT (đã nộp đơn từ nhiệm, hiệu lực khi ĐHĐCĐ chấp thuận); thôi Tổng Giám đốc từ 01/09/2026"
+  },
+  {
+   "tu": "nlg",
+   "den": "nll",
+   "loai": "so_huu",
+   "ty_le": 100,
+   "ngay": "31/12/2025",
+   "nguon": [
+    "bctn25"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "nlg",
+   "den": "nlcp",
+   "loai": "so_huu",
+   "ty_le": 100,
+   "ngay": "31/12/2025",
+   "nguon": [
+    "bctn25"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "nll",
+   "den": "adc",
+   "loai": "so_huu",
+   "ty_le": 51,
+   "ngay": "24/04/2026",
+   "nguon": [
+    "vsen0426",
+    "bctn25"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "BCTN 2025 ghi 100% qua Nam Long Land; ngày 24/04/2026 NNR ký nắm 49%, Nam Long giữ 51%. Nguồn chưa nói rõ đã hoàn tất chuyển nhượng."
+  },
+  {
+   "tu": "nnr",
+   "den": "adc",
+   "loai": "so_huu",
+   "ty_le": 49,
+   "ngay": "24/04/2026",
+   "nguon": [
+    "vsen0426"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Thỏa thuận hợp tác chiến lược; giá trị chưa công bố."
+  },
+  {
+   "tu": "nlg",
+   "den": "vcd",
+   "loai": "so_huu",
+   "ty_le": 91.59,
+   "ngay": "31/12/2025",
+   "nguon": [
+    "bctn25"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "nlg",
+   "den": "southgate",
+   "loai": "so_huu",
+   "ty_le": 60,
+   "ngay": "31/12/2025",
+   "nguon": [
+    "bctn25"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Cổ phần Southgate dùng làm tài sản bảo đảm một số lô trái phiếu."
+  },
+  {
+   "tu": "nlg",
+   "den": "paragon",
+   "loai": "so_huu",
+   "ty_le": 50.53,
+   "ngay": "31/12/2025",
+   "nguon": [
+    "bctn25",
+    "bpl0126"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Dự kiến mua thêm khoảng 312 tỷ đồng để nâng lên 58,9% (theo bài 01/2026); chưa có nguồn xác nhận hoàn tất."
+  },
+  {
+   "tu": "nlg",
+   "den": "mizuki",
+   "loai": "so_huu",
+   "ty_le": 50,
+   "ngay": "31/12/2025",
+   "nguon": [
+    "bctn25"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "nlg",
+   "den": "waterfront",
+   "loai": "so_huu",
+   "ty_le": null,
+   "ngay": "29/07/2025",
+   "nguon": [
+    "bctn25"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Bảng BCTN ghi 50% nhưng Nam Long đã chuyển nhượng 15,1% cho Tokyu Corporation; tỷ lệ còn lại chưa có số công bố."
+  }
+ ],
+ "tai_chinh": {
+  "chinh": [
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 2022,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "vnf1126",
+     "dsc1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−49%; 27% kế hoạch 7.630 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "LNST thuộc cổ đông công ty mẹ",
+    "gia_tri": 128,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "vnf1126",
+     "dsc1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−64%; 18% kế hoạch 720 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 26472,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnf1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−0,3% từ đầu năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tiền và tiền gửi ngân hàng",
+    "gia_tri": 6029,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnf1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Cao hơn nợ vay 5.052 tỷ",
+    "cach_tinh": ""
+   }
+  ],
+  "quy": [
+   {
+    "ky": "Q3/2025",
+    "gia_tri": 1877,
+    "nguon": [
+     "vnb1025"
+    ]
+   },
+   {
+    "ky": "Q1/2026",
+    "gia_tri": 1279,
+    "nguon": [
+     "bsc0526",
+     "vnb0626"
+    ],
+    "ghi": "−0,9%"
+   },
+   {
+    "ky": "Q2/2026",
+    "gia_tri": 415.14,
+    "nguon": [
+     "bpl0826",
+     "nqs0726"
+    ]
+   },
+   {
+    "ky": "Q3/2026",
+    "gia_tri": 327,
+    "nguon": [
+     "vnf1126",
+     "dsc1126"
+    ],
+    "ghi": "−83%"
+   }
+  ],
+  "kqkd": [
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 327,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "vnf1126",
+     "dsc1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−83%; DSC ghi 328 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận gộp",
+    "gia_tri": 151,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "vnf1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "LNST thuộc cổ đông công ty mẹ",
+    "gia_tri": 4.8,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "dsc1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−97%; thấp nhất từ Q3/2024",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận gộp",
+    "gia_tri": 769,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "vnf1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Biên gộp 38%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu bán bất động sản",
+    "gia_tri": 1738,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "cafef1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−54%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 310,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "vnf1126",
+     "cafef1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−50%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế (hợp nhất)",
+    "gia_tri": 181,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "vnf1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "LNST thuộc cổ đông công ty mẹ",
+    "gia_tri": 128,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "vnf1126",
+     "dsc1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−64%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 415.14,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "bpl0826",
+     "nqs0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "LNST thuộc cổ đông công ty mẹ",
+    "gia_tri": 55.21,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "bpl0826"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 1694.6,
+    "don_vi": "tỷ đồng",
+    "ky": "6T/2026",
+    "nguon": [
+     "bpl0826",
+     "nqs0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Bàn giao 307 sản phẩm, gần 1.022 tỷ; chuyển nhượng dự án khoảng 489 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 271,
+    "don_vi": "tỷ đồng",
+    "ky": "6T/2026",
+    "nguon": [
+     "nqs0726"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn\"",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế (hợp nhất)",
+    "gia_tri": 176,
+    "don_vi": "tỷ đồng",
+    "ky": "6T/2026",
+    "nguon": [
+     "bpl0826"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 1279,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1/2026",
+    "nguon": [
+     "bsc0526",
+     "vnb0626"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−0,9%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế (hợp nhất)",
+    "gia_tri": 110,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1/2026",
+    "nguon": [
+     "bsc0526"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−0,3%; VnBusiness ghi 109 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "LNST thuộc cổ đông công ty mẹ",
+    "gia_tri": 68,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1/2026",
+    "nguon": [
+     "bsc0526"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−37%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chi phí lãi vay",
+    "gia_tri": 86.4,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1/2026",
+    "nguon": [
+     "vnb0626"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần kế hoạch",
+    "gia_tri": 7630,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2026",
+    "nguon": [
+     "bpl0426",
+     "tcct0426"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+35%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "LNST cổ đông mẹ kế hoạch",
+    "gia_tri": 720,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2026",
+    "nguon": [
+     "bpl0426",
+     "tcct0426"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+3%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 5645,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "bpl0426",
+     "tcct0426"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−21,5%; 96% từ bàn giao Southgate, EHome Southgate, Akari City, Central Lake Cần Thơ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "LNST thuộc cổ đông công ty mẹ",
+    "gia_tri": 701,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "bpl0426",
+     "tcct0426"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+35,3%, nhờ chuyển nhượng 15,1% Waterfront Đồng Nai",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 1877,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2025",
+    "nguon": [
+     "vnb1025"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "LNST thuộc cổ đông công ty mẹ",
+    "gia_tri": 146,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2025",
+    "nguon": [
+     "vnb1025"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   }
+  ],
+  "can_doi": [
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 26472,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnf1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Nợ phải trả",
+    "gia_tri": 10977,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnf1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−6,5%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Nợ vay",
+    "gia_tri": 5052,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnf1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−8,5% từ đầu năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Hàng tồn kho",
+    "gia_tri": 9138,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnf1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+5,3%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Đầu tư vào liên doanh, liên kết",
+    "gia_tri": 6015,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnf1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+19%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Người mua trả tiền trước ngắn hạn",
+    "gia_tri": 3192,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnf1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+23%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 25475,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "nqs0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Nợ phải trả",
+    "gia_tri": 10931,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "nqs0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Dư nợ vay tài chính",
+    "gia_tri": 5200,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "nqs0726",
+     "vne0826"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Gần\"; giảm hơn 326 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tiền và tương đương tiền",
+    "gia_tri": 3768,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "nqs0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Thêm 2.432 tỷ đầu tư ngắn hạn, chủ yếu tiền gửi",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Hàng tồn kho",
+    "gia_tri": 8600,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "nqs0726",
+     "vne0826",
+     "bpl0826"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"; Waterpoint 6.207 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Người mua trả tiền trước ngắn hạn",
+    "gia_tri": 2937,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "nqs0726",
+     "vne0826"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 25894,
+    "don_vi": "tỷ đồng",
+    "ky": "31/03/2026",
+    "nguon": [
+     "vnb0626"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Bất động sản dở dang",
+    "gia_tri": 8088,
+    "don_vi": "tỷ đồng",
+    "ky": "31/03/2026",
+    "nguon": [
+     "vnb0626"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tiền và tiền gửi",
+    "gia_tri": 8167,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "bpl0426"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Nợ vay tài chính",
+    "gia_tri": 5522,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "bpl0426",
+     "tcct0426"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Nợ vay / vốn chủ 37%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Hàng tồn kho",
+    "gia_tri": 8678,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "bpl0426"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Trái phiếu (giá trị ghi sổ)",
+    "gia_tri": 3625.66,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "bctn25"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Sau chi phí phát hành",
+    "cach_tinh": ""
+   }
+  ],
+  "tinh_ra": [
+   {
+    "chi_tieu": "Vốn chủ sở hữu suy ra",
+    "cong_thuc": "26.472 − 10.977",
+    "ket_qua": 15495,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnf1126"
+    ],
+    "tin_cay": "trung_binh"
+   },
+   {
+    "chi_tieu": "Nợ vay / vốn chủ sở hữu",
+    "cong_thuc": "5.052 / 15.495",
+    "ket_qua": 0.33,
+    "don_vi": "lần",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnf1126"
+    ],
+    "tin_cay": "trung_binh"
+   },
+   {
+    "chi_tieu": "Tiền trừ nợ vay",
+    "cong_thuc": "6.029 − 5.052",
+    "ket_qua": 977,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnf1126"
+    ],
+    "tin_cay": "cao"
+   },
+   {
+    "chi_tieu": "LNST hợp nhất Q3/2026 suy ra",
+    "cong_thuc": "181 − 176",
+    "ket_qua": 5,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "vnf1126",
+     "bpl0826"
+    ],
+    "tin_cay": "trung_binh"
+   },
+   {
+    "chi_tieu": "LNTT Q3/2026 suy ra",
+    "cong_thuc": "310 − 271",
+    "ket_qua": 39,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "vnf1126",
+     "nqs0726"
+    ],
+    "tin_cay": "trung_binh"
+   },
+   {
+    "chi_tieu": "LNST hợp nhất Q2/2026 suy ra",
+    "cong_thuc": "176 − 110",
+    "ket_qua": 66,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "bpl0826",
+     "bsc0526"
+    ],
+    "tin_cay": "trung_binh"
+   },
+   {
+    "chi_tieu": "Tỷ lệ hoàn thành kế hoạch doanh thu",
+    "cong_thuc": "2.022 / 7.630",
+    "ket_qua": 26.5,
+    "don_vi": "%",
+    "ky": "9T/2026",
+    "nguon": [
+     "vnf1126",
+     "bpl0426"
+    ],
+    "tin_cay": "cao"
+   },
+   {
+    "chi_tieu": "Tỷ lệ hoàn thành kế hoạch LNST cổ đông mẹ",
+    "cong_thuc": "128 / 720",
+    "ket_qua": 17.8,
+    "don_vi": "%",
+    "ky": "9T/2026",
+    "nguon": [
+     "vnf1126",
+     "bpl0426"
+    ],
+    "tin_cay": "cao"
+   }
+  ]
+ },
+ "hoat_dong": [
+  {
+   "chi_tieu": "Doanh số bán hàng",
+   "gia_tri": 5726,
+   "don_vi": "tỷ đồng",
+   "ky": "9T/2026",
+   "nguon": [
+    "vnf1126"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "+14%",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Doanh số bán hàng",
+   "gia_tri": 5079,
+   "don_vi": "tỷ đồng",
+   "ky": "6T/2026",
+   "nguon": [
+    "nqs0726",
+    "vne0826"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "1.074 sản phẩm, +52%; Sol Garden 1.252 tỷ, Mizuki Park 1.028 tỷ, Izumi City 915 tỷ",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Doanh số bán hàng mới",
+   "gia_tri": 2073,
+   "don_vi": "tỷ đồng",
+   "ky": "Q1/2026",
+   "nguon": [
+    "bsc0526"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "+280%",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Doanh số kế hoạch",
+   "gia_tri": 23460,
+   "don_vi": "tỷ đồng",
+   "ky": "Năm 2026",
+   "nguon": [
+    "tcct0426",
+    "nqs0426"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Gần gấp đôi năm 2025",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Doanh số bán hàng",
+   "gia_tri": 11855,
+   "don_vi": "tỷ đồng",
+   "ky": "Năm 2025",
+   "nguon": [
+    "tcct0426"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Mức kỷ lục",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Xây dựng dở dang Waterpoint",
+   "gia_tri": 6207,
+   "don_vi": "tỷ đồng",
+   "ky": "30/06/2026",
+   "nguon": [
+    "nqs0726"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Giai đoạn 1 khoảng 3.823 tỷ, giai đoạn 2 khoảng 2.385 tỷ",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Mục tiêu bàn giao của liên doanh Nam Long ADC – NNR",
+   "gia_tri": 22000,
+   "don_vi": "sản phẩm",
+   "ky": "Đến 2035",
+   "nguon": [
+    "vsen0426"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "\"Hơn\"; mục tiêu, không phải kết quả",
+   "cach_tinh": ""
+  }
+ ],
+ "su_kien": [
+  {
+   "ngay": "2025-12-18",
+   "noi_dung": "Kết thúc chào bán hơn 100 triệu cổ phiếu giá 25.000 đồng, thu khoảng 2.500,6 tỷ; vốn điều lệ lên khoảng 4.851 tỷ",
+   "loai": "von",
+   "nguon": [
+    "bpl0126"
+   ]
+  },
+  {
+   "ngay": "2026-01-16",
+   "noi_dung": "Nhóm VinaCapital trở thành cổ đông lớn với 5,06%",
+   "loai": "co_dong",
+   "nguon": [
+    "vnb0126"
+   ]
+  },
+  {
+   "ngay": "2026-04-07",
+   "noi_dung": "Công bố tài liệu ĐHĐCĐ: kế hoạch doanh thu 7.630 tỷ, LNST cổ đông mẹ 720 tỷ; cổ tức tiền mặt khoảng 242,5 tỷ",
+   "loai": "quan_tri",
+   "nguon": [
+    "bpl0426"
+   ]
+  },
+  {
+   "ngay": "2026-04-24",
+   "noi_dung": "Nam Long ADC ký hợp tác chiến lược với Nishi-Nippon Railroad (NNR nắm 49%)",
+   "loai": "mo_rong",
+   "nguon": [
+    "vsen0426"
+   ]
+  },
+  {
+   "ngay": "2026-04-25",
+   "noi_dung": "ĐHĐCĐ 2026 bầu HĐQT nhiệm kỳ 2026–2031, thông qua mục tiêu doanh số 23.460 tỷ",
+   "loai": "quan_tri",
+   "nguon": [
+    "tcct0426",
+    "nqs0426"
+   ]
+  },
+  {
+   "ngay": "2026-06",
+   "noi_dung": "UBCKNN phạt 92,5 triệu đồng vì đăng ký, lưu ký trái phiếu chậm hạn",
+   "loai": "phap_ly",
+   "nguon": [
+    "vnb0626"
+   ]
+  },
+  {
+   "ngay": "2026-07-28",
+   "noi_dung": "Bà Nguyễn Thanh Hương làm Quyền Tổng Giám đốc; ông Lucas Loh thôi Tổng Giám đốc từ 01/09/2026",
+   "loai": "quan_tri",
+   "nguon": [
+    "cafef0726"
+   ]
+  },
+  {
+   "ngay": "2026-07-30",
+   "noi_dung": "Hai con trai Chủ tịch mỗi người mua 1 triệu cổ phiếu, nâng lên khoảng 1,6%",
+   "loai": "co_dong",
+   "nguon": [
+    "bpl0826"
+   ]
+  },
+  {
+   "ngay": "2026-07-30",
+   "noi_dung": "KQKD 6 tháng: doanh thu 1.695 tỷ, LNST 176 tỷ; doanh số 5.079 tỷ (+52%)",
+   "loai": "ket_qua",
+   "nguon": [
+    "nqs0726",
+    "bpl0826"
+   ]
+  },
+  {
+   "ngay": "2026-09-08",
+   "noi_dung": "Ông Lucas Loh nộp đơn từ nhiệm thành viên HĐQT",
+   "loai": "quan_tri",
+   "nguon": [
+    "cafef0926"
+   ]
+  },
+  {
+   "ngay": "2026-11-02",
+   "noi_dung": "KQKD 9 tháng: doanh thu 2.022 tỷ, LNST 181 tỷ, cổ đông mẹ 128 tỷ (−64%)",
+   "loai": "ket_qua",
+   "nguon": [
+    "vnf1126",
+    "dsc1126"
+   ]
+  }
+ ],
+ "doi_chieu": [
+  {
+   "chi_tieu": "Sở hữu của Ibeworth (Keppel Land)",
+   "cac_so": [
+    [
+     "0% sau khi bán hơn 29,4 triệu cp ngày 24/07/2025",
+     "Báo Pháp luật 08/2025",
+     "bpl0825"
+    ],
+    [
+     "27.896.148 cp, 5,75% (chốt 21/01/2026)",
+     "BCTN 2025",
+     "bctn25"
+    ]
+   ],
+   "ket_luan": "Hai nguồn mâu thuẫn; chưa rõ Ibeworth mua lại hay BCTN dùng số cũ. Giữ 5,75% theo BCTN với độ tin cậy trung bình."
+  },
+  {
+   "chi_tieu": "Doanh thu thuần Q3/2026",
+   "cac_so": [
+    [
+     "327 tỷ",
+     "VietnamFinance",
+     "vnf1126"
+    ],
+    [
+     "328 tỷ",
+     "Chứng khoán DSC",
+     "dsc1126"
+    ]
+   ],
+   "ket_luan": "Lệch do làm tròn; dùng 327 tỷ."
+  },
+  {
+   "chi_tieu": "LNST hợp nhất Q1/2026",
+   "cac_so": [
+    [
+     "110 tỷ",
+     "BSC",
+     "bsc0526"
+    ],
+    [
+     "109 tỷ",
+     "VnBusiness",
+     "vnb0626"
+    ]
+   ],
+   "ket_luan": "Lệch do làm tròn."
+  }
+ ],
+ "chua_co": [
+  "Danh sách thành viên HĐQT trúng cử nhiệm kỳ 2026–2031 do công ty công bố.",
+  "Tỷ lệ sở hữu năm 2026 của Dragon Capital, Fiera Capital (số cũ: 5,05% và 5,71% tháng 08/2025).",
+  "LNTT và LNST hợp nhất Q1, Q2, Q3/2026 công bố trực tiếp; LNST hợp nhất năm 2025.",
+  "Vốn chủ sở hữu, vay ngắn hạn và dài hạn tại 30/09/2026; dòng tiền 9T/2026.",
+  "Mã của phần lớn trái phiếu đang lưu hành; tình trạng trái phiếu tại 30/09/2026.",
+  "Tỷ lệ còn lại tại Waterfront Đồng Nai sau khi bán 15,1% cho Tokyu; kết quả mua thêm Paragon Đại Phước; tình trạng hoàn tất thương vụ NNR – Nam Long ADC."
+ ],
+ "rui_ro": [
+  {
+   "muc": "Lợi nhuận giảm mạnh, xa kế hoạch",
+   "noi_dung": "Doanh thu 9 tháng giảm 49%, LNST cổ đông mẹ giảm 64%, mới đạt khoảng 18% kế hoạch 720 tỷ; quý III gần như hòa vốn.",
+   "nguon": [
+    "dsc1126",
+    "vnf1126"
+   ]
+  },
+  {
+   "muc": "Phụ thuộc tiến độ bàn giao",
+   "noi_dung": "Doanh thu bất động sản 9 tháng giảm 54% vì ít bàn giao; nguồn kỳ vọng ghi nhận dồn vào cuối năm và các dự án Elyse Island, Anzen.",
+   "nguon": [
+    "cafef1126",
+    "vne0826",
+    "dsc1126"
+   ]
+  },
+  {
+   "muc": "Sức hấp thụ và lãi suất",
+   "noi_dung": "DSC cho rằng kết quả thấp hơn kỳ vọng do tốc độ bán hàng mới chậm trong khi lãi suất ở mức cao.",
+   "nguon": [
+    "dsc1126"
+   ]
+  },
+  {
+   "muc": "Tồn kho lớn tập trung ở Waterpoint",
+   "noi_dung": "Tồn kho khoảng 9.138 tỷ (30/09/2026); riêng Waterpoint hơn 6.200 tỷ chi phí dở dang (30/06/2026).",
+   "nguon": [
+    "vnf1126",
+    "nqs0726"
+   ]
+  },
+  {
+   "muc": "Thay đổi nhân sự cấp cao",
+   "noi_dung": "Tổng Giám đốc Lucas Loh thôi chức từ 01/09/2026 và nộp đơn rời HĐQT; Quyền Tổng Giám đốc được bổ nhiệm thời hạn 1 năm.",
+   "nguon": [
+    "cafef0726",
+    "cafef0926"
+   ]
+  },
+  {
+   "muc": "Tuân thủ trái phiếu",
+   "noi_dung": "UBCKNN phạt 92,5 triệu đồng vì đăng ký, lưu ký ba lô trái phiếu riêng lẻ năm 2024 chậm hạn; nguồn cho biết lỗi chủ yếu ở thủ tục.",
+   "nguon": [
+    "vnb0626"
+   ]
+  }
+ ],
+ "gioi_thieu": "Nhà phát triển bất động sản nhà ở tại TP.HCM do ông Nguyễn Xuân Quang sáng lập, tập trung khu đô thị tích hợp (Waterpoint, Izumi City, Mizuki Park, Southgate) và nhà ở vừa túi tiền (EHome, EHomeS), hợp tác lâu dài với các đối tác Nhật Bản. Vốn điều lệ khoảng 4.851 tỷ đồng sau đợt chào bán 100 triệu cổ phiếu cuối 2025. Năm 2026 doanh số bán hàng 9 tháng tăng 14%, nhưng doanh thu và lợi nhuận giảm mạnh vì ít bàn giao; ban điều hành thay Tổng Giám đốc từ 07/2026.",
+ "kiem_soat": {
+  "nhom": [
+   "quang",
+   "hiep",
+   "nam"
+  ],
+  "ten_nhom": "Gia đình Chủ tịch Nguyễn Xuân Quang",
+  "chu_thich_co_dong": "Cổ đông từ 5% theo BCTN 2025 (chốt 21/01/2026); nhóm VinaCapital theo báo cáo 16/01/2026; con trai Chủ tịch theo giao dịch 07/2026.",
+  "nguon_co_dong": [
+   "bctn25",
+   "vnb0126",
+   "bpl0826"
+  ],
+  "ghi_chu": "Không có cổ đông kiểm soát. Ông Nguyễn Xuân Quang là cổ đông cá nhân lớn nhất (7,86%); cộng hai con trai khoảng 11,07%. Cổ đông nội bộ nắm 16,67% và tổ chức nước ngoài nắm 42,86% (21/01/2026).",
+  "nguon": [
+   "bctn25",
+   "bpl0826"
+  ]
+ },
+ "no_vay": {
+  "tieu_de": "Nợ vay và trái phiếu",
+  "chu_thich": "Nợ vay 5.052 tỷ đồng (30/09/2026), giảm 8,5% từ đầu năm và thấp hơn tiền, tiền gửi 6.029 tỷ. Nợ vay / vốn chủ khoảng 0,33 lần (tự tính).",
+  "co_cau": {
+   "ky": "30/09/2026",
+   "chu_thich": "Theo BCTC hợp nhất Q3/2026 do báo chí thuật lại.",
+   "nguon": [
+    "vnf1126",
+    "nqs0726"
+   ],
+   "dong": [
+    [
+     "Nợ vay",
+     "5.052 tỷ, −8,5% từ đầu năm",
+     [
+      "vnf1126"
+     ],
+     "cao",
+     false
+    ],
+    [
+     "Dư nợ vay 30/06/2026",
+     "gần 5.200 tỷ",
+     [
+      "nqs0726"
+     ],
+     "trung_binh",
+     false
+    ],
+    [
+     "Nợ vay tài chính 31/12/2025",
+     "5.522 tỷ (37% vốn chủ)",
+     [
+      "bpl0426"
+     ],
+     "cao",
+     false
+    ],
+    [
+     "Trái phiếu 31/12/2025 (ghi sổ)",
+     "khoảng 3.625,7 tỷ, không có lô đến hạn trong 12 tháng",
+     [
+      "bctn25"
+     ],
+     "cao",
+     false
+    ],
+    [
+     "Dòng tiền kinh doanh Q1/2026",
+     "−519 tỷ (cùng kỳ −935 tỷ)",
+     [
+      "vnb0626"
+     ],
+     "cao",
+     true
+    ]
+   ],
+   "ghi": "Chưa có số tách vay ngắn hạn, dài hạn tại 30/09/2026."
+  },
+  "chu_thich_tp": "Danh sách trái phiếu tại 31/12/2025 theo thuyết minh BCTC hợp nhất trong BCTN 2025; bảng gốc lệch cột nên tài sản bảo đảm có thể chưa chính xác.",
+  "nguon_tp": [
+   "bctn25",
+   "bpl0126"
+  ],
+  "trai_phieu": [
+   {
+    "ma": "chưa có số",
+    "loai": "Trái phiếu riêng lẻ",
+    "quy_mo": 1000,
+    "lai": "10,13%/năm",
+    "dao_han": "28/11/2027",
+    "bao_dam": "78,6 triệu cổ phần Nam Long VCD",
+    "trang_thai": "Đang lưu hành (31/12/2025)",
+    "nguon": [
+     "bctn25"
+    ]
+   },
+   {
+    "ma": "chưa có số",
+    "loai": "Trái phiếu riêng lẻ",
+    "quy_mo": 800,
+    "lai": "9,78%/năm",
+    "dao_han": "22/08/2027",
+    "bao_dam": "65,5 triệu cổ phần Southgate",
+    "trang_thai": "Đang lưu hành (31/12/2025)",
+    "nguon": [
+     "bctn25"
+    ]
+   },
+   {
+    "ma": "chưa có số",
+    "loai": "Trái phiếu riêng lẻ",
+    "quy_mo": 150,
+    "lai": "9,86%/năm",
+    "dao_han": "22/08/2027",
+    "bao_dam": "chưa có số",
+    "trang_thai": "Đang lưu hành (31/12/2025)",
+    "nguon": [
+     "bctn25"
+    ]
+   },
+   {
+    "ma": "chưa có số",
+    "loai": "Trái phiếu riêng lẻ",
+    "quy_mo": 660,
+    "lai": "11%/năm",
+    "dao_han": "05/06/2028",
+    "bao_dam": "38,6 triệu cổ phần Nam Long VCD",
+    "trang_thai": "Đang lưu hành (31/12/2025)",
+    "nguon": [
+     "bctn25"
+    ]
+   },
+   {
+    "ma": "NLGH2328001",
+    "loai": "Trái phiếu riêng lẻ",
+    "quy_mo": 500,
+    "lai": "8,2%/năm",
+    "dao_han": "28/09/2028",
+    "bao_dam": "Đã thay đất Bến Lức bằng khoảng 27,9 triệu cổ phần Southgate (01/2026)",
+    "trang_thai": "Đang lưu hành",
+    "nguon": [
+     "bctn25",
+     "bpl0126"
+    ]
+   },
+   {
+    "ma": "chưa có số",
+    "loai": "Trái phiếu riêng lẻ",
+    "quy_mo": 126,
+    "lai": "8,98%/năm",
+    "dao_han": "17/06/2029",
+    "bao_dam": "30,6 triệu cổ phần Southgate",
+    "trang_thai": "Đang lưu hành (31/12/2025)",
+    "nguon": [
+     "bctn25"
+    ]
+   }
+  ]
+ }
+}

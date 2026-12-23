@@ -535,93 +535,83 @@
   },
   {
    "ma": "NLG",
-   "ten": "Nam Long Investment Corp",
-   "nganh": "",
+   "ten": "CTCP Đầu tư Nam Long",
+   "nganh": "Bất động sản",
    "ro": "Top 100 vốn hóa HOSE",
-   "tep": null,
-   "thu_tu": 42,
-   "ten_tam": true
+   "tep": "nlg.json",
+   "thu_tu": 42
   },
   {
    "ma": "DGW",
-   "ten": "Digiworld Corp",
-   "nganh": "",
+   "ten": "CTCP Thế Giới Số (Digiworld)",
+   "nganh": "Phân phối thiết bị công nghệ",
    "ro": "Top 100 vốn hóa HOSE",
-   "tep": null,
-   "thu_tu": 43,
-   "ten_tam": true
+   "tep": "dgw.json",
+   "thu_tu": 43
   },
   {
    "ma": "EVF",
-   "ten": "EVN Finance JSC",
-   "nganh": "",
+   "ten": "Công ty Tài chính Tổng hợp Cổ phần Điện lực",
+   "nganh": "Công ty tài chính",
    "ro": "Top 100 vốn hóa HOSE",
-   "tep": null,
-   "thu_tu": 44,
-   "ten_tam": true
+   "tep": "evf.json",
+   "thu_tu": 44
   },
   {
    "ma": "ORS",
-   "ten": "Tien Phong Securities Corp",
-   "nganh": "",
+   "ten": "CTCP Chứng khoán Tiên Phong",
+   "nganh": "Chứng khoán",
    "ro": "Top 100 vốn hóa HOSE",
-   "tep": null,
-   "thu_tu": 45,
-   "ten_tam": true
+   "tep": "ors.json",
+   "thu_tu": 45
   },
   {
    "ma": "PC1",
-   "ten": "PC1 Group JSC",
-   "nganh": "",
+   "ten": "CTCP Tập đoàn PC1",
+   "nganh": "Xây lắp điện, năng lượng",
    "ro": "Top 100 vốn hóa HOSE",
-   "tep": null,
-   "thu_tu": 46,
-   "ten_tam": true
+   "tep": "pc1.json",
+   "thu_tu": 46
   },
   {
    "ma": "HSG",
-   "ten": "Hoasen Group",
-   "nganh": "",
+   "ten": "CTCP Tập đoàn Hoa Sen",
+   "nganh": "Thép, tôn mạ",
    "ro": "Top 100 vốn hóa HOSE",
-   "tep": null,
-   "thu_tu": 47,
-   "ten_tam": true
+   "tep": "hsg.json",
+   "thu_tu": 47
   },
   {
    "ma": "PET",
-   "ten": "PetroVietnam General Services Corp",
-   "nganh": "",
+   "ten": "Tổng Công ty Cổ phần Dịch vụ Tổng hợp Dầu khí (PETROSETCO)",
+   "nganh": "Phân phối, dịch vụ",
    "ro": "Top 100 vốn hóa HOSE",
-   "tep": null,
-   "thu_tu": 48,
-   "ten_tam": true
+   "tep": "pet.json",
+   "thu_tu": 48
   },
   {
    "ma": "VCF",
-   "ten": "Vinacafe Bien Hoa JSC",
-   "nganh": "",
+   "ten": "CTCP Vinacafé Biên Hòa",
+   "nganh": "Thực phẩm, đồ uống (cà phê)",
    "ro": "Top 100 vốn hóa HOSE",
-   "tep": null,
-   "thu_tu": 49,
-   "ten_tam": true
+   "tep": "vcf.json",
+   "thu_tu": 49
   },
   {
    "ma": "DIG",
-   "ten": "Development Investment Construction JSC",
-   "nganh": "",
+   "ten": "Tổng Công ty Cổ phần Đầu tư Phát triển Xây dựng (DIC Corp)",
+   "nganh": "Bất động sản",
    "ro": "Top 100 vốn hóa HOSE",
-   "tep": null,
-   "thu_tu": 50,
-   "ten_tam": true
+   "tep": "dig.json",
+   "thu_tu": 50
   },
   {
    "ma": "CII",
-   "ten": "Ho Chi Minh City Infrastructure Investment JSC",
-   "nganh": "",
+   "ten": "CTCP Đầu tư Hạ tầng Kỹ thuật TP.HCM",
+   "nganh": "Hạ tầng giao thông, BOT",
    "ro": "Top 100 vốn hóa HOSE",
-   "tep": null,
-   "thu_tu": 51,
-   "ten_tam": true
+   "tep": "cii.json",
+   "thu_tu": 51
   },
   {
    "ma": "CTD",

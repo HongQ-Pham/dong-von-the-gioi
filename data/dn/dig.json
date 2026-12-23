@@ -1,0 +1,1606 @@
+{
+ "phien_ban": "2026-12-22",
+ "ten": "Tổng Công ty Cổ phần Đầu tư Phát triển Xây dựng (DIC Corp)",
+ "ma": "DIG",
+ "san": "HOSE",
+ "luu_y": "Chỉ dùng thông tin đã công bố công khai. Không phải khuyến nghị đầu tư.",
+ "nguon": {
+  "bpl1226": {
+   "ten": "Báo Pháp luật — DIC Corp (DIG) liên tục biến động nhân sự cấp cao, lợi nhuận 9 tháng mới đạt 40% kế hoạch",
+   "ngay": "05/12/2026",
+   "url": "https://doanhnhan.baophapluat.vn/dic-corp-dig-lien-tuc-bien-dong-nhan-su-cap-cao-loi-nhuan-9-thang-moi-dat-40-ke-hoach.html",
+   "loai": "Báo chí"
+  },
+  "vb1126": {
+   "ten": "Việt Báo — Cổ phiếu DIG lao dốc, vợ Tổng giám đốc DIC Corp gom thêm 1 triệu đơn vị",
+   "ngay": "15/11/2026",
+   "url": "https://vietbao.vn/co-phieu-dig-lao-doc-vo-tong-giam-doc-dic-corp-gom-them-1-trieu-don-vi-615906.html",
+   "loai": "Báo chí"
+  },
+  "bpl1126a": {
+   "ten": "Báo Pháp luật — DIC Corp (DIG): Chủ tịch HĐQT mua 5 triệu cổ phiếu sau chuỗi bán giải chấp, lợi nhuận quý III giảm 64%",
+   "ngay": "03/11/2026",
+   "url": "https://doanhnhan.baophapluat.vn/dic-corp-dig-chu-tich-hdqt-mua-5-trieu-co-phieu-sau-chuoi-ban-giai-chap-loi-nhuan-quy-iii-giam-64.html",
+   "loai": "Báo chí"
+  },
+  "bpl1126b": {
+   "ten": "Báo Pháp luật — Đầu tư Phát triển Xây dựng (DIG): lợi nhuận quý III giảm sâu 64%, nguồn thu bất động sản thu hẹp",
+   "ngay": "01/11/2026",
+   "url": "https://doanhnhan.baophapluat.vn/dau-tu-phat-trien-xay-dung-dig-loi-nhuan-quy-iii-giam-sau-64-nguon-thu-bat-dong-san-thu-hep.html",
+   "loai": "Báo chí"
+  },
+  "nqs0926": {
+   "ten": "Người Quan sát — DIC Corp (DIG) bổ nhiệm người mới vào \"ghế nóng\" thay ông Nguyễn Hùng Cường",
+   "ngay": "29/09/2026",
+   "url": "https://nguoiquansat.vn/dic-corp-dig-bo-nhiem-nguoi-moi-vao-ghe-nong-thay-ong-nguyen-hung-cuong-319149.html",
+   "loai": "Báo chí"
+  },
+  "bpl0926": {
+   "ten": "Báo Pháp luật — DIC Corp (DIG) nâng vốn điều lệ vượt mốc 8.400 tỷ đồng thông qua phát hành cổ phiếu trả cổ tức",
+   "ngay": "22/09/2026",
+   "url": "https://doanhnhan.baophapluat.vn/dic-corp-dig-nang-von-dieu-le-vuot-moc-8-400-ty-dong-thong-qua-phat-hanh-co-phieu-tra-co-tuc.html",
+   "loai": "Báo chí"
+  },
+  "ndt0826": {
+   "ten": "Nhà đầu tư — Đón nhiều tin vui, cổ phiếu Tập đoàn DIC vẫn loay hoay quanh vùng đáy 3 năm rưỡi",
+   "ngay": "18/08/2026",
+   "url": "https://nhadautu.vn/don-nhieu-tin-vui-co-phieu-tap-doan-dic-van-loay-hoay-quanh-vung-day-3-nam-ruoi-d107035.html",
+   "loai": "Báo chí"
+  },
+  "cafef0826": {
+   "ten": "CafeF — Liên tục bị bán giải chấp, Chủ tịch DIG cùng người thân còn nắm giữ bao nhiêu cổ phiếu",
+   "ngay": "02/08/2026",
+   "url": "https://cafef.vn/lien-tuc-bi-ban-giai-chap-chu-tich-dig-cung-nguoi-than-con-nam-giu-bao-nhieu-co-phieu-188260802082734691.chn",
+   "loai": "Báo chí"
+  },
+  "bpl0726": {
+   "ten": "Báo Pháp luật — DIC Corp (DIG) báo lãi quý II/2026 nhờ doanh thu tài chính đột biến",
+   "ngay": "31/07/2026",
+   "url": "https://doanhnhan.baophapluat.vn/dic-corp-dig-bao-lai-quy-ii-2026-nho-doanh-thu-tai-chinh-dot-bien.html",
+   "loai": "Báo chí"
+  },
+  "bpl0726b": {
+   "ten": "Báo Pháp luật — Vừa rút khỏi liên danh dự án ở Thái Nguyên, DIC Corp (DIG) hoàn tất giải thể thêm một công ty con vốn 2.350 tỷ",
+   "ngay": "02/07/2026",
+   "url": "https://doanhnhan.baophapluat.vn/vua-rut-khoi-lien-danh-du-an-o-thai-nguyen-dic-corp-dig-hoan-tat-giai-the-them-mot-cong-ty-con-von-2-350-ty.html",
+   "loai": "Báo chí"
+  },
+  "sb0626": {
+   "ten": "Stockbiz — DIC Corp lên tiếng sau án phạt dùng vốn trái phiếu sai cam kết",
+   "ngay": "23/06/2026",
+   "url": "https://stockbiz.vn/tin-tuc/dig-dic-corp-len-tieng-sau-an-phat-dung-von-trai-phieu-sai-cam-ket/40592376",
+   "loai": "Tổng hợp thị trường"
+  },
+  "bpl0426": {
+   "ten": "Báo Pháp luật — DIC Corp (DIG) báo lỗ 9,9 tỷ đồng trong quý I/2026, mục tiêu lãi 600 tỷ ngày càng xa",
+   "ngay": "30/04/2026",
+   "url": "https://doanhnhan.baophapluat.vn/dic-corp-dig-bao-lo-9-9-ty-dong-trong-quy-i-2026-muc-tieu-lai-600-ty-ngay-cang-xa.html",
+   "loai": "Báo chí"
+  },
+  "nqs0426": {
+   "ten": "Người Quan sát — Chủ tịch DIC Corp (DIG) tuyên bố sẽ mua lại cổ phiếu bị bán giải chấp",
+   "ngay": "25/04/2026",
+   "url": "https://nguoiquansat.vn/chu-tich-dic-corp-dig-tuyen-bo-se-mua-lai-co-phieu-bi-ban-giai-chap-288208.html",
+   "loai": "Báo chí"
+  },
+  "bpl0426b": {
+   "ten": "Báo Pháp luật — DIC Corp (DIG) đặt mục tiêu kinh doanh năm 2026 đi lùi",
+   "ngay": "01/04/2026",
+   "url": "https://doanhnhan.baophapluat.vn/dic-corp-dig-dat-muc-tieu-kinh-doanh-nam-2026-di-lui.html",
+   "loai": "Báo chí"
+  },
+  "vnb0426": {
+   "ten": "VnBusiness — Lãi \"đi lùi\", DIC Corp dồn dập giải thể công ty con, tái cơ cấu mạnh tay",
+   "ngay": "01/04/2026",
+   "url": "https://vnbusiness.vn/lai-di-lui-dic-corp-don-dap-giai-the-cong-ty-con-tai-co-cau-manh-tay.html",
+   "loai": "Báo chí"
+  },
+  "mka0326": {
+   "ten": "Mekong ASEAN — DIG hạ mục tiêu lợi nhuận, tăng gấp đôi vốn đầu tư trong năm 2026",
+   "ngay": "31/03/2026",
+   "url": "https://mekongasean.vn/dig-ha-muc-tieu-loi-nhuan-tang-gap-doi-von-da-u-tu-trong-nam-2026-53392.html",
+   "loai": "Báo chí"
+  },
+  "bpl0326": {
+   "ten": "Báo Pháp luật — Bắt tay Saigonres và Hưng Thịnh Incons lập công ty 573 tỷ đồng, DIC Corp (DIG) báo lãi năm 2025 vượt kế hoạch",
+   "ngay": "28/03/2026",
+   "url": "https://doanhnhan.baophapluat.vn/bat-tay-saigonres-va-hung-thinh-incons-lap-cong-ty-573-ty-dong-dic-corp-dig-bao-lai-nam-2025-vuot-ke-hoach.html",
+   "loai": "Báo chí"
+  },
+  "ndt0326": {
+   "ten": "Nhà đầu tư — Giá rớt 43%, Tập đoàn DIC muốn mua lại cổ phiếu giảm vốn",
+   "ngay": "04/03/2026",
+   "url": "https://nhadautu.vn/gia-rot-43-tap-doan-dic-muon-mua-lai-co-phieu-giam-von-d103262.html",
+   "loai": "Báo chí"
+  },
+  "bpl0126": {
+   "ten": "Báo Pháp luật — DIC Corp (DIG) lãi ròng 2025 gấp 6 lần nhờ bán dự án Đại Phước, vẫn lỡ hẹn kế hoạch năm",
+   "ngay": "30/01/2026",
+   "url": "https://doanhnhan.baophapluat.vn/dic-corp-dig-lai-rong-2025-gap-6-lan-nho-ban-du-an-dai-phuoc-van-lo-hen-ke-hoach-nam.html",
+   "loai": "Báo chí"
+  },
+  "tt0126": {
+   "ten": "Tuổi Trẻ — Chủ tịch DIC Group liên tục bị bán giải chấp cổ phiếu",
+   "ngay": "29/01/2026",
+   "url": "https://tuoitre.vn/chu-tich-dic-group-lien-tuc-bi-ban-giai-chap-co-phieu-20260129160051516.htm",
+   "loai": "Báo chí"
+  },
+  "bpl1225": {
+   "ten": "Báo Pháp luật — DIC Corp (DIG) thu ròng 1.800 tỷ đồng từ phát hành cổ phiếu, giảm sở hữu tại Dicera Holdings",
+   "ngay": "15/12/2025",
+   "url": "https://doanhnhan.baophapluat.vn/dic-corp-dig-thu-rong-1800-ty-dong-tu-phat-hanh-co-phieu-giam-so-huu-tai-dicera-holdings-89817.html",
+   "loai": "Báo chí"
+  },
+  "ndt1225": {
+   "ten": "Nhà đầu tư — DIC Corp tăng vốn lên gần 8.000 tỷ đồng, sạch nợ trái phiếu",
+   "ngay": "15/12/2025",
+   "url": "https://nhadautu.vn/dic-corp-tang-von-len-gan-8000-ty-dong-sach-no-trai-phieu-d101559.html",
+   "loai": "Báo chí"
+  }
+ },
+ "thuc_the": [
+  {
+   "id": "dig",
+   "ten": "Tổng Công ty Cổ phần Đầu tư Phát triển Xây dựng (DIC Corp)",
+   "loai": "holding",
+   "ma": "DIG",
+   "san": "HOSE",
+   "nganh": "Bất động sản",
+   "ngan": "DIC Corp (DIG)",
+   "trungtam": true,
+   "mo_ta": "Vốn điều lệ từ hơn 7.964 tỷ lên gần 8.442 tỷ đồng, hơn 844 triệu cổ phiếu (09/2026). Tổng tài sản 20.028,7 tỷ đồng (30/09/2026)."
+  },
+  {
+   "id": "cuong",
+   "ten": "Nguyễn Hùng Cường",
+   "loai": "ca_nhan",
+   "vai": "Chủ tịch HĐQT"
+  },
+  {
+   "id": "huyen",
+   "ten": "Nguyễn Thị Thanh Huyền",
+   "loai": "ca_nhan",
+   "vai": "Phó Chủ tịch HĐQT; em gái Chủ tịch"
+  },
+  {
+   "id": "hathanh",
+   "ten": "Lê Thị Hà Thành",
+   "loai": "ca_nhan",
+   "vai": "Mẹ Chủ tịch",
+   "an_vai": true
+  },
+  {
+   "id": "tin",
+   "ten": "Nguyễn Quang Tín",
+   "loai": "ca_nhan",
+   "vai": "Tổng Giám đốc"
+  },
+  {
+   "id": "thuhuong",
+   "ten": "Vũ Thị Thu Hương",
+   "loai": "ca_nhan",
+   "vai": "Vợ Tổng Giám đốc",
+   "an_vai": true
+  },
+  {
+   "id": "ky",
+   "ten": "Đinh Hồng Kỳ",
+   "loai": "ca_nhan",
+   "vai": "Thành viên HĐQT độc lập",
+   "an_vai": true
+  },
+  {
+   "id": "dicera",
+   "ten": "CTCP Dicera Holdings (DC4)",
+   "loai": "cong_ty",
+   "ma": "DC4",
+   "ngan": "Dicera Holdings (DC4)",
+   "vai": "Công ty liên kết"
+  },
+  {
+   "id": "tamnhin",
+   "ten": "CTCP Đầu tư Phát triển Tầm nhìn DIC",
+   "loai": "cong_ty",
+   "ngan": "Tầm nhìn DIC",
+   "vai": "Đang giải thể"
+  },
+  {
+   "id": "dulich",
+   "ten": "CTCP Du lịch DIC",
+   "loai": "cong_ty",
+   "ngan": "Du lịch DIC"
+  }
+ ],
+ "quan_he": [
+  {
+   "tu": "cuong",
+   "den": "dig",
+   "loai": "so_huu",
+   "ty_le": 4.0,
+   "ngay": "02/11/2026",
+   "nguon": [
+    "bpl1126a",
+    "vb1126"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Khoảng 33,8 triệu cổ phiếu sau khi mua 5 triệu (12/10–02/11/2026); trước đó giảm từ 4,06% xuống 3,41% do bị bán giải chấp 27–30/07/2026."
+  },
+  {
+   "tu": "huyen",
+   "den": "dig",
+   "loai": "so_huu",
+   "ty_le": 0.79,
+   "ngay": "30/07/2026",
+   "nguon": [
+    "cafef0826"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "6,3 triệu cổ phiếu sau các đợt bán giải chấp tháng 07/2026 (trước đợt chia cổ tức 6%)."
+  },
+  {
+   "tu": "hathanh",
+   "den": "dig",
+   "loai": "so_huu",
+   "ty_le": 1.08,
+   "ngay": "30/07/2026",
+   "nguon": [
+    "cafef0826"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "8,5 triệu cổ phiếu sau các đợt bán giải chấp tháng 07/2026 (trước đợt chia cổ tức 6%)."
+  },
+  {
+   "tu": "tin",
+   "den": "dig",
+   "loai": "so_huu",
+   "ty_le": 0.06,
+   "ngay": "12/11/2026",
+   "nguon": [
+    "vb1126"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "532.567 cổ phiếu."
+  },
+  {
+   "tu": "thuhuong",
+   "den": "dig",
+   "loai": "so_huu",
+   "ty_le": 0.14,
+   "ngay": "12/11/2026",
+   "nguon": [
+    "vb1126"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Gần 1,2 triệu cổ phiếu sau khi mua 1 triệu (15/10–12/11/2026)."
+  },
+  {
+   "tu": "cuong",
+   "den": "huyen",
+   "loai": "gia_dinh",
+   "ty_le": null,
+   "ngay": "",
+   "nguon": [
+    "cafef0826",
+    "tt0126"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Anh – em gái"
+  },
+  {
+   "tu": "hathanh",
+   "den": "cuong",
+   "loai": "gia_dinh",
+   "ty_le": null,
+   "ngay": "",
+   "nguon": [
+    "cafef0826"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Mẹ – con"
+  },
+  {
+   "tu": "tin",
+   "den": "thuhuong",
+   "loai": "gia_dinh",
+   "ty_le": null,
+   "ngay": "",
+   "nguon": [
+    "vb1126"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Vợ chồng"
+  },
+  {
+   "tu": "cuong",
+   "den": "dig",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "03/11/2026",
+   "nguon": [
+    "bpl1126a",
+    "nqs0926",
+    "nqs0426"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Chủ tịch HĐQT; thôi Chủ tịch Ủy ban Chiến lược và Phát triển bền vững từ 25/09/2026"
+  },
+  {
+   "tu": "huyen",
+   "den": "dig",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "02/08/2026",
+   "nguon": [
+    "cafef0826",
+    "tt0126"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Phó Chủ tịch HĐQT"
+  },
+  {
+   "tu": "tin",
+   "den": "dig",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "15/11/2026",
+   "nguon": [
+    "vb1126",
+    "ndt0826"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Tổng Giám đốc"
+  },
+  {
+   "tu": "ky",
+   "den": "dig",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "01/12/2026",
+   "nguon": [
+    "nqs0926",
+    "bpl1226"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Thành viên HĐQT độc lập; Chủ tịch Ủy ban Chiến lược và Phát triển bền vững (từ 25/09/2026); thôi Chủ tịch Ủy ban Kiểm toán từ 01/12/2026"
+  },
+  {
+   "tu": "dig",
+   "den": "dicera",
+   "loai": "so_huu",
+   "ty_le": 25.33,
+   "ngay": "05/12/2025",
+   "nguon": [
+    "bpl1225"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "24,88 triệu cổ phiếu sau khi bán khoảng 2,17 triệu (06/11–05/12/2025). DIC và người liên quan cùng nắm 39,86%."
+  },
+  {
+   "tu": "dig",
+   "den": "tamnhin",
+   "loai": "so_huu",
+   "ty_le": 98.67,
+   "ngay": "31/12/2025",
+   "nguon": [
+    "vnb0426"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Vốn điều lệ 20 tỷ; HĐQT đã duyệt chủ trương giải thể (04/2026)."
+  },
+  {
+   "tu": "dig",
+   "den": "dulich",
+   "loai": "so_huu",
+   "ty_le": null,
+   "ngay": "23/06/2026",
+   "nguon": [
+    "sb0626"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Dùng 200 tỷ đồng từ trái phiếu DIGH2326001 để mua cổ phần; tỷ lệ sở hữu chưa có số."
+  }
+ ],
+ "tai_chinh": {
+  "chinh": [
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 1519.16,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1126b",
+     "bpl1126a",
+     "bpl1226"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−14%; 50,6% kế hoạch 3.000 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 241.85,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1126b",
+     "bpl1126a",
+     "bpl1226"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "40,3% kế hoạch 600 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 20028.7,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1126b"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+5,6% từ đầu năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng nợ vay tài chính",
+    "gia_tri": 1265.3,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1126b"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−43,5%; bằng 12,3% vốn chủ",
+    "cach_tinh": ""
+   }
+  ],
+  "quy": [
+   {
+    "ky": "Q4/2025",
+    "gia_tri": 3000,
+    "nguon": [
+     "bpl0126"
+    ],
+    "ghi": "\"Khoảng\"; gấp 6,6 lần, chủ yếu chuyển nhượng Đại Phước"
+   },
+   {
+    "ky": "Q1/2026",
+    "gia_tri": 144.5,
+    "nguon": [
+     "bpl0426",
+     "bpl0726b"
+    ],
+    "ghi": "−5,4%"
+   },
+   {
+    "ky": "Q2/2026",
+    "gia_tri": 613.25,
+    "nguon": [
+     "bpl0726",
+     "bpl0926"
+    ],
+    "ghi": "+123,6%"
+   },
+   {
+    "ky": "Q3/2026",
+    "gia_tri": 761.36,
+    "nguon": [
+     "bpl1126b",
+     "bpl1126a"
+    ],
+    "ghi": "−43,2%"
+   }
+  ],
+  "kqkd": [
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 761.36,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1126b",
+     "bpl1126a",
+     "bpl1226"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−43,2%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu bất động sản",
+    "gia_tri": 640.96,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1126b",
+     "bpl1226"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Cùng kỳ 1.198 tỷ; chiếm 84,2% doanh thu",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận gộp",
+    "gia_tri": 160.22,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1126b"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−50,9%; biên gộp 21% (cùng kỳ 24,4%)",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu tài chính",
+    "gia_tri": 70.95,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1126b"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Gấp 23,55 lần",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chi phí tài chính",
+    "gia_tri": 78.03,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1126b"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+56%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lãi (lỗ) liên doanh, liên kết",
+    "gia_tri": -8.09,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1126b"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Cùng kỳ lãi 23,11 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chi phí bán hàng và quản lý",
+    "gia_tri": 50.14,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1126b"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−8,6%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 69.16,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1126b",
+     "bpl1126a"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−64,2%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 202.69,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1126b",
+     "bpl1126a"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+1,4%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 613.25,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "bpl0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+123,6%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận gộp",
+    "gia_tri": 42.02,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "bpl0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−60,7%; biên gộp 6,9% (cùng kỳ 39%)",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu tài chính",
+    "gia_tri": 115.63,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "bpl0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Gấp hơn 16 lần",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 143.4,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "bpl0726",
+     "bpl0926"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+174,8%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 757.8,
+    "don_vi": "tỷ đồng",
+    "ky": "6T/2026",
+    "nguon": [
+     "bpl0726",
+     "ndt0826"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+77,4%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 145.9,
+    "don_vi": "tỷ đồng",
+    "ky": "6T/2026",
+    "nguon": [
+     "bpl0726"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"; 24,3% kế hoạch",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 133.54,
+    "don_vi": "tỷ đồng",
+    "ky": "6T/2026",
+    "nguon": [
+     "bpl0726",
+     "ndt0826"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 144.5,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1/2026",
+    "nguon": [
+     "bpl0426"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−5,4%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận gộp",
+    "gia_tri": 39.6,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1/2026",
+    "nguon": [
+     "bpl0426"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+35,5%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": -10.1,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1/2026",
+    "nguon": [
+     "bpl0426"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "Lỗ \"hơn\" 10,1 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": -9.9,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1/2026",
+    "nguon": [
+     "bpl0426",
+     "bpl0726b"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Cùng kỳ lỗ 45,4 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần kế hoạch",
+    "gia_tri": 3000,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2026",
+    "nguon": [
+     "bpl0426b",
+     "mka0326",
+     "nqs0426"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−37%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế kế hoạch",
+    "gia_tri": 600,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2026",
+    "nguon": [
+     "bpl0426b",
+     "mka0326",
+     "nqs0426"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−27,2%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vốn đầu tư kế hoạch",
+    "gia_tri": 4371.54,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2026",
+    "nguon": [
+     "bpl0426b",
+     "mka0326"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Tăng hơn 116%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 4726.2,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "bpl0326",
+     "ndt0326"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+259,5%; xem đối chiếu",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 818.3,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "bpl0326"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Kế hoạch 718 tỷ; xem đối chiếu",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 623.95,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "bpl0326",
+     "ndt0326",
+     "ndt0826"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Gấp khoảng 6 lần 2024",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 423,
+    "don_vi": "tỷ đồng",
+    "ky": "Q4/2025",
+    "nguon": [
+     "bpl0126"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn\"; gấp 5 lần",
+    "cach_tinh": ""
+   }
+  ],
+  "can_doi": [
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 20028.7,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1126b"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+5,6%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Hàng tồn kho",
+    "gia_tri": 6207.8,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1126b"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "31% tổng tài sản",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Phải thu ngắn hạn",
+    "gia_tri": 5879.7,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1126b"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tiền và đầu tư tài chính ngắn hạn",
+    "gia_tri": 5372.4,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1126b"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+45,2%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vay ngắn hạn",
+    "gia_tri": 632.8,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1126b"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vay dài hạn",
+    "gia_tri": 632.5,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1126b"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 20486,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "bpl0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+8,1%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Hàng tồn kho",
+    "gia_tri": 6512,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "bpl0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tiền và đầu tư tài chính ngắn hạn",
+    "gia_tri": 5575,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "bpl0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 17721,
+    "don_vi": "tỷ đồng",
+    "ky": "31/03/2026",
+    "nguon": [
+     "bpl0426"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−6,5%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Nợ phải trả",
+    "gia_tri": 7568,
+    "don_vi": "tỷ đồng",
+    "ky": "31/03/2026",
+    "nguon": [
+     "bpl0426"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−15,2%; ngắn hạn 6.652 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vay ngắn hạn và dài hạn",
+    "gia_tri": 1424,
+    "don_vi": "tỷ đồng",
+    "ky": "31/03/2026",
+    "nguon": [
+     "bpl0426"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tiền và đầu tư tài chính ngắn hạn",
+    "gia_tri": 2462,
+    "don_vi": "tỷ đồng",
+    "ky": "31/03/2026",
+    "nguon": [
+     "bpl0426"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−33,1%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 19000,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "bpl0126"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn\"",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Nợ phải trả",
+    "gia_tri": 9000,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "bpl0126"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Gần\"; −14%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Nợ vay",
+    "gia_tri": 2237,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "ndt0326",
+     "bpl0126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−42%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tiền và khoản đầu tư đáo hạn",
+    "gia_tri": 3530,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "ndt0326",
+     "bpl0126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Người mua trả tiền trước ngắn hạn",
+    "gia_tri": 3000,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "bpl0126"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn\"; +25%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Hàng tồn kho",
+    "gia_tri": 6600,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "bpl0126"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn\"; −19%",
+    "cach_tinh": ""
+   }
+  ],
+  "tinh_ra": [
+   {
+    "chi_tieu": "Vốn chủ sở hữu suy ra",
+    "cong_thuc": "1.265,3 / 12,3%",
+    "ket_qua": 10287,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1126b"
+    ],
+    "tin_cay": "trung_binh"
+   },
+   {
+    "chi_tieu": "LNTT Q3/2026 suy ra",
+    "cong_thuc": "241,85 − 145,9",
+    "ket_qua": 95.95,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1126b",
+     "bpl0726"
+    ],
+    "tin_cay": "trung_binh"
+   },
+   {
+    "chi_tieu": "LNTT Q2/2026 suy ra",
+    "cong_thuc": "145,9 − (−10,1)",
+    "ket_qua": 156,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "bpl0726",
+     "bpl0426"
+    ],
+    "tin_cay": "trung_binh"
+   },
+   {
+    "chi_tieu": "Tỷ lệ hoàn thành kế hoạch doanh thu",
+    "cong_thuc": "1.519,16 / 3.000",
+    "ket_qua": 50.6,
+    "don_vi": "%",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1126b",
+     "bpl0426b"
+    ],
+    "tin_cay": "cao"
+   },
+   {
+    "chi_tieu": "Lưu chuyển tiền thuần 9T/2026",
+    "cong_thuc": "2.376,1 − 4.462,03 − 911,6",
+    "ket_qua": -2997.5,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1126b"
+    ],
+    "tin_cay": "trung_binh"
+   }
+  ]
+ },
+ "hoat_dong": [
+  {
+   "chi_tieu": "Vốn đầu tư kế hoạch Nam Vĩnh Yên (Phú Thọ)",
+   "gia_tri": 1279,
+   "don_vi": "tỷ đồng",
+   "ky": "Năm 2026",
+   "nguon": [
+    "mka0326",
+    "bpl0426b"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Vốn đầu tư kế hoạch Long Tân (Đồng Nai)",
+   "gia_tri": 714.4,
+   "don_vi": "tỷ đồng",
+   "ky": "Năm 2026",
+   "nguon": [
+    "mka0326"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Vốn đầu tư kế hoạch khu phức hợp CSJ (TP.HCM)",
+   "gia_tri": 685.6,
+   "don_vi": "tỷ đồng",
+   "ky": "Năm 2026",
+   "nguon": [
+    "mka0326"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Vốn đầu tư kế hoạch Chí Linh (TP.HCM)",
+   "gia_tri": 354.37,
+   "don_vi": "tỷ đồng",
+   "ky": "Năm 2026",
+   "nguon": [
+    "mka0326"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Vốn đầu tư kế hoạch Vị Thanh (Cần Thơ)",
+   "gia_tri": 329,
+   "don_vi": "tỷ đồng",
+   "ky": "Năm 2026",
+   "nguon": [
+    "mka0326"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Vốn đầu tư kế hoạch Bắc Vũng Tàu",
+   "gia_tri": 313.26,
+   "don_vi": "tỷ đồng",
+   "ky": "Năm 2026",
+   "nguon": [
+    "mka0326"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Diện tích phân khu Đại Phước đã ký chuyển nhượng (1, 2, 3, 8)",
+   "gia_tri": 153413,
+   "don_vi": "m²",
+   "ky": "08/2026",
+   "nguon": [
+    "ndt0826"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Giá trị chưa công bố",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Quy mô khu đô thị Đại Phước",
+   "gia_tri": 464.5,
+   "don_vi": "ha",
+   "ky": "07/2026",
+   "nguon": [
+    "bpl0726b"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "\"Khoảng\"; tổng vốn hơn 7.506 tỷ",
+   "cach_tinh": ""
+  }
+ ],
+ "su_kien": [
+  {
+   "ngay": "2026-01-27",
+   "noi_dung": "Mua lại trước hạn khoảng 800 tỷ trái phiếu, dư nợ trái phiếu về 0",
+   "loai": "no_vay",
+   "nguon": [
+    "ndt0326",
+    "sb0626"
+   ]
+  },
+  {
+   "ngay": "2026-01-29",
+   "noi_dung": "Chủ tịch bị bán giải chấp lần thứ ba trong một tháng, còn gần 65 triệu cổ phiếu",
+   "loai": "co_dong",
+   "nguon": [
+    "tt0126"
+   ]
+  },
+  {
+   "ngay": "2026-01-30",
+   "noi_dung": "KQKD 2025: lãi ròng khoảng 648 tỷ (tự lập) nhờ chuyển nhượng Đại Phước Thiên An, Thiên Minh",
+   "loai": "ket_qua",
+   "nguon": [
+    "bpl0126"
+   ]
+  },
+  {
+   "ngay": "2026-03-04",
+   "noi_dung": "Công bố kế hoạch mua lại tối đa 5% cổ phiếu (khoảng 40 triệu) để giảm vốn",
+   "loai": "von",
+   "nguon": [
+    "ndt0326",
+    "vnb0426"
+   ]
+  },
+  {
+   "ngay": "2026-03",
+   "noi_dung": "Hoàn tất giải thể Công ty TNHH Đại Phước Thiên Minh",
+   "loai": "tai_cau_truc",
+   "nguon": [
+    "vnb0426",
+    "bpl0726b"
+   ]
+  },
+  {
+   "ngay": "2026-04-24",
+   "noi_dung": "ĐHĐCĐ 2026: doanh thu 3.000 tỷ, LNTT 600 tỷ, cổ tức 6%; Chủ tịch cam kết mua lại cổ phiếu khi phù hợp",
+   "loai": "quan_tri",
+   "nguon": [
+    "nqs0426",
+    "bpl0426b"
+   ]
+  },
+  {
+   "ngay": "2026-06-22",
+   "noi_dung": "Nộp phạt 175 triệu đồng theo quyết định của UBCKNN về sử dụng vốn trái phiếu",
+   "loai": "phap_ly",
+   "nguon": [
+    "sb0626"
+   ]
+  },
+  {
+   "ngay": "2026-06-30",
+   "noi_dung": "Hoàn tất giải thể Công ty TNHH Đại Phước Thiên An (vốn 2.350 tỷ); rút khỏi kế hoạch góp 25% vào Saigonres Vạn Xuân",
+   "loai": "tai_cau_truc",
+   "nguon": [
+    "bpl0726b",
+    "bpl0326"
+   ]
+  },
+  {
+   "ngay": "2026-07-30",
+   "noi_dung": "Gia đình Chủ tịch bị bán giải chấp thêm nhiều đợt trong tháng 07; Chủ tịch còn 3,41%",
+   "loai": "co_dong",
+   "nguon": [
+    "cafef0826",
+    "bpl1126a"
+   ]
+  },
+  {
+   "ngay": "2026-09-09",
+   "noi_dung": "Hoàn tất phát hành hơn 47,76 triệu cổ phiếu trả cổ tức 6%, vốn điều lệ gần 8.442 tỷ",
+   "loai": "co_tuc",
+   "nguon": [
+    "bpl0926",
+    "ndt0826"
+   ]
+  },
+  {
+   "ngay": "2026-09-25",
+   "noi_dung": "Ông Đinh Hồng Kỳ thay ông Nguyễn Hùng Cường làm Chủ tịch Ủy ban Chiến lược và Phát triển bền vững",
+   "loai": "quan_tri",
+   "nguon": [
+    "nqs0926"
+   ]
+  },
+  {
+   "ngay": "2026-11-02",
+   "noi_dung": "Chủ tịch hoàn tất mua 5 triệu cổ phiếu, nâng sở hữu lên 4%",
+   "loai": "co_dong",
+   "nguon": [
+    "bpl1126a",
+    "vb1126"
+   ]
+  },
+  {
+   "ngay": "2026-11-12",
+   "noi_dung": "Vợ Tổng Giám đốc mua 1 triệu cổ phiếu",
+   "loai": "co_dong",
+   "nguon": [
+    "vb1126"
+   ]
+  },
+  {
+   "ngay": "2026-12-04",
+   "noi_dung": "Miễn nhiệm Phó Tổng Giám đốc Nguyễn Tuấn Liêm; ông Đinh Hồng Kỳ thôi Chủ tịch Ủy ban Kiểm toán từ 01/12",
+   "loai": "quan_tri",
+   "nguon": [
+    "bpl1226"
+   ]
+  }
+ ],
+ "doi_chieu": [
+  {
+   "chi_tieu": "Doanh thu năm 2025",
+   "cac_so": [
+    [
+     "4.726,2 tỷ",
+     "Báo Pháp luật 28/03/2026",
+     "bpl0326"
+    ],
+    [
+     "4.756,27 tỷ",
+     "Báo Pháp luật 01/04/2026 (tài liệu ĐHĐCĐ)",
+     "bpl0426b"
+    ],
+    [
+     "4.726 tỷ",
+     "Nhà đầu tư",
+     "ndt0326"
+    ]
+   ],
+   "ket_luan": "Có thể khác chỉ tiêu (doanh thu thuần và tổng doanh thu); dùng 4.726,2 tỷ."
+  },
+  {
+   "chi_tieu": "LNTT năm 2025",
+   "cac_so": [
+    [
+     "818,3 tỷ",
+     "Báo Pháp luật 28/03/2026",
+     "bpl0326"
+    ],
+    [
+     "824,25 tỷ",
+     "Báo Pháp luật 01/04/2026",
+     "bpl0426b"
+    ],
+    [
+     "824 tỷ",
+     "Mekong ASEAN",
+     "mka0326"
+    ]
+   ],
+   "ket_luan": "Chưa rõ số nào là số kiểm toán; dùng 818,3 tỷ, ghi chú 824 tỷ."
+  },
+  {
+   "chi_tieu": "LNST năm 2025",
+   "cac_so": [
+    [
+     "623,95 tỷ",
+     "Báo Pháp luật 28/03/2026",
+     "bpl0326"
+    ],
+    [
+     "khoảng 648 tỷ (BCTC tự lập)",
+     "Báo Pháp luật 30/01/2026",
+     "bpl0126"
+    ]
+   ],
+   "ket_luan": "Số 648 tỷ từ báo cáo tự lập quý IV; số 623,95 tỷ công bố sau, dùng số này."
+  },
+  {
+   "chi_tieu": "Số cổ phiếu Chủ tịch nắm khi ở mức 3,41%",
+   "cac_so": [
+    [
+     "27,1 triệu",
+     "CafeF 08/2026",
+     "cafef0826"
+    ],
+    [
+     "khoảng 28,8 triệu",
+     "Việt Báo 11/2026",
+     "vb1126"
+    ]
+   ],
+   "ket_luan": "Chênh lệch do đợt chia cổ tức cổ phiếu 6% (09/2026); tỷ lệ không đổi."
+  }
+ ],
+ "chua_co": [
+  "Danh sách cổ đông lớn và cơ cấu cổ đông năm 2026 do công ty công bố (BCTN 2025).",
+  "LNST thuộc cổ đông công ty mẹ các quý 2026 và năm 2025.",
+  "Vốn chủ sở hữu, nợ phải trả, người mua trả trước, tiền riêng tại 30/09/2026.",
+  "Danh sách công ty con còn hoạt động và tỷ lệ sở hữu năm 2026; tỷ lệ nắm CTCP Du lịch DIC.",
+  "Giá trị chuyển nhượng các phân khu Đại Phước năm 2026; tiến độ mua lại 5% cổ phiếu.",
+  "Tỷ lệ sở hữu sau 30/07/2026 của em gái và mẹ Chủ tịch."
+ ],
+ "rui_ro": [
+  {
+   "muc": "Lợi nhuận phụ thuộc chuyển nhượng dự án",
+   "noi_dung": "Lãi 2025 chủ yếu từ bán các phân khu Đại Phước; năm 2026 giá trị chuyển nhượng không công bố, doanh thu bất động sản quý III giảm 46,5%.",
+   "nguon": [
+    "bpl0126",
+    "ndt0826",
+    "bpl1226"
+   ]
+  },
+  {
+   "muc": "Khó đạt kế hoạch",
+   "noi_dung": "LNTT 9 tháng mới đạt 40,3% kế hoạch 600 tỷ; quý I lỗ, quý II có lãi nhờ doanh thu tài chính đột biến.",
+   "nguon": [
+    "bpl1126b",
+    "bpl0726",
+    "bpl0426"
+   ]
+  },
+  {
+   "muc": "Bán giải chấp cổ phiếu của gia đình Chủ tịch",
+   "noi_dung": "Gia đình Chủ tịch bị bán giải chấp hơn 34 triệu cổ phiếu đến 04/2026 và hơn 36,85 triệu trong nửa đầu 2026; giá cổ phiếu giảm khoảng 61% từ đỉnh 10/2025, xuống dưới mệnh giá.",
+   "nguon": [
+    "vnb0426",
+    "bpl1126a",
+    "tt0126"
+   ]
+  },
+  {
+   "muc": "Tuân thủ sử dụng vốn trái phiếu",
+   "noi_dung": "UBCKNN phạt 175 triệu đồng và buộc hoàn trả tiền cho nhà đầu tư vì dùng 520,5 tỷ đồng từ lô DIGH2326001 sai phương án.",
+   "nguon": [
+    "sb0626"
+   ]
+  },
+  {
+   "muc": "Biến động nhân sự quản trị",
+   "noi_dung": "Thay Chủ tịch Ủy ban Chiến lược (09/2026), Chủ tịch Ủy ban Kiểm toán (12/2026) và miễn nhiệm một Phó Tổng Giám đốc (04/12/2026).",
+   "nguon": [
+    "nqs0926",
+    "bpl1226"
+   ]
+  }
+ ],
+ "gioi_thieu": "Doanh nghiệp bất động sản và xây dựng gốc Vũng Tàu, phát triển khu đô thị Nam Vĩnh Yên (Phú Thọ), Long Tân (Đồng Nai), CSJ, Vị Thanh, Bắc Vũng Tàu; năm 2025 lãi lớn nhờ chuyển nhượng các phân khu Đại Phước. Vốn điều lệ khoảng 8.442 tỷ đồng sau đợt chia cổ tức cổ phiếu 6% (09/2026). Năm 2026 doanh thu 9 tháng giảm 14%, LNTT mới đạt 40% kế hoạch; gia đình Chủ tịch bị bán giải chấp hàng chục triệu cổ phiếu; công ty không còn dư nợ trái phiếu từ 27/01/2026.",
+ "kiem_soat": {
+  "nhom": [
+   "cuong",
+   "huyen",
+   "hathanh"
+  ],
+  "ten_nhom": "Gia đình Chủ tịch Nguyễn Hùng Cường",
+  "chu_thich_co_dong": "Tỷ lệ của Chủ tịch sau giao dịch 02/11/2026; em gái và mẹ sau các đợt bán giải chấp tháng 07/2026.",
+  "nguon_co_dong": [
+   "bpl1126a",
+   "cafef0826"
+  ],
+  "ghi_chu": "Gia đình Chủ tịch cộng khoảng 5,9% (tự cộng). Từ giữa 12/2025 nhóm này bị bán giải chấp hơn 34 triệu cổ phiếu đến 04/2026 và thêm nhiều đợt trong tháng 07/2026. Chưa có danh sách cổ đông lớn năm 2026 do công ty công bố.",
+  "nguon": [
+   "cafef0826",
+   "vnb0426",
+   "bpl1126a"
+  ]
+ },
+ "no_vay": {
+  "tieu_de": "Nợ vay và trái phiếu",
+  "chu_thich": "Nợ vay tài chính 1.265,3 tỷ đồng (30/09/2026), giảm 43,5% từ đầu năm, bằng 12,3% vốn chủ. Không còn dư nợ trái phiếu từ 27/01/2026.",
+  "co_cau": {
+   "ky": "30/09/2026",
+   "chu_thich": "Theo BCTC hợp nhất Q3/2026 do Báo Pháp luật thuật lại.",
+   "nguon": [
+    "bpl1126b"
+   ],
+   "dong": [
+    [
+     "Vay ngắn hạn",
+     "632,8 tỷ",
+     [
+      "bpl1126b"
+     ],
+     "cao",
+     false
+    ],
+    [
+     "Vay dài hạn",
+     "632,5 tỷ",
+     [
+      "bpl1126b"
+     ],
+     "cao",
+     false
+    ],
+    [
+     "Dư nợ trái phiếu",
+     "0 đồng từ 27/01/2026",
+     [
+      "sb0626",
+      "ndt0326"
+     ],
+     "cao",
+     false
+    ],
+    [
+     "Dòng tiền kinh doanh 9T/2026",
+     "+2.376,1 tỷ",
+     [
+      "bpl1126b"
+     ],
+     "cao",
+     false
+    ],
+    [
+     "Dòng tiền đầu tư 9T/2026",
+     "−4.462,03 tỷ",
+     [
+      "bpl1126b"
+     ],
+     "cao",
+     true
+    ],
+    [
+     "Dòng tiền tài chính 9T/2026",
+     "−911,6 tỷ",
+     [
+      "bpl1126b"
+     ],
+     "cao",
+     true
+    ]
+   ],
+   "ghi": "Nợ vay 31/12/2025 là 2.237 tỷ; 31/03/2026 là 1.424 tỷ."
+  },
+  "chu_thich_tp": "Hai lô trái phiếu riêng lẻ đã mua lại trước hạn; dư nợ trái phiếu về 0.",
+  "nguon_tp": [
+   "ndt1225",
+   "ndt0326",
+   "sb0626"
+  ],
+  "trai_phieu": [
+   {
+    "ma": "DIGH2326001",
+    "loai": "Trái phiếu riêng lẻ",
+    "quy_mo": 600,
+    "lai": "chưa có số",
+    "dao_han": "chưa có số",
+    "bao_dam": "chưa có số",
+    "trang_thai": "Phát hành 29/12/2023; đã mua lại trước hạn. UBCKNN phạt 175 triệu đồng vì dùng 520,5 tỷ sai phương án",
+    "nguon": [
+     "sb0626"
+    ]
+   },
+   {
+    "ma": "DIGH2326002",
+    "loai": "Trái phiếu riêng lẻ",
+    "quy_mo": 800,
+    "lai": "chưa có số",
+    "dao_han": "chưa có số",
+    "bao_dam": "chưa có số",
+    "trang_thai": "Mua lại trước hạn; khoảng 800 tỷ còn lại tại 31/12/2025 được mua lại ngày 27/01/2026",
+    "nguon": [
+     "ndt1225",
+     "ndt0326"
+    ]
+   }
+  ]
+ }
+}
