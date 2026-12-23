@@ -1,0 +1,2173 @@
+{
+ "phien_ban": "2026-12-23",
+ "ten": "CTCP Nông nghiệp Quốc tế Hoàng Anh Gia Lai",
+ "ma": "HNG",
+ "san": "HOSE",
+ "luu_y": "Chỉ dùng thông tin đã công bố công khai. Không phải khuyến nghị đầu tư.",
+ "nguon": {
+  "vnn1121": {
+   "ten": "VietNamNet (tiếng Anh) — Thaco founder Tran Ba Duong steps down as Thaco Agri chairman",
+   "ngay": "21/11/2026",
+   "url": "https://vietnamnet.vn/en/thaco-founder-tran-ba-duong-steps-down-as-thaco-agri-chairman-2577443.html",
+   "loai": "Báo chí"
+  },
+  "nqs1120": {
+   "ten": "Người Quan Sát — Ông Trần Bá Dương rời ghế Chủ tịch THACO AGRI",
+   "ngay": "20/11/2026",
+   "url": "https://nguoiquansat.vn/ong-tran-ba-duong-roi-ghe-chu-tich-thaco-agri-329292.html",
+   "loai": "Báo chí"
+  },
+  "ttb1105": {
+   "ten": "Thị trường Biz — Doanh nghiệp của tỷ phú Trần Bá Dương báo lỗ sau thuế gần 65 tỷ đồng trong quý III",
+   "ngay": "05/11/2026",
+   "url": "https://thitruongbiz.vn/doanh-nghiep-cua-ty-phu-tran-ba-duong-bao-lo-sau-thue-gan-65-ty-dong-trong-quy-iii-d34006.html",
+   "loai": "Báo chí"
+  },
+  "dt1105": {
+   "ten": "Dân trí — Công ty nông nghiệp của ông Trần Bá Dương thua lỗ, nợ gần 22.000 tỷ đồng",
+   "ngay": "05/11/2026",
+   "url": "https://dantri.com.vn/kinh-doanh/cong-ty-nong-nghiep-cua-ong-tran-ba-duong-thua-lo-no-gan-22000-ty-dong-20261105120405945.htm",
+   "loai": "Báo chí"
+  },
+  "nqs1031": {
+   "ten": "Người Quan Sát — Doanh thu tăng mạnh, HAGL Agrico (HNG) vẫn chìm trong thua lỗ",
+   "ngay": "31/10/2026",
+   "url": "https://nguoiquansat.vn/doanh-thu-tang-manh-hagl-agrico-hng-van-chim-trong-thua-lo-325276.html",
+   "loai": "Báo chí"
+  },
+  "h24_0915": {
+   "ten": "24h — HAGL Agrico lỗ lũy kế 13.200 tỷ, không còn tên Bầu Đức",
+   "ngay": "15/09/2026",
+   "url": "https://www.24h.com.vn/kinh-doanh/dn-do-ong-tran-ba-duong-lam-chu-tich-lo-luy-ke-13200-ty-khong-con-ten-bau-duc-c161a1794901.html",
+   "loai": "Báo chí"
+  },
+  "bpl0914": {
+   "ten": "Báo Pháp luật — Kiểm toán điều chỉnh vốn hóa lãi vay, HAGL Agrico (HNG) phình to lỗ ròng bán niên lên 187 tỷ đồng",
+   "ngay": "14/09/2026",
+   "url": "https://doanhnhan.baophapluat.vn/kiem-toan-dieu-chinh-von-hoa-lai-vay-hagl-agrico-hng-phinh-to-lo-rong-ban-nien-len-187-ty-dong.html",
+   "loai": "Báo chí"
+  },
+  "vnb0914": {
+   "ten": "VnBusiness — HAGL Agrico lỗ thêm 152 tỷ đồng sau soát xét, chi phí lãi vay tăng mạnh",
+   "ngay": "14/09/2026",
+   "url": "https://vnbusiness.vn/hagl-agrico-lo-them-152-ty-dong-sau-soat-xet-chi-phi-lai-vay-tang-manh.html",
+   "loai": "Báo chí"
+  },
+  "sb0913": {
+   "ten": "Stockbiz — Khoản lỗ 6 tháng của HAGL Agrico phình thêm 152 tỷ đồng sau soát xét",
+   "ngay": "13/09/2026",
+   "url": "https://stockbiz.vn/tin-tuc/hng-khoan-lo-6-thang-cua-hagl-agrico-phinh-them-152-ty-dong-sau-soat-xet/41762875",
+   "loai": "Tổng hợp thị trường"
+  },
+  "sb0808": {
+   "ten": "Stockbiz — HAGL Agrico nợ hơn 21.000 tỷ đồng",
+   "ngay": "08/08/2026",
+   "url": "https://stockbiz.vn/tin-tuc/hng-hagl-agrico-no-hon-21000-ty-dong/41349465",
+   "loai": "Tổng hợp thị trường"
+  },
+  "nqs0803": {
+   "ten": "Người Quan Sát — HAGL Agrico lần đầu thoát lỗ sau 5 năm, gánh khối nợ gấp 20 lần vốn chủ",
+   "ngay": "03/08/2026",
+   "url": "https://nguoiquansat.vn/hagl-agrico-lan-dau-thoat-lo-sau-5-nam-ganh-khoi-no-gap-20-lan-von-chu-307986.html",
+   "loai": "Báo chí"
+  },
+  "bpl0707": {
+   "ten": "Báo Pháp luật — HAGL Agrico (HNG) sáp nhập 3 công ty con tại Lào",
+   "ngay": "07/07/2026",
+   "url": "https://doanhnhan.baophapluat.vn/hagl-agrico-hng-sap-nhap-3-cong-ty-con-tai-lao.html",
+   "loai": "Báo chí"
+  },
+  "nqs0622": {
+   "ten": "Người Quan Sát — Công ty nông nghiệp của ông Trần Bá Dương thay nhân sự cấp cao",
+   "ngay": "22/06/2026",
+   "url": "https://nguoiquansat.vn/cong-ty-nong-nghiep-cua-ong-tran-ba-duong-thay-nhan-su-cap-cao-299339.html",
+   "loai": "Báo chí"
+  },
+  "nqs0504": {
+   "ten": "Người Quan Sát — Lỗ 20 quý liên tiếp, công ty của ông Trần Bá Dương vẫn cho Chính phủ Lào vay hơn 2.100 tỷ đồng không lấy lãi",
+   "ngay": "04/05/2026",
+   "url": "https://nguoiquansat.vn/lo-20-quy-lien-tiep-cong-ty-cua-ong-tran-ba-duong-van-cho-chinh-phu-lao-vay-hon-2-100-ty-dong-khong-lay-lai-289706.html",
+   "loai": "Báo chí"
+  },
+  "nqs0427": {
+   "ten": "Người Quan Sát — Ông Trần Bá Dương cần 3-4 năm để xóa sạch 10.400 tỷ đồng lỗ lũy kế của HAGL Agrico",
+   "ngay": "27/04/2026",
+   "url": "https://nguoiquansat.vn/ong-tran-ba-duong-can-3-4-nam-de-xoa-sach-10-400-ty-dong-lo-luy-ke-cua-hagl-agrico-288548.html",
+   "loai": "Báo chí"
+  },
+  "sb0426": {
+   "ten": "Stockbiz — HNG đặt mục tiêu có lãi trở lại, cần 3-4 năm xóa lỗ lũy kế, dự kiến bán 20% vốn cho đối tác chiến lược",
+   "ngay": "26/04/2026",
+   "url": "https://stockbiz.vn/tin-tuc/hng-hng-dat-muc-tieu-co-lai-tro-lai-can-3---4-nam-xoa-lo-luy-ke-du-kien-ban-20-von-cho-doi-tac-chien-luoc/39680724",
+   "loai": "Tổng hợp thị trường"
+  },
+  "nqs0420": {
+   "ten": "Người Quan Sát — HAGL Agrico (HNG) thắng lớn với 26.000 tấn chuối vẫn gánh nợ vay hơn 10.000 tỷ đồng",
+   "ngay": "20/04/2026",
+   "url": "https://nguoiquansat.vn/hagl-agrico-hng-thang-lon-voi-26-000-tan-chuoi-van-ganh-no-vay-hon-10-000-ty-dong-287278.html",
+   "loai": "Báo chí"
+  },
+  "bpl0416": {
+   "ten": "Báo Pháp luật — HAGL Agrico (HNG) thay dàn lãnh đạo, THACO nắm quyền kiểm soát sau khi nhóm bầu Đức rút lui",
+   "ngay": "16/04/2026",
+   "url": "https://doanhnhan.baophapluat.vn/hagl-agrico-hng-thay-dan-lanh-dao-thaco-nam-quyen-kiem-soat-sau-khi-nhom-bau-duc-rut-lui.html",
+   "loai": "Báo chí"
+  },
+  "bpl0204": {
+   "ten": "Báo Pháp luật — HAGL Agrico (HNG) doanh thu tăng trưởng 38%, lãi gộp chuyển dương nhờ tái cơ cấu mạnh mẽ",
+   "ngay": "04/02/2026",
+   "url": "https://doanhnhan.baophapluat.vn/hagl-agrico-hng-doanh-thu-tang-truong-38-lai-gop-chuyen-duong-nho-tai-co-cau-manh-me.html",
+   "loai": "Báo chí"
+  },
+  "bpl0119": {
+   "ten": "Báo Pháp luật — Hoàng Anh Gia Lai (HAG) bán thành công gần 91,4 triệu cổ phiếu HNG của HAGL Agrico",
+   "ngay": "19/01/2026",
+   "url": "https://doanhnhan.baophapluat.vn/hoang-anh-gia-lai-hag-ban-thanh-cong-gan-91-4-trieu-co-phieu-hng-cua-hagl-agrico.html",
+   "loai": "Báo chí"
+  },
+  "dnse0119": {
+   "ten": "DNSE — HAGL thoái vốn thành công tại HAGL Agrico",
+   "ngay": "19/01/2026",
+   "url": "https://www.dnse.com.vn/senses/tin-tuc/hagl-thoai-von-thanh-cong-tai-hagl-agrico-35182688",
+   "loai": "Tổng hợp thị trường"
+  },
+  "vs0804": {
+   "ten": "Vietstock — HAGL Agrico bổ nhiệm Phó Tổng mới từ THACO Agri",
+   "ngay": "04/08/2025",
+   "url": "https://vietstock.vn/2025/08/hagl-agrico-bo-nhiem-pho-tong-moi-tu-thaco-agri-214-1337667.htm",
+   "loai": "Tổng hợp thị trường"
+  },
+  "vnb2020": {
+   "ten": "VnBusiness — Nhóm Thaco đã sở hữu hơn 37% vốn tại HAGL Agrico",
+   "ngay": "27/05/2020",
+   "url": "https://vnbusiness.vn/nhom-thaco-da-so-huu-hon-37-von-tai-hagl-agrico.html",
+   "loai": "Báo chí"
+  }
+ },
+ "thuc_the": [
+  {
+   "id": "hng",
+   "ten": "CTCP Nông nghiệp Quốc tế Hoàng Anh Gia Lai",
+   "loai": "cong_ty",
+   "ma": "HNG",
+   "san": "HOSE",
+   "nganh": "Nông nghiệp",
+   "ngan": "HAGL Agrico (HNG)",
+   "trungtam": true,
+   "mo_ta": "Tổng tài sản hơn 22.362 tỷ đồng, nợ phải trả hơn 21.716 tỷ, vốn chủ khoảng 646 tỷ, lỗ lũy kế hơn 13.296 tỷ đồng (30/09/2026)."
+  },
+  {
+   "id": "thaco",
+   "ten": "THACO (Trường Hải)",
+   "loai": "holding",
+   "ngan": "THACO",
+   "vai": "Cổ đông lớn nhất",
+   "mo_ta": "Nguồn đã đọc chỉ ghi \"Thaco\", không ghi tên pháp nhân đầy đủ. Nắm 75% THACO Agri."
+  },
+  {
+   "id": "thacoagri",
+   "ten": "CTCP Nông nghiệp Trường Hải (THACO AGRI)",
+   "loai": "cong_ty",
+   "ngan": "THACO Agri",
+   "vai": "Chủ nợ lớn nhất",
+   "mo_ta": "Vốn điều lệ 21.200 tỷ đồng; THACO nắm 75% (VietNamNet 11/2026)."
+  },
+  {
+   "id": "tranoanh",
+   "ten": "Công ty TNHH Sản xuất và Thương mại Trân Oanh",
+   "loai": "holding",
+   "ngan": "Trân Oanh",
+   "vai": "Cổ đông; báo chí gọi là công ty mẹ của THACO"
+  },
+  {
+   "id": "hag",
+   "ten": "CTCP Hoàng Anh Gia Lai",
+   "loai": "cong_ty",
+   "ma": "HAG",
+   "san": "HOSE",
+   "ngan": "HAGL",
+   "vai": "Cổ đông cũ; đã thoái hết vốn"
+  },
+  {
+   "id": "namlao",
+   "ten": "Công ty TNHH MTV Đầu tư và Sản xuất kinh doanh Nông nghiệp Nam Lào",
+   "loai": "cong_ty",
+   "ngan": "Nam Lào",
+   "vai": "Công ty con tại Lào",
+   "mo_ta": "Vốn điều lệ 400 triệu USD; dự án cây ăn trái và nuôi bò tại Attapeu và Sekong."
+  },
+  {
+   "id": "haqm",
+   "ten": "Công ty TNHH Công nghiệp và Nông nghiệp Cao su Hoàng Anh Quang Minh",
+   "loai": "cong_ty",
+   "ngan": "HAQM Lào",
+   "vai": "Công ty con; sáp nhập vào Nam Lào",
+   "an_vai": true
+  },
+  {
+   "id": "haatt",
+   "ten": "Công ty TNHH Phát triển Nông nghiệp Hoàng Anh Attapeu",
+   "loai": "cong_ty",
+   "ngan": "HA Attapeu",
+   "vai": "Công ty con; sáp nhập vào Nam Lào",
+   "an_vai": true
+  },
+  {
+   "id": "bidiphar",
+   "ten": "Công ty cao su Bidiphar",
+   "loai": "cong_ty",
+   "ngan": "Cao su Bidiphar",
+   "vai": "Công ty liên kết",
+   "mo_ta": "Khoảng 4.000 ha cao su, 5.796 tấn mủ thành phẩm năm 2025. Nguồn không ghi tên pháp nhân đầy đủ và tỷ lệ sở hữu."
+  },
+  {
+   "id": "laogov",
+   "ten": "Chính phủ Lào",
+   "loai": "nha_nuoc",
+   "nuoc_ngoai": true,
+   "vai": "Bên vay không lãi"
+  },
+  {
+   "id": "ey",
+   "ten": "Ernst & Young Việt Nam (EY)",
+   "loai": "cong_ty",
+   "ngan": "EY",
+   "vai": "Kiểm toán viên"
+  },
+  {
+   "id": "tbd",
+   "ten": "Trần Bá Dương",
+   "loai": "ca_nhan",
+   "vai": "Chủ tịch HĐQT; Chủ tịch THACO"
+  },
+  {
+   "id": "tbs",
+   "ten": "Trần Bảo Sơn",
+   "loai": "ca_nhan",
+   "vai": "Tổng Giám đốc; Tổng Giám đốc THACO Agri"
+  },
+  {
+   "id": "bmk",
+   "ten": "Bùi Minh Khoa",
+   "loai": "ca_nhan",
+   "vai": "Thành viên HĐQT",
+   "an_vai": true
+  },
+  {
+   "id": "pbc",
+   "ten": "Phan Bá Cường",
+   "loai": "ca_nhan",
+   "vai": "Phó Tổng Giám đốc",
+   "an_vai": true
+  },
+  {
+   "id": "tdk",
+   "ten": "Trần Đăng Khoa",
+   "loai": "ca_nhan",
+   "vai": "Chủ tịch HĐQT THACO Agri",
+   "an_vai": true
+  }
+ ],
+ "quan_he": [
+  {
+   "tu": "thaco",
+   "den": "hng",
+   "loai": "so_huu",
+   "ty_le": 27.63,
+   "ngay": "30/06/2026",
+   "nguon": [
+    "h24_0915",
+    "nqs0504",
+    "vnn1121"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Hơn 306,3 triệu cổ phiếu. 24h ghi số liệu tính đến cuối tháng 6/2026; THACO giữ 27,63% từ 05/2020 (VnBusiness)."
+  },
+  {
+   "tu": "tbd",
+   "den": "hng",
+   "loai": "so_huu",
+   "ty_le": 4.58,
+   "ngay": "30/06/2026",
+   "nguon": [
+    "h24_0915",
+    "nqs0504"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Gần 50,76 triệu cổ phiếu."
+  },
+  {
+   "tu": "tranoanh",
+   "den": "hng",
+   "loai": "so_huu",
+   "ty_le": 4.96,
+   "ngay": "30/06/2026",
+   "nguon": [
+    "h24_0915",
+    "vnb2020"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Gần 55 triệu cổ phiếu (05/2020); 24h nêu cùng tỷ lệ năm 2026."
+  },
+  {
+   "tu": "hag",
+   "den": "hng",
+   "loai": "so_huu",
+   "ty_le": 0,
+   "ngay": "16/01/2026",
+   "nguon": [
+    "bpl0119",
+    "dnse0119"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Bán thỏa thuận gần 91,4 triệu cổ phiếu (8,24%) từ 12/01 đến 16/01/2026, tạm tính khoảng 584,8 tỷ đồng; không còn là cổ đông."
+  },
+  {
+   "tu": "thaco",
+   "den": "thacoagri",
+   "loai": "so_huu",
+   "ty_le": 75,
+   "ngay": "21/11/2026",
+   "nguon": [
+    "vnn1121"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "tranoanh",
+   "den": "thaco",
+   "loai": "so_huu",
+   "ty_le": null,
+   "ngay": "15/09/2026",
+   "nguon": [
+    "h24_0915",
+    "vnb2020"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Báo chí gọi Trân Oanh là công ty mẹ của THACO; nguồn đã đọc không nêu tỷ lệ."
+  },
+  {
+   "tu": "hng",
+   "den": "namlao",
+   "loai": "so_huu",
+   "ty_le": 100,
+   "ngay": "07/07/2026",
+   "nguon": [
+    "bpl0707",
+    "dt1105"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Báo ghi 100% vốn, chưa rõ trực tiếp hay gián tiếp. Đơn vị nhận sáp nhập HAQM Lào và HA Attapeu; HNG cam kết góp 400 triệu USD."
+  },
+  {
+   "tu": "hng",
+   "den": "haqm",
+   "loai": "so_huu",
+   "ty_le": 100,
+   "ngay": "07/07/2026",
+   "nguon": [
+    "bpl0707"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Sáp nhập vào Nam Lào theo nghị quyết HĐQT 07/2026."
+  },
+  {
+   "tu": "hng",
+   "den": "haatt",
+   "loai": "so_huu",
+   "ty_le": 100,
+   "ngay": "07/07/2026",
+   "nguon": [
+    "bpl0707"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Sáp nhập vào Nam Lào theo nghị quyết HĐQT 07/2026."
+  },
+  {
+   "tu": "hng",
+   "den": "bidiphar",
+   "loai": "gop_von",
+   "ty_le": null,
+   "ngay": "20/04/2026",
+   "nguon": [
+    "nqs0420",
+    "ttb1105"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Công ty liên kết trồng cao su. Lãi từ công ty liên kết Q3/2026 của HNG là 29,6 tỷ đồng (không tách riêng Bidiphar)."
+  },
+  {
+   "tu": "thacoagri",
+   "den": "hng",
+   "loai": "kinh_doanh",
+   "ty_le": null,
+   "ngay": "30/06/2026",
+   "nguon": [
+    "h24_0915",
+    "nqs0420",
+    "nqs0803"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Chủ nợ lớn nhất: khoảng 9.577 tỷ (31/12/2025), hơn 10.000 tỷ đồng (30/06/2026), gồm vay ngắn hạn tín chấp hơn 3.932 tỷ và vay dài hạn 6.105 tỷ."
+  },
+  {
+   "tu": "hng",
+   "den": "laogov",
+   "loai": "kinh_doanh",
+   "ty_le": null,
+   "ngay": "31/03/2026",
+   "nguon": [
+    "nqs0504"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Cho vay không lãi hơn 2.111 tỷ đồng để xây sân bay Nongkhang và Attapeu; dự kiến cấn trừ vào thuế, tiền thuê đất hoặc hoàn trả bằng tiền."
+  },
+  {
+   "tu": "ey",
+   "den": "hng",
+   "loai": "kinh_doanh",
+   "ty_le": null,
+   "ngay": "14/09/2026",
+   "nguon": [
+    "bpl0914",
+    "sb0913"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Soát xét BCTC bán niên 2026; nhấn mạnh khả năng hoạt động liên tục."
+  },
+  {
+   "tu": "tbd",
+   "den": "hng",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "15/09/2026",
+   "nguon": [
+    "h24_0915",
+    "sb0426"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Chủ tịch HĐQT"
+  },
+  {
+   "tu": "tbd",
+   "den": "thaco",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "20/11/2026",
+   "nguon": [
+    "nqs1120",
+    "vs0804"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Chủ tịch THACO"
+  },
+  {
+   "tu": "tbs",
+   "den": "hng",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "07/07/2026",
+   "nguon": [
+    "bpl0707"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Tổng Giám đốc"
+  },
+  {
+   "tu": "tbs",
+   "den": "thacoagri",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "21/11/2026",
+   "nguon": [
+    "nqs1120",
+    "vnn1121"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Tổng Giám đốc; người đại diện theo pháp luật"
+  },
+  {
+   "tu": "bmk",
+   "den": "hng",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "24/04/2026",
+   "nguon": [
+    "sb0426",
+    "bpl0416"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Trước đó là Trưởng Ban kiểm soát HNG; là Kế toán trưởng THACO Agri.",
+   "chuc": "Thành viên HĐQT (bầu bổ sung nhiệm kỳ 2025–2030)"
+  },
+  {
+   "tu": "bmk",
+   "den": "thacoagri",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "16/04/2026",
+   "nguon": [
+    "bpl0416"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Kế toán trưởng"
+  },
+  {
+   "tu": "pbc",
+   "den": "hng",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "01/08/2025",
+   "nguon": [
+    "vs0804"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Phó Tổng Giám đốc; người công bố thông tin"
+  },
+  {
+   "tu": "pbc",
+   "den": "thacoagri",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "01/08/2025",
+   "nguon": [
+    "vs0804"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Phó Tổng Giám đốc"
+  },
+  {
+   "tu": "tdk",
+   "den": "thacoagri",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "20/11/2026",
+   "nguon": [
+    "nqs1120",
+    "vnn1121"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Chủ tịch HĐQT; người đại diện theo pháp luật (thay ông Trần Bá Dương)"
+  }
+ ],
+ "tai_chinh": {
+  "chinh": [
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 582.3,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "ttb1105",
+     "nqs1031"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+35%; khoảng 35% kế hoạch năm 1.676 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": -251.7,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "ttb1105",
+     "nqs1031"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Lỗ; cùng kỳ lỗ 377,8 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 22362,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "ttb1105",
+     "dt1105"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn\"; +khoảng 14% từ đầu năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lỗ lũy kế",
+    "gia_tri": 13296,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "dt1105",
+     "vnn1121"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn\"; một phần do chuyển chênh lệch tỷ giá sang lỗ lũy kế",
+    "cach_tinh": ""
+   }
+  ],
+  "quy": [
+   {
+    "ky": "Q4/2025",
+    "gia_tri": 204,
+    "nguon": [
+     "bpl0204"
+    ],
+    "ghi": "+11%"
+   },
+   {
+    "ky": "Q1/2026",
+    "gia_tri": 125,
+    "nguon": [
+     "nqs0504"
+    ],
+    "ghi": "+25%"
+   },
+   {
+    "ky": "Q2/2026",
+    "gia_tri": 163.5,
+    "nguon": [
+     "sb0808",
+     "nqs0803"
+    ],
+    "ghi": "+39,2%"
+   },
+   {
+    "ky": "Q3/2026",
+    "gia_tri": 293.2,
+    "nguon": [
+     "ttb1105",
+     "dt1105"
+    ],
+    "ghi": "+37%"
+   }
+  ],
+  "kqkd": [
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 293.2,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "ttb1105",
+     "dt1105"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+37%; cùng kỳ 214,4 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận gộp",
+    "gia_tri": 53,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "ttb1105",
+     "dt1105"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Cùng kỳ 6,4 tỷ; biên gộp từ khoảng 3% lên 18,1%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu tài chính",
+    "gia_tri": 2.3,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "ttb1105"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Cùng kỳ 31,3 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chi phí tài chính",
+    "gia_tri": 121.1,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "ttb1105",
+     "dt1105"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chi phí lãi vay",
+    "gia_tri": 91.3,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "ttb1105",
+     "dt1105"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Giảm 42 tỷ so với cùng kỳ nhờ vốn hóa lãi vay vào dự án mới",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lãi từ công ty liên kết",
+    "gia_tri": 29.6,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "ttb1105"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Cùng kỳ 2,3 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chi phí bán hàng",
+    "gia_tri": 7.6,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "ttb1105"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chi phí quản lý doanh nghiệp",
+    "gia_tri": 5.4,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "ttb1105"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": -64.9,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "ttb1105",
+     "nqs1031"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Lỗ; cùng kỳ lỗ 118,9 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế (báo cáo riêng)",
+    "gia_tri": -126.5,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "ttb1105"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Lỗ; cùng kỳ lãi 63 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 582.3,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "ttb1105",
+     "nqs1031"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+35%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận gộp",
+    "gia_tri": 107.7,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "ttb1105"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Hơn gấp đôi cùng kỳ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": -251.7,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "ttb1105",
+     "nqs1031"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Lỗ; cùng kỳ lỗ 377,8 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 289.1,
+    "don_vi": "tỷ đồng",
+    "ky": "6T/2026",
+    "nguon": [
+     "sb0808",
+     "vnb0914"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+33,4%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Giá vốn hàng bán",
+    "gia_tri": 234,
+    "don_vi": "tỷ đồng",
+    "ky": "6T/2026",
+    "nguon": [
+     "vnb0914"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+34%; sau soát xét",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận gộp",
+    "gia_tri": 54.6,
+    "don_vi": "tỷ đồng",
+    "ky": "6T/2026",
+    "nguon": [
+     "vnb0914"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+hơn 30%; sau soát xét",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu tài chính",
+    "gia_tri": 9.6,
+    "don_vi": "tỷ đồng",
+    "ky": "6T/2026",
+    "nguon": [
+     "vnb0914"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−78,7%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chi phí tài chính",
+    "gia_tri": 227.6,
+    "don_vi": "tỷ đồng",
+    "ky": "6T/2026",
+    "nguon": [
+     "vnb0914"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Sau soát xét",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận thuần từ hoạt động kinh doanh",
+    "gia_tri": -150.8,
+    "don_vi": "tỷ đồng",
+    "ky": "6T/2026",
+    "nguon": [
+     "vnb0914"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Lỗ; sau soát xét",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế (BCTC tự lập)",
+    "gia_tri": -34.8,
+    "don_vi": "tỷ đồng",
+    "ky": "6T/2026",
+    "nguon": [
+     "sb0808",
+     "nqs0803"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Lỗ; cùng kỳ lỗ 258,9 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế (sau soát xét)",
+    "gia_tri": -186.8,
+    "don_vi": "tỷ đồng",
+    "ky": "6T/2026",
+    "nguon": [
+     "vnb0914",
+     "sb0913",
+     "bpl0914"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Lỗ thêm 152 tỷ vì chỉ được vốn hóa 204/431 tỷ lãi vay",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 163.5,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "sb0808",
+     "nqs0803"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+39,2%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận gộp",
+    "gia_tri": 33,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "nqs0803"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Gần\"; gấp hơn 4 lần cùng kỳ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lãi từ công ty liên kết",
+    "gia_tri": 13,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "nqs0803"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Gần\"; cùng kỳ lỗ gần 4 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế (BCTC tự lập)",
+    "gia_tri": 27.3,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "sb0808",
+     "nqs0803"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Quý lãi đầu tiên từ Q2/2021; cùng kỳ lỗ 174,4 tỷ; trước soát xét",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 125,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1/2026",
+    "nguon": [
+     "nqs0504"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+25%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận gộp",
+    "gia_tri": 39,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1/2026",
+    "nguon": [
+     "nqs0504"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": -62.1,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1/2026",
+    "nguon": [
+     "nqs0504"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Lỗ; cùng kỳ lỗ 84,5 tỷ; quý lỗ thứ 20 liên tiếp",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 204,
+    "don_vi": "tỷ đồng",
+    "ky": "Q4/2025",
+    "nguon": [
+     "bpl0204"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+11%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Giá vốn hàng bán",
+    "gia_tri": 182,
+    "don_vi": "tỷ đồng",
+    "ky": "Q4/2025",
+    "nguon": [
+     "bpl0204"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−45%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận gộp",
+    "gia_tri": 64,
+    "don_vi": "tỷ đồng",
+    "ky": "Q4/2025",
+    "nguon": [
+     "bpl0204"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Cùng kỳ lỗ gộp 127 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chi phí khác",
+    "gia_tri": 643,
+    "don_vi": "tỷ đồng",
+    "ky": "Q4/2025",
+    "nguon": [
+     "bpl0204"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Chủ yếu xóa sổ và chuyển đổi diện tích cây trồng kém hiệu quả",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 678,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "bpl0204",
+     "nqs0420",
+     "sb0426"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+38%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": -980,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "sb0426"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"; lỗ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": -987,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "bpl0416",
+     "nqs0427"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"; lỗ; bài khác ghi 978 tỷ, xem đối chiếu",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lỗ khác do chuyển đổi vườn cây",
+    "gia_tri": 747,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "nqs0420"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu kế hoạch",
+    "gia_tri": 1676,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2026",
+    "nguon": [
+     "nqs0427",
+     "sb0426"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Gấp 2,5 lần 2025",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "LNTT kế hoạch",
+    "gia_tri": 232,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2026",
+    "nguon": [
+     "nqs0427",
+     "sb0426"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   }
+  ],
+  "can_doi": [
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 22362,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "ttb1105",
+     "dt1105",
+     "nqs1031"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn\"; +khoảng 14%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Nợ phải trả",
+    "gia_tri": 21716,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "ttb1105",
+     "dt1105",
+     "nqs1031"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn\"; khoảng 97% nguồn vốn",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Nợ ngắn hạn",
+    "gia_tri": 16132,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "ttb1105",
+     "nqs1031"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn\"",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vốn chủ sở hữu",
+    "gia_tri": 646,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "dt1105",
+     "nqs1031"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"; dưới 3% nguồn vốn",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lỗ lũy kế",
+    "gia_tri": 13296,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "dt1105",
+     "nqs1031"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn\"; Người Quan Sát ghi gần 13.300 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chi phí xây dựng cơ bản dở dang",
+    "gia_tri": 9488,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "ttb1105",
+     "nqs1031"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"; khoảng 42% tổng tài sản; +hơn 1.481 tỷ từ đầu năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tiền và tương đương tiền",
+    "gia_tri": 6.5,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "ttb1105",
+     "nqs1031"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 22049,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "sb0808",
+     "nqs0803"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+12%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Nợ phải trả",
+    "gia_tri": 21003.8,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "sb0808"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+12,7%; nợ ngắn hạn 15.613 tỷ, nợ dài hạn 5.390,7 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vốn chủ sở hữu (BCTC tự lập)",
+    "gia_tri": 1045.4,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "sb0808",
+     "nqs0803"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vốn chủ sở hữu (sau soát xét)",
+    "gia_tri": 893,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "bpl0914"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tài sản ngắn hạn",
+    "gia_tri": 3280,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "bpl0914",
+     "h24_0915"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "24h ghi hơn 3.275 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Nợ ngắn hạn (sau soát xét)",
+    "gia_tri": 15720,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "h24_0915",
+     "bpl0914"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn\"; gấp khoảng 4,8 lần tài sản ngắn hạn",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Hàng tồn kho",
+    "gia_tri": 2940,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "nqs0803"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Gần\"",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chi phí xây dựng cơ bản dở dang",
+    "gia_tri": 9444,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "nqs0803"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Gần 43% tổng tài sản",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lỗ lũy kế (BCTC tự lập)",
+    "gia_tri": 10406.1,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "sb0808",
+     "nqs0803"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lỗ lũy kế (sau soát xét)",
+    "gia_tri": 13230,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "h24_0915",
+     "bpl0914"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn\"; Báo Pháp luật ghi vượt 13.000 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Khoản cho Chính phủ Lào vay",
+    "gia_tri": 2111,
+    "don_vi": "tỷ đồng",
+    "ky": "31/03/2026",
+    "nguon": [
+     "nqs0504"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn\"; không lãi; đầu tư nắm giữ đến ngày đáo hạn dài hạn",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 19900,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "bpl0204"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Gần\"; +19%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chi phí xây dựng cơ bản dở dang",
+    "gia_tri": 8900,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "bpl0204"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Gần\"; +40%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vốn chủ sở hữu",
+    "gia_tri": 1044,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "sb0426"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn\"",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lỗ lũy kế",
+    "gia_tri": 10371,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "sb0426",
+     "nqs0427"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Người Quan Sát ghi gần 10.400 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Nợ ngắn hạn trừ tài sản ngắn hạn",
+    "gia_tri": 13423,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "sb0426"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   }
+  ],
+  "tinh_ra": [
+   {
+    "chi_tieu": "Nợ phải trả / vốn chủ sở hữu",
+    "cong_thuc": "21.716 / 646",
+    "ket_qua": 33.6,
+    "don_vi": "lần",
+    "ky": "30/09/2026",
+    "nguon": [
+     "ttb1105",
+     "dt1105"
+    ],
+    "tin_cay": "trung_binh"
+   },
+   {
+    "chi_tieu": "Giá vốn hàng bán suy ra",
+    "cong_thuc": "293,2 − 53",
+    "ket_qua": 240.2,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "ttb1105"
+    ],
+    "tin_cay": "cao"
+   },
+   {
+    "chi_tieu": "LNST 9T/2026 tự cộng",
+    "cong_thuc": "−186,8 (6T soát xét) + (−64,9) (Q3)",
+    "ket_qua": -251.7,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "vnb0914",
+     "ttb1105"
+    ],
+    "tin_cay": "cao"
+   },
+   {
+    "chi_tieu": "LNST Q2/2026 sau soát xét suy ra",
+    "cong_thuc": "−186,8 − (−62,1)",
+    "ket_qua": -124.7,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "vnb0914",
+     "nqs0504"
+    ],
+    "tin_cay": "trung_binh"
+   },
+   {
+    "chi_tieu": "Doanh thu 9T/2026 tự cộng",
+    "cong_thuc": "125 + 163,5 + 293,2",
+    "ket_qua": 581.7,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "nqs0504",
+     "sb0808",
+     "ttb1105"
+    ],
+    "tin_cay": "cao"
+   },
+   {
+    "chi_tieu": "Vốn chủ 30/06/2026 sau soát xét suy ra",
+    "cong_thuc": "1.045,4 − 152",
+    "ket_qua": 893.4,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "sb0808",
+     "vnb0914"
+    ],
+    "tin_cay": "cao"
+   },
+   {
+    "chi_tieu": "Tỷ lệ hoàn thành kế hoạch doanh thu",
+    "cong_thuc": "582,3 / 1.676",
+    "ket_qua": 34.7,
+    "don_vi": "%",
+    "ky": "9T/2026",
+    "nguon": [
+     "ttb1105",
+     "nqs0427"
+    ],
+    "tin_cay": "cao"
+   },
+   {
+    "chi_tieu": "Số cổ phiếu lưu hành suy ra",
+    "cong_thuc": "306,3 triệu cp / 27,63%",
+    "ket_qua": 1108.6,
+    "don_vi": "triệu cổ phiếu",
+    "ky": "30/06/2026",
+    "nguon": [
+     "vnb2020",
+     "h24_0915"
+    ],
+    "tin_cay": "trung_binh"
+   },
+   {
+    "chi_tieu": "Tỷ lệ lãi vay được vốn hóa",
+    "cong_thuc": "204 / 431",
+    "ket_qua": 47.3,
+    "don_vi": "%",
+    "ky": "6T/2026",
+    "nguon": [
+     "bpl0914"
+    ],
+    "tin_cay": "cao"
+   }
+  ]
+ },
+ "hoat_dong": [
+  {
+   "chi_tieu": "Doanh thu trái cây",
+   "gia_tri": 193.6,
+   "don_vi": "tỷ đồng",
+   "ky": "Q3/2026",
+   "nguon": [
+    "ttb1105",
+    "dt1105"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Cùng kỳ 64,4 tỷ; gần gấp 3",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Doanh thu mủ cao su",
+   "gia_tri": 73.9,
+   "don_vi": "tỷ đồng",
+   "ky": "Q3/2026",
+   "nguon": [
+    "ttb1105",
+    "dt1105"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Cùng kỳ 148,6 tỷ; giảm hơn 50%",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Doanh thu sản phẩm và dịch vụ khác",
+   "gia_tri": 25.6,
+   "don_vi": "tỷ đồng",
+   "ky": "Q3/2026",
+   "nguon": [
+    "ttb1105"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Cùng kỳ 1,4 tỷ",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Doanh thu mủ cao su",
+   "gia_tri": 350,
+   "don_vi": "tỷ đồng",
+   "ky": "Năm 2025",
+   "nguon": [
+    "nqs0420"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Khoảng 52% doanh thu",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Doanh thu trái cây",
+   "gia_tri": 321,
+   "don_vi": "tỷ đồng",
+   "ky": "Năm 2025",
+   "nguon": [
+    "nqs0420"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "+72%",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Sản lượng trái cây tiêu thụ",
+   "gia_tri": 26172,
+   "don_vi": "tấn",
+   "ky": "Năm 2025",
+   "nguon": [
+    "nqs0420"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Chủ yếu chuối",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Sản lượng cao su tiêu thụ",
+   "gia_tri": 7823,
+   "don_vi": "tấn",
+   "ky": "Năm 2025",
+   "nguon": [
+    "nqs0420"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Diện tích đất quản lý",
+   "gia_tri": 39666,
+   "don_vi": "ha",
+   "ky": "Năm 2025",
+   "nguon": [
+    "nqs0420"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "\"Khoảng\"; Lào hơn 31.000 ha, Campuchia hơn 8.300 ha",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Đàn bò",
+   "gia_tri": 14000,
+   "don_vi": "con",
+   "ky": "Năm 2025",
+   "nguon": [
+    "nqs0420"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "\"Khoảng\"; 8 trại, 187 ha; chưa có doanh thu bò năm 2025",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "XDCB dở dang: vườn cây ăn trái",
+   "gia_tri": 4059,
+   "don_vi": "tỷ đồng",
+   "ky": "30/09/2026",
+   "nguon": [
+    "ttb1105"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "XDCB dở dang: nhà cửa và hạ tầng",
+   "gia_tri": 2684,
+   "don_vi": "tỷ đồng",
+   "ky": "30/09/2026",
+   "nguon": [
+    "ttb1105"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "XDCB dở dang: nuôi bò",
+   "gia_tri": 1565,
+   "don_vi": "tỷ đồng",
+   "ky": "30/09/2026",
+   "nguon": [
+    "ttb1105"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "XDCB dở dang: vườn cao su",
+   "gia_tri": 1180,
+   "don_vi": "tỷ đồng",
+   "ky": "30/09/2026",
+   "nguon": [
+    "ttb1105"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Kế hoạch đầu tư",
+   "gia_tri": 3664,
+   "don_vi": "tỷ đồng",
+   "ky": "Năm 2026",
+   "nguon": [
+    "nqs0427",
+    "sb0426"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Chuối 1.769 tỷ; nuôi bò kết hợp trồng bưởi 1.543 tỷ",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Kế hoạch doanh thu chuối",
+   "gia_tri": 1146,
+   "don_vi": "tỷ đồng",
+   "ky": "Năm 2026",
+   "nguon": [
+    "nqs0427"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Kế hoạch doanh thu mủ cao su",
+   "gia_tri": 424,
+   "don_vi": "tỷ đồng",
+   "ky": "Năm 2026",
+   "nguon": [
+    "nqs0427"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Kế hoạch doanh thu bò thịt",
+   "gia_tri": 89,
+   "don_vi": "tỷ đồng",
+   "ky": "Năm 2026",
+   "nguon": [
+    "nqs0427"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "cach_tinh": ""
+  }
+ ],
+ "su_kien": [
+  {
+   "ngay": "2020-05-19",
+   "noi_dung": "Nhóm THACO nâng sở hữu lên 37,17%: THACO 27,63%, Trân Oanh 4,96%, ông Trần Bá Dương 4,58%",
+   "loai": "co_dong",
+   "nguon": [
+    "vnb2020"
+   ]
+  },
+  {
+   "ngay": "2025-08-01",
+   "noi_dung": "Bổ nhiệm ông Phan Bá Cường (Phó Tổng Giám đốc THACO Agri) làm Phó Tổng Giám đốc thay ông Nguyễn Hoàng Phi",
+   "loai": "quan_tri",
+   "nguon": [
+    "vs0804"
+   ]
+  },
+  {
+   "ngay": "2026-01-16",
+   "noi_dung": "HAG bán xong gần 91,4 triệu cổ phiếu HNG (8,24%), không còn là cổ đông",
+   "loai": "thoai_von",
+   "nguon": [
+    "bpl0119",
+    "dnse0119"
+   ]
+  },
+  {
+   "ngay": "2026-02-04",
+   "noi_dung": "KQKD Q4/2025: doanh thu 204 tỷ, lãi gộp 64 tỷ nhưng chi phí khác 643 tỷ do xóa sổ vườn cây kém hiệu quả",
+   "loai": "ket_qua",
+   "nguon": [
+    "bpl0204"
+   ]
+  },
+  {
+   "ngay": "2026-04",
+   "noi_dung": "Bà Võ Thị Mỹ Hạnh rời HĐQT; ông Bùi Minh Khoa và ông Đặng Công Trực rời Ban kiểm soát",
+   "loai": "quan_tri",
+   "nguon": [
+    "bpl0416"
+   ]
+  },
+  {
+   "ngay": "2026-04-20",
+   "noi_dung": "Báo cáo thường niên 2025: tổng vay 10.448 tỷ, THACO Agri cho vay khoảng 9.577 tỷ",
+   "loai": "no_vay",
+   "nguon": [
+    "nqs0420"
+   ]
+  },
+  {
+   "ngay": "2026-04-24",
+   "noi_dung": "ĐHĐCĐ 2026: kế hoạch doanh thu 1.676 tỷ, LNTT 232 tỷ; dự kiến phát hành riêng lẻ 20% vốn cho hai nhà đầu tư chiến lược; bầu ông Bùi Minh Khoa vào HĐQT",
+   "loai": "quan_tri",
+   "nguon": [
+    "sb0426",
+    "nqs0427"
+   ]
+  },
+  {
+   "ngay": "2026-05-04",
+   "noi_dung": "KQKD Q1/2026: lỗ 62,1 tỷ, quý lỗ thứ 20 liên tiếp",
+   "loai": "ket_qua",
+   "nguon": [
+    "nqs0504"
+   ]
+  },
+  {
+   "ngay": "2026-06-19",
+   "noi_dung": "Bổ nhiệm bà Nguyễn Thị Anh Thi làm người phụ trách quản trị kiêm Thư ký HĐQT",
+   "loai": "quan_tri",
+   "nguon": [
+    "nqs0622"
+   ]
+  },
+  {
+   "ngay": "2026-07-07",
+   "noi_dung": "HĐQT duyệt sáp nhập HAQM Lào và HA Attapeu vào Công ty Nam Lào",
+   "loai": "tai_cau_truc",
+   "nguon": [
+    "bpl0707"
+   ]
+  },
+  {
+   "ngay": "2026-08-03",
+   "noi_dung": "BCTC tự lập Q2/2026: lãi 27,3 tỷ, quý lãi đầu tiên từ Q2/2021",
+   "loai": "ket_qua",
+   "nguon": [
+    "nqs0803",
+    "sb0808"
+   ]
+  },
+  {
+   "ngay": "2026-09-13",
+   "noi_dung": "BCTC soát xét 6T/2026: lỗ tăng từ 34,8 tỷ lên 186,8 tỷ; EY nhấn mạnh khả năng hoạt động liên tục",
+   "loai": "ket_qua",
+   "nguon": [
+    "sb0913",
+    "bpl0914",
+    "vnb0914"
+   ]
+  },
+  {
+   "ngay": "2026-10-31",
+   "noi_dung": "KQKD Q3/2026: doanh thu 293,2 tỷ (+37%), lỗ 64,9 tỷ; 9 tháng lỗ 251,7 tỷ",
+   "loai": "ket_qua",
+   "nguon": [
+    "nqs1031",
+    "ttb1105"
+   ]
+  },
+  {
+   "ngay": "2026-11-20",
+   "noi_dung": "Ông Trần Đăng Khoa thay ông Trần Bá Dương làm Chủ tịch THACO Agri, chủ nợ lớn nhất của HNG",
+   "loai": "quan_tri",
+   "nguon": [
+    "nqs1120",
+    "vnn1121"
+   ]
+  }
+ ],
+ "doi_chieu": [
+  {
+   "chi_tieu": "LNST năm 2025",
+   "cac_so": [
+    [
+     "lỗ khoảng 987 tỷ",
+     "Báo Pháp luật 16/04, Người Quan Sát 27/04/2026",
+     "bpl0416"
+    ],
+    [
+     "lỗ 978 tỷ",
+     "Người Quan Sát 20/04/2026",
+     "nqs0420"
+    ],
+    [
+     "lỗ trước thuế khoảng 980 tỷ",
+     "Stockbiz 26/04/2026",
+     "sb0426"
+    ]
+   ],
+   "ket_luan": "Lệch 9 tỷ; chưa đọc được BCTC kiểm toán 2025. Dùng 987 tỷ với độ tin cậy trung bình."
+  },
+  {
+   "chi_tieu": "LNST 6T/2026",
+   "cac_so": [
+    [
+     "lỗ 34,8 tỷ (tự lập)",
+     "Stockbiz 08/08/2026",
+     "sb0808"
+    ],
+    [
+     "lỗ 186,8 tỷ (soát xét)",
+     "VnBusiness 14/09/2026",
+     "vnb0914"
+    ]
+   ],
+   "ket_luan": "EY chỉ chấp nhận vốn hóa 204 tỷ lãi vay (công ty tự vốn hóa 335 tỷ). Dùng số soát xét; 9T lỗ 251,7 tỷ khớp với 186,8 + 64,9."
+  },
+  {
+   "chi_tieu": "Lỗ lũy kế 30/06/2026",
+   "cac_so": [
+    [
+     "10.406,1 tỷ (tự lập)",
+     "Stockbiz 08/08/2026",
+     "sb0808"
+    ],
+    [
+     "hơn 13.230 tỷ (soát xét)",
+     "24h 15/09/2026",
+     "h24_0915"
+    ],
+    [
+     "vượt 13.000 tỷ",
+     "Báo Pháp luật 14/09/2026",
+     "bpl0914"
+    ]
+   ],
+   "ket_luan": "Chênh khoảng 2.800 tỷ, lớn hơn nhiều mức 152 tỷ điều chỉnh lợi nhuận. Người Quan Sát (31/10/2026) cho biết một phần do chuyển chênh lệch tỷ giá sang lỗ lũy kế theo thay đổi chế độ kế toán; cần BCTC gốc để xác nhận."
+  },
+  {
+   "chi_tieu": "Vốn chủ sở hữu 30/06/2026",
+   "cac_so": [
+    [
+     "1.045,4 tỷ (tự lập)",
+     "Stockbiz 08/08/2026",
+     "sb0808"
+    ],
+    [
+     "893 tỷ (soát xét)",
+     "Báo Pháp luật 14/09/2026",
+     "bpl0914"
+    ]
+   ],
+   "ket_luan": "Chênh đúng bằng khoản lỗ thêm 152 tỷ sau soát xét; dùng 893 tỷ."
+  },
+  {
+   "chi_tieu": "Lỗ lũy kế 31/12/2025",
+   "cac_so": [
+    [
+     "10.371 tỷ",
+     "Stockbiz 26/04/2026",
+     "sb0426"
+    ],
+    [
+     "gần 10.400 tỷ",
+     "Người Quan Sát 27/04/2026",
+     "nqs0427"
+    ]
+   ],
+   "ket_luan": "Lệch do làm tròn."
+  },
+  {
+   "chi_tieu": "Giá trị HAG bán cổ phiếu HNG",
+   "cac_so": [
+    [
+     "khoảng 584,8 tỷ (tạm tính giá 6.400 đồng)",
+     "Báo Pháp luật 19/01/2026",
+     "bpl0119"
+    ],
+    [
+     "khoảng 594 tỷ",
+     "Báo Pháp luật 16/04/2026",
+     "bpl0416"
+    ]
+   ],
+   "ket_luan": "Số 584,8 tỷ là tạm tính theo giá đóng cửa 12/01/2026; giá thỏa thuận thực tế chưa công bố trong nguồn đã đọc."
+  },
+  {
+   "chi_tieu": "Tài sản ngắn hạn 30/06/2026",
+   "cac_so": [
+    [
+     "3.280 tỷ",
+     "Báo Pháp luật 14/09/2026",
+     "bpl0914"
+    ],
+    [
+     "hơn 3.275 tỷ",
+     "24h 15/09/2026",
+     "h24_0915"
+    ]
+   ],
+   "ket_luan": "Lệch do làm tròn."
+  }
+ ],
+ "chua_co": [
+  "BCTC kiểm toán 2025 gốc: LNST, tổng nợ, vốn chủ và ý kiến kiểm toán năm 2025.",
+  "LNTT Q1, Q2, Q3/2026 và 9T/2026; chi phí lãi vay lũy kế 9T/2026.",
+  "Vay ngắn hạn, dài hạn và dư nợ THACO Agri tại 30/09/2026.",
+  "Danh sách cổ đông lớn mới nhất từ báo cáo quản trị 2026 (các tỷ lệ hiện lấy từ báo chí, không đổi từ 05/2020).",
+  "Tên pháp nhân đầy đủ của cổ đông \"Thaco\" nắm 27,63%.",
+  "Ông Trần Bá Dương còn là Chủ tịch HĐQT HNG sau khi rời ghế Chủ tịch THACO Agri (20/11/2026) hay không.",
+  "Danh sách đầy đủ công ty con tại Lào và Campuchia kèm tỷ lệ; tên pháp nhân và tỷ lệ của công ty liên kết cao su Bidiphar.",
+  "Tiến độ phát hành riêng lẻ 20% vốn cho nhà đầu tư chiến lược.",
+  "Vốn điều lệ chính thức (suy ra khoảng 1.108,6 triệu cổ phiếu)."
+ ],
+ "rui_ro": [
+  {
+   "muc": "Hoạt động liên tục",
+   "noi_dung": "Kiểm toán viên EY nhấn mạnh yếu tố không chắc chắn trọng yếu về khả năng hoạt động liên tục trong BCTC bán niên 2026, vì công ty tiếp tục lỗ và nợ ngắn hạn vượt xa tài sản ngắn hạn.",
+   "nguon": [
+    "bpl0914",
+    "h24_0915",
+    "nqs1031"
+   ]
+  },
+  {
+   "muc": "Lỗ lũy kế và vốn chủ mỏng",
+   "noi_dung": "Lỗ lũy kế hơn 13.296 tỷ đồng, vượt vốn điều lệ; vốn chủ còn khoảng 646 tỷ, dưới 3% nguồn vốn (30/09/2026). Lãnh đạo cho biết cần 3–4 năm để xử lý.",
+   "nguon": [
+    "dt1105",
+    "nqs1031",
+    "nqs0427"
+   ]
+  },
+  {
+   "muc": "Phụ thuộc chủ nợ THACO Agri",
+   "noi_dung": "Hơn 10.000 tỷ đồng vay từ THACO Agri, gần 5.133 tỷ đã đến hạn (30/06/2026); khoản vay dài hạn đang tới hạn và lãi suất là rủi ro chính theo báo cáo thường niên.",
+   "nguon": [
+    "h24_0915",
+    "nqs0420"
+   ]
+  },
+  {
+   "muc": "Vốn hóa lãi vay",
+   "noi_dung": "Kết quả nhạy với cách vốn hóa lãi vay: soát xét chỉ chấp nhận vốn hóa 204/431 tỷ, làm lỗ 6 tháng tăng thêm 152 tỷ; lãi vay Q3 giảm cũng nhờ vốn hóa vào dự án mới.",
+   "nguon": [
+    "bpl0914",
+    "dt1105"
+   ]
+  },
+  {
+   "muc": "Đầu tư lớn chưa tạo doanh thu",
+   "noi_dung": "Xây dựng cơ bản dở dang khoảng 9.488 tỷ (42% tổng tài sản); cam kết góp 400 triệu USD vào Nam Lào; kế hoạch đầu tư 3.664 tỷ năm 2026.",
+   "nguon": [
+    "ttb1105",
+    "dt1105",
+    "nqs0427"
+   ]
+  },
+  {
+   "muc": "Khoản cho Chính phủ Lào vay",
+   "noi_dung": "Hơn 2.111 tỷ đồng cho vay không lãi để xây sân bay, thu hồi chủ yếu bằng cấn trừ nghĩa vụ thuế và tiền thuê đất.",
+   "nguon": [
+    "nqs0504"
+   ]
+  },
+  {
+   "muc": "Kế hoạch năm khó đạt",
+   "noi_dung": "9 tháng đạt khoảng 35% kế hoạch doanh thu 1.676 tỷ và vẫn lỗ, trong khi kế hoạch LNTT là lãi 232 tỷ.",
+   "nguon": [
+    "nqs1031",
+    "nqs0427"
+   ]
+  }
+ ],
+ "gioi_thieu": "HAGL Agrico trồng chuối, cây ăn trái, cao su và nuôi bò, chủ yếu tại Lào và Campuchia (khoảng 39.666 ha đất quản lý năm 2025). Từ tháng 1/2026, Hoàng Anh Gia Lai (HAG) đã bán hết cổ phần; nhóm THACO của ông Trần Bá Dương nắm 37,17%, trong đó THACO 27,63%, và THACO Agri là chủ nợ lớn nhất với dư nợ hơn 10.000 tỷ đồng. 9 tháng 2026 doanh thu 582,3 tỷ đồng (+35%) nhưng vẫn lỗ 251,7 tỷ; lỗ lũy kế hơn 13.296 tỷ, vốn chủ chỉ còn khoảng 646 tỷ (30/09/2026). Kiểm toán viên nhấn mạnh yếu tố ảnh hưởng tới khả năng hoạt động liên tục.",
+ "kiem_soat": {
+  "nhom": [
+   "thaco",
+   "tbd",
+   "tranoanh"
+  ],
+  "ten_nhom": "Nhóm THACO (Trường Hải)",
+  "chu_thich_co_dong": "Theo 24h (15/09/2026), số liệu đến cuối tháng 6/2026; các tỷ lệ không đổi từ 05/2020.",
+  "nguon_co_dong": [
+   "h24_0915",
+   "nqs0504",
+   "vnb2020"
+  ],
+  "ghi_chu": "THACO 27,63%, ông Trần Bá Dương 4,58% và Trân Oanh 4,96%, cộng 37,17%. HAG (bầu Đức) đã bán hết 8,24% tháng 1/2026. THACO Agri vừa là chủ nợ lớn nhất, vừa cử nhân sự vào HĐQT, Ban kiểm soát và Ban điều hành.",
+  "nguon": [
+   "h24_0915",
+   "bpl0416",
+   "bpl0119"
+  ]
+ },
+ "no_vay": {
+  "tieu_de": "Nợ vay",
+  "chu_thich": "Gần như toàn bộ vay đến từ THACO Agri (hơn 10.000 tỷ trên 10.862 tỷ tại 30/06/2026), phần lớn ở nhóm ngắn hạn hoặc đã đến hạn. Tiền mặt chỉ vài tỷ đồng, nên khả năng trả nợ phụ thuộc vào việc chủ nợ gia hạn và kế hoạch bán 20% vốn.",
+  "co_cau": {
+   "ky": "30/06/2026",
+   "chu_thich": "Theo BCTC quý 2 và bán niên soát xét do báo chí thuật lại.",
+   "nguon": [
+    "sb0808",
+    "nqs0803",
+    "h24_0915",
+    "nqs0420",
+    "bpl0914",
+    "ttb1105"
+   ],
+   "dong": [
+    [
+     "Vay và nợ thuê tài chính 30/06/2026",
+     "10.862,3 tỷ",
+     [
+      "sb0808",
+      "nqs0803"
+     ],
+     "cao",
+     false
+    ],
+    [
+     "Vay ngắn hạn 30/06/2026",
+     "9.672,5 tỷ",
+     [
+      "sb0808",
+      "h24_0915"
+     ],
+     "cao",
+     true
+    ],
+    [
+     "Vay dài hạn 30/06/2026",
+     "1.190,8 tỷ",
+     [
+      "sb0808"
+     ],
+     "cao",
+     false
+    ],
+    [
+     "Dư nợ THACO Agri 30/06/2026",
+     "hơn 10.000 tỷ: ngắn hạn tín chấp hơn 3.932 tỷ (lãi 6,5–8%/năm), dài hạn 6.105 tỷ (lãi 7,7–13%/năm), gần 5.133 tỷ đã đến hạn",
+     [
+      "h24_0915",
+      "nqs0803"
+     ],
+     "trung_binh",
+     true
+    ],
+    [
+     "Tổng vay 31/12/2025",
+     "10.448 tỷ, trong đó THACO Agri khoảng 9.577 tỷ",
+     [
+      "nqs0420"
+     ],
+     "cao",
+     false
+    ],
+    [
+     "Lãi vay phát sinh 6T/2026",
+     "431 tỷ, vốn hóa 204 tỷ, ghi chi phí 227 tỷ",
+     [
+      "bpl0914"
+     ],
+     "cao",
+     false
+    ],
+    [
+     "Chi phí lãi vay Q3/2026",
+     "91,3 tỷ",
+     [
+      "ttb1105"
+     ],
+     "cao",
+     false
+    ],
+    [
+     "Chi phí phải trả ngắn hạn 30/06/2026",
+     "gần 2.394 tỷ",
+     [
+      "h24_0915"
+     ],
+     "trung_binh",
+     false
+    ]
+   ],
+   "ghi": "Chưa có số vay tại 30/09/2026. Nguồn đã đọc không nêu trái phiếu đang lưu hành."
+  }
+ }
+}

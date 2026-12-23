@@ -1,0 +1,2011 @@
+{
+ "phien_ban": "2026-12-23",
+ "ten": "CTCP Đầu tư Hạ tầng Giao thông Đèo Cả",
+ "ma": "HHV",
+ "san": "HOSE",
+ "luu_y": "Chỉ dùng thông tin đã công bố công khai. Không phải khuyến nghị đầu tư.",
+ "nguon": {
+  "cafef1214": {
+   "ten": "CafeF — Hạ tầng Giao thông Đèo Cả miễn nhiệm một Phó Tổng Giám đốc",
+   "ngay": "14/12/2026",
+   "url": "https://cafef.vn/ha-tang-giao-thong-deo-ca-mien-nhiem-mot-pho-tong-giam-doc-188261214112954326.chn",
+   "loai": "Báo chí"
+  },
+  "bpl1214": {
+   "ten": "Báo Pháp luật — Đầu tư Hạ tầng Giao thông Đèo Cả (HHV) thay đổi nhân sự cấp cao",
+   "ngay": "14/12/2026",
+   "url": "https://doanhnhan.baophapluat.vn/dau-tu-ha-tang-giao-thong-deo-ca-hhv-thay-doi-nhan-su-cap-cao.html",
+   "loai": "Báo chí"
+  },
+  "bpl1211": {
+   "ten": "Báo Pháp luật — Đèo Cả (HHV) cắt giảm 20 triệu cổ phiếu chào bán riêng lẻ, giữ nguyên kế hoạch rót 370 tỷ vào ICV Việt Nam",
+   "ngay": "11/12/2026",
+   "url": "https://doanhnhan.baophapluat.vn/deo-ca-hhv-cat-giam-20-trieu-co-phieu-chao-ban-rieng-le-giu-nguyen-ke-hoach-rot-370-ty-vao-icv-viet-nam.html",
+   "loai": "Báo chí"
+  },
+  "bpl1209": {
+   "ten": "Báo Pháp luật — Đầu tư Hạ tầng Giao thông Đèo Cả (HHV) dự kiến phát hành hơn 37 triệu cổ phiếu",
+   "ngay": "09/12/2026",
+   "url": "https://doanhnhan.baophapluat.vn/dau-tu-ha-tang-giao-thong-deo-ca-hhv-du-kien-phat-hanh-hon-37-trieu-co-phieu.html",
+   "loai": "Báo chí"
+  },
+  "nqs1201": {
+   "ten": "Người Quan Sát — Đèo Cả (HHV) thông qua thương vụ hơn 370 tỷ đồng với cổ đông lớn",
+   "ngay": "01/12/2026",
+   "url": "https://nguoiquansat.vn/deo-ca-hhv-thong-qua-thuong-vu-hon-370-ty-dong-voi-co-dong-lon-331060.html",
+   "loai": "Báo chí"
+  },
+  "vnb1110": {
+   "ten": "VnBusiness — Đằng sau khoản lãi 602 tỷ đồng của Đèo Cả là hơn 7.000 tỷ đồng lãi vay chưa trả",
+   "ngay": "10/11/2026",
+   "url": "https://vnbusiness.vn/dang-sau-khoan-lai-602-ty-dong-cua-deo-ca-la-hon-7000-ty-dong-lai-vay-chua-tra.html",
+   "loai": "Báo chí"
+  },
+  "bdth1105": {
+   "ten": "Báo Đấu thầu — Doanh nghiệp xây dựng hạ tầng quý III/2026: Bên lãi bằng lần, bên giảm sâu hiệu quả",
+   "ngay": "05/11/2026",
+   "url": "https://baodauthau.vn/doanh-nghiep-xay-dung-ha-tang-quy-iii2026-ben-lai-bang-lan-ben-giam-sau-hieu-qua-post211872.html",
+   "loai": "Báo chí"
+  },
+  "bpl1014": {
+   "ten": "Báo Pháp luật — Đèo Cả (HHV) thu về gần 3.000 tỷ đồng, dồn lực cho loạt đại dự án hạ tầng",
+   "ngay": "14/10/2026",
+   "url": "https://doanhnhan.baophapluat.vn/deo-ca-hhv-thu-ve-gan-3-000-ty-dong-don-luc-cho-loat-dai-du-an-ha-tang.html",
+   "loai": "Báo chí"
+  },
+  "h24_1013": {
+   "ten": "24HMoney — HHV đạt lợi nhuận sau thuế hợp nhất hơn 560 tỷ sau 9 tháng",
+   "ngay": "13/10/2026",
+   "url": "https://24hmoney.vn/news/hhv-dat-loi-nhuan-sau-thue-hop-nhat-hon-560-ty-sau-9-thang-c2a2843929.html",
+   "loai": "Tổng hợp thị trường"
+  },
+  "bpl0807": {
+   "ten": "Báo Pháp luật — Tập đoàn Đèo Cả vừa mua vào 25 triệu cổ phiếu HHV, nâng tỷ lệ sở hữu lên hơn 7%",
+   "ngay": "07/08/2026",
+   "url": "https://doanhnhan.baophapluat.vn/tap-doan-deo-ca-vua-mua-vao-25-trieu-co-phieu-hhv-nang-ty-le-so-huu-len-hon-7-2.html",
+   "loai": "Báo chí"
+  },
+  "nqs0805": {
+   "ten": "Người Quan Sát — Tập đoàn Đèo Cả ngồi ghế cổ đông lớn HHV sau thương vụ chuyển nhượng 25 triệu cổ phiếu",
+   "ngay": "05/08/2026",
+   "url": "https://nguoiquansat.vn/tap-doan-deo-ca-ngoi-ghe-co-dong-lon-hhv-sau-thuong-vu-chuyen-nhuong-25-trieu-co-phieu-308520.html",
+   "loai": "Báo chí"
+  },
+  "ndt0731": {
+   "ten": "Nhà Đầu tư — HHV báo lãi bán niên hơn 389 tỷ đồng",
+   "ngay": "31/07/2026",
+   "url": "https://nhadautu.vn/hhv-bao-lai-ban-nien-hon-389-ty-dong-d106705.html",
+   "loai": "Báo chí"
+  },
+  "vt0730": {
+   "ten": "VietTimes — Đèo Cả hái quả ngọt từ BOT, dòng tiền kinh doanh lập đỉnh",
+   "ngay": "30/07/2026",
+   "url": "https://viettimes.vn/deo-ca-hai-qua-ngot-tu-bot-dong-tien-kinh-doanh-lap-dinh-post203641.html",
+   "loai": "Báo chí"
+  },
+  "bpl0718": {
+   "ten": "Báo Pháp luật — Đầu tư Hạ tầng Giao thông Đèo Cả (HHV) hoàn tất phát hành 27,3 triệu cổ phiếu trả cổ tức, nâng vốn điều lệ lên hơn 5.740 tỷ",
+   "ngay": "18/07/2026",
+   "url": "https://doanhnhan.baophapluat.vn/dau-tu-ha-tang-giao-thong-deo-ca-hhv-hoan-tat-phat-hanh-27-3-trieu-co-phieu-tra-co-tuc-nang-von-dieu-le-len-hon-5-740-ty.html",
+   "loai": "Báo chí"
+  },
+  "ssv0701": {
+   "ten": "Chứng khoán Shinhan — Báo cáo cập nhật HHV quý 1/2026",
+   "ngay": "01/07/2026",
+   "url": "https://shinhansec.com.vn/uploads/report/REPORT_HHV_-_Q1_2026_-VN__Official.pdf",
+   "loai": "Công ty chứng khoán"
+  },
+  "vcci0523": {
+   "ten": "VCCI — Chủ tịch Đèo Cả: Chúng tôi không lấy tiền của cổ đông để phiêu lưu",
+   "ngay": "23/05/2026",
+   "url": "https://vcci.com.vn/tin-tuc/chu-tich-deo-ca-chung-toi-khong-lay-tien-cua-co-dong-de-phieu-luu",
+   "loai": "Báo chí"
+  },
+  "vt0522": {
+   "ten": "VietTimes — Chủ tịch Đèo Cả (HHV): không phải Thánh Gióng, không phiêu lưu vốn cổ đông",
+   "ngay": "22/05/2026",
+   "url": "https://viettimes.vn/chu-tich-deo-ca-hhv-khong-phai-thanh-giong-khong-phieu-luu-von-co-dong-post200725.html",
+   "loai": "Báo chí"
+  },
+  "bdtu0522": {
+   "ten": "Báo Đầu tư — HHV muốn lớn lên bằng năng lực thật, dòng tiền thật",
+   "ngay": "22/05/2026",
+   "url": "https://baodautu.vn/hhv-muon-lon-len-bang-nang-luc-that-dong-tien-that-d602156.html",
+   "loai": "Báo chí"
+  },
+  "nqs0424": {
+   "ten": "Người Quan Sát — Đèo Cả (HHV) tổ chức bất thành ĐHĐCĐ thường niên, hé lộ kết quả quý I/2026",
+   "ngay": "24/04/2026",
+   "url": "https://nguoiquansat.vn/deo-ca-hhv-to-chuc-bat-thanh-dhdcd-thuong-nien-he-lo-ket-qua-quy-i-2026-288033.html",
+   "loai": "Báo chí"
+  },
+  "vcci0128": {
+   "ten": "VCCI — Tập đoàn Đèo Cả tăng sở hữu trực tiếp, củng cố vai trò chủ lực của HHV",
+   "ngay": "28/01/2026",
+   "url": "https://www.vcci.com.vn/tin-tuc/tap-doan-deo-ca-tang-so-huu-truc-tiep-cung-co-vai-tro-chu-luc-cua-hhv",
+   "loai": "Báo chí"
+  }
+ },
+ "thuc_the": [
+  {
+   "id": "hhv",
+   "ten": "CTCP Đầu tư Hạ tầng Giao thông Đèo Cả",
+   "loai": "holding",
+   "ma": "HHV",
+   "san": "HOSE",
+   "nganh": "Hạ tầng giao thông, BOT",
+   "ngan": "Đèo Cả (HHV)",
+   "trungtam": true,
+   "mo_ta": "Vốn điều lệ 5.745,1 tỷ đồng (07/2026). Tổng tài sản 40.752 tỷ (31/12/2025), 41.313 tỷ (31/03/2026); nợ phải trả 28.097,5 tỷ (30/09/2026)."
+  },
+  {
+   "id": "dcg",
+   "ten": "CTCP Tập đoàn Đèo Cả",
+   "loai": "holding",
+   "ngan": "Tập đoàn Đèo Cả",
+   "vai": "Cổ đông lớn; đứng đầu hệ sinh thái Đèo Cả"
+  },
+  {
+   "id": "htbot",
+   "ten": "CTCP Đầu tư Hải Thạch B.O.T",
+   "loai": "cong_ty",
+   "ngan": "Hải Thạch B.O.T",
+   "vai": "Cổ đông lớn; thành viên hệ sinh thái Đèo Cả"
+  },
+  {
+   "id": "htmb",
+   "ten": "CTCP Đầu tư Hạ tầng Miền Bắc",
+   "loai": "cong_ty",
+   "ngan": "Hạ tầng Miền Bắc",
+   "vai": "Cổ đông lớn"
+  },
+  {
+   "id": "hmh",
+   "ten": "Hồ Minh Hoàng",
+   "loai": "ca_nhan",
+   "vai": "Chủ tịch HĐQT; Chủ tịch HĐQT Tập đoàn Đèo Cả"
+  },
+  {
+   "id": "ntn",
+   "ten": "Ngọ Trường Nam",
+   "loai": "ca_nhan",
+   "vai": "Tổng Giám đốc"
+  },
+  {
+   "id": "kvc",
+   "ten": "Khương Văn Cương",
+   "loai": "ca_nhan",
+   "vai": "Phó Tổng Giám đốc; Tổng Giám đốc Tập đoàn Đèo Cả"
+  },
+  {
+   "id": "vtl",
+   "ten": "Võ Thụy Linh",
+   "loai": "ca_nhan",
+   "vai": "Thành viên HĐQT",
+   "an_vai": true
+  },
+  {
+   "id": "nqh",
+   "ten": "Nguyễn Quang Huy",
+   "loai": "ca_nhan",
+   "vai": "Thành viên HĐQT",
+   "an_vai": true
+  },
+  {
+   "id": "hdc",
+   "ten": "Dự án BOT hầm Đèo Cả – Cổ Mã – Cù Mông – Hải Vân",
+   "loai": "cong_ty",
+   "ngan": "Hầm Đèo Cả – Hải Vân",
+   "vai": "Dự án BOT; thu phí 2018–2046"
+  },
+  {
+   "id": "bgls",
+   "ten": "Dự án BOT cao tốc Bắc Giang – Lạng Sơn",
+   "loai": "cong_ty",
+   "ngan": "Bắc Giang – Lạng Sơn",
+   "vai": "Dự án BOT; thu phí 2020–2049"
+  },
+  {
+   "id": "clvh",
+   "ten": "CTCP Cao tốc Cam Lâm - Vĩnh Hảo",
+   "loai": "cong_ty",
+   "ngan": "Cam Lâm – Vĩnh Hảo",
+   "vai": "Dự án BOT; thu phí 2024–2041"
+  },
+  {
+   "id": "ddtl",
+   "ten": "Dự án cao tốc Đồng Đăng – Trà Lĩnh",
+   "loai": "cong_ty",
+   "ngan": "Đồng Đăng – Trà Lĩnh",
+   "vai": "Dự án PPP đang thi công"
+  },
+  {
+   "id": "ptpg",
+   "ten": "Dự án BOT hầm Phước Tượng – Phú Gia",
+   "loai": "cong_ty",
+   "ngan": "Hầm Phước Tượng – Phú Gia",
+   "vai": "Dự án BOT; thu phí 2016–2035"
+  },
+  {
+   "id": "ql1kh",
+   "ten": "Dự án BOT mở rộng QL1 đoạn Khánh Hòa",
+   "loai": "cong_ty",
+   "ngan": "QL1 Khánh Hòa",
+   "vai": "Dự án BOT; thu phí 2016–2038"
+  },
+  {
+   "id": "icv",
+   "ten": "CTCP Đầu tư và Xây dựng ICV Việt Nam",
+   "loai": "cong_ty",
+   "ngan": "ICV Việt Nam",
+   "vai": "Công ty liên kết; HHV định tăng sở hữu"
+  },
+  {
+   "id": "dcc",
+   "ten": "CTCP Xây dựng Đèo Cả",
+   "loai": "cong_ty",
+   "ngan": "Xây dựng Đèo Cả (DCC)",
+   "vai": "Công ty trong hệ sinh thái Đèo Cả"
+  },
+  {
+   "id": "vtb",
+   "ten": "Ngân hàng TMCP Công Thương Việt Nam (VietinBank)",
+   "loai": "ngan_hang",
+   "ma": "CTG",
+   "ngan": "VietinBank",
+   "vai": "Chủ nợ chính"
+  }
+ ],
+ "quan_he": [
+  {
+   "tu": "htbot",
+   "den": "hhv",
+   "loai": "so_huu",
+   "ty_le": 8.99,
+   "ngay": "28/07/2026",
+   "nguon": [
+    "nqs0805",
+    "bpl0807",
+    "nqs1201"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "51,67 triệu cổ phiếu sau khi bán 25 triệu cổ phiếu cho Tập đoàn Đèo Cả ngày 28/07/2026 (trước đó 76,67 triệu, 13,35%). Là người có liên quan của ông Võ Thụy Linh, thành viên HĐQT HHV."
+  },
+  {
+   "tu": "dcg",
+   "den": "hhv",
+   "loai": "so_huu",
+   "ty_le": 7.21,
+   "ngay": "28/07/2026",
+   "nguon": [
+    "bpl0807",
+    "nqs0805"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "41,4 triệu cổ phiếu sau khi nhận chuyển nhượng 25 triệu cổ phiếu từ Hải Thạch B.O.T (trước giao dịch 2,86%). Cùng tổ chức và cá nhân liên quan nắm hơn 96 triệu cổ phiếu, khoảng 16,71%."
+  },
+  {
+   "tu": "htmb",
+   "den": "hhv",
+   "loai": "so_huu",
+   "ty_le": 7.84,
+   "ngay": "Q1/2026",
+   "nguon": [
+    "ssv0701"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Theo biểu đồ cơ cấu cổ đông quý 1/2026 trong báo cáo Shinhan (khoảng 8%); chưa có số sau các đợt phát hành năm 2026."
+  },
+  {
+   "tu": "hmh",
+   "den": "hhv",
+   "loai": "so_huu",
+   "ty_le": 0.43,
+   "ngay": "05/08/2026",
+   "nguon": [
+    "nqs0805"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "2,45 triệu cổ phiếu."
+  },
+  {
+   "tu": "hmh",
+   "den": "hhv",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "22/05/2026",
+   "nguon": [
+    "vt0522",
+    "bdtu0522",
+    "nqs0805"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Chủ tịch HĐQT"
+  },
+  {
+   "tu": "hmh",
+   "den": "dcg",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "05/08/2026",
+   "nguon": [
+    "nqs0805"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Chủ tịch HĐQT"
+  },
+  {
+   "tu": "ntn",
+   "den": "hhv",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "14/12/2026",
+   "nguon": [
+    "vt0522",
+    "vcci0523",
+    "cafef1214"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Tổng Giám đốc"
+  },
+  {
+   "tu": "kvc",
+   "den": "hhv",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "14/12/2026",
+   "nguon": [
+    "cafef1214",
+    "bpl1214"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Phó Tổng Giám đốc"
+  },
+  {
+   "tu": "kvc",
+   "den": "dcg",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "28/01/2026",
+   "nguon": [
+    "vcci0128"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Tổng Giám đốc"
+  },
+  {
+   "tu": "vtl",
+   "den": "hhv",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "09/12/2026",
+   "nguon": [
+    "bpl1209",
+    "nqs1201"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Thành viên HĐQT; người có liên quan của Hải Thạch B.O.T"
+  },
+  {
+   "tu": "nqh",
+   "den": "hhv",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "01/12/2026",
+   "nguon": [
+    "nqs1201"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Thành viên HĐQT; dự kiến đại diện phần vốn của HHV tại ICV Việt Nam"
+  },
+  {
+   "tu": "hhv",
+   "den": "hdc",
+   "loai": "so_huu",
+   "ty_le": 74.24,
+   "ngay": "Q1/2026",
+   "nguon": [
+    "ssv0701"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Vốn HHV góp 1.748 tỷ. Bộ Xây dựng đề xuất ngân sách hỗ trợ 2.280 tỷ cho hầm Đèo Cả."
+  },
+  {
+   "tu": "hhv",
+   "den": "bgls",
+   "loai": "so_huu",
+   "ty_le": 31.6,
+   "ngay": "Q1/2026",
+   "nguon": [
+    "ssv0701"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Vốn HHV góp 1.165 tỷ. Nguyên giá tạm tính 10.403,9 tỷ (VnBusiness, 30/09/2026)."
+  },
+  {
+   "tu": "hhv",
+   "den": "clvh",
+   "loai": "so_huu",
+   "ty_le": 38.0,
+   "ngay": "Q1/2026",
+   "nguon": [
+    "ssv0701"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "78,5 km. Doanh thu thu phí 9T/2026 tăng gần 20%. Kế hoạch dùng 200 tỷ mua thêm cổ phần từ DCC đã bị bỏ (12/2026)."
+  },
+  {
+   "tu": "hhv",
+   "den": "ddtl",
+   "loai": "so_huu",
+   "ty_le": 42.31,
+   "ngay": "Q1/2026",
+   "nguon": [
+    "ssv0701",
+    "vt0730"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Vốn HHV góp 109 tỷ. Giai đoạn 1 tổng mức đầu tư hơn 14.300 tỷ, hơn 93 km; khoảng 74% giá trị hợp đồng đã làm (07/2026)."
+  },
+  {
+   "tu": "hhv",
+   "den": "ptpg",
+   "loai": "so_huu",
+   "ty_le": 99.37,
+   "ngay": "Q1/2026",
+   "nguon": [
+    "ssv0701"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Vốn HHV góp 294 tỷ."
+  },
+  {
+   "tu": "hhv",
+   "den": "ql1kh",
+   "loai": "so_huu",
+   "ty_le": 47.42,
+   "ngay": "Q1/2026",
+   "nguon": [
+    "ssv0701"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Khoảng 37,7 km."
+  },
+  {
+   "tu": "hhv",
+   "den": "icv",
+   "loai": "so_huu",
+   "ty_le": 15.37,
+   "ngay": "30/11/2026",
+   "nguon": [
+    "nqs1201",
+    "bpl1211"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "HĐQT 30/11/2026 thông qua mua tối đa 22,425 triệu cổ phần từ Hải Thạch B.O.T giá 16.500 đồng (hơn 370 tỷ), nâng lên tối đa 42,39%; thực hiện 2026–2027."
+  },
+  {
+   "tu": "htbot",
+   "den": "icv",
+   "loai": "so_huu",
+   "ty_le": null,
+   "ngay": "30/11/2026",
+   "nguon": [
+    "nqs1201"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Bên bán tối đa 22,425 triệu cổ phần ICV cho HHV; tỷ lệ đang nắm chưa công bố."
+  },
+  {
+   "tu": "dcc",
+   "den": "clvh",
+   "loai": "so_huu",
+   "ty_le": null,
+   "ngay": "09/12/2026",
+   "nguon": [
+    "bpl1209"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "DCC có cổ phần Cam Lâm – Vĩnh Hảo; tỷ lệ chưa có số."
+  },
+  {
+   "tu": "vtb",
+   "den": "hhv",
+   "loai": "kinh_doanh",
+   "ty_le": null,
+   "ngay": "30/09/2026",
+   "nguon": [
+    "vnb1110"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Chi nhánh Hà Nội và Đà Nẵng cho vay khoảng 16.863,4 tỷ, 95,2% dư nợ vay; khoảng 77% dư nợ kỳ hạn trên 5 năm."
+  },
+  {
+   "tu": "hhv",
+   "den": "vtb",
+   "loai": "bao_dam",
+   "ty_le": null,
+   "ngay": "30/09/2026",
+   "nguon": [
+    "vnb1110"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Tài sản cố định hữu hình 26.232 tỷ (96,9% giá trị còn lại) đem thế chấp cho khoản vay."
+  }
+ ],
+ "tai_chinh": {
+  "chinh": [
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 2991.6,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "vnb1110",
+     "bdth1105"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+15,3%; 67% kế hoạch năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 602,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "vnb1110",
+     "bdth1105"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+26,3%; khoảng 79% kế hoạch 766 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Nợ phải trả",
+    "gia_tri": 28097.5,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnb1110"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Gần 68% tổng nguồn vốn",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vay gốc",
+    "gia_tri": 17705.5,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnb1110"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Chưa gồm 7.008,9 tỷ lãi vay phải trả dài hạn",
+    "cach_tinh": ""
+   }
+  ],
+  "quy": [
+   {
+    "ky": "Q1/2026",
+    "gia_tri": 906.9,
+    "nguon": [
+     "bpl0718",
+     "ssv0701"
+    ],
+    "ghi": "+23,4%"
+   },
+   {
+    "ky": "Q2/2026",
+    "gia_tri": 970.2,
+    "nguon": [
+     "bpl0807",
+     "ndt0731"
+    ],
+    "ghi": "\"Hơn\"; +gần 2,5%; BCTC tự lập"
+   },
+   {
+    "ky": "Q3/2026",
+    "gia_tri": 1114.4,
+    "nguon": [
+     "vnb1110",
+     "bdth1105"
+    ],
+    "ghi": "+22%"
+   }
+  ],
+  "kqkd": [
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 1114.4,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "vnb1110",
+     "bdth1105"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+22%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 212.8,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "vnb1110",
+     "bdth1105"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+gần 40%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 2991.6,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "vnb1110",
+     "bdth1105"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+15,3%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chi phí lãi vay",
+    "gia_tri": 758.8,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "vnb1110"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+12,4%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 687,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "vnb1110"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 602,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "vnb1110",
+     "bdth1105"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+26,3%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "EPS",
+    "gia_tri": 934,
+    "don_vi": "đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "vnb1110"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Cùng kỳ 887 đồng (+5,3%)",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu từ bên liên quan",
+    "gia_tri": 753.9,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "vnb1110"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Khoảng 25,2% tổng doanh thu",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lưu chuyển tiền thuần từ hoạt động kinh doanh",
+    "gia_tri": 808,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "vnb1110"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Gấp khoảng 2,5 lần cùng kỳ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu hợp nhất (ước)",
+    "gia_tri": 2978,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1014",
+     "h24_1013"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "Số ước công ty công bố trước BCTC; +15%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "LNST hợp nhất (ước)",
+    "gia_tri": 564,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1014",
+     "h24_1013"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "Số ước; +18%; 74% kế hoạch",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu công ty mẹ (ước)",
+    "gia_tri": 1567,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1014",
+     "h24_1013"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "Số ước; +26%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "LNST công ty mẹ (ước)",
+    "gia_tri": 253,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1014",
+     "h24_1013"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "Số ước; +46%; báo cáo riêng công ty mẹ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 970.2,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "bpl0807",
+     "ndt0731"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn\"; +gần 2,5%; BCTC tự lập",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 172,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "bpl0807",
+     "ndt0731"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Gần\"; +13,5%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 1877,
+    "don_vi": "tỷ đồng",
+    "ky": "6T/2026",
+    "nguon": [
+     "ndt0731",
+     "bpl0807"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn\"; +11,6%; BCTC tự lập",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 389.1,
+    "don_vi": "tỷ đồng",
+    "ky": "6T/2026",
+    "nguon": [
+     "bpl0807",
+     "ndt0731"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn\"; +khoảng 20%; BCTC tự lập",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 906.9,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1/2026",
+    "nguon": [
+     "bpl0718",
+     "ssv0701"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+23,4%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận gộp",
+    "gia_tri": 513,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1/2026",
+    "nguon": [
+     "bpl0718"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Cùng kỳ 386,1 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu tài chính",
+    "gia_tri": 2.27,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1/2026",
+    "nguon": [
+     "bpl0718"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−83,5%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chi phí tài chính",
+    "gia_tri": 279.3,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1/2026",
+    "nguon": [
+     "bpl0718"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn\"; cùng kỳ 220,5 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 217.3,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1/2026",
+    "nguon": [
+     "bpl0718",
+     "ssv0701"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+25,7%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 3801,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "ssv0701",
+     "bdtu0522",
+     "vt0730"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+14,9%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận gộp",
+    "gia_tri": 1616,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "ssv0701",
+     "vt0730"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Biên gộp từ 40,5% lên 42,5%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lãi từ liên doanh liên kết",
+    "gia_tri": 90,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "vt0730"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Năm 2024: 58 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chi phí lãi vay",
+    "gia_tri": 905,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "ssv0701",
+     "vt0730"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 773,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "ssv0701"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 671,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "ssv0701",
+     "bdtu0522",
+     "vt0730"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+36%; cao nhất từ khi niêm yết",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "LNST cổ đông công ty mẹ",
+    "gia_tri": 581,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "ssv0701",
+     "vt0730"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "EPS 1.242 đồng",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lưu chuyển tiền thuần từ hoạt động kinh doanh",
+    "gia_tri": 1829,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "vt0730"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"; +gần 60%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu kế hoạch",
+    "gia_tri": 4468,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2026",
+    "nguon": [
+     "vcci0523",
+     "nqs0424",
+     "bdtu0522"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+18%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "LNST kế hoạch",
+    "gia_tri": 766,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2026",
+    "nguon": [
+     "vcci0523",
+     "nqs0424",
+     "bdtu0522"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+14%",
+    "cach_tinh": ""
+   }
+  ],
+  "can_doi": [
+   {
+    "chi_tieu": "Nợ phải trả",
+    "gia_tri": 28097.5,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnb1110"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Gần 68% tổng nguồn vốn",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vay gốc",
+    "gia_tri": 17705.5,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnb1110"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lãi vay phải trả dài hạn",
+    "gia_tri": 7008.9,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnb1110"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+751,6 tỷ trong 9 tháng; gần 40% vay gốc",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lãi vay chờ phân bổ",
+    "gia_tri": 9380.9,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnb1110"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+755,1 tỷ trong 9 tháng",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Nghĩa vụ tài chính đến hạn trong 12 tháng",
+    "gia_tri": 2826.2,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnb1110"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tiền và tương đương tiền",
+    "gia_tri": 470.1,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnb1110"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−101,6 tỷ so với đầu năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Hệ số thanh toán ngắn hạn",
+    "gia_tri": 0.66,
+    "don_vi": "lần",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnb1110"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tài sản cố định hữu hình thế chấp",
+    "gia_tri": 26232,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnb1110"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "96,9% giá trị còn lại",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vốn điều lệ",
+    "gia_tri": 5745.1,
+    "don_vi": "tỷ đồng",
+    "ky": "10/07/2026",
+    "nguon": [
+     "bpl0718",
+     "bpl1209"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Sau phát hành 27,3 triệu cổ phiếu trả cổ tức; trước đó 5.471,6 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 41313,
+    "don_vi": "tỷ đồng",
+    "ky": "31/03/2026",
+    "nguon": [
+     "bpl0718"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+561 tỷ so với đầu năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Nợ phải trả",
+    "gia_tri": 28426,
+    "don_vi": "tỷ đồng",
+    "ky": "31/03/2026",
+    "nguon": [
+     "bpl0718"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−153,5 tỷ so với đầu năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vay và nợ thuê tài chính",
+    "gia_tri": 18179,
+    "don_vi": "tỷ đồng",
+    "ky": "31/03/2026",
+    "nguon": [
+     "bpl0718"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn\"",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 40752,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "ssv0701",
+     "vt0730",
+     "bdtu0522"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+gần 5%; khoảng 95% là tài sản dài hạn",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tài sản cố định",
+    "gia_tri": 27488,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "vt0730"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Chủ yếu hầm, trạm thu phí, tuyến cao tốc",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Đầu tư vào công ty liên kết",
+    "gia_tri": 2159,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "vt0730"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn\"",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tiền và tương đương tiền",
+    "gia_tri": 587,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "ssv0701",
+     "vt0730"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Đầu năm 2025: 309 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Nợ phải trả",
+    "gia_tri": 28579,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "ssv0701",
+     "vt0730"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "VietTimes ghi 28.580 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vay ngắn hạn",
+    "gia_tri": 980,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "ssv0701"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vay dài hạn",
+    "gia_tri": 17479,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "ssv0701"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Nợ vay ròng",
+    "gia_tri": 17872,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "ssv0701"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vốn chủ sở hữu",
+    "gia_tri": 12173,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "ssv0701",
+     "vt0730"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+gần 11%; gồm 1.557 tỷ lợi ích cổ đông không kiểm soát",
+    "cach_tinh": ""
+   }
+  ],
+  "tinh_ra": [
+   {
+    "chi_tieu": "Tỷ lệ hoàn thành kế hoạch LNST",
+    "cong_thuc": "602 / 766",
+    "ket_qua": 78.6,
+    "don_vi": "%",
+    "ky": "9T/2026",
+    "nguon": [
+     "vnb1110",
+     "vcci0523"
+    ],
+    "tin_cay": "cao"
+   },
+   {
+    "chi_tieu": "Tỷ lệ hoàn thành kế hoạch doanh thu",
+    "cong_thuc": "2.991,6 / 4.468",
+    "ket_qua": 67.0,
+    "don_vi": "%",
+    "ky": "9T/2026",
+    "nguon": [
+     "vnb1110",
+     "vcci0523"
+    ],
+    "tin_cay": "cao"
+   },
+   {
+    "chi_tieu": "Doanh thu 9T/2026 tự cộng ba quý",
+    "cong_thuc": "906,9 + 970,2 + 1.114,4",
+    "ket_qua": 2991.5,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl0718",
+     "bpl0807",
+     "vnb1110"
+    ],
+    "tin_cay": "cao"
+   },
+   {
+    "chi_tieu": "LNST 9T/2026 tự cộng ba quý",
+    "cong_thuc": "217,3 + 172 + 212,8",
+    "ket_qua": 602.1,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl0718",
+     "bpl0807",
+     "vnb1110"
+    ],
+    "tin_cay": "trung_binh"
+   },
+   {
+    "chi_tieu": "Vay gốc cộng lãi vay phải trả dài hạn",
+    "cong_thuc": "17.705,5 + 7.008,9",
+    "ket_qua": 24714.4,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnb1110"
+    ],
+    "tin_cay": "cao"
+   },
+   {
+    "chi_tieu": "Vay gốc trừ tiền",
+    "cong_thuc": "17.705,5 − 470,1",
+    "ket_qua": 17235.4,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnb1110"
+    ],
+    "tin_cay": "cao"
+   },
+   {
+    "chi_tieu": "Tiền so với nghĩa vụ đến hạn 12 tháng",
+    "cong_thuc": "470,1 / 2.826,2",
+    "ket_qua": 16.6,
+    "don_vi": "%",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnb1110"
+    ],
+    "tin_cay": "cao"
+   },
+   {
+    "chi_tieu": "Tổng nguồn vốn suy ra",
+    "cong_thuc": "28.097,5 / 0,68",
+    "ket_qua": 41320,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnb1110"
+    ],
+    "tin_cay": "trung_binh"
+   },
+   {
+    "chi_tieu": "Nợ phải trả / vốn chủ sở hữu",
+    "cong_thuc": "28.579 / 12.173",
+    "ket_qua": 2.35,
+    "don_vi": "lần",
+    "ky": "31/12/2025",
+    "nguon": [
+     "ssv0701"
+    ],
+    "tin_cay": "cao"
+   },
+   {
+    "chi_tieu": "Biên LNST",
+    "cong_thuc": "212,8 / 1.114,4",
+    "ket_qua": 19.1,
+    "don_vi": "%",
+    "ky": "Q3/2026",
+    "nguon": [
+     "vnb1110"
+    ],
+    "tin_cay": "cao"
+   },
+   {
+    "chi_tieu": "Cổ phần ICV Hải Thạch B.O.T bán so với vốn ICV",
+    "cong_thuc": "22,425 / 82,98 triệu cổ phần",
+    "ket_qua": 27.0,
+    "don_vi": "%",
+    "ky": "30/11/2026",
+    "nguon": [
+     "nqs1201"
+    ],
+    "tin_cay": "trung_binh"
+   }
+  ]
+ },
+ "hoat_dong": [
+  {
+   "chi_tieu": "Doanh thu thu phí BOT",
+   "gia_tri": 1835.3,
+   "don_vi": "tỷ đồng",
+   "ky": "9T/2026",
+   "nguon": [
+    "vnb1110",
+    "bdth1105"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "+12,8%; hơn 61% doanh thu",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Doanh thu xây lắp",
+   "gia_tri": 906,
+   "don_vi": "tỷ đồng",
+   "ky": "9T/2026",
+   "nguon": [
+    "bdth1105"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "\"Khoảng\"; +8%; chủ yếu Đồng Đăng – Trà Lĩnh và TP.HCM – Trung Lương – Mỹ Thuận",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Doanh thu duy tu bảo dưỡng",
+   "gia_tri": 157,
+   "don_vi": "tỷ đồng",
+   "ky": "9T/2026",
+   "nguon": [
+    "bdth1105"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "\"Khoảng\"; gần gấp đôi cùng kỳ",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Giá trị hợp đồng xây lắp đang thực hiện",
+   "gia_tri": 10000,
+   "don_vi": "tỷ đồng",
+   "ky": "9T/2026",
+   "nguon": [
+    "bpl1014",
+    "h24_1013"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "\"Gần\"; khối lượng chưa làm khoảng 3.800 tỷ; dự kiến làm thêm gần 1.000 tỷ trong Q4",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Doanh thu thu phí BOT",
+   "gia_tri": 1246,
+   "don_vi": "tỷ đồng",
+   "ky": "6T/2026",
+   "nguon": [
+    "ndt0731",
+    "bpl0807"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "\"Hơn\"; +16,8%; hơn 66% doanh thu",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Doanh thu quản lý vận hành",
+   "gia_tri": 267,
+   "don_vi": "tỷ đồng",
+   "ky": "6T/2026",
+   "nguon": [
+    "ndt0731"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "\"Hơn\"; +28,8%",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Doanh thu xây lắp",
+   "gia_tri": 517,
+   "don_vi": "tỷ đồng",
+   "ky": "6T/2026",
+   "nguon": [
+    "ndt0731"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "\"Hơn\"",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Giá trị hợp đồng mới",
+   "gia_tri": 2000,
+   "don_vi": "tỷ đồng",
+   "ky": "6T/2026",
+   "nguon": [
+    "ndt0731"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "\"Gần\"",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Doanh thu thu phí BOT",
+   "gia_tri": 656.5,
+   "don_vi": "tỷ đồng",
+   "ky": "Q1/2026",
+   "nguon": [
+    "ssv0701"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "+24,8%",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Lưu lượng xe qua Bắc Hải Vân so cùng kỳ",
+   "gia_tri": 45.2,
+   "don_vi": "%",
+   "ky": "Q1/2026",
+   "nguon": [
+    "ssv0701"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Cam Lâm – Vĩnh Hảo +33,4%; Bắc Giang – Lạng Sơn +30,6%; Ninh Lộc −40,7%",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Doanh thu thu phí kế hoạch",
+   "gia_tri": 3109,
+   "don_vi": "tỷ đồng",
+   "ky": "Năm 2026",
+   "nguon": [
+    "vcci0523"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Xây lắp 1.965 tỷ; vận hành bảo dưỡng 664 tỷ",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Vốn ngân sách hỗ trợ dự kiến",
+   "gia_tri": 6860,
+   "don_vi": "tỷ đồng",
+   "ky": "Năm 2026",
+   "nguon": [
+    "vcci0523",
+    "bpl1014"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Khoảng 2.280 tỷ cho hầm Đèo Cả và khoảng 4.580 tỷ cho Bắc Giang – Lạng Sơn; chờ thủ tục pháp lý",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Tổng mức đầu tư 9 dự án PPP được giao đề xuất",
+   "gia_tri": 230000,
+   "don_vi": "tỷ đồng",
+   "ky": "9T/2026",
+   "nguon": [
+    "bpl1014",
+    "h24_1013"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "\"Hơn\"; gồm cao tốc Đà Nẵng – Chu Lai 28.620 tỷ, dự kiến khởi công 03/2027",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Đầu tư góp vốn dự án kế hoạch",
+   "gia_tri": 5752,
+   "don_vi": "tỷ đồng",
+   "ky": "Năm 2026",
+   "nguon": [
+    "nqs0424"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "\"Khoảng\"; trọng tâm Đồng Đăng – Trà Lĩnh và Cam Lâm – Vĩnh Hảo",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "LNST của ICV Việt Nam",
+   "gia_tri": 214.9,
+   "don_vi": "tỷ đồng",
+   "ky": "9T/2026",
+   "nguon": [
+    "bpl1211"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Năm 2025: 297,6 tỷ",
+   "cach_tinh": ""
+  }
+ ],
+ "su_kien": [
+  {
+   "ngay": "2026-01-29",
+   "noi_dung": "Chào bán hơn 49,7 triệu cổ phiếu cho cổ đông hiện hữu; Tập đoàn Đèo Cả nhận chuyển quyền mua hơn 23,1 triệu cổ phiếu để sở hữu trực tiếp; đợt chào bán thu gần 497 tỷ, vốn điều lệ lên 5.471,6 tỷ",
+   "loai": "von",
+   "nguon": [
+    "vcci0128",
+    "bdtu0522",
+    "bpl0718"
+   ]
+  },
+  {
+   "ngay": "2026-04-24",
+   "noi_dung": "ĐHĐCĐ thường niên lần 1 không đủ điều kiện tiến hành (cổ đông dự họp đại diện hơn 33% cổ phần)",
+   "loai": "quan_tri",
+   "nguon": [
+    "nqs0424"
+   ]
+  },
+  {
+   "ngay": "2026-05-22",
+   "noi_dung": "ĐHĐCĐ 2026 thông qua kế hoạch doanh thu 4.468 tỷ, LNST 766 tỷ; cổ tức 2025 bằng cổ phiếu 5%; chào bán riêng lẻ khoảng 57,4 triệu cổ phiếu",
+   "loai": "quan_tri",
+   "nguon": [
+    "vcci0523",
+    "bdtu0522",
+    "bpl1211"
+   ]
+  },
+  {
+   "ngay": "2026-06-29",
+   "noi_dung": "Bổ nhiệm ông Hồ Đình Chung làm Phó Tổng Giám đốc",
+   "loai": "quan_tri",
+   "nguon": [
+    "cafef1214"
+   ]
+  },
+  {
+   "ngay": "2026-07-10",
+   "noi_dung": "Hoàn tất phát hành 27,3 triệu cổ phiếu trả cổ tức (20:1) cho 53.590 cổ đông, vốn điều lệ lên 5.745,1 tỷ",
+   "loai": "co_tuc",
+   "nguon": [
+    "bpl0718"
+   ]
+  },
+  {
+   "ngay": "2026-07-28",
+   "noi_dung": "Tập đoàn Đèo Cả nhận chuyển nhượng 25 triệu cổ phiếu HHV từ Hải Thạch B.O.T, nâng sở hữu từ 2,86% lên 7,21%",
+   "loai": "co_dong",
+   "nguon": [
+    "bpl0807",
+    "nqs0805"
+   ]
+  },
+  {
+   "ngay": "2026-07-31",
+   "noi_dung": "BCTC tự lập Q2/2026: doanh thu 6 tháng hơn 1.877 tỷ, LNST hơn 389 tỷ (+20%)",
+   "loai": "ket_qua",
+   "nguon": [
+    "ndt0731",
+    "bpl0807"
+   ]
+  },
+  {
+   "ngay": "2026-10-13",
+   "noi_dung": "Công bố số ước 9 tháng: doanh thu hợp nhất 2.978 tỷ, LNST 564 tỷ",
+   "loai": "ket_qua",
+   "nguon": [
+    "h24_1013",
+    "bpl1014"
+   ]
+  },
+  {
+   "ngay": "2026-11-05",
+   "noi_dung": "Báo chí thuật lại BCTC Q3/2026: doanh thu 9 tháng 2.991,6 tỷ, LNST 602 tỷ (+26,3%)",
+   "loai": "ket_qua",
+   "nguon": [
+    "bdth1105",
+    "vnb1110"
+   ]
+  },
+  {
+   "ngay": "2026-11-30",
+   "noi_dung": "HĐQT thông qua mua tối đa 22,425 triệu cổ phần ICV Việt Nam từ Hải Thạch B.O.T giá 16.500 đồng, nâng sở hữu từ 15,37% lên tối đa 42,39%",
+   "loai": "dau_tu",
+   "nguon": [
+    "nqs1201"
+   ]
+  },
+  {
+   "ngay": "2026-12-08",
+   "noi_dung": "Nghị quyết HĐQT giảm chào bán riêng lẻ từ khoảng 57,45 xuống 37,45 triệu cổ phiếu giá 10.000 đồng; bỏ khoản 200 tỷ mua thêm cổ phần Cam Lâm – Vĩnh Hảo; dự kiến thực hiện năm 2027",
+   "loai": "von",
+   "nguon": [
+    "bpl1211",
+    "bpl1209",
+    "cafef1214"
+   ]
+  },
+  {
+   "ngay": "2026-12-11",
+   "noi_dung": "Ông Hồ Đình Chung thôi chức Phó Tổng Giám đốc; Ban điều hành còn 8 người",
+   "loai": "quan_tri",
+   "nguon": [
+    "cafef1214",
+    "bpl1214"
+   ]
+  }
+ ],
+ "doi_chieu": [
+  {
+   "chi_tieu": "LNST 9T/2026",
+   "cac_so": [
+    [
+     "564 tỷ (ước)",
+     "Báo Pháp luật, 24HMoney 10/2026",
+     "bpl1014"
+    ],
+    [
+     "602 tỷ",
+     "VnBusiness, Báo Đấu thầu 11/2026",
+     "vnb1110"
+    ]
+   ],
+   "ket_luan": "Số 564 tỷ là số ước công ty công bố giữa tháng 10; số 602 tỷ theo BCTC quý 3. Dùng 602 tỷ."
+  },
+  {
+   "chi_tieu": "Doanh thu 9T/2026",
+   "cac_so": [
+    [
+     "2.978 tỷ (ước)",
+     "Báo Pháp luật 14/10/2026",
+     "bpl1014"
+    ],
+    [
+     "2.991,6 tỷ",
+     "VnBusiness 10/11/2026",
+     "vnb1110"
+    ]
+   ],
+   "ket_luan": "Dùng số BCTC 2.991,6 tỷ; khớp với tổng ba quý 2.991,5 tỷ."
+  },
+  {
+   "chi_tieu": "Doanh thu xây lắp 9T/2026",
+   "cac_so": [
+    [
+     "893 tỷ (ước)",
+     "Báo Pháp luật 14/10/2026",
+     "bpl1014"
+    ],
+    [
+     "khoảng 906 tỷ",
+     "Báo Đấu thầu 05/11/2026",
+     "bdth1105"
+    ]
+   ],
+   "ket_luan": "Lệch giữa số ước và BCTC; dùng khoảng 906 tỷ."
+  },
+  {
+   "chi_tieu": "Tiền và tương đương tiền 31/12/2025",
+   "cac_so": [
+    [
+     "587 tỷ",
+     "Shinhan, VietTimes",
+     "ssv0701"
+    ],
+    [
+     "571,7 tỷ suy ra (470,1 + 101,6)",
+     "VnBusiness",
+     "vnb1110"
+    ]
+   ],
+   "ket_luan": "Lệch khoảng 15 tỷ, có thể do BCTC quý trình bày lại số đầu năm; chưa kiểm được."
+  },
+  {
+   "chi_tieu": "Nghĩa vụ vay 30/09/2026",
+   "cac_so": [
+    [
+     "khoảng 24.737 tỷ (tác giả ước)",
+     "VnBusiness",
+     "vnb1110"
+    ],
+    [
+     "24.714,4 tỷ (vay gốc + lãi vay phải trả dài hạn)",
+     "tự cộng từ cùng bài",
+     "vnb1110"
+    ]
+   ],
+   "ket_luan": "Cách tính của tác giả chưa rõ; lệch khoảng 23 tỷ."
+  },
+  {
+   "chi_tieu": "Tỷ lệ Hải Thạch B.O.T quý 1/2026",
+   "cac_so": [
+    [
+     "13,35%",
+     "biểu đồ báo cáo Shinhan",
+     "ssv0701"
+    ],
+    [
+     "15%",
+     "phần chữ báo cáo Shinhan",
+     "ssv0701"
+    ],
+    [
+     "13,35% trước 28/07/2026",
+     "Báo Pháp luật",
+     "bpl0807"
+    ]
+   ],
+   "ket_luan": "Nghiêng về 13,35%; sau giao dịch tháng 7 còn 8,99%."
+  }
+ ],
+ "chua_co": [
+  "BCTC soát xét 6T/2026 (các số 6 tháng hiện là BCTC tự lập).",
+  "LNST thuộc cổ đông công ty mẹ Q3/2026 và 9T/2026; LNTT từng quý 2026.",
+  "Tổng tài sản và vốn chủ sở hữu tại 30/09/2026; tách vay ngắn hạn và dài hạn tại 30/09/2026.",
+  "Danh sách cổ đông lớn đầy đủ sau các đợt phát hành năm 2026 (tỷ lệ Hạ tầng Miền Bắc hiện chỉ có số quý 1/2026).",
+  "Danh sách đầy đủ HĐQT và tỷ lệ sở hữu của thành viên HĐQT ngoài ông Hồ Minh Hoàng.",
+  "Tên pháp lý các doanh nghiệp dự án BOT và tỷ lệ sở hữu cập nhật sau quý 1/2026.",
+  "Lãi suất và kỳ hạn các khoản vay VietinBank; trái phiếu doanh nghiệp nếu có.",
+  "Báo cáo thường niên 2025 và báo cáo quản trị 2025 bản gốc.",
+  "Kết quả giao dịch mua cổ phần ICV Việt Nam và đợt chào bán riêng lẻ 2027."
+ ],
+ "rui_ro": [
+  {
+   "muc": "Đòn bẩy và lãi vay tích lũy",
+   "noi_dung": "Lãi vay phải trả dài hạn đã lên 7.008,9 tỷ, gần 40% vay gốc, và tăng hơn 750 tỷ trong 9 tháng; chi phí lãi vay 9T/2026 là 758,8 tỷ. Báo chí và Shinhan đều nêu gánh nặng nợ lớn.",
+   "nguon": [
+    "vnb1110",
+    "vt0730",
+    "ssv0701"
+   ]
+  },
+  {
+   "muc": "Thanh khoản ngắn hạn",
+   "noi_dung": "Hệ số thanh toán ngắn hạn 0,66 lần; nghĩa vụ đến hạn 12 tháng 2.826,2 tỷ trong khi tiền 470,1 tỷ (30/09/2026).",
+   "nguon": [
+    "vnb1110"
+   ]
+  },
+  {
+   "muc": "Tập trung chủ nợ",
+   "noi_dung": "Khoảng 95,2% dư nợ vay từ VietinBank; gần 97% tài sản cố định hữu hình đã thế chấp.",
+   "nguon": [
+    "vnb1110"
+   ]
+  },
+  {
+   "muc": "Phụ thuộc vốn ngân sách và chính sách",
+   "noi_dung": "Khoản hỗ trợ 6.860 tỷ cho hầm Đèo Cả và Bắc Giang – Lạng Sơn còn chờ thủ tục pháp lý; lãnh đạo nêu vướng mắc cơ chế với dự án lớn, thời gian hoàn vốn dài.",
+   "nguon": [
+    "vcci0523",
+    "bpl1014"
+   ]
+  },
+  {
+   "muc": "Giao dịch với bên liên quan",
+   "noi_dung": "Doanh thu từ bên liên quan chiếm khoảng 25,2% (9T/2026); HHV định mua cổ phần ICV hơn 370 tỷ từ Hải Thạch B.O.T, cổ đông lớn có liên quan thành viên HĐQT.",
+   "nguon": [
+    "vnb1110",
+    "nqs1201",
+    "bpl1209"
+   ]
+  },
+  {
+   "muc": "Tiến độ dự án và chi phí",
+   "noi_dung": "Shinhan nêu rủi ro đầu tư công chậm, giá vật liệu xây dựng biến động và lãi suất tăng; doanh thu xây lắp phụ thuộc tiến độ dự án.",
+   "nguon": [
+    "ssv0701",
+    "vt0730"
+   ]
+  },
+  {
+   "muc": "Lưu lượng không đều",
+   "noi_dung": "Quý 1/2026 lưu lượng qua trạm Ninh Lộc giảm 40,7% trong khi các tuyến khác tăng.",
+   "nguon": [
+    "ssv0701"
+   ]
+  }
+ ],
+ "gioi_thieu": "Doanh nghiệp đầu tư, thi công và vận hành hạ tầng giao thông theo hình thức BOT/PPP thuộc hệ sinh thái Đèo Cả, nắm các dự án hầm Đèo Cả – Cổ Mã – Cù Mông – Hải Vân, cao tốc Bắc Giang – Lạng Sơn, Cam Lâm – Vĩnh Hảo và Đồng Đăng – Trà Lĩnh. Vốn điều lệ 5.745,1 tỷ đồng (07/2026). 9 tháng 2026 doanh thu thuần 2.991,6 tỷ (+15,3%), LNST 602 tỷ (+26,3%); thu phí BOT chiếm khoảng 61% doanh thu. Đòn bẩy cao: vay gốc 17.705,5 tỷ và lãi vay phải trả dài hạn 7.008,9 tỷ (30/09/2026), chủ nợ chính là VietinBank. Tập đoàn Đèo Cả cùng người liên quan nắm khoảng 16,71% (08/2026).",
+ "kiem_soat": {
+  "nhom": [
+   "dcg",
+   "htbot",
+   "hmh"
+  ],
+  "ten_nhom": "Tập đoàn Đèo Cả và người liên quan",
+  "chu_thich_co_dong": "Theo công bố giao dịch ngày 28/07/2026 do Người Quan Sát và Báo Pháp luật thuật lại; Hạ tầng Miền Bắc theo báo cáo Shinhan quý 1/2026.",
+  "nguon_co_dong": [
+   "nqs0805",
+   "bpl0807",
+   "ssv0701"
+  ],
+  "ghi_chu": "Tập đoàn Đèo Cả cùng tổ chức và cá nhân liên quan nắm hơn 96 triệu cổ phiếu, khoảng 16,71% (08/2026). Ông Hồ Minh Hoàng là Chủ tịch HĐQT cả HHV lẫn Tập đoàn; Tổng Giám đốc Tập đoàn là Phó Tổng Giám đốc HHV. Ban điều hành có 8 người (12/2026).",
+  "nguon": [
+   "nqs0805",
+   "bpl0807",
+   "cafef1214",
+   "vcci0128"
+  ]
+ },
+ "no_vay": {
+  "tieu_de": "Nợ vay",
+  "chu_thich": "Vay gốc 17.705,5 tỷ (30/09/2026), gần như toàn bộ vay dài hạn từ VietinBank cho các dự án BOT, thế chấp bằng tài sản BOT. Ngoài vay gốc còn 7.008,9 tỷ lãi vay phải trả dài hạn tích lũy. Chi phí lãi vay 9T/2026 là 758,8 tỷ, khoảng 1,1 lần LNTT.",
+  "co_cau": {
+   "ky": "30/09/2026",
+   "chu_thich": "Theo BCTC hợp nhất quý 3/2026 do VnBusiness thuật lại; số cuối 2025 theo báo cáo Shinhan.",
+   "nguon": [
+    "vnb1110",
+    "ssv0701"
+   ],
+   "dong": [
+    [
+     "Vay gốc 30/09/2026",
+     "17.705,5 tỷ",
+     [
+      "vnb1110"
+     ],
+     "cao",
+     false
+    ],
+    [
+     "Lãi vay phải trả dài hạn",
+     "7.008,9 tỷ, +751,6 tỷ trong 9 tháng",
+     [
+      "vnb1110"
+     ],
+     "cao",
+     true
+    ],
+    [
+     "VietinBank",
+     "khoảng 16.863,4 tỷ, 95,2% dư nợ",
+     [
+      "vnb1110"
+     ],
+     "trung_binh",
+     false
+    ],
+    [
+     "Nghĩa vụ đến hạn 12 tháng",
+     "2.826,2 tỷ; tiền chỉ 470,1 tỷ",
+     [
+      "vnb1110"
+     ],
+     "cao",
+     true
+    ],
+    [
+     "Vay ngắn hạn 31/12/2025",
+     "980 tỷ",
+     [
+      "ssv0701"
+     ],
+     "cao",
+     false
+    ],
+    [
+     "Vay dài hạn 31/12/2025",
+     "17.479 tỷ",
+     [
+      "ssv0701"
+     ],
+     "cao",
+     false
+    ],
+    [
+     "Trả nợ gốc 9T/2026",
+     "994,9 tỷ; vay mới 230,7 tỷ",
+     [
+      "vnb1110"
+     ],
+     "cao",
+     false
+    ],
+    [
+     "Thu từ phát hành cổ phiếu 9T/2026",
+     "497,2 tỷ",
+     [
+      "vnb1110"
+     ],
+     "cao",
+     false
+    ],
+    [
+     "Góp vốn vào đơn vị khác 9T/2026",
+     "691,3 tỷ",
+     [
+      "vnb1110"
+     ],
+     "cao",
+     false
+    ]
+   ],
+   "ghi": "VnBusiness ước nghĩa vụ vay khoảng 24.737 tỷ. Chưa tìm thấy trái phiếu doanh nghiệp đang lưu hành trong các nguồn đã đọc."
+  }
+ }
+}
