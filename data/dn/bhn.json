@@ -1,0 +1,1861 @@
+{
+ "phien_ban": "2026-12-23",
+ "ten": "Tổng Công ty Cổ phần Bia - Rượu - Nước giải khát Hà Nội",
+ "ma": "BHN",
+ "san": "HOSE",
+ "luu_y": "Chỉ dùng thông tin đã công bố công khai. Không phải khuyến nghị đầu tư.",
+ "nguon": {
+  "h24_1117": {
+   "ten": "24HMoney — Ngành bia quý 3 hụt hơi",
+   "ngay": "17/11/2026",
+   "url": "https://24hmoney.vn/news/nganh-bia-quy-3-hut-hoi-c2a2859251.html",
+   "loai": "Tổng hợp thị trường"
+  },
+  "vnb1030": {
+   "ten": "VnBusiness — Doanh thu tăng 12,5%, vì sao lợi nhuận quý III của Habeco giảm hơn 17%?",
+   "ngay": "30/10/2026",
+   "url": "https://vnbusiness.vn/doanh-thu-tang-125-vi-sao-loi-nhuan-quy-iii-cua-habeco-giam-hon-17.html",
+   "loai": "Báo chí"
+  },
+  "bpl1023": {
+   "ten": "Báo Pháp luật — Thương mại Bia Hà Nội (HAT) giảm 64% lợi nhuận quý 3, doanh nghiệp hoàn toàn sạch nợ vay",
+   "ngay": "23/10/2026",
+   "url": "https://doanhnhan.baophapluat.vn/thuong-mai-bia-ha-noi-hat-giam-64-loi-nhuan-quy-3-doanh-nghiep-hoan-toan-sach-no-vay.html",
+   "loai": "Báo chí"
+  },
+  "bpl1021": {
+   "ten": "Báo Pháp luật — Bia Hà Nội - Thanh Hóa (THB) báo lãi 5,56 tỷ đồng sau 9 tháng, nợ phải trả tăng cao",
+   "ngay": "21/10/2026",
+   "url": "https://doanhnhan.baophapluat.vn/bia-ha-noi-thanh-hoa-thb-bao-lai-5-56-ty-dong-sau-9-thang-no-phai-tra-tang-cao.html",
+   "loai": "Báo chí"
+  },
+  "nqs0913": {
+   "ten": "Người Quan sát — Hãng rượu gần 130 năm tuổi nổi tiếng của Việt Nam đang gánh khoản lỗ lũy kế hơn 470 tỷ đồng",
+   "ngay": "13/09/2026",
+   "url": "https://nguoiquansat.vn/hang-ruou-gan-130-nam-tuoi-noi-tieng-cua-viet-nam-dang-ganh-khoan-lo-luy-ke-hon-470-ty-dong-315974.html",
+   "loai": "Báo chí"
+  },
+  "h24_0831": {
+   "ten": "24HMoney — Bia Hà Nội chia cổ tức liền 2 năm, tổng tỷ lệ 28,4%",
+   "ngay": "31/08/2026",
+   "url": "https://24hmoney.vn/news/bia-ha-noi-chia-co-tuc-lien-2-nam-tong-ty-le-28-4-c1a2826927.html",
+   "loai": "Tổng hợp thị trường"
+  },
+  "dnse0825": {
+   "ten": "DNSE — Cổ đông HABECO sắp nhận hơn 600 tỷ đồng cổ tức",
+   "ngay": "25/08/2026",
+   "url": "https://www.dnse.com.vn/senses/tin-tuc/co-dong-habeco-sap-nhan-hon-600-ty-dong-co-tuc-35277052",
+   "loai": "Tổng hợp thị trường"
+  },
+  "bpl0825": {
+   "ten": "Báo Pháp luật — Habeco (BHN) chi gần 660 tỷ đồng trả cổ tức, lợi nhuận bán niên vượt xa kế hoạch năm",
+   "ngay": "25/08/2026",
+   "url": "https://doanhnhan.baophapluat.vn/habeco-bhn-chi-gan-660-ty-dong-tra-co-tuc-loi-nhuan-ban-nien-vuot-xa-ke-hoach-nam.html",
+   "loai": "Báo chí"
+  },
+  "cafef0806": {
+   "ten": "CafeF — Bán tiệc chỉ còn vài chai bia, Bia Hà Nội vẫn báo lãi quý 2 cao nhất 5 năm, có hơn 5.300 tỷ đồng gửi ngân hàng",
+   "ngay": "06/08/2026",
+   "url": "https://cafef.vn/ban-tiec-chi-con-vai-chai-bia-bia-ha-noi-van-bao-lai-quy-2-cao-nhat-5-nam-co-hon-5300-ty-dong-gui-ngan-hang-188260806183638639.chn",
+   "loai": "Báo chí"
+  },
+  "bpl0804": {
+   "ten": "Báo Pháp luật — Nhờ thời tiết thuận lợi và thúc đẩy bán hàng hiệu quả, Habeco (BHN) báo lãi quý II/2026 tăng 50% so với cùng kỳ",
+   "ngay": "04/08/2026",
+   "url": "https://doanhnhan.baophapluat.vn/nho-thoi-tiet-thuan-loi-va-thuc-day-ban-hang-hieu-qua-habeco-bhn-bao-lai-quy-ii-2026-tang-50-so-voi-cung-ky.html",
+   "loai": "Báo chí"
+  },
+  "cafef0730": {
+   "ten": "CafeF — Công ty bia hơn 130 năm tuổi thu hàng chục tỷ đồng từ lãi tiền gửi, lợi nhuận quý II tăng 50%",
+   "ngay": "30/07/2026",
+   "url": "https://cafef.vn/cong-ty-bia-hon-130-nam-tuoi-thu-hang-chuc-ty-dong-tu-lai-tien-gui-loi-nhuan-quy-ii-tang-50-188260730104353162.chn",
+   "loai": "Báo chí"
+  },
+  "dnse0429": {
+   "ten": "DNSE — BCTC quý 1/2026 BHN: bứt tốc đầu năm, lợi nhuận đạt 77,22 tỷ đồng, tăng 135,13% so với cùng kỳ",
+   "ngay": "29/04/2026",
+   "url": "https://www.dnse.com.vn/senses/tin-tuc/bctc-12026-bhn-but-toc-dau-nam-loi-nhuan-dat-7722-ty-dong-tang-13513-so-voi-cung-ky-35221818",
+   "loai": "Tổng hợp thị trường"
+  },
+  "dnse0422": {
+   "ten": "DNSE — [LIVE] ĐHĐCĐ Habeco: Lo ngại sức mua yếu, 'ông lớn' bia miền Bắc đặt mục tiêu lợi nhuận giảm mạnh",
+   "ngay": "22/04/2026",
+   "url": "https://www.dnse.com.vn/senses/tin-tuc/live-dhdcd-habeco-lo-ngai-suc-mua-yeu-ong-lon-bia-mien-bac-dat-muc-tieu-loi-nhuan-giam-manh-35218799",
+   "loai": "Tổng hợp thị trường"
+  },
+  "mka0422": {
+   "ten": "Mekong ASEAN — ĐHĐCĐ Habeco 2026: Chỉ tiêu lợi nhuận giảm sâu, tham vọng mở rộng thị phần phía Nam",
+   "ngay": "22/04/2026",
+   "url": "https://mekongasean.vn/dhdcd-habeco-2026-chi-tieu-loi-nhuan-giam-sau-tham-vong-mo-rong-thi-phan-phia-nam-54350.html",
+   "loai": "Báo chí"
+  },
+  "bctn25": {
+   "ten": "Habeco — Báo cáo thường niên 2025 (bản tiếng Anh)",
+   "ngay": "14/04/2026",
+   "url": "https://en.habeco.com.vn/file/a4b740ac-8270-4418-9d0c-efd6f11cb155",
+   "loai": "Doanh nghiệp tự công bố"
+  },
+  "vcci0330": {
+   "ten": "VCCI — Habeco thận trọng lên kế hoạch giảm nửa lãi trong năm 2026",
+   "ngay": "30/03/2026",
+   "url": "https://vcci.com.vn/tin-tuc/habeco-than-trong-len-ke-hoach-giam-nua-lai-trong-nam-2026",
+   "loai": "Báo chí"
+  },
+  "bpl0329": {
+   "ten": "Báo Pháp luật — Habeco (BHN) báo lãi 2025 vượt kế hoạch, trình mục tiêu lợi nhuận 2026 lao dốc 56%",
+   "ngay": "29/03/2026",
+   "url": "https://doanhnhan.baophapluat.vn/habeco-bhn-bao-lai-2025-vuot-ke-hoach-trinh-muc-tieu-loi-nhuan-2026-lao-doc-56.html",
+   "loai": "Báo chí"
+  },
+  "mka0202": {
+   "ten": "Mekong ASEAN — Kinh doanh quý 4/2025 ảm đạm, Bia Hà Nội vẫn báo lãi năm cao đột biến",
+   "ngay": "02/02/2026",
+   "url": "https://mekongasean.vn/kinh-doanh-quy-42025-am-dam-bia-ha-noi-van-bao-lai-nam-cao-dot-bien-51461.html",
+   "loai": "Báo chí"
+  },
+  "tt0524": {
+   "ten": "Thanh tra — Habeco chi hàng trăm tỷ đồng chia cổ tức, cổ đông nào hưởng lợi lớn nhất?",
+   "ngay": "24/05/2025",
+   "url": "https://thanhtra.com.vn/tai-chinh-701717FFD/habeco-chi-hang-tram-ty-dong-chia-co-tuc-co-dong-nao-huong-loi-lon-nhat-5085a031a.html",
+   "loai": "Báo chí"
+  }
+ },
+ "thuc_the": [
+  {
+   "id": "bhn",
+   "ten": "Tổng Công ty Cổ phần Bia - Rượu - Nước giải khát Hà Nội",
+   "loai": "cong_ty",
+   "ma": "BHN",
+   "san": "HOSE",
+   "nganh": "Đồ uống",
+   "ngan": "Habeco (BHN)",
+   "trungtam": true,
+   "mo_ta": "Vốn điều lệ 2.318 tỷ đồng, 231,8 triệu cổ phiếu phổ thông. Tổng tài sản hợp nhất hơn 8.354 tỷ đồng, vốn chủ hơn 5.067 tỷ đồng (30/09/2026). Nhà máy Bia Hà Nội - Mê Linh nâng tổng công suất lên 400 triệu lít/năm."
+  },
+  {
+   "id": "bct",
+   "ten": "Bộ Công Thương",
+   "loai": "nha_nuoc",
+   "ngan": "Bộ Công Thương",
+   "vai": "Cổ đông nhà nước chi phối"
+  },
+  {
+   "id": "carlsberg",
+   "ten": "Carlsberg Breweries A/S",
+   "loai": "cong_ty",
+   "ngan": "Carlsberg Breweries",
+   "nuoc_ngoai": true,
+   "vai": "Cổ đông chiến lược"
+  },
+  {
+   "id": "carlsbergvn",
+   "ten": "Carlsberg Vietnam Trading",
+   "loai": "cong_ty",
+   "ngan": "Carlsberg Vietnam Trading",
+   "nuoc_ngoai": true,
+   "vai": "Thuộc nhóm Carlsberg",
+   "an_vai": true
+  },
+  {
+   "id": "thanh",
+   "ten": "Trần Đình Thanh",
+   "loai": "ca_nhan",
+   "vai": "Chủ tịch HĐQT"
+  },
+  {
+   "id": "lam",
+   "ten": "Ngô Quế Lâm",
+   "loai": "ca_nhan",
+   "vai": "Thành viên HĐQT kiêm Tổng Giám đốc"
+  },
+  {
+   "id": "phuc",
+   "ten": "Nguyễn Hạnh Bảo Phúc",
+   "loai": "ca_nhan",
+   "vai": "Thành viên Ban kiểm soát",
+   "an_vai": true
+  },
+  {
+   "id": "halico",
+   "ten": "CTCP Rượu và Nước giải khát Hà Nội (Halico)",
+   "loai": "cong_ty",
+   "ma": "HNR",
+   "san": "UPCoM",
+   "ngan": "Halico (HNR)",
+   "vai": "Công ty con"
+  },
+  {
+   "id": "streetcar",
+   "ten": "Streetcar Investment Holding Pte. Ltd",
+   "loai": "holding",
+   "ngan": "Streetcar Investment",
+   "nuoc_ngoai": true,
+   "vai": "Cổ đông lớn của Halico",
+   "an_vai": true
+  },
+  {
+   "id": "thb",
+   "ten": "CTCP Bia Hà Nội - Thanh Hóa",
+   "loai": "cong_ty",
+   "ma": "THB",
+   "ngan": "Bia Hà Nội - Thanh Hóa (THB)",
+   "vai": "Công ty con"
+  },
+  {
+   "id": "hat",
+   "ten": "CTCP Thương mại Bia Hà Nội",
+   "loai": "cong_ty",
+   "ma": "HAT",
+   "ngan": "Thương mại Bia Hà Nội (HAT)",
+   "vai": "Công ty con"
+  },
+  {
+   "id": "hbh",
+   "ten": "CTCP Habeco - Hải Phòng",
+   "loai": "cong_ty",
+   "ngan": "Habeco - Hải Phòng",
+   "vai": "Công ty con"
+  },
+  {
+   "id": "haiduong",
+   "ten": "CTCP Bia Hà Nội - Hải Dương",
+   "loai": "cong_ty",
+   "ngan": "Bia Hà Nội - Hải Dương",
+   "vai": "Công ty con",
+   "an_vai": true
+  },
+  {
+   "id": "haiphong",
+   "ten": "CTCP Bia Hà Nội - Hải Phòng",
+   "loai": "cong_ty",
+   "ngan": "Bia Hà Nội - Hải Phòng",
+   "vai": "Công ty con",
+   "an_vai": true
+  },
+  {
+   "id": "quangbinh",
+   "ten": "CTCP Bia Hà Nội - Quảng Bình",
+   "loai": "cong_ty",
+   "ngan": "Bia Hà Nội - Quảng Bình",
+   "vai": "Công ty con",
+   "an_vai": true
+  },
+  {
+   "id": "quangtri",
+   "ten": "CTCP Bia Hà Nội - Quảng Trị",
+   "loai": "cong_ty",
+   "ngan": "Bia Hà Nội - Quảng Trị",
+   "vai": "Công ty con",
+   "an_vai": true
+  },
+  {
+   "id": "baobi",
+   "ten": "CTCP Bao bì Bia - Rượu - Nước giải khát",
+   "loai": "cong_ty",
+   "ngan": "Bao bì Bia - Rượu - NGK",
+   "vai": "Công ty con",
+   "an_vai": true
+  },
+  {
+   "id": "smyhp",
+   "ten": "Công ty TNHH Thủy tinh San Miguel Yamamura Hải Phòng",
+   "loai": "cong_ty",
+   "ngan": "San Miguel Yamamura Hải Phòng",
+   "nuoc_ngoai": true,
+   "vai": "Công ty liên kết",
+   "an_vai": true
+  }
+ ],
+ "quan_he": [
+  {
+   "tu": "bct",
+   "den": "bhn",
+   "loai": "so_huu",
+   "ty_le": 81.79,
+   "ngay": "26/03/2026",
+   "nguon": [
+    "bctn25",
+    "dnse0422",
+    "mka0422",
+    "vcci0330"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Báo cáo thường niên ghi \"cổ đông nhà nước\" 81,79% theo danh sách chốt 26/03/2026; các bài về ĐHĐCĐ 2026 ghi là Bộ Công Thương. Khoảng 190 triệu cổ phiếu (Thanh tra 05/2025)."
+  },
+  {
+   "tu": "carlsberg",
+   "den": "bhn",
+   "loai": "so_huu",
+   "ty_le": 17.34,
+   "ngay": "26/03/2026",
+   "nguon": [
+    "bctn25",
+    "tt0524",
+    "dnse0825"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Tỷ lệ không đổi giữa nguồn 05/2025 (Thanh tra) và danh sách chốt 26/03/2026."
+  },
+  {
+   "tu": "carlsbergvn",
+   "den": "bhn",
+   "loai": "so_huu",
+   "ty_le": 0.17,
+   "ngay": "26/03/2026",
+   "nguon": [
+    "bctn25"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Cộng với Carlsberg Breweries A/S, nhóm Carlsberg nắm khoảng 17,5% (các bài về ĐHĐCĐ 2026)."
+  },
+  {
+   "tu": "thanh",
+   "den": "bhn",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "22/04/2026",
+   "nguon": [
+    "bctn25",
+    "mka0422"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Chủ tịch HĐQT; người đại diện theo pháp luật"
+  },
+  {
+   "tu": "lam",
+   "den": "bhn",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "22/04/2026",
+   "nguon": [
+    "bctn25",
+    "mka0422",
+    "dnse0422"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Thành viên HĐQT kiêm Tổng Giám đốc"
+  },
+  {
+   "tu": "phuc",
+   "den": "bhn",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "22/04/2026",
+   "nguon": [
+    "dnse0422",
+    "mka0422",
+    "bpl0329"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Được ĐHĐCĐ 2026 bầu bổ sung thay bà Thiều Hồng Nhung xin thôi; cả hai do nhóm Carlsberg giới thiệu.",
+   "chuc": "Thành viên Ban kiểm soát nhiệm kỳ 2025–2030"
+  },
+  {
+   "tu": "carlsberg",
+   "den": "phuc",
+   "loai": "kinh_doanh",
+   "ty_le": null,
+   "ngay": "22/04/2026",
+   "nguon": [
+    "dnse0422",
+    "mka0422"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Nhóm Carlsberg giới thiệu ứng viên Ban kiểm soát."
+  },
+  {
+   "tu": "bhn",
+   "den": "halico",
+   "loai": "so_huu",
+   "ty_le": 54.29,
+   "ngay": "13/09/2026",
+   "nguon": [
+    "nqs0913",
+    "bctn25"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Halico lỗ lũy kế hơn 470 tỷ đồng (giữa 2026), vốn điều lệ 200 tỷ, vốn chủ hơn 340 tỷ; 6T/2026 lỗ 1,86 tỷ (soát xét)."
+  },
+  {
+   "tu": "streetcar",
+   "den": "halico",
+   "loai": "so_huu",
+   "ty_le": 45.57,
+   "ngay": "13/09/2026",
+   "nguon": [
+    "nqs0913"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Pháp nhân Singapore."
+  },
+  {
+   "tu": "bhn",
+   "den": "thb",
+   "loai": "so_huu",
+   "ty_le": 55.0,
+   "ngay": "31/12/2025",
+   "nguon": [
+    "bctn25"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "9T/2026 THB doanh thu 1.468 tỷ, LNST 5,56 tỷ; hoạt động cốt lõi lỗ gần 55 tỷ, bù bằng thu nhập khác chủ yếu từ bán hàng cho Habeco (Báo Pháp luật 21/10/2026)."
+  },
+  {
+   "tu": "bhn",
+   "den": "hat",
+   "loai": "so_huu",
+   "ty_le": 60.0,
+   "ngay": "31/12/2025",
+   "nguon": [
+    "bctn25"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "9T/2026 HAT doanh thu hơn 1.215 tỷ, LNST khoảng 5,9 tỷ (−42%), không vay ngân hàng (Báo Pháp luật 23/10/2026)."
+  },
+  {
+   "tu": "bhn",
+   "den": "hbh",
+   "loai": "so_huu",
+   "ty_le": 75.83,
+   "ngay": "31/12/2025",
+   "nguon": [
+    "bctn25"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "bhn",
+   "den": "haiduong",
+   "loai": "so_huu",
+   "ty_le": 55.0,
+   "ngay": "31/12/2025",
+   "nguon": [
+    "bctn25"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "bhn",
+   "den": "haiphong",
+   "loai": "so_huu",
+   "ty_le": 65.01,
+   "ngay": "31/12/2025",
+   "nguon": [
+    "bctn25"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "bhn",
+   "den": "quangbinh",
+   "loai": "so_huu",
+   "ty_le": 62.05,
+   "ngay": "31/12/2025",
+   "nguon": [
+    "bctn25"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "bhn",
+   "den": "quangtri",
+   "loai": "so_huu",
+   "ty_le": 98.56,
+   "ngay": "31/12/2025",
+   "nguon": [
+    "bctn25"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "bhn",
+   "den": "baobi",
+   "loai": "so_huu",
+   "ty_le": 68.95,
+   "ngay": "31/12/2025",
+   "nguon": [
+    "bctn25"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "bhn",
+   "den": "smyhp",
+   "loai": "so_huu",
+   "ty_le": 27.21,
+   "ngay": "31/12/2025",
+   "nguon": [
+    "bctn25"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Công ty liên kết, sản xuất thủy tinh."
+  },
+  {
+   "tu": "thb",
+   "den": "bhn",
+   "loai": "kinh_doanh",
+   "ty_le": null,
+   "ngay": "30/09/2026",
+   "nguon": [
+    "bpl1021"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "THB có thu nhập khác chủ yếu từ bán hàng cho Habeco; phải thu Habeco hơn 22 tỷ (30/09/2026, −57% từ đầu năm)."
+  },
+  {
+   "tu": "hat",
+   "den": "bhn",
+   "loai": "kinh_doanh",
+   "ty_le": null,
+   "ngay": "30/09/2026",
+   "nguon": [
+    "bpl1023"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "HAT có khoản phải thu Habeco 13,8 tỷ đồng (30/09/2026)."
+  }
+ ],
+ "tai_chinh": {
+  "chinh": [
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 7585,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "vnb1030",
+     "h24_1117"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"; +gần 20%; 24HMoney ghi hơn 7.584 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 511,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "vnb1030"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"; +hơn 22%; hợp nhất",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 8354,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnb1030"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn\"; +khoảng 804 tỷ từ đầu năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tiền và đầu tư tài chính ngắn hạn",
+    "gia_tri": 5718,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnb1030"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn\"; 68,4% tổng tài sản",
+    "cach_tinh": ""
+   }
+  ],
+  "quy": [
+   {
+    "ky": "Q4/2025",
+    "gia_tri": 2203,
+    "nguon": [
+     "mka0202"
+    ],
+    "ghi": "−2,92%"
+   },
+   {
+    "ky": "Q1/2026",
+    "gia_tri": 1929.64,
+    "nguon": [
+     "dnse0429"
+    ],
+    "ghi": "+32,35%"
+   },
+   {
+    "ky": "Q2/2026",
+    "gia_tri": 2835,
+    "nguon": [
+     "bpl0804",
+     "cafef0730"
+    ],
+    "ghi": "+20,4%"
+   },
+   {
+    "ky": "Q3/2026",
+    "gia_tri": 2820,
+    "nguon": [
+     "vnb1030",
+     "h24_1117"
+    ],
+    "ghi": "\"Gần\"; +12,5%"
+   }
+  ],
+  "kqkd": [
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 2820,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "vnb1030",
+     "h24_1117"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Gần\"; +khoảng 12,5%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận gộp",
+    "gia_tri": 851,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "vnb1030"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"; +hơn 112 tỷ; biên gộp từ 29,5% lên khoảng 30,2%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chi phí bán hàng",
+    "gia_tri": 554.5,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "vnb1030",
+     "h24_1117"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"; +khoảng 44%; 19,7% doanh thu (cùng kỳ 15,4%)",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chi phí quản lý doanh nghiệp",
+    "gia_tri": 166,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "vnb1030",
+     "h24_1117"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn\"; cùng kỳ khoảng 123,7 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu hoạt động tài chính",
+    "gia_tri": 92.5,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "vnb1030"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"; cùng kỳ 54,4 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 196.9,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "vnb1030"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Giảm hơn 41,5 tỷ (trên 17%); hợp nhất",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "LNST cổ đông công ty mẹ",
+    "gia_tri": 174,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "h24_1117"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn\"; −21%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 7585,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "vnb1030",
+     "h24_1117"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"; +gần 20%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận gộp",
+    "gia_tri": 2248,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "h24_1117"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn\"; +gần 26%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chi phí bán hàng",
+    "gia_tri": 1423,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "vnb1030"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn\"; cùng kỳ khoảng 1.060 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 511,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "vnb1030"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"; +hơn 22%; hợp nhất",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "LNST cổ đông công ty mẹ",
+    "gia_tri": 475,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "h24_1117"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn\"; +gần 20%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lưu chuyển tiền thuần từ hoạt động kinh doanh",
+    "gia_tri": 693.7,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "vnb1030"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"; cùng kỳ 562,6 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 2835,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "bpl0804",
+     "cafef0730",
+     "dnse0825"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+20,4% (cùng kỳ 2.355,7 tỷ)",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận gộp",
+    "gia_tri": 895,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "bpl0804",
+     "cafef0730"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Gần\"; +29%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chi phí bán hàng",
+    "gia_tri": 520.7,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "bpl0804"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+29%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chi phí quản lý doanh nghiệp",
+    "gia_tri": 164,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "bpl0804"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"; gần như đi ngang",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu hoạt động tài chính",
+    "gia_tri": 73.7,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "bpl0804",
+     "cafef0730"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn\"; cùng kỳ 54,5 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 295.7,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "cafef0730",
+     "bpl0825"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+51%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 240,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "bpl0804",
+     "cafef0730",
+     "cafef0806"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+50%; hợp nhất",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "LNST cổ đông công ty mẹ",
+    "gia_tri": 222,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "cafef0806"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn\"; +khoảng 55%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 4765,
+    "don_vi": "tỷ đồng",
+    "ky": "6T/2026",
+    "nguon": [
+     "cafef0806",
+     "bpl0825",
+     "dnse0825"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+khoảng 25%; 61% kế hoạch năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 311.3,
+    "don_vi": "tỷ đồng",
+    "ky": "6T/2026",
+    "nguon": [
+     "bpl0804",
+     "dnse0825",
+     "cafef0806"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+73% (cùng kỳ 179,7 tỷ); hợp nhất",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 1929.64,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1/2026",
+    "nguon": [
+     "dnse0429"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+32,35%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 77.22,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1/2026",
+    "nguon": [
+     "dnse0429"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+135,13%; xem đối chiếu",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 2203,
+    "don_vi": "tỷ đồng",
+    "ky": "Q4/2025",
+    "nguon": [
+     "mka0202"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−2,92%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 74.5,
+    "don_vi": "tỷ đồng",
+    "ky": "Q4/2025",
+    "nguon": [
+     "mka0202"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−34,3%; chi phí quản lý tăng gần 32% và trích lập cuối năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 8540,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "bctn25",
+     "dnse0422",
+     "vcci0330"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+3,91%; hợp nhất. Mekong ASEAN 02/2026 ghi 8.525 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 610.5,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "bctn25"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+20,44%; Mekong ASEAN ghi 612,5 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 491.5,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "bctn25",
+     "bpl0329"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+25,66%; hợp nhất",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu hoạt động tài chính",
+    "gia_tri": 218,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "mka0202"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"; +22%; lãi tiền gửi khoảng 212 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu gồm thuế TTĐB (bảng chỉ tiêu chính)",
+    "gia_tri": 7683,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "bctn25"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "102,8% kế hoạch 7.471,1 tỷ; nguồn không ghi rõ là công ty mẹ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "LNST (bảng chỉ tiêu chính)",
+    "gia_tri": 400.3,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "bctn25"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "174,9% kế hoạch 228,9 tỷ; nguồn không ghi rõ là công ty mẹ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu kế hoạch",
+    "gia_tri": 7799.6,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2026",
+    "nguon": [
+     "bpl0329",
+     "vcci0330",
+     "bpl0804"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−8,7%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "LNST kế hoạch",
+    "gia_tri": 234.4,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2026",
+    "nguon": [
+     "dnse0422",
+     "mka0422",
+     "dnse0825"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Mức ĐHĐCĐ 22/04/2026 thông qua; tài liệu trước đại hội ghi 212,6 tỷ, xem đối chiếu",
+    "cach_tinh": ""
+   }
+  ],
+  "can_doi": [
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 8354,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnb1030"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn\"; +khoảng 804 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tiền và tương đương tiền",
+    "gia_tri": 1084,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnb1030"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Gần\"; +khoảng 280 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Đầu tư tài chính ngắn hạn",
+    "gia_tri": 4634,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnb1030"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn\"; chủ yếu nắm giữ đến ngày đáo hạn",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Nợ phải trả",
+    "gia_tri": 3287,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnb1030"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vốn chủ sở hữu",
+    "gia_tri": 5067,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnb1030"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn\"",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 8026,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "bpl0804"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+hơn 6% từ đầu năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tiền và tương đương tiền",
+    "gia_tri": 584,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "cafef0806"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Đầu tư nắm giữ đến ngày đáo hạn ngắn hạn",
+    "gia_tri": 4742,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "cafef0806"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Chủ yếu tiền gửi ngân hàng",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Nợ phải trả",
+    "gia_tri": 2489,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "bpl0804"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vốn chủ sở hữu",
+    "gia_tri": 5537,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "bpl0804"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 7550.8,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "bctn25",
+     "mka0202"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+4,02%; Mekong ASEAN ghi hơn 7.543 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tiền gửi ngân hàng",
+    "gia_tri": 4800,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "mka0202"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn\"; khoảng 64% tổng tài sản",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Hàng tồn kho",
+    "gia_tri": 683,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "mka0202"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−gần 7%; nguyên vật liệu hơn 47%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Nợ phải trả",
+    "gia_tri": 2153,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "bctn25",
+     "mka0202"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Ngắn hạn 1.953 tỷ, dài hạn 199 tỷ; Mekong ASEAN ghi hơn 2.144 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vay tài chính",
+    "gia_tri": 28.5,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "mka0202"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−hơn 60%; khoảng 0,4% tổng nguồn vốn",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vốn điều lệ",
+    "gia_tri": 2318,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "bctn25",
+     "dnse0422"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "231,8 triệu cổ phiếu phổ thông",
+    "cach_tinh": ""
+   }
+  ],
+  "tinh_ra": [
+   {
+    "chi_tieu": "Tiền và đầu tư ngắn hạn / tổng tài sản",
+    "cong_thuc": "5.718 / 8.354",
+    "ket_qua": 68.4,
+    "don_vi": "%",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnb1030"
+    ],
+    "tin_cay": "trung_binh"
+   },
+   {
+    "chi_tieu": "Nợ phải trả / vốn chủ sở hữu",
+    "cong_thuc": "3.287 / 5.067",
+    "ket_qua": 0.65,
+    "don_vi": "lần",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnb1030"
+    ],
+    "tin_cay": "trung_binh"
+   },
+   {
+    "chi_tieu": "Doanh thu 9T/2026 tự cộng",
+    "cong_thuc": "4.765 (6T) + 2.820 (Q3)",
+    "ket_qua": 7585,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "cafef0806",
+     "vnb1030"
+    ],
+    "tin_cay": "trung_binh"
+   },
+   {
+    "chi_tieu": "LNST 9T/2026 tự cộng",
+    "cong_thuc": "311,3 (6T) + 196,9 (Q3)",
+    "ket_qua": 508.2,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl0804",
+     "vnb1030"
+    ],
+    "tin_cay": "trung_binh"
+   },
+   {
+    "chi_tieu": "Doanh thu Q3/2025 suy ra",
+    "cong_thuc": "2.820 / 1,125",
+    "ket_qua": 2507,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2025",
+    "nguon": [
+     "vnb1030"
+    ],
+    "tin_cay": "trung_binh"
+   },
+   {
+    "chi_tieu": "LNST Q3/2025 suy ra",
+    "cong_thuc": "196,9 + 41,5",
+    "ket_qua": 238.4,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2025",
+    "nguon": [
+     "vnb1030"
+    ],
+    "tin_cay": "trung_binh"
+   },
+   {
+    "chi_tieu": "Vốn chủ giảm trong Q3/2026",
+    "cong_thuc": "5.537 − 5.067",
+    "ket_qua": 470,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl0804",
+     "vnb1030"
+    ],
+    "tin_cay": "trung_binh"
+   },
+   {
+    "chi_tieu": "Tỷ lệ hoàn thành kế hoạch doanh thu",
+    "cong_thuc": "7.585 / 7.799,6",
+    "ket_qua": 97.2,
+    "don_vi": "%",
+    "ky": "9T/2026",
+    "nguon": [
+     "vnb1030",
+     "bpl0329"
+    ],
+    "tin_cay": "trung_binh"
+   },
+   {
+    "chi_tieu": "Tỷ lệ hoàn thành kế hoạch LNST",
+    "cong_thuc": "511 / 234,4",
+    "ket_qua": 218,
+    "don_vi": "%",
+    "ky": "9T/2026",
+    "nguon": [
+     "vnb1030",
+     "dnse0422"
+    ],
+    "tin_cay": "trung_binh"
+   },
+   {
+    "chi_tieu": "Cổ tức nhà nước nhận (2024 và 2025)",
+    "cong_thuc": "658,312 × 81,79%",
+    "ket_qua": 538.4,
+    "don_vi": "tỷ đồng",
+    "ky": "16/10/2026",
+    "nguon": [
+     "dnse0825",
+     "bctn25"
+    ],
+    "tin_cay": "cao"
+   },
+   {
+    "chi_tieu": "Cổ tức nhóm Carlsberg nhận (2024 và 2025)",
+    "cong_thuc": "658,312 × 17,51%",
+    "ket_qua": 115.3,
+    "don_vi": "tỷ đồng",
+    "ky": "16/10/2026",
+    "nguon": [
+     "dnse0825",
+     "bctn25"
+    ],
+    "tin_cay": "cao"
+   }
+  ]
+ },
+ "hoat_dong": [
+  {
+   "chi_tieu": "Chi phí quảng cáo khuyến mãi và hỗ trợ",
+   "gia_tri": 293,
+   "don_vi": "tỷ đồng",
+   "ky": "Q3/2026",
+   "nguon": [
+    "h24_1117"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "+46%",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Chi phí bán hàng / doanh thu",
+   "gia_tri": 19.7,
+   "don_vi": "%",
+   "ky": "Q3/2026",
+   "nguon": [
+    "vnb1030"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Cùng kỳ 15,4%",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Biên lợi nhuận gộp",
+   "gia_tri": 30.2,
+   "don_vi": "%",
+   "ky": "Q3/2026",
+   "nguon": [
+    "vnb1030"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "\"Khoảng\"; cùng kỳ 29,5%",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Tăng trưởng sản lượng bia xuất khẩu",
+   "gia_tri": 7,
+   "don_vi": "%",
+   "ky": "Năm 2025",
+   "nguon": [
+    "dnse0422",
+    "mka0422",
+    "bctn25"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Doanh thu xuất khẩu +10%; 15 quốc gia, Nga tăng nhanh nhất",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Mục tiêu tăng sản lượng bia xuất khẩu",
+   "gia_tri": 10,
+   "don_vi": "%",
+   "ky": "Năm 2026",
+   "nguon": [
+    "dnse0422",
+    "mka0422",
+    "bctn25"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Tăng trưởng thị trường phía Nam",
+   "gia_tri": 80,
+   "don_vi": "%",
+   "ky": "Các năm gần đây",
+   "nguon": [
+    "mka0422"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "\"Trên 80%\" mỗi năm theo phát biểu tại ĐHĐCĐ",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Tổng công suất sau dự án Mê Linh",
+   "gia_tri": 400,
+   "don_vi": "triệu lít/năm",
+   "ky": "Năm 2025",
+   "nguon": [
+    "bctn25"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Dự án 200 triệu lít/năm; dây chuyền lon 60.000 lon/giờ",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Số lao động công ty mẹ",
+   "gia_tri": 509,
+   "don_vi": "người",
+   "ky": "31/12/2025",
+   "nguon": [
+    "bctn25"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Bình quân năm 512 người; thu nhập bình quân 23,67 triệu đồng/tháng",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "ROE",
+   "gia_tri": 9.22,
+   "don_vi": "%",
+   "ky": "Năm 2025",
+   "nguon": [
+    "bctn25"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "ROA",
+   "gia_tri": 6.64,
+   "don_vi": "%",
+   "ky": "Năm 2025",
+   "nguon": [
+    "bctn25"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "cach_tinh": ""
+  }
+ ],
+ "su_kien": [
+  {
+   "ngay": "2026-02-02",
+   "noi_dung": "BCTC Q4/2025: doanh thu 2.203 tỷ, LNST 74,5 tỷ (−34,3%); cả năm 2025 LNST 492,7 tỷ",
+   "loai": "ket_qua",
+   "nguon": [
+    "mka0202"
+   ]
+  },
+  {
+   "ngay": "2026-03-26",
+   "noi_dung": "Chốt danh sách cổ đông họp ĐHĐCĐ: nhà nước 81,79%, Carlsberg Breweries 17,34%, Carlsberg Vietnam Trading 0,17%",
+   "loai": "co_dong",
+   "nguon": [
+    "bctn25"
+   ]
+  },
+  {
+   "ngay": "2026-03-29",
+   "noi_dung": "Công bố tài liệu ĐHĐCĐ: kế hoạch doanh thu 7.799,6 tỷ, LNST 212,6 tỷ; cổ tức 2025 15,2%, dự kiến 7,2% cho 2026",
+   "loai": "quan_tri",
+   "nguon": [
+    "bpl0329",
+    "vcci0330"
+   ]
+  },
+  {
+   "ngay": "2026-04-14",
+   "noi_dung": "Công bố báo cáo thường niên 2025: 16 công ty con, 6 công ty liên kết",
+   "loai": "quan_tri",
+   "nguon": [
+    "bctn25"
+   ]
+  },
+  {
+   "ngay": "2026-04-22",
+   "noi_dung": "ĐHĐCĐ 2026 thông qua kế hoạch LNST 234,4 tỷ, cổ tức 2026 nâng lên 8,5%; bầu ông Nguyễn Hạnh Bảo Phúc vào Ban kiểm soát",
+   "loai": "quan_tri",
+   "nguon": [
+    "dnse0422",
+    "mka0422"
+   ]
+  },
+  {
+   "ngay": "2026-04-29",
+   "noi_dung": "BCTC Q1/2026: doanh thu 1.929,64 tỷ (+32,35%), LNST 77,22 tỷ (+135%)",
+   "loai": "ket_qua",
+   "nguon": [
+    "dnse0429"
+   ]
+  },
+  {
+   "ngay": "2026-07-30",
+   "noi_dung": "BCTC Q2/2026: doanh thu 2.835 tỷ, LNST 240 tỷ (+50%); 6 tháng LNST 311,3 tỷ, vượt kế hoạch năm",
+   "loai": "ket_qua",
+   "nguon": [
+    "cafef0730",
+    "bpl0804"
+   ]
+  },
+  {
+   "ngay": "2026-08-24",
+   "noi_dung": "Thông báo trả cổ tức tiền mặt 2024 và 2025 tổng 28,4% (2.840 đồng/cổ phiếu), khoảng 658,3 tỷ đồng",
+   "loai": "co_tuc",
+   "nguon": [
+    "dnse0825",
+    "bpl0825"
+   ]
+  },
+  {
+   "ngay": "2026-09-16",
+   "noi_dung": "Ngày đăng ký cuối cùng nhận cổ tức",
+   "loai": "co_tuc",
+   "nguon": [
+    "bpl0825",
+    "dnse0825"
+   ]
+  },
+  {
+   "ngay": "2026-10-16",
+   "noi_dung": "Ngày chi trả cổ tức (theo thông báo)",
+   "loai": "co_tuc",
+   "nguon": [
+    "bpl0825",
+    "dnse0825"
+   ]
+  },
+  {
+   "ngay": "2026-10-30",
+   "noi_dung": "BCTC Q3/2026: doanh thu gần 2.820 tỷ (+12,5%), LNST 196,9 tỷ (−17%) vì chi phí bán hàng tăng 44%",
+   "loai": "ket_qua",
+   "nguon": [
+    "vnb1030"
+   ]
+  }
+ ],
+ "doi_chieu": [
+  {
+   "chi_tieu": "Tỷ lệ sở hữu của Bộ Công Thương",
+   "cac_so": [
+    [
+     "81,79%",
+     "Báo cáo thường niên 2025, các bài ĐHĐCĐ 04/2026",
+     "bctn25"
+    ],
+    [
+     "36,79%",
+     "DNSE 25/08/2026",
+     "dnse0825"
+    ],
+    [
+     "47% (30/06/2025)",
+     "24HMoney 31/08/2026",
+     "h24_0831"
+    ]
+   ],
+   "ket_luan": "Dùng 81,79% của báo cáo thường niên. Số 36,79% có vẻ là lỗi đánh máy; bài 24HMoney còn ghi sai cổ tức mỗi cổ phiếu (2.480 đồng so với 2.840 đồng) nên không dùng."
+  },
+  {
+   "chi_tieu": "Kế hoạch LNST 2026",
+   "cac_so": [
+    [
+     "212,6 tỷ",
+     "Tài liệu ĐHĐCĐ (Báo Pháp luật, VCCI 03/2026)",
+     "bpl0329"
+    ],
+    [
+     "234,4 tỷ",
+     "ĐHĐCĐ 22/04/2026 (DNSE, Mekong ASEAN)",
+     "dnse0422"
+    ]
+   ],
+   "ket_luan": "Kế hoạch được nâng tại đại hội cùng mức cổ tức 7,2% lên 8,5%; dùng 234,4 tỷ. Mức \"giảm 41%\" khớp nếu so với LNST 400,3 tỷ trong bảng chỉ tiêu chính của báo cáo thường niên."
+  },
+  {
+   "chi_tieu": "LNST 6T/2026",
+   "cac_so": [
+    [
+     "311,3 tỷ",
+     "Báo Pháp luật, DNSE, CafeF",
+     "bpl0804"
+    ],
+    [
+     "77,22 + 240 = 317,2 tỷ",
+     "DNSE (Q1) cộng Báo Pháp luật (Q2)",
+     "dnse0429"
+    ]
+   ],
+   "ket_luan": "Lệch khoảng 6 tỷ; chưa rõ Q1 bị điều chỉnh hay DNSE dùng số khác loại. Dùng 311,3 tỷ."
+  },
+  {
+   "chi_tieu": "LNST 9T/2026",
+   "cac_so": [
+    [
+     "khoảng 511 tỷ (hợp nhất)",
+     "VnBusiness",
+     "vnb1030"
+    ],
+    [
+     "hơn 475 tỷ (lãi ròng)",
+     "24HMoney",
+     "h24_1117"
+    ]
+   ],
+   "ket_luan": "Hai số khác phạm vi: 511 tỷ là LNST hợp nhất, 475 tỷ là phần của cổ đông công ty mẹ."
+  },
+  {
+   "chi_tieu": "Doanh thu thuần năm 2025",
+   "cac_so": [
+    [
+     "8.540 tỷ",
+     "Báo cáo thường niên 2025",
+     "bctn25"
+    ],
+    [
+     "8.525 tỷ",
+     "Mekong ASEAN 02/2026 (BCTC quý 4)",
+     "mka0202"
+    ]
+   ],
+   "ket_luan": "Dùng số báo cáo thường niên (đã kiểm toán). Tổng tài sản (7.550,8 so với 7.543 tỷ), LNTT (610,5 so với 612,5 tỷ) cũng lệch nhẹ giữa hai nguồn."
+  },
+  {
+   "chi_tieu": "Tổng tiền cổ tức 2024 và 2025",
+   "cac_so": [
+    [
+     "658,312 tỷ",
+     "DNSE 25/08/2026",
+     "dnse0825"
+    ],
+    [
+     "khoảng 575 tỷ",
+     "24HMoney 31/08/2026",
+     "h24_0831"
+    ]
+   ],
+   "ket_luan": "231,8 triệu cổ phiếu × 2.840 đồng = 658,3 tỷ; dùng 658,312 tỷ."
+  }
+ ],
+ "chua_co": [
+  "BCTC soát xét 6T/2026 bản gốc: LNTT, LNST công ty mẹ 6T, có điều chỉnh so với bản tự lập hay không.",
+  "LNTT Q3/2026 và 9T/2026; giá vốn quý 3.",
+  "Vay tại 30/09/2026 và cơ cấu nợ phải trả.",
+  "Sản lượng bia tiêu thụ (triệu lít) 2025 và 9T/2026.",
+  "Tên tiếng Việt đầy đủ của các thành viên HĐQT khác (báo cáo thường niên chỉ có bản tiếng Anh không dấu) và tỷ lệ sở hữu cá nhân.",
+  "Tiến độ thoái vốn nhà nước và quyền của Carlsberg theo hợp đồng cổ đông chiến lược.",
+  "Báo cáo quản trị 6T/2026; số liệu từng công ty con ngoài Halico, THB, HAT."
+ ],
+ "rui_ro": [
+  {
+   "muc": "Chi phí bán hàng tăng nhanh",
+   "noi_dung": "Quý 3/2026 chi phí bán hàng tăng 44%, chi quảng cáo khuyến mãi tăng 46%, làm LNST giảm hơn 17% dù doanh thu tăng 12,5%; công ty giải thích là chi để thúc đẩy tiêu thụ và hoàn thành kế hoạch.",
+   "nguon": [
+    "vnb1030",
+    "h24_1117"
+   ]
+  },
+  {
+   "muc": "Thuế tiêu thụ đặc biệt",
+   "noi_dung": "Thuế tiêu thụ đặc biệt với bia tăng 5% mỗi năm giai đoạn 2027–2031; quy định nồng độ cồn khi lái xe (Nghị định 100) làm giảm tiêu dùng ở nhà hàng, tiệc cưới, sự kiện.",
+   "nguon": [
+    "dnse0422",
+    "mka0422"
+   ]
+  },
+  {
+   "muc": "Sức mua và cạnh tranh",
+   "noi_dung": "Sức mua trong nước yếu, cạnh tranh mạnh từ các tập đoàn lớn nhiều nguồn lực và xu hướng chuộng bia nhập khẩu; công ty nêu đây là lý do đặt kế hoạch 2026 thấp.",
+   "nguon": [
+    "dnse0422",
+    "mka0422",
+    "bctn25"
+   ]
+  },
+  {
+   "muc": "Chi phí đầu vào và vĩ mô",
+   "noi_dung": "Xung đột Trung Đông gây đứt gãy chuỗi cung ứng; biến động tỷ giá, lãi suất, giá dầu; giá nhôm và vận tải tăng (vận tải tới 60%).",
+   "nguon": [
+    "mka0422",
+    "dnse0422"
+   ]
+  },
+  {
+   "muc": "Cổ đông nhỏ quá ít",
+   "noi_dung": "Cổ đông không phải cổ đông lớn chỉ nắm dưới 1%, có thể không đáp ứng điều kiện công ty đại chúng (ít nhất 10% cổ phiếu có quyền biểu quyết do ít nhất 100 nhà đầu tư nhỏ nắm).",
+   "nguon": [
+    "vcci0330",
+    "bctn25"
+   ]
+  },
+  {
+   "muc": "Công ty con yếu",
+   "noi_dung": "Halico lỗ lũy kế hơn 470 tỷ đồng; Bia Hà Nội - Thanh Hóa và Thương mại Bia Hà Nội lỗ ở hoạt động cốt lõi 9T/2026, có lãi nhờ thu nhập khác.",
+   "nguon": [
+    "nqs0913",
+    "bpl1021",
+    "bpl1023"
+   ]
+  }
+ ],
+ "gioi_thieu": "Chủ thương hiệu Bia Hà Nội, doanh nghiệp bia lớn nhất miền Bắc, nhà nước (Bộ Công Thương) nắm 81,79% và nhóm Carlsberg khoảng 17,5%. Vốn điều lệ 2.318 tỷ đồng, 16 công ty con và 6 công ty liên kết (cuối 2025). Năm 2025 doanh thu thuần hợp nhất 8.540 tỷ, LNST 491,5 tỷ đồng (+25,7%). 9 tháng 2026 doanh thu khoảng 7.585 tỷ (+gần 20%), LNST khoảng 511 tỷ (+22%), đã vượt xa kế hoạch cả năm; riêng quý 3 lợi nhuận giảm hơn 17% vì chi phí bán hàng tăng 44%. Gần như không vay nợ; tiền và tiền gửi hơn 5.718 tỷ đồng, chiếm 68% tổng tài sản (30/09/2026).",
+ "kiem_soat": {
+  "nhom": [
+   "bct"
+  ],
+  "ten_nhom": "Nhà nước (Bộ Công Thương)",
+  "chu_thich_co_dong": "Theo báo cáo thường niên 2025, danh sách cổ đông chốt 26/03/2026.",
+  "nguon_co_dong": [
+   "bctn25"
+  ],
+  "ghi_chu": "Nhà nước nắm 81,79%, chi phối quá bán; nhóm Carlsberg khoảng 17,51%; cổ đông khác chỉ 0,70%. VCCI dẫn lại lo ngại cổ đông nhỏ dưới 1% có thể khiến công ty không còn đáp ứng điều kiện công ty đại chúng.",
+  "nguon": [
+   "bctn25",
+   "vcci0330"
+  ]
+ },
+ "no_vay": {
+  "tieu_de": "Nợ vay",
+  "chu_thich": "Gần như không vay: vay tài chính 28,5 tỷ cuối 2025 và bằng 0 tại 30/06/2026, trong khi tiền và tiền gửi hơn 5.300 tỷ. Nợ phải trả chủ yếu là phải trả người bán, thuế và cổ tức phải trả.",
+  "co_cau": {
+   "ky": "30/06/2026",
+   "chu_thich": "Theo BCTC hợp nhất do báo chí thuật lại và báo cáo thường niên 2025.",
+   "nguon": [
+    "bpl0804",
+    "cafef0806",
+    "mka0202",
+    "bctn25"
+   ],
+   "dong": [
+    [
+     "Vay tài chính 30/06/2026",
+     "Không có",
+     [
+      "bpl0804",
+      "cafef0806"
+     ],
+     "cao",
+     false
+    ],
+    [
+     "Vay tài chính 31/12/2025",
+     "28,5 tỷ, −hơn 60%",
+     [
+      "mka0202"
+     ],
+     "cao",
+     false
+    ],
+    [
+     "Nợ ngắn hạn 31/12/2025",
+     "1.953 tỷ",
+     [
+      "bctn25"
+     ],
+     "cao",
+     false
+    ],
+    [
+     "Nợ dài hạn 31/12/2025",
+     "199 tỷ",
+     [
+      "bctn25"
+     ],
+     "cao",
+     false
+    ],
+    [
+     "Phải trả người bán ngắn hạn 31/12/2025",
+     "gần 670 tỷ, +10%",
+     [
+      "mka0202"
+     ],
+     "trung_binh",
+     false
+    ],
+    [
+     "Nợ phải trả 30/09/2026",
+     "khoảng 3.287 tỷ, có thể gồm cổ tức phải trả 658 tỷ (chi trả 16/10/2026)",
+     [
+      "vnb1030",
+      "dnse0825"
+     ],
+     "trung_binh",
+     false
+    ]
+   ],
+   "ghi": "Chưa có số vay tại 30/09/2026. Không thấy trái phiếu đang lưu hành trong các nguồn đã đọc."
+  }
+ }
+}

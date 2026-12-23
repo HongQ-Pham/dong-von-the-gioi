@@ -1,0 +1,2245 @@
+{
+ "phien_ban": "2026-12-23",
+ "ten": "CTCP Thép Nam Kim",
+ "ma": "NKG",
+ "san": "HOSE",
+ "luu_y": "Chỉ dùng thông tin đã công bố công khai. Không phải khuyến nghị đầu tư.",
+ "nguon": {
+  "bpl1215": {
+   "ten": "Báo Pháp luật — Thép Nam Kim (NKG) miễn nhiệm Phó Chủ tịch thường trực HĐQT, tăng vốn công ty con lên 4.200 tỷ đồng",
+   "ngay": "15/12/2026",
+   "url": "https://doanhnhan.baophapluat.vn/thep-nam-kim-nkg-mien-nhiem-pho-chu-tich-thuong-truc-hdqt-tang-von-cong-ty-con-len-4-200-ty-dong.html",
+   "loai": "Báo chí"
+  },
+  "bpl1211": {
+   "ten": "Báo Pháp luật — Con gái Chủ tịch HĐQT Thép Nam Kim (NKG) hoàn tất mua vào 5 triệu cổ phiếu",
+   "ngay": "11/12/2026",
+   "url": "https://doanhnhan.baophapluat.vn/con-gai-chu-tich-hdqt-thep-nam-kim-nkg-hoan-tat-mua-vao-5-trieu-co-phieu.html",
+   "loai": "Báo chí"
+  },
+  "cafef1209": {
+   "ten": "CafeF — Tôn Nam Kim xuất khẩu gần 30.000 tấn thép sang Mỹ",
+   "ngay": "09/12/2026",
+   "url": "https://cafef.vn/ton-nam-kim-xuat-khau-gan-30000-tan-thep-sang-my-188261208153228645.chn",
+   "loai": "Báo chí"
+  },
+  "bpl1207": {
+   "ten": "Báo Pháp luật — Thép Nam Kim (NKG) vận hành nhà máy 6.200 tỷ đồng, lợi nhuận năm 2027 dự báo chịu áp lực chi phí",
+   "ngay": "07/12/2026",
+   "url": "https://doanhnhan.baophapluat.vn/thep-nam-kim-nkg-van-hanh-nha-may-6-200-ty-dong-loi-nhuan-nam-2027-du-bao-chiu-ap-luc-chi-phi.md",
+   "loai": "Báo chí"
+  },
+  "bpl1029": {
+   "ten": "Báo Pháp luật — Thép Nam Kim (NKG) lãi quý 3 tăng vọt 157%, dư nợ vay vượt mức vốn chủ sở hữu",
+   "ngay": "29/10/2026",
+   "url": "https://doanhnhan.baophapluat.vn/thep-nam-kim-nkg-lai-quy-3-tang-vot-157-du-no-vay-vuot-muc-von-chu-so-huu.html",
+   "loai": "Báo chí"
+  },
+  "vdsc10": {
+   "ten": "Chứng khoán Rồng Việt (VDSC) — Báo cáo cập nhật KQKD quý 2/2026 cổ phiếu NKG",
+   "ngay": "10/2026",
+   "url": "https://finance.vietstock.vn/downloadedoc/22364",
+   "loai": "Công ty chứng khoán"
+  },
+  "stb0910": {
+   "ten": "Stockbiz — NKG: Thép Nam Kim bổ nhiệm Phó Tổng Giám đốc",
+   "ngay": "10/09/2026",
+   "url": "https://stockbiz.vn/tin-tuc/nkg-thep-nam-kim-bo-nhiem-pho-tong-giam-doc/41728298",
+   "loai": "Tổng hợp thị trường"
+  },
+  "stb0903": {
+   "ten": "Stockbiz (tóm từ VietnamFinance) — Thép Nam Kim cho vay hàng trăm tỷ đồng với lãi suất 8–15%/năm, không có tài sản đảm bảo",
+   "ngay": "03/09/2026",
+   "url": "https://stockbiz.vn/tin-tuc/thep-nam-kim-cho-vay-hang-tram-ty-dong-voi-lai-suat-8-15nam-khong-co-tsdb/41653076",
+   "loai": "Tổng hợp thị trường"
+  },
+  "bpl0815": {
+   "ten": "Báo Pháp luật — Tổng Giám đốc Thép Nam Kim (NKG) vừa mua vào 01 triệu cổ phiếu",
+   "ngay": "15/08/2026",
+   "url": "https://doanhnhan.baophapluat.vn/tong-giam-doc-thep-nam-kim-nkg-vua-mua-vao-01-trieu-co-phieu.html",
+   "loai": "Báo chí"
+  },
+  "hm0804": {
+   "ten": "24HMoney (bài của chuyên viên VDSC) — Thép Nam Kim ghi nhận lợi nhuận quý 2/2026 tăng mạnh nhờ sản lượng phục hồi và biên lợi nhuận cải thiện",
+   "ngay": "04/08/2026",
+   "url": "https://24hmoney.vn/news/ctcp-thep-nam-kim-ghi-nhan-loi-nhuan-quy-2-2026-tang-manh-nho-san-luong-phuc-hoi-va-bien-loi-nhuan-cai-thien-song-ket-qua-luy-ke-6-thang-van-thap-hon-ky-vong-ca-nam-c30a2816072.html",
+   "loai": "Tổng hợp thị trường"
+  },
+  "bpl0625": {
+   "ten": "Báo Pháp luật — Thép Nam Kim (NKG) phát hành gần 44,8 triệu cổ phiếu trả cổ tức, nâng vốn điều lệ lên hơn 4.900 tỷ đồng",
+   "ngay": "25/06/2026",
+   "url": "https://doanhnhan.baophapluat.vn/thep-nam-kim-nkg-phat-hanh-gan-44-8-trieu-co-phieu-tra-co-tuc-nang-von-dieu-le-len-hon-4-900-ty-dong.html",
+   "loai": "Báo chí"
+  },
+  "vne0622": {
+   "ten": "VnEconomy — Báo cáo tài chính năm 2025 của NKG không đạt yêu cầu",
+   "ngay": "22/06/2026",
+   "url": "https://vneconomy.vn/bao-cao-tai-chinh-nam-2025-cua-nkg-khong-dat-yeu-cau.htm",
+   "loai": "Báo chí"
+  },
+  "tcct0519": {
+   "ten": "Tạp chí Công Thương — Chuẩn bị vận hành \"siêu\" dự án Phú Mỹ, Thép Nam Kim (NKG) kỳ vọng bứt tốc từ quý 3/2026",
+   "ngay": "19/05/2026",
+   "url": "https://tapchicongthuong.vn/chuan-bi-van-hanh--sieu--du-an-phu-my--thep-nam-kim--nkg--ky-vong-but-toc-tu-quy-3-2026-518977.htm",
+   "loai": "Báo chí"
+  },
+  "acbs0428": {
+   "ten": "Chứng khoán ACB (ACBS) — NKG: Cập nhật nhanh ĐHĐCĐ 2026",
+   "ngay": "28/04/2026",
+   "url": "https://acbs.com.vn/acbsmedia/2026/04/NKG_Cap-nhat-nhanh-AGM-28042026.pdf",
+   "loai": "Công ty chứng khoán"
+  },
+  "idx0428": {
+   "ten": "Index.vn — Nam Kim Steel chairman's son buys 5 million NKG shares, raising stake to 2.23%",
+   "ngay": "28/04/2026",
+   "url": "https://index.vn/en/news/nam-kim-steel-chairmans-son-buys-5-million-nkg-shares-raising-stake-to-223percent",
+   "loai": "Tổng hợp thị trường"
+  },
+  "bpl0427": {
+   "ten": "Báo Pháp luật — ĐHĐCĐ Thép Nam Kim (NKG) 2026: nhà máy Phú Mỹ sắp vận hành, chốt kế hoạch lợi nhuận 400 tỷ đồng",
+   "ngay": "27/04/2026",
+   "url": "https://doanhnhan.baophapluat.vn/dhdcd-thep-nam-kim-nkg-2026-nha-may-phu-my-sap-van-hanh-chot-ke-hoach-loi-nhuan-400-ty-dong.html",
+   "loai": "Báo chí"
+  },
+  "nqs0414": {
+   "ten": "Người Quan sát — Con trai Chủ tịch Thép Nam Kim đăng ký mua 5 triệu cổ phiếu NKG",
+   "ngay": "14/04/2026",
+   "url": "https://nguoiquansat.vn/con-trai-chu-tich-thep-nam-kim-dang-ky-mua-5-trieu-co-phieu-nkg-286028.html",
+   "loai": "Báo chí"
+  },
+  "bctn25": {
+   "ten": "Thép Nam Kim — Báo cáo thường niên 2025 (bản công khai trong hồ sơ điều tra chống bán phá giá của Úc, 08/2026)",
+   "ngay": "08/2026",
+   "url": "https://www.industry.gov.au/sites/default/files/adc/public-record/2026-08/706-13-questionnaire-exporter-nam-kim-exhibit-a-4.2-annual-report-2025_public_1.pdf",
+   "loai": "Doanh nghiệp tự công bố"
+  },
+  "bpl0131": {
+   "ten": "Báo Pháp luật — Thép Nam Kim (NKG) báo lỗ quý IV, doanh thu nội địa lần đầu soán ngôi xuất khẩu",
+   "ngay": "31/01/2026",
+   "url": "https://doanhnhan.baophapluat.vn/thep-nam-kim-nkg-bao-lo-quy-iv-doanh-thu-noi-dia-lan-dau-soan-ngoi-xuat-khau.html",
+   "loai": "Báo chí"
+  },
+  "acbs1107": {
+   "ten": "Chứng khoán ACB (ACBS) — NKG Flash note (KQKD quý 3/2025)",
+   "ngay": "07/11/2025",
+   "url": "https://acbs.com.vn/en/report/nkg-flash-note-not-rated",
+   "loai": "Công ty chứng khoán"
+  },
+  "vnb0225": {
+   "ten": "VnBusiness — Thép Nam Kim đối mặt với thách thức kép, Chủ tịch vẫn mạnh tay mua thêm cổ phiếu để nâng sở hữu",
+   "ngay": "28/02/2025",
+   "url": "https://vnbusiness.vn/thep-nam-kim-doi-mat-voi-thach-thuc-kep-chu-tich-van-manh-tay-mua-them-co-phieu-de-nang-so-huu.html",
+   "loai": "Báo chí"
+  }
+ },
+ "thuc_the": [
+  {
+   "id": "nkg",
+   "ten": "CTCP Thép Nam Kim",
+   "loai": "cong_ty",
+   "ma": "NKG",
+   "san": "HOSE",
+   "nganh": "Thép, tôn mạ",
+   "ngan": "Thép Nam Kim (NKG)",
+   "trungtam": true,
+   "mo_ta": "Vốn điều lệ 4.475,71 tỷ đồng (31/12/2025), hơn 4.923 tỷ đồng sau đợt trả cổ tức cổ phiếu 10% (06/2026). Tổng tài sản 20.021,2 tỷ đồng (30/09/2026). Sáu nhà máy, tổng công suất thiết kế hơn 2,2 triệu tấn/năm (12/2026)."
+  },
+  {
+   "id": "quang",
+   "ten": "Hồ Minh Quang",
+   "loai": "ca_nhan",
+   "vai": "Chủ tịch HĐQT; cổ đông lớn nhất"
+  },
+  {
+   "id": "phat",
+   "ten": "Hồ Minh Phát",
+   "loai": "ca_nhan",
+   "vai": "Con trai Chủ tịch HĐQT"
+  },
+  {
+   "id": "nhi",
+   "ten": "Hồ Uyển Nhi",
+   "loai": "ca_nhan",
+   "vai": "Con gái Chủ tịch HĐQT"
+  },
+  {
+   "id": "vu",
+   "ten": "Võ Hoàng Vũ",
+   "loai": "ca_nhan",
+   "vai": "Nguyên Phó Chủ tịch thường trực HĐQT"
+  },
+  {
+   "id": "an",
+   "ten": "Nguyễn Vinh An",
+   "loai": "ca_nhan",
+   "vai": "Thành viên HĐQT kiêm Tổng Giám đốc"
+  },
+  {
+   "id": "khoa",
+   "ten": "Nguyễn Minh Khoa",
+   "loai": "ca_nhan",
+   "vai": "Phó Tổng Giám đốc",
+   "an_vai": true
+  },
+  {
+   "id": "tin",
+   "ten": "Nguyễn Trung Tín",
+   "loai": "ca_nhan",
+   "vai": "Thành viên HĐQT độc lập",
+   "an_vai": true
+  },
+  {
+   "id": "thoi",
+   "ten": "Võ Thời",
+   "loai": "ca_nhan",
+   "vai": "Thành viên HĐQT độc lập",
+   "an_vai": true
+  },
+  {
+   "id": "phumy",
+   "ten": "Công ty TNHH Tôn Nam Kim Phú Mỹ",
+   "loai": "cong_ty",
+   "ngan": "Tôn Nam Kim Phú Mỹ",
+   "vai": "Công ty con; nhà máy tôn mạ mới"
+  },
+  {
+   "id": "ongthep",
+   "ten": "Công ty TNHH MTV Ống thép Nam Kim",
+   "loai": "cong_ty",
+   "ngan": "Ống thép Nam Kim",
+   "vai": "Công ty con"
+  },
+  {
+   "id": "chulai",
+   "ten": "Công ty TNHH MTV Ống thép Nam Kim Chu Lai",
+   "loai": "cong_ty",
+   "ngan": "Ống thép Nam Kim Chu Lai",
+   "vai": "Công ty con"
+  },
+  {
+   "id": "daemyung",
+   "ten": "Công ty TNHH Dae Myung Paper Việt Nam",
+   "loai": "cong_ty",
+   "ngan": "Dae Myung Paper Việt Nam",
+   "vai": "Công ty con; nhà máy ống Mỹ Phước"
+  },
+  {
+   "id": "ntp",
+   "ten": "CTCP Dịch vụ Thương mại và Vận tải Nam Thành Phát",
+   "loai": "cong_ty",
+   "ngan": "Nam Thành Phát",
+   "vai": "Công ty con"
+  },
+  {
+   "id": "tcbs",
+   "ten": "CTCP Chứng khoán Kỹ Thương (TCBS)",
+   "loai": "cong_ty",
+   "ngan": "TCBS",
+   "vai": "Bên vay vốn của NKG"
+  },
+  {
+   "id": "pdr",
+   "ten": "CTCP Phát triển Bất động sản Phát Đạt",
+   "loai": "cong_ty",
+   "ma": "PDR",
+   "san": "HOSE",
+   "ngan": "Phát Đạt (PDR)",
+   "vai": "Nhận 400 tỷ tiền hợp tác đầu tư; bảo lãnh khoản vay"
+  },
+  {
+   "id": "vinfast",
+   "ten": "Công ty TNHH Sản xuất và Kinh doanh VinFast",
+   "loai": "cong_ty",
+   "ngan": "VinFast",
+   "vai": "Tổ chức phát hành trái phiếu NKG nắm giữ"
+  }
+ ],
+ "quan_he": [
+  {
+   "tu": "quang",
+   "den": "nkg",
+   "loai": "so_huu",
+   "ty_le": 15.87,
+   "ngay": "31/12/2025",
+   "nguon": [
+    "bctn25",
+    "acbs0428",
+    "vdsc10"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "71.040.996 cổ phiếu tại 20/03/2025 theo báo cáo thường niên 2025; tỷ lệ 15,87% giữ nguyên tại 31/12/2025. ACBS (04/2026) và VDSC (10/2026) ghi 15,9%."
+  },
+  {
+   "tu": "phat",
+   "den": "nkg",
+   "loai": "so_huu",
+   "ty_le": 2.23,
+   "ngay": "23/04/2026",
+   "nguon": [
+    "idx0428",
+    "nqs0414"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Mua 5 triệu cp từ 02/02 đến 23/02/2026 (0% lên 1,12%), mua thêm 5 triệu cp từ 17/04 đến 23/04/2026, lên 10 triệu cp (2,23%)."
+  },
+  {
+   "tu": "nhi",
+   "den": "nkg",
+   "loai": "so_huu",
+   "ty_le": 1.02,
+   "ngay": "10/12/2026",
+   "nguon": [
+    "bpl1211",
+    "bpl1215"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Mua 5 triệu cp từ 18/11 đến 10/12/2026, từ 0% lên 1,02%."
+  },
+  {
+   "tu": "vu",
+   "den": "nkg",
+   "loai": "so_huu",
+   "ty_le": 3.56,
+   "ngay": "31/12/2025",
+   "nguon": [
+    "bctn25",
+    "vdsc10"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "VDSC (10/2026) ghi 3,6%. Chưa có số sau khi ông thôi làm thành viên HĐQT (12/12/2026)."
+  },
+  {
+   "tu": "an",
+   "den": "nkg",
+   "loai": "so_huu",
+   "ty_le": 0.33,
+   "ngay": "13/08/2026",
+   "nguon": [
+    "bpl0815",
+    "bctn25"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Mua 1 triệu cp từ 27/07 đến 13/08/2026, từ 0,12% lên 0,33%."
+  },
+  {
+   "tu": "khoa",
+   "den": "nkg",
+   "loai": "so_huu",
+   "ty_le": 0.02,
+   "ngay": "26/11/2026",
+   "nguon": [
+    "bpl1215"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Mua 99.700 trên 100.000 cp đăng ký từ 29/10 đến 26/11/2026."
+  },
+  {
+   "tu": "quang",
+   "den": "phat",
+   "loai": "gia_dinh",
+   "ty_le": null,
+   "ngay": "14/04/2026",
+   "nguon": [
+    "nqs0414"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Cha con"
+  },
+  {
+   "tu": "quang",
+   "den": "nhi",
+   "loai": "gia_dinh",
+   "ty_le": null,
+   "ngay": "11/12/2026",
+   "nguon": [
+    "bpl1211"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Cha con"
+  },
+  {
+   "tu": "quang",
+   "den": "nkg",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "27/04/2026",
+   "nguon": [
+    "bctn25",
+    "bpl0427"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Chủ tịch HĐQT"
+  },
+  {
+   "tu": "an",
+   "den": "nkg",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "15/04/2026",
+   "nguon": [
+    "bpl0427",
+    "bpl0815"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Thành viên HĐQT kiêm Tổng Giám đốc nhiệm kỳ 2026–2031, từ 15/04/2026; trước đó là Phó Tổng Giám đốc"
+  },
+  {
+   "tu": "khoa",
+   "den": "nkg",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "09/09/2026",
+   "nguon": [
+    "stb0910"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Phó Tổng Giám đốc từ 09/09/2026"
+  },
+  {
+   "tu": "tin",
+   "den": "nkg",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "31/12/2025",
+   "nguon": [
+    "bctn25"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Thành viên HĐQT độc lập"
+  },
+  {
+   "tu": "thoi",
+   "den": "nkg",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "31/12/2025",
+   "nguon": [
+    "bctn25"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Thành viên HĐQT độc lập"
+  },
+  {
+   "tu": "vu",
+   "den": "nkg",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "12/12/2026",
+   "nguon": [
+    "bpl1215",
+    "stb0910",
+    "bpl0427"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Nộp đơn từ nhiệm 04/09/2026; ĐHĐCĐ bất thường 12/12/2026 miễn nhiệm.",
+   "chuc": "Nguyên Phó Chủ tịch thường trực HĐQT (đến 12/12/2026); Tổng Giám đốc đến 15/04/2026"
+  },
+  {
+   "tu": "nkg",
+   "den": "phumy",
+   "loai": "so_huu",
+   "ty_le": 100,
+   "ngay": "15/12/2026",
+   "nguon": [
+    "bctn25",
+    "bpl1215"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Vốn điều lệ 2.700 tỷ đồng (31/12/2025). ĐHĐCĐ 12/12/2026 duyệt góp thêm tối đa 1.500 tỷ, nâng vốn lên tối đa 4.200 tỷ; dự kiến sáp nhập vào công ty mẹ năm 2027 hoặc 2028."
+  },
+  {
+   "tu": "nkg",
+   "den": "ongthep",
+   "loai": "so_huu",
+   "ty_le": 100,
+   "ngay": "31/12/2025",
+   "nguon": [
+    "bctn25"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Vốn điều lệ 79,0 tỷ đồng."
+  },
+  {
+   "tu": "nkg",
+   "den": "chulai",
+   "loai": "so_huu",
+   "ty_le": 100,
+   "ngay": "31/12/2025",
+   "nguon": [
+    "bctn25"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Vốn điều lệ 37,55 tỷ đồng; dự án nhà máy ống Chu Lai."
+  },
+  {
+   "tu": "nkg",
+   "den": "daemyung",
+   "loai": "so_huu",
+   "ty_le": 100,
+   "ngay": "31/12/2025",
+   "nguon": [
+    "bctn25"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Vốn điều lệ 138,42 tỷ đồng; quản lý nhà máy ống Mỹ Phước."
+  },
+  {
+   "tu": "nkg",
+   "den": "ntp",
+   "loai": "so_huu",
+   "ty_le": 75,
+   "ngay": "31/12/2025",
+   "nguon": [
+    "bctn25"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Vốn điều lệ 45,0 tỷ đồng."
+  },
+  {
+   "tu": "nkg",
+   "den": "tcbs",
+   "loai": "kinh_doanh",
+   "ty_le": null,
+   "ngay": "30/06/2026",
+   "nguon": [
+    "stb0903"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Cho vay hơn 356 tỷ đồng, lãi 8–15%/năm, không tài sản đảm bảo, hạn dưới 6 tháng (BCTC soát xét 6T/2026)."
+  },
+  {
+   "tu": "nkg",
+   "den": "pdr",
+   "loai": "kinh_doanh",
+   "ty_le": null,
+   "ngay": "30/06/2026",
+   "nguon": [
+    "stb0903"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Chuyển 400 tỷ đồng theo thỏa thuận nguyên tắc 02/04/2026; nếu đến 30/12/2026 không ký hợp đồng hợp tác đầu tư thì hoàn trả kèm lãi 15%/năm. Phát Đạt ghi là tiền đặt cọc dự án Thủ Thiêm Eco Smart City."
+  },
+  {
+   "tu": "pdr",
+   "den": "nkg",
+   "loai": "bao_dam",
+   "ty_le": null,
+   "ngay": "30/06/2026",
+   "nguon": [
+    "stb0903"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Bảo lãnh hai khoản NKG cho vay: 350 tỷ cho một cá nhân và 100 tỷ cho Công ty TNHH Đầu tư và Kinh doanh Bất động sản HBM."
+  },
+  {
+   "tu": "nkg",
+   "den": "vinfast",
+   "loai": "kinh_doanh",
+   "ty_le": null,
+   "ngay": "30/06/2026",
+   "nguon": [
+    "stb0903"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Nắm hơn 517 tỷ đồng trái phiếu VinFast, lãi 13,5%/năm, có bảo đảm, đáo hạn 10/2026."
+  }
+ ],
+ "tai_chinh": {
+  "chinh": [
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 12883.6,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1029",
+     "bpl1211"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+10,4%; 58,6% kế hoạch năm (tự tính)",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 251.8,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1029",
+     "bpl1211"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+124,4%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 20021.2,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1029"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+22,1% từ đầu năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Nợ vay",
+    "gia_tri": 8635,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1029",
+     "bpl1207"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+25,7% từ đầu năm; bằng 111% vốn chủ sở hữu",
+    "cach_tinh": ""
+   }
+  ],
+  "quy": [
+   {
+    "ky": "Q3/2025",
+    "gia_tri": 3773,
+    "nguon": [
+     "acbs1107"
+    ],
+    "ghi": "−27%"
+   },
+   {
+    "ky": "Q4/2025",
+    "gia_tri": 3174,
+    "nguon": [
+     "bpl0131"
+    ],
+    "ghi": "Giảm gần 30%"
+   },
+   {
+    "ky": "Q1/2026",
+    "gia_tri": 3261.4,
+    "nguon": [
+     "bpl0625",
+     "tcct0519"
+    ],
+    "ghi": "−20,3%"
+   },
+   {
+    "ky": "Q2/2026",
+    "gia_tri": 4150,
+    "nguon": [
+     "vdsc10",
+     "hm0804"
+    ],
+    "ghi": "+9%"
+   },
+   {
+    "ky": "Q3/2026",
+    "gia_tri": 5472.01,
+    "nguon": [
+     "bpl1029",
+     "bpl1211"
+    ],
+    "ghi": "+45%"
+   }
+  ],
+  "kqkd": [
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 5472.01,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1029",
+     "bpl1211"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+45%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận gộp",
+    "gia_tri": 494.55,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1029",
+     "bpl1211"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+174,6%; biên gộp từ 4,8% lên 9%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu tài chính",
+    "gia_tri": 66.37,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1029",
+     "bpl1211"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+27%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chi phí tài chính",
+    "gia_tri": 121.36,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1029",
+     "bpl1211"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+89,3%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chi phí bán hàng và quản lý",
+    "gia_tri": 256.37,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1029",
+     "bpl1211"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+135%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 127.66,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1029",
+     "bpl1211"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+157,7%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 12883.6,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1029",
+     "bpl1211"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+10,4%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 373.2,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1211",
+     "bpl1207"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+136,4%; 93,3% kế hoạch năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 251.8,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1029",
+     "bpl1211"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+124,4%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 7412,
+    "don_vi": "tỷ đồng",
+    "ky": "6T/2026",
+    "nguon": [
+     "vdsc10",
+     "hm0804",
+     "stb0910"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−6%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận gộp",
+    "gia_tri": 522,
+    "don_vi": "tỷ đồng",
+    "ky": "6T/2026",
+    "nguon": [
+     "stb0910"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−2%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 124,
+    "don_vi": "tỷ đồng",
+    "ky": "6T/2026",
+    "nguon": [
+     "stb0910",
+     "stb0903"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn\"; +98%; BCTC soát xét",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "LNST cổ đông công ty mẹ",
+    "gia_tri": 126,
+    "don_vi": "tỷ đồng",
+    "ky": "6T/2026",
+    "nguon": [
+     "vdsc10",
+     "hm0804",
+     "bpl0815"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+102%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 4150,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "vdsc10",
+     "hm0804"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+9%; Báo Pháp luật ghi gần 4.200 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận gộp",
+    "gia_tri": 437,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "vdsc10"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Biên gộp 10,5% (cùng kỳ 7,1%)",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chi phí bán hàng",
+    "gia_tri": 141,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "vdsc10"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chi phí quản lý doanh nghiệp",
+    "gia_tri": 53,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "vdsc10"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chi phí lãi vay",
+    "gia_tri": 67,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "vdsc10"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+42% so với quý trước",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "LNST cổ đông công ty mẹ",
+    "gia_tri": 104,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "vdsc10",
+     "hm0804"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Cùng kỳ lỗ khoảng 2,7 tỷ sau điều chỉnh hồi tố",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 3261.4,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1/2026",
+    "nguon": [
+     "bpl0625",
+     "tcct0519"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−20,3%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận gộp",
+    "gia_tri": 85.19,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1/2026",
+    "nguon": [
+     "bpl0625"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−67,6%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu tài chính",
+    "gia_tri": 96.67,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1/2026",
+    "nguon": [
+     "bpl0625"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+107,5%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chi phí tài chính",
+    "gia_tri": 54.4,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1/2026",
+    "nguon": [
+     "bpl0625"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−15,5%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chi phí bán hàng và quản lý",
+    "gia_tri": 102.33,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1/2026",
+    "nguon": [
+     "bpl0625"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−39,3%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 25.1,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1/2026",
+    "nguon": [
+     "bpl0625",
+     "tcct0519"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "6,3% kế hoạch năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 21.46,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1/2026",
+    "nguon": [
+     "bpl0625",
+     "vne0622"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−67,19%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 3174,
+    "don_vi": "tỷ đồng",
+    "ky": "Q4/2025",
+    "nguon": [
+     "bpl0131"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Giảm gần 30%; biên gộp từ 6,7% xuống 2,3%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": -9,
+    "don_vi": "tỷ đồng",
+    "ky": "Q4/2025",
+    "nguon": [
+     "bpl0131"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "Lỗ \"hơn\" 9 tỷ; cùng kỳ lãi 18 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 3773,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2025",
+    "nguon": [
+     "acbs1107"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−27%; biên gộp 4,8%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "LNST cổ đông công ty mẹ",
+    "gia_tri": 50,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2025",
+    "nguon": [
+     "acbs1107"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−24%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 14808.1,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "bctn25",
+     "acbs0428",
+     "bpl0131"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−28%; 64% kế hoạch",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 240.8,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "bctn25"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "55% kế hoạch (Báo Pháp luật)",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 197.1,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "bctn25",
+     "bpl0131"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−56%; số trước điều chỉnh khoản lãi 94 tỷ, xem đối chiếu",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 20609,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2024",
+    "nguon": [
+     "vnb0225"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+11%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 453,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2024",
+    "nguon": [
+     "vnb0225"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Gấp 3,86 lần 2023",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu kế hoạch",
+    "gia_tri": 22000,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2026",
+    "nguon": [
+     "bpl0427",
+     "acbs0428"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+47,7% so với 2025",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "LNTT kế hoạch",
+    "gia_tri": 400,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2026",
+    "nguon": [
+     "bpl0427",
+     "acbs0428"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+66,7% so với 2025",
+    "cach_tinh": ""
+   }
+  ],
+  "can_doi": [
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 20021.2,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1029"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+22,1% (+3.621,6 tỷ) từ đầu năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Hàng tồn kho",
+    "gia_tri": 6354.3,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1029"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "31,7% tổng tài sản",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tiền và đầu tư tài chính ngắn hạn",
+    "gia_tri": 3042.3,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1029"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+81,8%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Phải thu ngắn hạn",
+    "gia_tri": 1708.1,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1029"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tài sản cố định",
+    "gia_tri": 5921.5,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1029"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+228,1% (+4.116,8 tỷ) khi Phú Mỹ chuyển sang tài sản cố định",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tài sản dở dang dài hạn",
+    "gia_tri": 1181.6,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1029"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−73,4%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Nợ vay",
+    "gia_tri": 8635,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1029",
+     "bpl1207"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "111% vốn chủ sở hữu",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vay ngắn hạn",
+    "gia_tri": 6213.9,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1029"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vay dài hạn",
+    "gia_tri": 2421.1,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1029"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 18500,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "stb0910"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Gần\"; +12,5% từ đầu năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Hàng tồn kho",
+    "gia_tri": 5704,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "vdsc10",
+     "stb0910"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+31% so với quý trước",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Đầu tư ngắn hạn",
+    "gia_tri": 3172,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "vdsc10"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Chủ yếu cho bên thứ ba vay",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Cho vay bên thứ ba",
+    "gia_tri": 800,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "stb0903"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn\"; không tài sản đảm bảo",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Trái phiếu VinFast nắm giữ",
+    "gia_tri": 517,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "stb0903"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn\"; đáo hạn 10/2026",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tài sản dở dang dài hạn",
+    "gia_tri": 5148,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "vdsc10"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "28% tổng tài sản; chủ yếu dự án Phú Mỹ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Nợ phải trả",
+    "gia_tri": 10800,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "stb0910"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "Số làm tròn",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vay ngắn hạn",
+    "gia_tri": 6200,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "stb0910"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "Số làm tròn",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vay dài hạn",
+    "gia_tri": 2300,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "stb0910"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "Số làm tròn",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tài sản dở dang dài hạn",
+    "gia_tri": 4851,
+    "don_vi": "tỷ đồng",
+    "ky": "31/03/2026",
+    "nguon": [
+     "tcct0519"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn\"; trên 30% tổng tài sản",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 16493.9,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "bctn25"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+22%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Hàng tồn kho",
+    "gia_tri": 5303,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "bctn25"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vay ngắn hạn",
+    "gia_tri": 4600,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "bctn25"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vay dài hạn",
+    "gia_tri": 2266,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "bctn25"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vốn chủ sở hữu",
+    "gia_tri": 7635.4,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "bctn25"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vốn điều lệ",
+    "gia_tri": 4475.71,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "bctn25",
+     "bpl0625"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "447.570.881 cổ phiếu",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vốn điều lệ sau cổ tức cổ phiếu",
+    "gia_tri": 4923,
+    "don_vi": "tỷ đồng",
+    "ky": "06/2026",
+    "nguon": [
+     "bpl0625"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn\"; phát hành gần 44,8 triệu cp tỷ lệ 10%",
+    "cach_tinh": ""
+   }
+  ],
+  "tinh_ra": [
+   {
+    "chi_tieu": "Vốn chủ sở hữu suy ra",
+    "cong_thuc": "8.635 / 1,11",
+    "ket_qua": 7779,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1029"
+    ],
+    "tin_cay": "trung_binh"
+   },
+   {
+    "chi_tieu": "Nợ vay ròng",
+    "cong_thuc": "8.635 − 3.042,3",
+    "ket_qua": 5592.7,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1029"
+    ],
+    "tin_cay": "cao"
+   },
+   {
+    "chi_tieu": "Nợ vay đầu năm 2026",
+    "cong_thuc": "4.600 + 2.266",
+    "ket_qua": 6866,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "bctn25"
+    ],
+    "tin_cay": "cao"
+   },
+   {
+    "chi_tieu": "Nợ vay tăng trong 9 tháng",
+    "cong_thuc": "8.635 − 6.866",
+    "ket_qua": 1769,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1029",
+     "bctn25"
+    ],
+    "tin_cay": "cao"
+   },
+   {
+    "chi_tieu": "Doanh thu 6T/2026 suy ra",
+    "cong_thuc": "12.883,6 − 5.472,01",
+    "ket_qua": 7411.6,
+    "don_vi": "tỷ đồng",
+    "ky": "6T/2026",
+    "nguon": [
+     "bpl1029"
+    ],
+    "tin_cay": "cao"
+   },
+   {
+    "chi_tieu": "LNST 6T/2026 suy ra",
+    "cong_thuc": "251,8 − 127,66",
+    "ket_qua": 124.1,
+    "don_vi": "tỷ đồng",
+    "ky": "6T/2026",
+    "nguon": [
+     "bpl1029"
+    ],
+    "tin_cay": "cao"
+   },
+   {
+    "chi_tieu": "LNST Q3/2025 suy ra",
+    "cong_thuc": "127,66 / 2,577",
+    "ket_qua": 49.5,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2025",
+    "nguon": [
+     "bpl1029"
+    ],
+    "tin_cay": "trung_binh"
+   },
+   {
+    "chi_tieu": "Tỷ lệ hoàn thành kế hoạch doanh thu",
+    "cong_thuc": "12.883,6 / 22.000",
+    "ket_qua": 58.6,
+    "don_vi": "%",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1029",
+     "bpl0427"
+    ],
+    "tin_cay": "cao"
+   },
+   {
+    "chi_tieu": "Tỷ lệ hoàn thành kế hoạch LNTT",
+    "cong_thuc": "373,2 / 400",
+    "ket_qua": 93.3,
+    "don_vi": "%",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1211",
+     "bpl0427"
+    ],
+    "tin_cay": "cao"
+   },
+   {
+    "chi_tieu": "Tổng tài sản đầu năm 2026 suy ra",
+    "cong_thuc": "20.021,2 − 3.621,6",
+    "ket_qua": 16399.6,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "bpl1029"
+    ],
+    "tin_cay": "trung_binh"
+   },
+   {
+    "chi_tieu": "Tỷ lệ nhóm ông Hồ Minh Quang và hai con",
+    "cong_thuc": "15,87 + 2,23 + 1,02",
+    "ket_qua": 19.12,
+    "don_vi": "%",
+    "ky": "12/2026",
+    "nguon": [
+     "bctn25",
+     "idx0428",
+     "bpl1211"
+    ],
+    "tin_cay": "cao"
+   }
+  ]
+ },
+ "hoat_dong": [
+  {
+   "chi_tieu": "Sản lượng tiêu thụ",
+   "gia_tri": 781506,
+   "don_vi": "tấn",
+   "ky": "Năm 2025",
+   "nguon": [
+    "bctn25"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Doanh thu nội địa",
+   "gia_tri": 8739,
+   "don_vi": "tỷ đồng",
+   "ky": "Năm 2025",
+   "nguon": [
+    "bctn25",
+    "bpl0131"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Tăng khoảng 1.500 tỷ; lần đầu vượt xuất khẩu",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Doanh thu xuất khẩu",
+   "gia_tri": 6000,
+   "don_vi": "tỷ đồng",
+   "ky": "Năm 2025",
+   "nguon": [
+    "bpl0131"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "\"Khoảng\"; giảm khoảng một nửa",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Sản lượng tiêu thụ",
+   "gia_tri": 195000,
+   "don_vi": "tấn",
+   "ky": "Q3/2025",
+   "nguon": [
+    "acbs1107"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "−22%; nội địa 138.000 tấn (+50%)",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Sản lượng tiêu thụ",
+   "gia_tri": 203050,
+   "don_vi": "tấn",
+   "ky": "Q2/2026",
+   "nguon": [
+    "vdsc10",
+    "hm0804"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "+1%",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Sản lượng xuất khẩu",
+   "gia_tri": 92242,
+   "don_vi": "tấn",
+   "ky": "Q2/2026",
+   "nguon": [
+    "vdsc10"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "+12%; Brazil là thị trường mới",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Sản lượng nội địa",
+   "gia_tri": 110808,
+   "don_vi": "tấn",
+   "ky": "Q2/2026",
+   "nguon": [
+    "vdsc10"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "−7%",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Doanh thu xuất khẩu",
+   "gia_tri": 1950,
+   "don_vi": "tỷ đồng",
+   "ky": "Q2/2026",
+   "nguon": [
+    "vdsc10"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Doanh thu nội địa",
+   "gia_tri": 2200,
+   "don_vi": "tỷ đồng",
+   "ky": "Q2/2026",
+   "nguon": [
+    "vdsc10"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Giá bán bình quân",
+   "gia_tri": 20439,
+   "don_vi": "đồng/kg",
+   "ky": "Q2/2026",
+   "nguon": [
+    "vdsc10"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Xuất khẩu 21.140; nội địa 19.856",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Sản lượng tiêu thụ",
+   "gia_tri": 360204,
+   "don_vi": "tấn",
+   "ky": "6T/2026",
+   "nguon": [
+    "vdsc10"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "−12%; bài VDSC trên 24HMoney ghi khoảng 335.000 tấn, xem đối chiếu",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Sản lượng xuất khẩu",
+   "gia_tri": 145569,
+   "don_vi": "tấn",
+   "ky": "6T/2026",
+   "nguon": [
+    "vdsc10"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "−19%",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Sản lượng nội địa",
+   "gia_tri": 214635,
+   "don_vi": "tấn",
+   "ky": "6T/2026",
+   "nguon": [
+    "vdsc10"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "−6%",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Sản lượng xuất khẩu mỗi tháng",
+   "gia_tri": 70000,
+   "don_vi": "tấn",
+   "ky": "Tháng 9 và 10/2026",
+   "nguon": [
+    "cafef1209"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "\"Hơn\"; mỗi tháng",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Lô hàng xuất sang Mỹ",
+   "gia_tri": 30000,
+   "don_vi": "tấn",
+   "ky": "12/2026",
+   "nguon": [
+    "cafef1209"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "\"Gần\"; đầu tháng 11/2026 có lô gần 20.000 tấn",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Kế hoạch sản lượng tiêu thụ",
+   "gia_tri": 1100000,
+   "don_vi": "tấn",
+   "ky": "Năm 2026",
+   "nguon": [
+    "bpl0427",
+    "acbs0428"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "\"Khoảng\"; +41% (ACBS)",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Công suất mạ kẽm và mạ nhôm kẽm",
+   "gia_tri": 1200000,
+   "don_vi": "tấn/năm",
+   "ky": "Năm 2025",
+   "nguon": [
+    "bctn25"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Tẩy gỉ 1.000.000; cán nguội 1.000.000; sơn màu 180.000 tấn/năm",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Công suất thiết kế nhà máy Phú Mỹ",
+   "gia_tri": 1200000,
+   "don_vi": "tấn/năm",
+   "ky": "21/11/2026",
+   "nguon": [
+    "cafef1209",
+    "bpl1207"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Tài liệu ĐHĐCĐ ghi 1,3 triệu tấn, xem đối chiếu",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Tổng công suất thiết kế",
+   "gia_tri": 2200000,
+   "don_vi": "tấn/năm",
+   "ky": "12/2026",
+   "nguon": [
+    "cafef1209",
+    "bpl1207"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "\"Hơn\"; sáu nhà máy",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Vốn đầu tư nhà máy Phú Mỹ",
+   "gia_tri": 6200,
+   "don_vi": "tỷ đồng",
+   "ky": "Năm 2026",
+   "nguon": [
+    "bpl0427",
+    "tcct0519",
+    "bpl1207"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Một số bài ghi 4.500 tỷ, xem đối chiếu",
+   "cach_tinh": ""
+  }
+ ],
+ "su_kien": [
+  {
+   "ngay": "2025-01-24",
+   "noi_dung": "Hạn đăng ký mua cổ phiếu chào bán cho cổ đông hiện hữu (2:1, giá 12.000 đồng); ông Hồ Minh Quang mua khoảng 7,476 triệu cp, nâng sở hữu lên 15,87%",
+   "loai": "von",
+   "nguon": [
+    "vnb0225"
+   ]
+  },
+  {
+   "ngay": "2025-04",
+   "noi_dung": "Mỹ áp thuế chống bán phá giá tạm thời 40–88% với tôn mạ Việt Nam",
+   "loai": "phap_ly",
+   "nguon": [
+    "bpl0131"
+   ]
+  },
+  {
+   "ngay": "2026-01-31",
+   "noi_dung": "Công bố KQKD quý 4/2025: lỗ hơn 9 tỷ; năm 2025 doanh thu hơn 14.800 tỷ, LNST 197 tỷ",
+   "loai": "ket_qua",
+   "nguon": [
+    "bpl0131"
+   ]
+  },
+  {
+   "ngay": "2026-02-23",
+   "noi_dung": "Ông Hồ Minh Phát (con trai Chủ tịch) mua xong 5 triệu cp, sở hữu 1,12%",
+   "loai": "co_dong",
+   "nguon": [
+    "nqs0414"
+   ]
+  },
+  {
+   "ngay": "2026-04-15",
+   "noi_dung": "Ông Nguyễn Vinh An làm Tổng Giám đốc thay ông Võ Hoàng Vũ",
+   "loai": "quan_tri",
+   "nguon": [
+    "bpl0427"
+   ]
+  },
+  {
+   "ngay": "2026-04-23",
+   "noi_dung": "Ông Hồ Minh Phát mua thêm 5 triệu cp, sở hữu 2,23%",
+   "loai": "co_dong",
+   "nguon": [
+    "idx0428"
+   ]
+  },
+  {
+   "ngay": "2026-04-24",
+   "noi_dung": "ĐHĐCĐ 2026: kế hoạch doanh thu 22.000 tỷ, LNTT 400 tỷ; cổ tức cổ phiếu 10%; chào bán 124,6 triệu cp giá 12.000 đồng; ESOP 6 triệu cp",
+   "loai": "quan_tri",
+   "nguon": [
+    "bpl0427",
+    "acbs0428"
+   ]
+  },
+  {
+   "ngay": "2026-04-30",
+   "noi_dung": "Úc khởi xướng điều tra chống bán phá giá thép mạ kẽm từ Việt Nam và Hàn Quốc, có tên NKG",
+   "loai": "phap_ly",
+   "nguon": [
+    "vdsc10"
+   ]
+  },
+  {
+   "ngay": "2026-06-18",
+   "noi_dung": "Phát hành gần 44,8 triệu cp trả cổ tức 10%, vốn điều lệ lên hơn 4.923 tỷ",
+   "loai": "co_tuc",
+   "nguon": [
+    "bpl0625"
+   ]
+  },
+  {
+   "ngay": "2026-06-22",
+   "noi_dung": "UBCK kết luận hồ sơ kiểm toán BCTC 2025 của NKG không đạt yêu cầu (khoản chênh lệch 94 tỷ)",
+   "loai": "phap_ly",
+   "nguon": [
+    "vne0622"
+   ]
+  },
+  {
+   "ngay": "2026-08-13",
+   "noi_dung": "Tổng Giám đốc Nguyễn Vinh An mua xong 1 triệu cp, sở hữu 0,33%",
+   "loai": "co_dong",
+   "nguon": [
+    "bpl0815"
+   ]
+  },
+  {
+   "ngay": "2026-09-04",
+   "noi_dung": "Ông Võ Hoàng Vũ nộp đơn từ nhiệm thành viên HĐQT",
+   "loai": "quan_tri",
+   "nguon": [
+    "stb0910"
+   ]
+  },
+  {
+   "ngay": "2026-09-09",
+   "noi_dung": "Bổ nhiệm ông Nguyễn Minh Khoa làm Phó Tổng Giám đốc",
+   "loai": "quan_tri",
+   "nguon": [
+    "stb0910"
+   ]
+  },
+  {
+   "ngay": "2026-10-29",
+   "noi_dung": "Công bố KQKD quý 3/2026: doanh thu 5.472 tỷ (+45%), LNST 127,7 tỷ (+157,7%)",
+   "loai": "ket_qua",
+   "nguon": [
+    "bpl1029"
+   ]
+  },
+  {
+   "ngay": "2026-11-21",
+   "noi_dung": "Khánh thành nhà máy Tôn Nam Kim Phú Mỹ, công suất thiết kế 1,2 triệu tấn/năm",
+   "loai": "mo_rong",
+   "nguon": [
+    "cafef1209",
+    "bpl1207"
+   ]
+  },
+  {
+   "ngay": "2026-12",
+   "noi_dung": "Xuất lô gần 30.000 tấn sang Mỹ, sau lô gần 20.000 tấn đầu tháng 11",
+   "loai": "mo_rong",
+   "nguon": [
+    "cafef1209"
+   ]
+  },
+  {
+   "ngay": "2026-12-10",
+   "noi_dung": "Bà Hồ Uyển Nhi (con gái Chủ tịch) mua xong 5 triệu cp, sở hữu 1,02%; nhóm gia đình Chủ tịch nắm 19,12%",
+   "loai": "co_dong",
+   "nguon": [
+    "bpl1211"
+   ]
+  },
+  {
+   "ngay": "2026-12-12",
+   "noi_dung": "ĐHĐCĐ bất thường miễn nhiệm ông Võ Hoàng Vũ; duyệt góp thêm tối đa 1.500 tỷ vào Tôn Nam Kim Phú Mỹ",
+   "loai": "quan_tri",
+   "nguon": [
+    "bpl1215"
+   ]
+  }
+ ],
+ "doi_chieu": [
+  {
+   "chi_tieu": "LNST năm 2025",
+   "cac_so": [
+    [
+     "197,1 tỷ",
+     "Báo cáo thường niên 2025",
+     "bctn25"
+    ],
+    [
+     "179 tỷ (cổ đông mẹ)",
+     "ACBS 04/2026",
+     "acbs0428"
+    ],
+    [
+     "103 tỷ (cổ đông mẹ, sau điều chỉnh)",
+     "VDSC 10/2026",
+     "vdsc10"
+    ]
+   ],
+   "ket_luan": "197,1 tỷ là số trên BCTC kiểm toán ban đầu. VDSC ghi số sau khi loại khoản lãi 94 tỷ chuyển nhượng quyền thuê đất nội bộ theo kết luận của UBCK. Chưa rõ cơ sở số 179 tỷ của ACBS."
+  },
+  {
+   "chi_tieu": "Vốn đầu tư nhà máy Phú Mỹ",
+   "cac_so": [
+    [
+     "6.200 tỷ",
+     "Báo Pháp luật 04/2026 và 12/2026",
+     "bpl0427"
+    ],
+    [
+     "khoảng 6.200 tỷ",
+     "Tạp chí Công Thương",
+     "tcct0519"
+    ],
+    [
+     "4.500 tỷ",
+     "Báo Pháp luật 06/2026",
+     "bpl0625"
+    ]
+   ],
+   "ket_luan": "6.200 tỷ là số ban lãnh đạo nêu tại ĐHĐCĐ 2026; 4.500 tỷ có thể là mức đầu tư ban đầu. Dùng 6.200 tỷ."
+  },
+  {
+   "chi_tieu": "Công suất nhà máy Phú Mỹ",
+   "cac_so": [
+    [
+     "1,3 triệu tấn/năm",
+     "Báo Pháp luật 04/2026",
+     "bpl0427"
+    ],
+    [
+     "1,2 triệu tấn/năm",
+     "CafeF 12/2026",
+     "cafef1209"
+    ],
+    [
+     "1,2 triệu tấn/năm",
+     "ACBS 04/2026",
+     "acbs0428"
+    ]
+   ],
+   "ket_luan": "Khi khánh thành, các nguồn ghi 1,2 triệu tấn; dùng số này."
+  },
+  {
+   "chi_tieu": "Sản lượng tiêu thụ 6T/2026",
+   "cac_so": [
+    [
+     "360.204 tấn",
+     "Báo cáo VDSC 10/2026",
+     "vdsc10"
+    ],
+    [
+     "khoảng 335.000 tấn",
+     "Bài VDSC trên 24HMoney 08/2026",
+     "hm0804"
+    ]
+   ],
+   "ket_luan": "Cùng nguồn VDSC nhưng lệch khoảng 25.000 tấn (mức tăng Q2 so với Q1 cũng khác: 29% và 54%). Dùng số chi tiết 360.204 tấn, chờ công ty công bố."
+  },
+  {
+   "chi_tieu": "Tổng tài sản 31/12/2025",
+   "cac_so": [
+    [
+     "16.493,9 tỷ",
+     "Báo cáo thường niên 2025",
+     "bctn25"
+    ],
+    [
+     "16.399,6 tỷ (suy ra)",
+     "Báo Pháp luật 10/2026",
+     "bpl1029"
+    ]
+   ],
+   "ket_luan": "Lệch khoảng 94 tỷ, gần đúng khoản điều chỉnh UBCK nêu; có thể số đầu năm đã được điều chỉnh hồi tố. Chưa kiểm được."
+  },
+  {
+   "chi_tieu": "LNST 6T/2026",
+   "cac_so": [
+    [
+     "hơn 124 tỷ (toàn công ty)",
+     "Stockbiz",
+     "stb0910"
+    ],
+    [
+     "126 tỷ (cổ đông mẹ)",
+     "VDSC",
+     "vdsc10"
+    ]
+   ],
+   "ket_luan": "Hai chỉ tiêu khác nhau; 251,8 − 127,66 = 124,1 tỷ khớp với số toàn công ty."
+  }
+ ],
+ "chua_co": [
+  "BCTC quý 3/2026 đầy đủ: LNTT quý 3, vốn chủ sở hữu và tiền mặt tại 30/09/2026 công bố trực tiếp.",
+  "Sản lượng tiêu thụ, xuất khẩu và nội địa quý 3 và 9 tháng 2026.",
+  "LNST 2025 sau điều chỉnh do chính công ty công bố.",
+  "Danh sách cổ đông lớn cập nhật 2026 (ngoài nhóm ông Hồ Minh Quang); số cổ phiếu ông Võ Hoàng Vũ còn nắm.",
+  "Tiến độ chào bán 124,6 triệu cổ phiếu và phát hành ESOP 6 triệu cổ phiếu.",
+  "Kết quả vụ điều tra chống bán phá giá tại Úc: hồ sơ công khai của cơ quan Úc (02/10/2026) cho thấy hạn báo cáo cuối dời sang 19/04/2027; chưa đưa vào nguồn vì chưa có loại nguồn cho cơ quan nhà nước nước ngoài.",
+  "Tình trạng thu hồi các khoản cho vay không tài sản đảm bảo, khoản 400 tỷ chuyển cho Phát Đạt (hạn 30/12/2026) và trái phiếu VinFast đáo hạn 10/2026.",
+  "Tên tiếng Việt chính thức của công ty con Nam Thành Phát."
+ ],
+ "rui_ro": [
+  {
+   "muc": "Phòng vệ thương mại tại Mỹ",
+   "noi_dung": "Mỹ áp thuế chống bán phá giá tạm thời 40–88% với tôn mạ Việt Nam từ 04/2025, đánh vào thị trường xuất khẩu lớn nhất; doanh thu xuất khẩu năm 2025 giảm khoảng một nửa.",
+   "nguon": [
+    "bpl0131"
+   ]
+  },
+  {
+   "muc": "Điều tra chống bán phá giá tại Úc và nguy cơ ở nước khác",
+   "noi_dung": "Úc khởi xướng điều tra thép mạ kẽm từ Việt Nam và Hàn Quốc ngày 30/04/2026, có tên NKG, biên độ bị cáo buộc tới 56%. Vietcap cảnh báo nguy cơ bị điều tra hoặc áp thuế tại Malaysia, Úc, Brazil trong 12–16 tháng.",
+   "nguon": [
+    "vdsc10",
+    "bpl1207"
+   ]
+  },
+  {
+   "muc": "Nợ vay và chi phí sau khi Phú Mỹ vận hành",
+   "noi_dung": "Nợ vay 111% vốn chủ, phần lớn ngắn hạn. Vietcap dự báo LNST 2027 giảm 37% do khấu hao tăng và lãi vay không còn được vốn hóa, trong khi nhà máy mới chỉ chạy khoảng 30% công suất năm 2027.",
+   "nguon": [
+    "bpl1029",
+    "bpl1207"
+   ]
+  },
+  {
+   "muc": "Cho vay không tài sản đảm bảo",
+   "noi_dung": "Tại 30/06/2026 công ty cho bên thứ ba vay hơn 800 tỷ (lãi 8–15%/năm, không tài sản đảm bảo) và chuyển 400 tỷ cho Phát Đạt theo thỏa thuận nguyên tắc. VDSC nêu rủi ro tín dụng với khoảng 1.206 tỷ cho vay và đầu tư mới.",
+   "nguon": [
+    "stb0903",
+    "vdsc10"
+   ]
+  },
+  {
+   "muc": "Chất lượng BCTC 2025",
+   "noi_dung": "UBCK kiểm tra chất lượng kiểm toán và kết luận hồ sơ kiểm toán BCTC 2025 không đạt yêu cầu: khoản chênh lệch 94 tỷ từ chuyển nhượng quyền thuê đất trong nội bộ tập đoàn chưa được loại trừ khi hợp nhất. VDSC ghi LNST cổ đông mẹ 2025 sau điều chỉnh còn 103 tỷ.",
+   "nguon": [
+    "vne0622",
+    "vdsc10",
+    "hm0804"
+   ]
+  },
+  {
+   "muc": "Cạnh tranh và dư cung trong nước",
+   "noi_dung": "Mảng tôn mạ trong nước dư cung, cạnh tranh tăng, có thêm dự án lớn như VinMetal; ACBS nêu việc đạt kế hoạch phụ thuộc nhiều vào nhà máy Phú Mỹ.",
+   "nguon": [
+    "acbs0428",
+    "bpl1207"
+   ]
+  },
+  {
+   "muc": "Giá nguyên liệu",
+   "noi_dung": "Giá thép cuộn cán nóng và than cốc tăng (than cốc tăng khoảng 25% từ đầu năm 2026); lợi nhuận một phần nhờ đánh giá lại hàng tồn kho khi giá thép tăng.",
+   "nguon": [
+    "vdsc10",
+    "tcct0519"
+   ]
+  },
+  {
+   "muc": "Kế hoạch tăng vốn",
+   "noi_dung": "Đợt chào bán 124,6 triệu cổ phiếu giá 12.000 đồng cần UBCK chấp thuận; giá cổ phiếu cuối 11/2026 thấp hơn giá chào bán nên việc huy động gặp khó.",
+   "nguon": [
+    "bpl0427",
+    "bpl1207"
+   ]
+  }
+ ],
+ "gioi_thieu": "Doanh nghiệp tôn mạ và ống thép ở Đông Nam Bộ, do ông Hồ Minh Quang làm Chủ tịch HĐQT và là cổ đông lớn nhất (15,87%); nhóm ông Quang cùng hai con nắm 19,12% (12/2026). Năm 2025 tiêu thụ 781.506 tấn, doanh thu thuần 14.808 tỷ đồng (−28%), LNST 197 tỷ đồng; doanh thu nội địa lần đầu vượt xuất khẩu. 9 tháng 2026 doanh thu 12.883,6 tỷ đồng (+10,4%), LNST 251,8 tỷ đồng (+124,4%). Nhà máy Tôn Nam Kim Phú Mỹ (công ty con 100%) khánh thành 21/11/2026; nợ vay 8.635 tỷ đồng (30/09/2026), bằng 111% vốn chủ. Xuất khẩu chịu nhiều vụ phòng vệ thương mại (Mỹ, Úc).",
+ "kiem_soat": {
+  "nhom": [
+   "quang",
+   "phat",
+   "nhi"
+  ],
+  "ten_nhom": "Ông Hồ Minh Quang và hai con",
+  "chu_thich_co_dong": "Ông Quang theo báo cáo thường niên 2025; hai con theo các thông báo giao dịch 04/2026 và 12/2026.",
+  "nguon_co_dong": [
+   "bctn25",
+   "idx0428",
+   "bpl1211"
+  ],
+  "ghi_chu": "Báo Pháp luật (12/2026) ghi nhóm cổ đông liên quan gia đình Chủ tịch nắm 19,12% vốn, khớp với 15,87% + 2,23% + 1,02%. Ngoài ông Quang, nguồn đã đọc không nêu cổ đông lớn trên 5%; VDSC (10/2026) ghi tỷ lệ tự do chuyển nhượng 80%, nước ngoài 4,7%.",
+  "nguon": [
+   "bpl1211",
+   "vdsc10"
+  ]
+ },
+ "no_vay": {
+  "tieu_de": "Nợ vay",
+  "chu_thich": "Nợ vay tăng theo tiến độ dự án Phú Mỹ: 6.866 tỷ đầu năm lên 8.635 tỷ tại 30/09/2026, bằng 111% vốn chủ; khoảng 72% là vay ngắn hạn. Khi nhà máy vận hành, lãi vay không còn được vốn hóa. Nguồn đã đọc không nêu trái phiếu NKG phát hành.",
+  "co_cau": {
+   "ky": "30/09/2026",
+   "chu_thich": "Theo BCTC quý do báo chí và báo cáo thường niên thuật lại.",
+   "nguon": [
+    "bpl1029",
+    "bctn25",
+    "stb0910",
+    "vdsc10"
+   ],
+   "dong": [
+    [
+     "Vay ngắn hạn 30/09/2026",
+     "6.213,9 tỷ",
+     [
+      "bpl1029"
+     ],
+     "cao",
+     true
+    ],
+    [
+     "Vay dài hạn 30/09/2026",
+     "2.421,1 tỷ",
+     [
+      "bpl1029"
+     ],
+     "cao",
+     false
+    ],
+    [
+     "Tổng nợ vay 30/09/2026",
+     "8.635 tỷ, +25,7% từ đầu năm; 111% vốn chủ",
+     [
+      "bpl1029"
+     ],
+     "cao",
+     true
+    ],
+    [
+     "Vay 30/06/2026",
+     "ngắn hạn khoảng 6.200 tỷ, dài hạn khoảng 2.300 tỷ; nợ vay/vốn chủ 140% (VDSC)",
+     [
+      "stb0910",
+      "vdsc10"
+     ],
+     "trung_binh",
+     false
+    ],
+    [
+     "Vay 31/12/2025",
+     "ngắn hạn 4.600 tỷ, dài hạn 2.266 tỷ",
+     [
+      "bctn25"
+     ],
+     "cao",
+     false
+    ],
+    [
+     "Chi phí lãi vay Q2/2026",
+     "67 tỷ, +42% so với quý trước",
+     [
+      "vdsc10"
+     ],
+     "cao",
+     false
+    ]
+   ],
+   "ghi": "Hai nguồn lệch về tỷ lệ nợ vay/vốn chủ (111% tại 30/09 theo Báo Pháp luật, 140% tại 30/06 theo VDSC); có thể khác cách tính."
+  }
+ }
+}

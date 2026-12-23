@@ -695,93 +695,83 @@
   },
   {
    "ma": "BHN",
-   "ten": "Hanoi Beer Alcohol and Beverage JSC",
-   "nganh": "",
+   "ten": "Tổng Công ty Cổ phần Bia - Rượu - Nước giải khát Hà Nội",
+   "nganh": "Đồ uống",
    "ro": "Top 100 vốn hóa HOSE",
-   "tep": null,
-   "thu_tu": 62,
-   "ten_tam": true
+   "tep": "bhn.json",
+   "thu_tu": 62
   },
   {
    "ma": "TMS",
-   "ten": "Transimex Saigon Corp",
-   "nganh": "",
+   "ten": "CTCP Transimex",
+   "nganh": "Logistics, cảng, kho bãi",
    "ro": "Top 100 vốn hóa HOSE",
-   "tep": null,
-   "thu_tu": 63,
-   "ten_tam": true
+   "tep": "tms.json",
+   "thu_tu": 63
   },
   {
    "ma": "CTS",
-   "ten": "VietinBank Securities JSC",
-   "nganh": "",
+   "ten": "CTCP Chứng khoán VietinBank",
+   "nganh": "Chứng khoán",
    "ro": "Top 100 vốn hóa HOSE",
-   "tep": null,
-   "thu_tu": 64,
-   "ten_tam": true
+   "tep": "cts.json",
+   "thu_tu": 64
   },
   {
    "ma": "HNG",
-   "ten": "Hoang Anh Gia Lai Agricultural JSC",
-   "nganh": "",
+   "ten": "CTCP Nông nghiệp Quốc tế Hoàng Anh Gia Lai",
+   "nganh": "Nông nghiệp (trái cây, cao su, bò)",
    "ro": "Top 100 vốn hóa HOSE",
-   "tep": null,
-   "thu_tu": 65,
-   "ten_tam": true
+   "tep": "hng.json",
+   "thu_tu": 65
   },
   {
    "ma": "TLG",
-   "ten": "Thien Long Group Corp",
-   "nganh": "",
+   "ten": "CTCP Tập đoàn Thiên Long",
+   "nganh": "Văn phòng phẩm",
    "ro": "Top 100 vốn hóa HOSE",
-   "tep": null,
-   "thu_tu": 66,
-   "ten_tam": true
+   "tep": "tlg.json",
+   "thu_tu": 66
   },
   {
    "ma": "CMG",
-   "ten": "CMC Corp",
-   "nganh": "",
+   "ten": "CTCP Tập đoàn Công nghệ CMC",
+   "nganh": "Công nghệ thông tin, viễn thông",
    "ro": "Top 100 vốn hóa HOSE",
-   "tep": null,
-   "thu_tu": 67,
-   "ten_tam": true
+   "tep": "cmg.json",
+   "thu_tu": 67
   },
   {
    "ma": "HHV",
-   "ten": "Deo Ca Traffic Infrastructure Investment JSC",
-   "nganh": "",
+   "ten": "CTCP Đầu tư Hạ tầng Giao thông Đèo Cả",
+   "nganh": "Hạ tầng giao thông, BOT",
    "ro": "Top 100 vốn hóa HOSE",
-   "tep": null,
-   "thu_tu": 68,
-   "ten_tam": true
+   "tep": "hhv.json",
+   "thu_tu": 68
   },
   {
    "ma": "HNA",
-   "ten": "Hua Na Hydropower JSC",
-   "nganh": "",
+   "ten": "CTCP Thủy điện Hủa Na",
+   "nganh": "Thủy điện",
    "ro": "Top 100 vốn hóa HOSE",
-   "tep": null,
-   "thu_tu": 69,
-   "ten_tam": true
+   "tep": "hna.json",
+   "thu_tu": 69
   },
   {
    "ma": "NKG",
-   "ten": "Nam Kim Steel JSC",
-   "nganh": "",
+   "ten": "CTCP Thép Nam Kim",
+   "nganh": "Thép, tôn mạ",
    "ro": "Top 100 vốn hóa HOSE",
-   "tep": null,
-   "thu_tu": 70,
-   "ten_tam": true
+   "tep": "nkg.json",
+   "thu_tu": 70
   },
   {
    "ma": "ANV",
-   "ten": "Nam Viet Corp",
-   "nganh": "",
+   "ten": "CTCP Nam Việt",
+   "nganh": "Thủy sản",
    "ro": "Top 100 vốn hóa HOSE",
-   "tep": null,
-   "thu_tu": 71,
-   "ten_tam": true
+   "tep": "anv.json",
+   "thu_tu": 71
   },
   {
    "ma": "VSC",

@@ -1,0 +1,2177 @@
+{
+ "phien_ban": "2026-12-23",
+ "ten": "CTCP Tập đoàn Thiên Long",
+ "ma": "TLG",
+ "san": "HOSE",
+ "luu_y": "Chỉ dùng thông tin đã công bố công khai. Không phải khuyến nghị đầu tư.",
+ "nguon": {
+  "cafef1215": {
+   "ten": "CafeF — Doanh nghiệp Nhật gom mạnh cổ phiếu, Tập đoàn Thiên Long nói gì?",
+   "ngay": "15/12/2026",
+   "url": "https://cafef.vn/doanh-nghiep-nhat-gom-manh-co-phieu-tap-doan-thien-long-noi-gi-188261215165034097.chn",
+   "loai": "Báo chí"
+  },
+  "bpl1209": {
+   "ten": "Báo Pháp luật — Công ty con của Kokuyo chi khoảng 1.323 tỷ đồng chào mua công khai cổ phiếu Thiên Long (TLG)",
+   "ngay": "09/12/2026",
+   "url": "https://doanhnhan.baophapluat.vn/cong-ty-con-cua-kokuyo-chi-khoang-1-323-ty-dong-chao-mua-cong-khai-co-phieu-thien-long-tlg.html",
+   "loai": "Báo chí"
+  },
+  "nqs1208": {
+   "ten": "Người Quan sát — Người Nhật tiếp quản đế chế bút bi Thiên Long",
+   "ngay": "08/12/2026",
+   "url": "https://nguoiquansat.vn/nguoi-nhat-tiep-quan-de-che-but-bi-thien-long-332326.html",
+   "loai": "Báo chí"
+  },
+  "vnb1202": {
+   "ten": "VnBusiness — Kokuyo tiến sâu vào bộ máy quản trị Thiên Long sau thương vụ nghìn tỷ",
+   "ngay": "02/12/2026",
+   "url": "https://vnbusiness.vn/kokuyo-tien-sau-vao-bo-may-quan-tri-thien-long-sau-thuong-vu-nghin-ty.html",
+   "loai": "Báo chí"
+  },
+  "bpl1201": {
+   "ten": "Báo Pháp luật — Tập đoàn Thiên Long (TLG) trình cổ đông bầu bổ sung 5 ứng viên Nhật Bản vào HĐQT sau thương vụ chuyển nhượng cho Kokuyo",
+   "ngay": "01/12/2026",
+   "url": "https://doanhnhan.baophapluat.vn/tap-doan-thien-long-tlg-trinh-co-dong-bau-bo-sung-5-ung-vien-nhat-ban-vao-hoi-dong-quan-tri-sau-thuong-vu-chuyen-nhuong-cho-kokuyo.html",
+   "loai": "Báo chí"
+  },
+  "bpl1107": {
+   "ten": "Báo Pháp luật — Kokuyo hoàn tất thâu tóm công ty con của Thiên Long, gián tiếp nắm 46,82% vốn TLG",
+   "ngay": "07/11/2026",
+   "url": "https://doanhnhan.baophapluat.vn/kokuyo-hoan-tat-thau-tom-cong-ty-con-cua-thien-long-gian-tiep-nam-46-82-von-tlg.md",
+   "loai": "Báo chí"
+  },
+  "cafef1107": {
+   "ten": "CafeF — Tập đoàn Thiên Long \"bán mình\"",
+   "ngay": "07/11/2026",
+   "url": "https://cafef.vn/tap-doan-thien-long-ban-minh-188261107124814998.chn",
+   "loai": "Báo chí"
+  },
+  "bpl1106": {
+   "ten": "Báo Pháp luật — Tập đoàn Thiên Long (TLG): Chủ tịch Cô Gia Thọ cùng người thân đồng loạt rút khỏi HĐQT, lợi nhuận 9 tháng vượt 420 tỷ đồng",
+   "ngay": "06/11/2026",
+   "url": "https://doanhnhan.baophapluat.vn/tap-doan-thien-long-tlg-chu-tich-co-gia-tho-cung-nguoi-than-dong-loat-rut-khoi-hdqt-loi-nhuan-9-thang-vuot-420-ty-dong.html",
+   "loai": "Báo chí"
+  },
+  "cafef1106": {
+   "ten": "CafeF — Chủ tịch Tập đoàn Thiên Long xin từ nhiệm",
+   "ngay": "06/11/2026",
+   "url": "https://cafef.vn/chu-tich-tap-doan-thien-long-xin-tu-nhiem-188261106154149272.chn",
+   "loai": "Báo chí"
+  },
+  "bpl1001": {
+   "ten": "Báo Pháp luật — Tập đoàn Thiên Long (TLG) chuẩn bị sáp nhập, Kokuyo rót 4.460 tỷ đồng vào pháp nhân trung gian",
+   "ngay": "01/10/2026",
+   "url": "https://doanhnhan.baophapluat.vn/tap-doan-thien-long-tlg-chuan-bi-sap-nhap-kokuyo-rot-4-460-ty-dong-vao-phap-nhan-trung-gian.html",
+   "loai": "Báo chí"
+  },
+  "sb0808": {
+   "ten": "Stockbiz — TLG: \"Vua bút bi\" Thiên Long báo lãi hơn 315 tỷ đồng sau nửa đầu năm 2026",
+   "ngay": "08/08/2026",
+   "url": "https://stockbiz.vn/tin-tuc/tlg-vua-but-bi-thien-long-bao-lai-hon-315-ty-dong-sau-nua-dau-nam-2026/41349448",
+   "loai": "Tổng hợp thị trường"
+  },
+  "h24_0731": {
+   "ten": "24HMoney — TLG chịu sức ép kép từ chi phí và M&A",
+   "ngay": "31/07/2026",
+   "url": "https://24hmoney.vn/news/tlg-chiu-suc-ep-kep-tu-chi-phi-va-m-a-c1a2814837.html",
+   "loai": "Tổng hợp thị trường"
+  },
+  "bpl0702": {
+   "ten": "Báo Pháp luật — Tập đoàn Thiên Long (TLG): doanh thu tăng 24% sau 5 tháng, dự chi hơn 96 tỷ đồng tiền cổ tức",
+   "ngay": "02/07/2026",
+   "url": "https://doanhnhan.baophapluat.vn/tap-doan-thien-long-tlg-doanh-thu-tang-24-sau-5-thang-du-chi-hon-96-ty-dong-tien-co-tuc.html",
+   "loai": "Báo chí"
+  },
+  "acbs0601": {
+   "ten": "Chứng khoán ACBS — Báo cáo cập nhật TLG",
+   "ngay": "01/06/2026",
+   "url": "https://acbs.com.vn/acbsmedia/2026/06/TLG-by-ACBS_Update-_01.06.2026-VN.pdf",
+   "loai": "Công ty chứng khoán"
+  },
+  "bctcq1": {
+   "ten": "TLG — Báo cáo tài chính hợp nhất quý 1/2026 (bản lưu trên Vietstock)",
+   "ngay": "24/04/2026",
+   "url": "https://static2.vietstock.vn/data/HOSE/2026/BCTC/VN/QUY%201/TLG_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+   "loai": "Doanh nghiệp tự công bố"
+  },
+  "bpl0422": {
+   "ten": "Báo Pháp luật — ĐHĐCĐ 2026 Thiên Long (TLG): doanh thu quý 1 cán mốc lịch sử 1.000 tỷ, Chủ tịch trải lòng quyết định bán \"đứa con tinh thần\" cho đối tác Nhật Bản",
+   "ngay": "22/04/2026",
+   "url": "https://doanhnhan.baophapluat.vn/dhdcd-2026-thien-long-tlg-doanh-thu-quy-1-can-moc-lich-su-1-000-ty-chu-tich-trai-long-quyet-dinh-ban-dua-con-tinh-than-cho-doi-tac-nhat-ban.html",
+   "loai": "Báo chí"
+  },
+  "bpl0403": {
+   "ten": "Báo Pháp luật — Tập đoàn Thiên Long (TLG) đặt mục tiêu lợi nhuận 2026 đi ngang, ưu tiên giữ thị phần trước áp lực chi phí",
+   "ngay": "03/04/2026",
+   "url": "https://doanhnhan.baophapluat.vn/tap-doan-thien-long-tlg-dat-muc-tieu-loi-nhuan-2026-di-ngang-uu-tien-giu-thi-phan-truoc-ap-luc-chi-phi.html",
+   "loai": "Báo chí"
+  },
+  "bpl0227": {
+   "ten": "Báo Pháp luật — Cổ đông của Tập đoàn Thiên Long (TLG) sắp nhận được hơn 241 tỷ đồng tiền trả cổ tức",
+   "ngay": "27/02/2026",
+   "url": "https://doanhnhan.baophapluat.vn/co-dong-cua-tap-doan-thien-long-tlg-sap-nhan-duoc-hon-241-ty-dong-tien-tra-co-tuc.html",
+   "loai": "Báo chí"
+  },
+  "vnb0206": {
+   "ten": "VnBusiness — \"Vua bút bi\" bị phạt thuế trước khi về tay người Nhật",
+   "ngay": "06/02/2026",
+   "url": "https://vnbusiness.vn/vua-but-bi-bi-phat-thue-truoc-khi-ve-tay-nguoi-nhat.html",
+   "loai": "Báo chí"
+  },
+  "ndt1205": {
+   "ten": "Nhà đầu tư — Đại gia Nhật Bản muốn thâu tóm bút bi Thiên Long là ai?",
+   "ngay": "05/12/2025",
+   "url": "https://nhadautu.vn/dai-gia-nhat-ban-muon-thau-tom-but-bi-thien-long-la-ai-d101278.html",
+   "loai": "Báo chí"
+  },
+  "tt1204": {
+   "ten": "Tuổi Trẻ — Tình hình kinh doanh của bút bi Thiên Long trước tin về tay tập đoàn Nhật",
+   "ngay": "04/12/2025",
+   "url": "https://tuoitre.vn/tinh-hinh-kinh-doanh-cua-but-bi-thien-long-truoc-tin-ve-tay-tap-doan-nhat-2025120419244632.htm",
+   "loai": "Báo chí"
+  }
+ },
+ "thuc_the": [
+  {
+   "id": "tlg",
+   "ten": "CTCP Tập đoàn Thiên Long",
+   "loai": "cong_ty",
+   "ma": "TLG",
+   "san": "HOSE",
+   "nganh": "Văn phòng phẩm",
+   "ngan": "Thiên Long (TLG)",
+   "trungtam": true,
+   "mo_ta": "Hơn 96,5 triệu cổ phiếu lưu hành (07/2026). Tổng tài sản khoảng 3.790 tỷ đồng, vốn chủ 2.545,2 tỷ đồng (30/06/2026)."
+  },
+  {
+   "id": "kokuyo",
+   "ten": "Kokuyo Co., Ltd.",
+   "loai": "cong_ty",
+   "ngan": "Kokuyo",
+   "nuoc_ngoai": true,
+   "vai": "Tập đoàn mẹ mới (Nhật Bản)",
+   "mo_ta": "Thành lập năm 1901 tại Osaka, niêm yết ở Tokyo năm 1966; văn phòng phẩm và nội thất văn phòng."
+  },
+  {
+   "id": "synergy",
+   "ten": "Synergy Investing Asia Pte. Ltd.",
+   "loai": "holding",
+   "ngan": "Synergy Investing Asia",
+   "nuoc_ngoai": true,
+   "vai": "Pháp nhân trung gian của Kokuyo (Singapore)"
+  },
+  {
+   "id": "tlat",
+   "ten": "CTCP Đầu tư Thiên Long An Thịnh",
+   "loai": "holding",
+   "ngan": "Thiên Long An Thịnh",
+   "vai": "Cổ đông lớn nhất"
+  },
+  {
+   "id": "tho",
+   "ten": "Cô Gia Thọ",
+   "loai": "ca_nhan",
+   "vai": "Nhà sáng lập; Chủ tịch HĐQT"
+  },
+  {
+   "id": "nguyet",
+   "ten": "Cô Cẩm Nguyệt",
+   "loai": "ca_nhan",
+   "vai": "Thành viên HĐQT",
+   "an_vai": true
+  },
+  {
+   "id": "nguyen",
+   "ten": "Cô Trần Cơ Nguyên",
+   "loai": "ca_nhan",
+   "vai": "Thành viên HĐQT",
+   "an_vai": true
+  },
+  {
+   "id": "dinh",
+   "ten": "Cô Trần Dinh Dinh",
+   "loai": "ca_nhan",
+   "vai": "Thành viên HĐQT",
+   "an_vai": true
+  },
+  {
+   "id": "tam",
+   "ten": "Nguyễn Đình Tâm",
+   "loai": "ca_nhan",
+   "vai": "Thành viên HĐQT; nguyên Tổng Giám đốc",
+   "an_vai": true
+  },
+  {
+   "id": "nga",
+   "ten": "Trần Phương Nga",
+   "loai": "ca_nhan",
+   "vai": "Thành viên HĐQT kiêm Tổng Giám đốc"
+  },
+  {
+   "id": "thanh",
+   "ten": "Lê Trung Thành",
+   "loai": "ca_nhan",
+   "vai": "Thành viên HĐQT độc lập",
+   "an_vai": true
+  },
+  {
+   "id": "trinh",
+   "ten": "Tiêu Yến Trinh",
+   "loai": "ca_nhan",
+   "vai": "Thành viên HĐQT độc lập",
+   "an_vai": true
+  },
+  {
+   "id": "tuan",
+   "ten": "Phạm Ngọc Tuấn",
+   "loai": "ca_nhan",
+   "vai": "Thành viên HĐQT độc lập",
+   "an_vai": true
+  },
+  {
+   "id": "inoue",
+   "ten": "Inoue Masaharu",
+   "loai": "ca_nhan",
+   "nuoc_ngoai": true,
+   "vai": "Thành viên HĐQT mới do Kokuyo đề cử",
+   "an_vai": true
+  },
+  {
+   "id": "longthanh",
+   "ten": "Công ty TNHH SX-TM Thiên Long Long Thành",
+   "loai": "cong_ty",
+   "ngan": "Thiên Long Long Thành",
+   "vai": "Công ty con (Đồng Nai)"
+  },
+  {
+   "id": "hoancau",
+   "ten": "Công ty TNHH MTV TM-DV Thiên Long Hoàn Cầu",
+   "loai": "cong_ty",
+   "ngan": "Thiên Long Hoàn Cầu",
+   "vai": "Công ty con"
+  },
+  {
+   "id": "namtl",
+   "ten": "Công ty TNHH SX-TM Nam Thiên Long",
+   "loai": "cong_ty",
+   "ngan": "Nam Thiên Long",
+   "vai": "Công ty con"
+  },
+  {
+   "id": "tanluc",
+   "ten": "Công ty TNHH MTV TM-DV Tân Lực Miền Nam",
+   "loai": "cong_ty",
+   "ngan": "Tân Lực Miền Nam",
+   "vai": "Công ty con"
+  },
+  {
+   "id": "flex",
+   "ten": "Flexoffice Pte. Ltd.",
+   "loai": "cong_ty",
+   "ngan": "Flexoffice",
+   "nuoc_ngoai": true,
+   "vai": "Công ty con (Singapore)"
+  },
+  {
+   "id": "icco",
+   "ten": "ICCO Marketing (M) Sdn. Bhd.",
+   "loai": "cong_ty",
+   "ngan": "ICCO Marketing",
+   "nuoc_ngoai": true,
+   "vai": "Công ty con gián tiếp (Malaysia)"
+  },
+  {
+   "id": "pega",
+   "ten": "CTCP Pega Holdings",
+   "loai": "cong_ty",
+   "ngan": "Pega Holdings",
+   "vai": "Công ty liên kết"
+  },
+  {
+   "id": "phuongnam",
+   "ten": "CTCP Văn hóa Phương Nam",
+   "loai": "cong_ty",
+   "ngan": "Văn hóa Phương Nam",
+   "vai": "Công ty liên kết"
+  }
+ ],
+ "quan_he": [
+  {
+   "tu": "kokuyo",
+   "den": "synergy",
+   "loai": "so_huu",
+   "ty_le": 100,
+   "ngay": "01/10/2026",
+   "nguon": [
+    "bpl1001"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Thành lập 15/12/2025 tại Singapore; Kokuyo rót 28 tỷ yên (khoảng 4.460 tỷ đồng) để pháp nhân này mua tới 65% TLG."
+  },
+  {
+   "tu": "synergy",
+   "den": "tlat",
+   "loai": "so_huu",
+   "ty_le": 100,
+   "ngay": "06/11/2026",
+   "nguon": [
+    "bpl1107",
+    "nqs1208",
+    "bpl1001"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Các bài ghi Kokuyo nhận 100% Thiên Long An Thịnh ngày 06/11/2026; việc mua qua Synergy suy từ cấu trúc hai bước Báo Pháp luật nêu 01/10/2026, chưa thấy công bố ghi rõ pháp nhân đứng tên."
+  },
+  {
+   "tu": "tlat",
+   "den": "tlg",
+   "loai": "so_huu",
+   "ty_le": 46.82,
+   "ngay": "06/11/2026",
+   "nguon": [
+    "bpl1201",
+    "bpl1107",
+    "vnb1202"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Khoảng 45,19 triệu cổ phiếu. Đã là cổ đông lớn nhất trước thương vụ (46,82% tại 31/12/2025)."
+  },
+  {
+   "tu": "tho",
+   "den": "tlg",
+   "loai": "so_huu",
+   "ty_le": 6.6,
+   "ngay": "01/06/2026",
+   "nguon": [
+    "acbs0601",
+    "tt1204"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "ACBS ghi 6,6%; Tuổi Trẻ 12/2025 ghi 6,27%. Xem đối chiếu."
+  },
+  {
+   "tu": "synergy",
+   "den": "tlg",
+   "loai": "kinh_doanh",
+   "ty_le": null,
+   "ngay": "09/12/2026",
+   "nguon": [
+    "bpl1209",
+    "cafef1215"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Đăng ký chào mua công khai 17,56 triệu cổ phiếu (18,19%) giá 75.327 đồng/cp, khoảng 1.323 tỷ đồng; nếu mua đủ, Kokuyo nắm 65,01%. Chưa có kết quả."
+  },
+  {
+   "tu": "tho",
+   "den": "tlat",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "04/12/2025",
+   "nguon": [
+    "tt1204"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Đại diện theo pháp luật, Chủ tịch HĐQT kiêm Tổng Giám đốc (trước khi bán cho Kokuyo)"
+  },
+  {
+   "tu": "tho",
+   "den": "tlg",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "07/12/2026",
+   "nguon": [
+    "bpl1106",
+    "nqs1208"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Chủ tịch HĐQT đến 31/12/2026; sau đó làm Chủ tịch Danh dự 3 năm, không có quyền biểu quyết"
+  },
+  {
+   "tu": "nguyet",
+   "den": "tlg",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "07/12/2026",
+   "nguon": [
+    "bpl1106",
+    "nqs1208"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Thành viên HĐQT; từ nhiệm từ 01/01/2027"
+  },
+  {
+   "tu": "nguyen",
+   "den": "tlg",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "07/12/2026",
+   "nguon": [
+    "bpl1106",
+    "nqs1208"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Thành viên HĐQT; từ nhiệm từ 01/01/2027"
+  },
+  {
+   "tu": "dinh",
+   "den": "tlg",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "07/12/2026",
+   "nguon": [
+    "bpl1106",
+    "nqs1208"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Thành viên HĐQT; từ nhiệm từ 01/01/2027"
+  },
+  {
+   "tu": "tam",
+   "den": "tlg",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "07/12/2026",
+   "nguon": [
+    "bpl1106",
+    "cafef1106",
+    "cafef1215"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Thành viên HĐQT, nguyên Tổng Giám đốc; từ nhiệm từ 01/01/2027"
+  },
+  {
+   "tu": "nguyet",
+   "den": "tho",
+   "loai": "gia_dinh",
+   "ty_le": null,
+   "ngay": "06/11/2026",
+   "nguon": [
+    "bpl1106",
+    "cafef1106"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Em gái ông Cô Gia Thọ"
+  },
+  {
+   "tu": "nguyen",
+   "den": "tho",
+   "loai": "gia_dinh",
+   "ty_le": null,
+   "ngay": "06/11/2026",
+   "nguon": [
+    "bpl1106",
+    "cafef1106"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Con trai ông Cô Gia Thọ"
+  },
+  {
+   "tu": "dinh",
+   "den": "tho",
+   "loai": "gia_dinh",
+   "ty_le": null,
+   "ngay": "06/11/2026",
+   "nguon": [
+    "bpl1106",
+    "cafef1106"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Con gái ông Cô Gia Thọ"
+  },
+  {
+   "tu": "nga",
+   "den": "tlg",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "02/12/2026",
+   "nguon": [
+    "vnb1202",
+    "bpl0422",
+    "bctcq1"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Thành viên HĐQT kiêm Tổng Giám đốc; ở lại HĐQT sau 01/01/2027"
+  },
+  {
+   "tu": "thanh",
+   "den": "tlg",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "02/12/2026",
+   "nguon": [
+    "vnb1202"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Thành viên HĐQT độc lập"
+  },
+  {
+   "tu": "trinh",
+   "den": "tlg",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "02/12/2026",
+   "nguon": [
+    "vnb1202"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Thành viên HĐQT độc lập"
+  },
+  {
+   "tu": "tuan",
+   "den": "tlg",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "02/12/2026",
+   "nguon": [
+    "vnb1202"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Thành viên HĐQT độc lập"
+  },
+  {
+   "tu": "inoue",
+   "den": "tlg",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "07/12/2026",
+   "nguon": [
+    "bpl1201",
+    "nqs1208"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Nguyên Chủ tịch Kokuyo Commerce (Shanghai). Cùng được bầu: Konishi Katsuyuki, Iguchi Takeo, Yamamoto Kazuaki, Suzuki Takako; 5 người không sở hữu cổ phiếu TLG (tự khai 18/11/2026).",
+   "chuc": "Thành viên HĐQT từ 01/01/2027 (do Kokuyo đề cử)"
+  },
+  {
+   "tu": "inoue",
+   "den": "kokuyo",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "01/12/2026",
+   "nguon": [
+    "bpl1201"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Nguyên lãnh đạo các công ty thuộc Kokuyo (Kokuyo Commerce Shanghai, Kokuyo Camlin)"
+  },
+  {
+   "tu": "tlg",
+   "den": "longthanh",
+   "loai": "so_huu",
+   "ty_le": 100,
+   "ngay": "31/03/2026",
+   "nguon": [
+    "bctcq1"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Công ty con trực tiếp theo thuyết minh BCTC hợp nhất quý 1/2026."
+  },
+  {
+   "tu": "tlg",
+   "den": "hoancau",
+   "loai": "so_huu",
+   "ty_le": 100,
+   "ngay": "31/03/2026",
+   "nguon": [
+    "bctcq1"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Công ty con trực tiếp theo thuyết minh BCTC hợp nhất quý 1/2026."
+  },
+  {
+   "tu": "tlg",
+   "den": "namtl",
+   "loai": "so_huu",
+   "ty_le": 100,
+   "ngay": "31/03/2026",
+   "nguon": [
+    "bctcq1"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Công ty con trực tiếp theo thuyết minh BCTC hợp nhất quý 1/2026."
+  },
+  {
+   "tu": "tlg",
+   "den": "tanluc",
+   "loai": "so_huu",
+   "ty_le": 100,
+   "ngay": "31/03/2026",
+   "nguon": [
+    "bctcq1"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Công ty con trực tiếp theo thuyết minh BCTC hợp nhất quý 1/2026."
+  },
+  {
+   "tu": "tlg",
+   "den": "flex",
+   "loai": "so_huu",
+   "ty_le": 100,
+   "ngay": "31/03/2026",
+   "nguon": [
+    "bctcq1"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Công ty con trực tiếp theo thuyết minh BCTC hợp nhất quý 1/2026."
+  },
+  {
+   "tu": "tlg",
+   "den": "icco",
+   "loai": "so_huu",
+   "ty_le": 60,
+   "ngay": "31/03/2026",
+   "nguon": [
+    "bctcq1"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Sở hữu gián tiếp qua công ty con; bản đọc không ghi rõ công ty con trung gian."
+  },
+  {
+   "tu": "tlg",
+   "den": "pega",
+   "loai": "so_huu",
+   "ty_le": 40,
+   "ngay": "31/03/2026",
+   "nguon": [
+    "bctcq1",
+    "vnb0206"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "4 triệu cổ phiếu; đang tìm đối tác chuyển nhượng toàn bộ, giá không thấp hơn 35 tỷ đồng."
+  },
+  {
+   "tu": "tanluc",
+   "den": "phuongnam",
+   "loai": "so_huu",
+   "ty_le": 49.49,
+   "ngay": "31/03/2026",
+   "nguon": [
+    "bctcq1",
+    "vnb0206"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Tân Lực Miền Nam nắm từ 06/2025; đang tìm đối tác chuyển nhượng."
+  }
+ ],
+ "tai_chinh": {
+  "chinh": [
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 3621,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1106",
+     "cafef1106"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+11,9%; hợp nhất",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 422,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1106",
+     "cafef1106"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+11,8%; biên lãi ròng 11,7%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 3790,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "sb0808"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"; +6,2% từ đầu năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vốn chủ sở hữu",
+    "gia_tri": 2545.2,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "sb0808"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+0,9% từ đầu năm",
+    "cach_tinh": ""
+   }
+  ],
+  "quy": [
+   {
+    "ky": "Q1/2025",
+    "gia_tri": 794.4,
+    "nguon": [
+     "bctcq1"
+    ]
+   },
+   {
+    "ky": "Q3/2025",
+    "gia_tri": 1184,
+    "nguon": [
+     "tt1204"
+    ],
+    "ghi": "+32%; Nhà đầu tư ghi 1.190 tỷ"
+   },
+   {
+    "ky": "Q4/2025",
+    "gia_tri": 949.1,
+    "nguon": [
+     "bpl0227"
+    ],
+    "ghi": "+12,1%"
+   },
+   {
+    "ky": "Q1/2026",
+    "gia_tri": 1000.1,
+    "nguon": [
+     "bctcq1"
+    ],
+    "ghi": "+25,9%"
+   },
+   {
+    "ky": "Q2/2026",
+    "gia_tri": 1354.4,
+    "nguon": [
+     "sb0808"
+    ],
+    "ghi": "+8,7%"
+   },
+   {
+    "ky": "Q3/2026",
+    "gia_tri": 1268,
+    "nguon": [
+     "bpl1106",
+     "cafef1106"
+    ],
+    "ghi": "+7,0%"
+   }
+  ],
+  "kqkd": [
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 1268,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1106",
+     "cafef1106"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+7,0% (thêm 83 tỷ)",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 107,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1106",
+     "cafef1106"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+41,1% (thêm 31 tỷ)",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 3621,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1106",
+     "cafef1106"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+11,9%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 422,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1106",
+     "cafef1106"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+11,8%; tiêu đề bài ghi \"vượt 420 tỷ\"",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 2354.5,
+    "don_vi": "tỷ đồng",
+    "ky": "6T/2026",
+    "nguon": [
+     "sb0808",
+     "h24_0731"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+15,4%; khoảng 53,5% kế hoạch",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 315.3,
+    "don_vi": "tỷ đồng",
+    "ky": "6T/2026",
+    "nguon": [
+     "sb0808",
+     "h24_0731"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+5%; khoảng 71,7% kế hoạch; BCTC quý 2, bài không nêu đã soát xét",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chi phí bán hàng và quản lý",
+    "gia_tri": 759,
+    "don_vi": "tỷ đồng",
+    "ky": "6T/2026",
+    "nguon": [
+     "h24_0731"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+17%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chi phí tài chính",
+    "gia_tri": 28,
+    "don_vi": "tỷ đồng",
+    "ky": "6T/2026",
+    "nguon": [
+     "h24_0731"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+61%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 1354.4,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "sb0808"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+8,7%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận gộp",
+    "gia_tri": 684.3,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "sb0808",
+     "h24_0731"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+2%; biên gộp từ 53,8% xuống 50,5%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chi phí bán hàng",
+    "gia_tri": 342.1,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "sb0808"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+5,3%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chi phí quản lý doanh nghiệp",
+    "gia_tri": 82,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "sb0808"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"; gần như đi ngang",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận thuần từ hoạt động kinh doanh",
+    "gia_tri": 253.1,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "sb0808"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−7,5%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 199.3,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "sb0808"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−10,2%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 1000.1,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1/2026",
+    "nguon": [
+     "bctcq1",
+     "acbs0601"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+25,9%; lần đầu vượt 1.000 tỷ một quý",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Giá vốn hàng bán",
+    "gia_tri": 518.5,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1/2026",
+    "nguon": [
+     "bctcq1"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Cùng kỳ 454,8 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận gộp",
+    "gia_tri": 481.6,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1/2026",
+    "nguon": [
+     "bctcq1"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Cùng kỳ 339,7 tỷ; biên gộp 48,2% (cùng kỳ 42,8%)",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu tài chính",
+    "gia_tri": 10.3,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1/2026",
+    "nguon": [
+     "bctcq1"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chi phí tài chính",
+    "gia_tri": 13.1,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1/2026",
+    "nguon": [
+     "bctcq1"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Trong đó lãi vay 6,6 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chi phí bán hàng",
+    "gia_tri": 252.2,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1/2026",
+    "nguon": [
+     "bctcq1"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Cùng kỳ 164,6 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chi phí quản lý doanh nghiệp",
+    "gia_tri": 82.6,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1/2026",
+    "nguon": [
+     "bctcq1"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Cùng kỳ 78,9 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 145.8,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1/2026",
+    "nguon": [
+     "bctcq1"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Cùng kỳ 100,7 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 116,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1/2026",
+    "nguon": [
+     "bctcq1",
+     "bpl0422"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "115,98 tỷ; +48%; cổ đông công ty mẹ 115,75 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "EPS cơ bản",
+    "gia_tri": 1029,
+    "don_vi": "đồng",
+    "ky": "Q1/2026",
+    "nguon": [
+     "bctcq1"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Cùng kỳ 732 đồng (đã trình bày lại)",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 949.1,
+    "don_vi": "tỷ đồng",
+    "ky": "Q4/2025",
+    "nguon": [
+     "bpl0227"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+12,1%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận gộp",
+    "gia_tri": 470,
+    "don_vi": "tỷ đồng",
+    "ky": "Q4/2025",
+    "nguon": [
+     "bpl0227"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Gần\"; +30%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận khác",
+    "gia_tri": 43.8,
+    "don_vi": "tỷ đồng",
+    "ky": "Q4/2025",
+    "nguon": [
+     "bpl0227"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn\"; cùng kỳ lỗ 819 triệu đồng",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 73.9,
+    "don_vi": "tỷ đồng",
+    "ky": "Q4/2025",
+    "nguon": [
+     "bpl0227"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+89,5%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 1184,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2025",
+    "nguon": [
+     "tt1204"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+32%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 75.7,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2025",
+    "nguon": [
+     "tt1204",
+     "ndt1205"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"; −17%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 3238,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2025",
+    "nguon": [
+     "tt1204",
+     "ndt1205"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+gần 11%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 375,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2025",
+    "nguon": [
+     "tt1204"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−gần 11%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 4173.9,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "bpl0227",
+     "bpl0403",
+     "acbs0601"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+11%; VnBusiness ghi 4.186 tỷ, xem đối chiếu",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận gộp",
+    "gia_tri": 2068,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "vnb0206"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chi phí bán hàng",
+    "gia_tri": 1238.9,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "bpl0227"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn\"; +61% từ 769,7 tỷ; riêng tiếp thị và hội chợ hơn 759,3 tỷ, gấp 3,2 lần 2024",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 449.9,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "bpl0227",
+     "vnb0206"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Gần\"; −2,2%; ACBS ghi khoảng 445–446 tỷ, xem đối chiếu",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 3772,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2024",
+    "nguon": [
+     "tt1204"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 460,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2024",
+    "nguon": [
+     "tt1204"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu kế hoạch",
+    "gia_tri": 4400,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2026",
+    "nguon": [
+     "bpl0403",
+     "bpl0422"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+khoảng 5%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "LNST kế hoạch",
+    "gia_tri": 440,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2026",
+    "nguon": [
+     "bpl0403",
+     "bpl0422"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−1,1%; gần như đi ngang",
+    "cach_tinh": ""
+   }
+  ],
+  "can_doi": [
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 3790,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "sb0808"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"; +6,2%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tiền và tương đương tiền",
+    "gia_tri": 461.5,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "sb0808"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−5,3%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Hàng tồn kho",
+    "gia_tri": 1004,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "sb0808"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+23,3%; khoảng 26,5% tổng tài sản",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Nợ phải trả",
+    "gia_tri": 1244.8,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "sb0808"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+19%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vay ngắn hạn",
+    "gia_tri": 585,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "sb0808"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+33,2%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vốn chủ sở hữu",
+    "gia_tri": 2545.2,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "sb0808"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+0,9%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 3437.5,
+    "don_vi": "tỷ đồng",
+    "ky": "31/03/2026",
+    "nguon": [
+     "bctcq1"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tiền và tương đương tiền",
+    "gia_tri": 480.7,
+    "don_vi": "tỷ đồng",
+    "ky": "31/03/2026",
+    "nguon": [
+     "bctcq1"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Đầu tư nắm giữ đến ngày đáo hạn ngắn hạn",
+    "gia_tri": 260.3,
+    "don_vi": "tỷ đồng",
+    "ky": "31/03/2026",
+    "nguon": [
+     "bctcq1"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Đầu năm 447,4 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Phải thu ngắn hạn",
+    "gia_tri": 852.1,
+    "don_vi": "tỷ đồng",
+    "ky": "31/03/2026",
+    "nguon": [
+     "bctcq1"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Hàng tồn kho",
+    "gia_tri": 919.1,
+    "don_vi": "tỷ đồng",
+    "ky": "31/03/2026",
+    "nguon": [
+     "bctcq1"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vay ngắn hạn",
+    "gia_tri": 457.9,
+    "don_vi": "tỷ đồng",
+    "ky": "31/03/2026",
+    "nguon": [
+     "bctcq1"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vay dài hạn",
+    "gia_tri": 6.2,
+    "don_vi": "tỷ đồng",
+    "ky": "31/03/2026",
+    "nguon": [
+     "bctcq1"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Nợ phải trả",
+    "gia_tri": 1042.9,
+    "don_vi": "tỷ đồng",
+    "ky": "31/03/2026",
+    "nguon": [
+     "bctcq1"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vốn chủ sở hữu",
+    "gia_tri": 2394.7,
+    "don_vi": "tỷ đồng",
+    "ky": "31/03/2026",
+    "nguon": [
+     "bctcq1"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Đầu năm 2.522,7 tỷ; trong quý chi 241,3 tỷ cổ tức",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "LNST chưa phân phối",
+    "gia_tri": 802,
+    "don_vi": "tỷ đồng",
+    "ky": "31/03/2026",
+    "nguon": [
+     "bctcq1"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Đầu năm 932,4 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 3568.7,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "bctcq1",
+     "acbs0601"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Số đầu kỳ trong BCTC quý 1/2026; báo chí thuật lại BCTC quý 4 ghi 3.561,6 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tiền và tương đương tiền",
+    "gia_tri": 487.2,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "bctcq1"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Số đầu kỳ trong BCTC quý 1/2026; VnBusiness ghi 665 tỷ, xem đối chiếu",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Hàng tồn kho",
+    "gia_tri": 814.5,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "bctcq1"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Báo Pháp luật (BCTC quý 4) ghi 826 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vay ngắn hạn",
+    "gia_tri": 439.3,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "bctcq1",
+     "bpl0227",
+     "vnb0206"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Đầu năm 2025 là 486 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vốn chủ sở hữu",
+    "gia_tri": 2522.7,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "bctcq1",
+     "acbs0601"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   }
+  ],
+  "tinh_ra": [
+   {
+    "chi_tieu": "Tỷ lệ hoàn thành kế hoạch doanh thu",
+    "cong_thuc": "3.621 / 4.400",
+    "ket_qua": 82.3,
+    "don_vi": "%",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1106",
+     "bpl0403"
+    ],
+    "tin_cay": "cao"
+   },
+   {
+    "chi_tieu": "Tỷ lệ hoàn thành kế hoạch LNST",
+    "cong_thuc": "422 / 440",
+    "ket_qua": 95.9,
+    "don_vi": "%",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1106",
+     "bpl0403"
+    ],
+    "tin_cay": "cao"
+   },
+   {
+    "chi_tieu": "Doanh thu Q3/2026 suy từ lũy kế",
+    "cong_thuc": "3.621 − 2.354,5",
+    "ket_qua": 1266.5,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1106",
+     "sb0808"
+    ],
+    "tin_cay": "trung_binh"
+   },
+   {
+    "chi_tieu": "LNST Q3/2026 suy từ lũy kế",
+    "cong_thuc": "422 − 315,3",
+    "ket_qua": 106.7,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1106",
+     "sb0808"
+    ],
+    "tin_cay": "trung_binh"
+   },
+   {
+    "chi_tieu": "Biên lãi ròng",
+    "cong_thuc": "107 / 1.268",
+    "ket_qua": 8.4,
+    "don_vi": "%",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1106"
+    ],
+    "tin_cay": "cao"
+   },
+   {
+    "chi_tieu": "Biên lãi ròng",
+    "cong_thuc": "199,3 / 1.354,4",
+    "ket_qua": 14.7,
+    "don_vi": "%",
+    "ky": "Q2/2026",
+    "nguon": [
+     "sb0808"
+    ],
+    "tin_cay": "cao"
+   },
+   {
+    "chi_tieu": "Biên lợi nhuận gộp",
+    "cong_thuc": "481,6 / 1.000,1",
+    "ket_qua": 48.2,
+    "don_vi": "%",
+    "ky": "Q1/2026",
+    "nguon": [
+     "bctcq1"
+    ],
+    "tin_cay": "cao"
+   },
+   {
+    "chi_tieu": "Tiền và tiền gửi đáo hạn trừ vay",
+    "cong_thuc": "480,7 + 260,3 − 457,9 − 6,2",
+    "ket_qua": 276.9,
+    "don_vi": "tỷ đồng",
+    "ky": "31/03/2026",
+    "nguon": [
+     "bctcq1"
+    ],
+    "tin_cay": "cao"
+   },
+   {
+    "chi_tieu": "Vốn chủ sở hữu / tổng tài sản",
+    "cong_thuc": "2.545,2 / 3.790",
+    "ket_qua": 67.2,
+    "don_vi": "%",
+    "ky": "30/06/2026",
+    "nguon": [
+     "sb0808"
+    ],
+    "tin_cay": "trung_binh"
+   },
+   {
+    "chi_tieu": "Số cổ phiếu TLG suy ra",
+    "cong_thuc": "45,19 triệu / 46,82%",
+    "ket_qua": 96.5,
+    "don_vi": "triệu cổ phiếu",
+    "ky": "12/2026",
+    "nguon": [
+     "bpl1201"
+    ],
+    "tin_cay": "trung_binh"
+   },
+   {
+    "chi_tieu": "Giá trị chào mua công khai",
+    "cong_thuc": "17,56 triệu cp × 75.327 đồng",
+    "ket_qua": 1322.7,
+    "don_vi": "tỷ đồng",
+    "ky": "12/2026",
+    "nguon": [
+     "bpl1209"
+    ],
+    "tin_cay": "cao"
+   }
+  ]
+ },
+ "hoat_dong": [
+  {
+   "chi_tieu": "Doanh thu xuất khẩu",
+   "gia_tri": 735,
+   "don_vi": "tỷ đồng",
+   "ky": "6T/2026",
+   "nguon": [
+    "h24_0731"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "+23%; hơn 31% doanh thu",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Biên lợi nhuận gộp xuất khẩu",
+   "gia_tri": 29.9,
+   "don_vi": "%",
+   "ky": "Q2/2026",
+   "nguon": [
+    "h24_0731"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "−7,1 điểm; doanh thu xuất khẩu quý tăng 26%",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Biên lợi nhuận gộp nội địa",
+   "gia_tri": 59,
+   "don_vi": "%",
+   "ky": "Q2/2026",
+   "nguon": [
+    "h24_0731"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Bài không ghi rõ kỳ; có thể là quý 2",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Doanh thu nội địa",
+   "gia_tri": 1305,
+   "don_vi": "tỷ đồng",
+   "ky": "5T/2026",
+   "nguon": [
+    "bpl0702"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "+27,1%",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Doanh thu xuất khẩu",
+   "gia_tri": 572,
+   "don_vi": "tỷ đồng",
+   "ky": "5T/2026",
+   "nguon": [
+    "bpl0702"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "+18,4%",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Tỷ trọng xuất khẩu trong doanh thu",
+   "gia_tri": 34,
+   "don_vi": "%",
+   "ky": "Q1/2026",
+   "nguon": [
+    "acbs0601"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Xuất khẩu +19,7%, nội địa +29,3%",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Tỷ trọng xuất khẩu trong doanh thu",
+   "gia_tri": 28,
+   "don_vi": "%",
+   "ky": "Năm 2025",
+   "nguon": [
+    "acbs0601",
+    "bpl0403"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Năm 2020 là 18%; Báo Pháp luật ghi \"gần 30%\", xuất khẩu +trên 17%",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Cổ tức tiền mặt năm 2025",
+   "gia_tri": 35,
+   "don_vi": "% mệnh giá",
+   "ky": "Năm 2025",
+   "nguon": [
+    "bpl0422",
+    "bctcq1"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "3.500 đồng/cp; khoảng 329 tỷ đồng",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Tạm ứng cổ tức đợt 1 năm 2026",
+   "gia_tri": 10,
+   "don_vi": "% mệnh giá",
+   "ky": "Năm 2026",
+   "nguon": [
+    "bpl0702"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "1.000 đồng/cp; hơn 96,5 tỷ đồng; trả 31/07/2026",
+   "cach_tinh": ""
+  }
+ ],
+ "su_kien": [
+  {
+   "ngay": "2025-12-04",
+   "noi_dung": "Thiên Long An Thịnh (46,82%) công bố đàm phán bán toàn bộ cổ phần cho Kokuyo; Kokuyo dự kiến chào mua thêm 18,19% để nắm 65,01%",
+   "loai": "co_dong",
+   "nguon": [
+    "tt1204",
+    "ndt1205"
+   ]
+  },
+  {
+   "ngay": "2025-12-05",
+   "noi_dung": "Kokuyo ước giá trị thương vụ khoảng 27,6 tỷ yên (khoảng 4.700 tỷ đồng)",
+   "loai": "co_dong",
+   "nguon": [
+    "ndt1205",
+    "cafef1107"
+   ]
+  },
+  {
+   "ngay": "2026-02-02",
+   "noi_dung": "Thuế TP.HCM ra quyết định truy thu, phạt và tính tiền chậm nộp hơn 4,05 tỷ đồng sau thanh tra giai đoạn 2016–2024; công ty đã nộp",
+   "loai": "phap_ly",
+   "nguon": [
+    "vnb0206"
+   ]
+  },
+  {
+   "ngay": "2026-03-31",
+   "noi_dung": "Trả tạm ứng cổ tức đợt 2 năm 2025 bằng tiền 25% (2.500 đồng/cp), hơn 241,3 tỷ đồng",
+   "loai": "co_tuc",
+   "nguon": [
+    "bpl0227"
+   ]
+  },
+  {
+   "ngay": "2026-04-22",
+   "noi_dung": "ĐHĐCĐ thường niên 2026: kế hoạch doanh thu 4.400 tỷ, LNST 440 tỷ; cổ tức 2025 tổng 35%",
+   "loai": "quan_tri",
+   "nguon": [
+    "bpl0422",
+    "bpl0403"
+   ]
+  },
+  {
+   "ngay": "2026-04-24",
+   "noi_dung": "BCTC quý 1/2026: doanh thu 1.000,1 tỷ (+25,9%), LNST 116 tỷ (+48%)",
+   "loai": "ket_qua",
+   "nguon": [
+    "bctcq1"
+   ]
+  },
+  {
+   "ngay": "2026-07-31",
+   "noi_dung": "Trả tạm ứng cổ tức đợt 1 năm 2026 bằng tiền 10%, hơn 96,5 tỷ đồng",
+   "loai": "co_tuc",
+   "nguon": [
+    "bpl0702"
+   ]
+  },
+  {
+   "ngay": "2026-07-31",
+   "noi_dung": "Lộ trình tái cấu trúc trước thương vụ: giải thể Clever World, bán 40% Pega Holdings, thoái 49,49% Văn hóa Phương Nam",
+   "loai": "tai_cau_truc",
+   "nguon": [
+    "h24_0731",
+    "vnb0206"
+   ]
+  },
+  {
+   "ngay": "2026-08-08",
+   "noi_dung": "BCTC quý 2/2026: doanh thu 1.354,4 tỷ (+8,7%), LNST 199,3 tỷ (−10,2%); 6 tháng LNST 315,3 tỷ",
+   "loai": "ket_qua",
+   "nguon": [
+    "sb0808"
+   ]
+  },
+  {
+   "ngay": "2026-10-01",
+   "noi_dung": "Kokuyo rót 28 tỷ yên (khoảng 4.460 tỷ đồng) vào Synergy Investing Asia sau khi Ủy ban Cạnh tranh quốc gia chấp thuận có điều kiện",
+   "loai": "dau_tu",
+   "nguon": [
+    "bpl1001"
+   ]
+  },
+  {
+   "ngay": "2026-11-06",
+   "noi_dung": "Hoàn tất chuyển nhượng toàn bộ Thiên Long An Thịnh cho Kokuyo; Kokuyo gián tiếp nắm 46,82% TLG",
+   "loai": "co_dong",
+   "nguon": [
+    "bpl1107",
+    "nqs1208"
+   ]
+  },
+  {
+   "ngay": "2026-11-06",
+   "noi_dung": "Ông Cô Gia Thọ cùng em gái, con trai, con gái và ông Nguyễn Đình Tâm nộp đơn rời HĐQT; KQKD 9 tháng: doanh thu 3.621 tỷ, LNST 422 tỷ",
+   "loai": "quan_tri",
+   "nguon": [
+    "bpl1106",
+    "cafef1106"
+   ]
+  },
+  {
+   "ngay": "2026-12-01",
+   "noi_dung": "Công bố 5 ứng viên HĐQT do Kokuyo đề cử",
+   "loai": "quan_tri",
+   "nguon": [
+    "bpl1201",
+    "vnb1202"
+   ]
+  },
+  {
+   "ngay": "2026-12-07",
+   "noi_dung": "ĐHĐCĐ bất thường thông qua miễn nhiệm 5 thành viên, bầu 5 người của Kokuyo (hiệu lực 01/01/2027) và sửa điều kiện làm Chủ tịch HĐQT",
+   "loai": "quan_tri",
+   "nguon": [
+    "nqs1208",
+    "cafef1215"
+   ]
+  },
+  {
+   "ngay": "2026-12-09",
+   "noi_dung": "Synergy Investing Asia đăng ký chào mua công khai 17,56 triệu cổ phiếu TLG giá 75.327 đồng/cp, khoảng 1.323 tỷ đồng",
+   "loai": "co_dong",
+   "nguon": [
+    "bpl1209",
+    "cafef1215"
+   ]
+  }
+ ],
+ "doi_chieu": [
+  {
+   "chi_tieu": "LNST năm 2025",
+   "cac_so": [
+    [
+     "gần 449,9 tỷ",
+     "Báo Pháp luật 27/02/2026 (BCTC quý 4)",
+     "bpl0227"
+    ],
+    [
+     "450 tỷ",
+     "VnBusiness 06/02/2026",
+     "vnb0206"
+    ],
+    [
+     "khoảng 445–446 tỷ",
+     "ACBS 06/2026",
+     "acbs0601"
+    ]
+   ],
+   "ket_luan": "Kế hoạch 2026 440 tỷ \"giảm 1,1%\" ngầm ứng với khoảng 445 tỷ, gần số ACBS; có thể số kiểm toán thấp hơn số BCTC quý 4. Cần BCTC kiểm toán 2025."
+  },
+  {
+   "chi_tieu": "Doanh thu năm 2025",
+   "cac_so": [
+    [
+     "4.173,9 tỷ",
+     "Báo Pháp luật",
+     "bpl0227"
+    ],
+    [
+     "4.174 tỷ",
+     "ACBS",
+     "acbs0601"
+    ],
+    [
+     "4.186 tỷ",
+     "VnBusiness",
+     "vnb0206"
+    ]
+   ],
+   "ket_luan": "Dùng 4.173,9 tỷ (hai nguồn khớp). Chưa rõ cơ sở số 4.186 tỷ."
+  },
+  {
+   "chi_tieu": "Tổng tài sản 31/12/2025",
+   "cac_so": [
+    [
+     "3.568,7 tỷ",
+     "BCTC quý 1/2026 (số đầu kỳ)",
+     "bctcq1"
+    ],
+    [
+     "3.561,6 tỷ",
+     "Báo Pháp luật (BCTC quý 4)",
+     "bpl0227"
+    ],
+    [
+     "3.561 tỷ",
+     "VnBusiness",
+     "vnb0206"
+    ]
+   ],
+   "ket_luan": "Dùng số đầu kỳ trong BCTC quý 1/2026, khớp ACBS 3.569 tỷ; số thấp hơn có thể là BCTC quý 4 trước kiểm toán."
+  },
+  {
+   "chi_tieu": "Tiền và tương đương tiền 31/12/2025",
+   "cac_so": [
+    [
+     "487,2 tỷ",
+     "BCTC quý 1/2026 (số đầu kỳ)",
+     "bctcq1"
+    ],
+    [
+     "665 tỷ",
+     "VnBusiness",
+     "vnb0206"
+    ]
+   ],
+   "ket_luan": "Dùng 487,2 tỷ; Stockbiz ghi tiền 30/06/2026 giảm 5,3% từ đầu năm còn 461,5 tỷ, khớp với 487 tỷ."
+  },
+  {
+   "chi_tieu": "Sở hữu của ông Cô Gia Thọ",
+   "cac_so": [
+    [
+     "6,27%",
+     "Tuổi Trẻ 04/12/2025",
+     "tt1204"
+    ],
+    [
+     "6,6%",
+     "ACBS 01/06/2026",
+     "acbs0601"
+    ]
+   ],
+   "ket_luan": "Chưa có báo cáo quản trị để xác định; có thể khác ngày chốt hoặc làm tròn. Dùng 6,6% (mới hơn), độ tin cậy trung bình."
+  },
+  {
+   "chi_tieu": "Doanh thu Q3/2025",
+   "cac_so": [
+    [
+     "1.184 tỷ",
+     "Tuổi Trẻ",
+     "tt1204"
+    ],
+    [
+     "1.190 tỷ",
+     "Nhà đầu tư",
+     "ndt1205"
+    ]
+   ],
+   "ket_luan": "Dùng 1.184 tỷ; Q3/2026 1.268 tỷ tăng 83 tỷ ứng với cùng kỳ khoảng 1.185 tỷ."
+  },
+  {
+   "chi_tieu": "Giá trị thương vụ Kokuyo",
+   "cac_so": [
+    [
+     "khoảng 27,6 tỷ yên (khoảng 4.700 tỷ đồng)",
+     "Nhà đầu tư 12/2025",
+     "ndt1205"
+    ],
+    [
+     "28 tỷ yên (khoảng 4.460 tỷ đồng) rót vào pháp nhân trung gian",
+     "Báo Pháp luật 10/2026",
+     "bpl1001"
+    ]
+   ],
+   "ket_luan": "Hai số khác bản chất (dự toán và vốn rót) và khác tỷ giá quy đổi; giá chuyển nhượng Thiên Long An Thịnh chưa công bố."
+  }
+ ],
+ "chua_co": [
+  "Cân đối kế toán tại 30/09/2026 (tổng tài sản, tiền, tồn kho, vay, vốn chủ).",
+  "Giá vốn, lãi gộp, chi phí bán hàng, LNTT quý 3/2026 và 9T/2026.",
+  "BCTC soát xét 6T/2026 (có chênh lệch với BCTC quý 2 hay không) và BCTC kiểm toán 2025.",
+  "Báo cáo quản trị 2025 hoặc 6T/2026: tỷ lệ sở hữu của các thành viên gia đình ông Cô Gia Thọ và cổ đông lớn khác.",
+  "Thời gian và kết quả đợt chào mua công khai của Synergy Investing Asia.",
+  "Chủ tịch HĐQT mới từ 01/01/2027.",
+  "Giá chuyển nhượng Thiên Long An Thịnh cho Kokuyo.",
+  "Doanh thu theo nhóm sản phẩm, số nhà máy và công suất."
+ ],
+ "rui_ro": [
+  {
+   "muc": "Chi phí đầu vào",
+   "noi_dung": "Giá nguyên liệu, dầu và logistics tăng do căng thẳng Trung Đông; chi phí đầu vào 6T/2026 ước tăng 10–15%, hai đợt tăng giá bán chưa bù hết. ACBS dự kiến biên gộp thu hẹp từ Q4/2026.",
+   "nguon": [
+    "h24_0731",
+    "acbs0601"
+   ]
+  },
+  {
+   "muc": "Biên lợi nhuận xuất khẩu",
+   "noi_dung": "Biên gộp xuất khẩu Q2/2026 giảm 7,1 điểm còn 29,9%, thấp hơn nhiều nội địa; tỷ trọng xuất khẩu càng tăng càng kéo biên gộp chung xuống.",
+   "nguon": [
+    "h24_0731"
+   ]
+  },
+  {
+   "muc": "Chi phí bán hàng",
+   "noi_dung": "Chi phí bán hàng năm 2025 tăng 61%, riêng tiếp thị và hội chợ gấp 3,2 lần, làm LNST 2025 giảm dù doanh thu tăng 11%.",
+   "nguon": [
+    "bpl0227",
+    "vnb0206"
+   ]
+  },
+  {
+   "muc": "Cạnh tranh và số hóa",
+   "noi_dung": "Hàng nhập khẩu giá rẻ hạn chế khả năng tăng giá; xu hướng số hóa ảnh hưởng nhu cầu văn phòng phẩm.",
+   "nguon": [
+    "acbs0601"
+   ]
+  },
+  {
+   "muc": "Chuyển giao quyền kiểm soát",
+   "noi_dung": "Kokuyo nắm quyền chi phối HĐQT từ 01/01/2027; thủ tục phê duyệt cạnh tranh từng kéo dài hơn dự kiến và kết quả chào mua công khai chưa có.",
+   "nguon": [
+    "h24_0731",
+    "nqs1208",
+    "cafef1215"
+   ]
+  }
+ ],
+ "gioi_thieu": "Nhà sản xuất bút viết và văn phòng phẩm lớn của Việt Nam, do ông Cô Gia Thọ sáng lập, bán trong nước và xuất khẩu (hơn 31% doanh thu 6T/2026). Ngày 06/11/2026 tập đoàn Nhật Bản Kokuyo hoàn tất mua Thiên Long An Thịnh, cổ đông lớn nhất nắm 46,82% TLG, và đang chào mua công khai thêm 18,19% để nắm tối đa 65,01%. ĐHĐCĐ bất thường 07/12/2026 thông qua việc gia đình ông Thọ rời HĐQT và bầu 5 người do Kokuyo đề cử, hiệu lực từ 01/01/2027. 9 tháng 2026 doanh thu 3.621 tỷ đồng (+12%), LNST 422 tỷ đồng (+12%), đạt khoảng 96% kế hoạch lợi nhuận năm.",
+ "kiem_soat": {
+  "nhom": [
+   "tlat"
+  ],
+  "ten_nhom": "Kokuyo (qua Thiên Long An Thịnh)",
+  "chu_thich_co_dong": "Tỷ lệ của Thiên Long An Thịnh theo tài liệu ĐHĐCĐ bất thường (12/2026); của ông Cô Gia Thọ theo ACBS (06/2026).",
+  "nguon_co_dong": [
+   "bpl1201",
+   "acbs0601"
+  ],
+  "ghi_chu": "Từ 06/11/2026 Kokuyo gián tiếp nắm 46,82% qua Thiên Long An Thịnh và đang chào mua công khai thêm 18,19% (tối đa 65,01%). Từ 01/01/2027 người do Kokuyo đề cử giữ 5/9 ghế HĐQT. Điều lệ đã bỏ hai điều kiện để làm Chủ tịch HĐQT (sở hữu trên 20% hoặc được cổ đông trên 50% đề cử; từng là thành viên HĐQT). Nguồn đã đọc không nêu cổ đông lớn khác.",
+  "nguon": [
+   "bpl1107",
+   "nqs1208",
+   "bpl1209"
+  ]
+ },
+ "no_vay": {
+  "tieu_de": "Nợ vay",
+  "chu_thich": "Chủ yếu vay ngắn hạn ngân hàng để tài trợ vốn lưu động; vay dài hạn không đáng kể. Cuối quý 1/2026 tiền và tiền gửi đáo hạn vẫn lớn hơn tổng vay, nhưng vay ngắn hạn tăng 33% trong 6 tháng đầu 2026 khi tồn kho tăng.",
+  "co_cau": {
+   "ky": "30/06/2026",
+   "chu_thich": "Theo BCTC quý 1/2026 và BCTC quý 2/2026 do báo chí thuật lại.",
+   "nguon": [
+    "bctcq1",
+    "sb0808",
+    "h24_0731",
+    "acbs0601"
+   ],
+   "dong": [
+    [
+     "Vay ngắn hạn 30/06/2026",
+     "585 tỷ, +33,2% từ đầu năm",
+     [
+      "sb0808"
+     ],
+     "cao",
+     true
+    ],
+    [
+     "Vay ngắn hạn 31/03/2026",
+     "457,9 tỷ",
+     [
+      "bctcq1"
+     ],
+     "cao",
+     false
+    ],
+    [
+     "Vay dài hạn 31/03/2026",
+     "6,2 tỷ",
+     [
+      "bctcq1"
+     ],
+     "cao",
+     false
+    ],
+    [
+     "Vay ngắn hạn 31/12/2025",
+     "439,3 tỷ",
+     [
+      "bctcq1"
+     ],
+     "cao",
+     false
+    ],
+    [
+     "Chi phí lãi vay Q1/2026",
+     "6,6 tỷ",
+     [
+      "bctcq1"
+     ],
+     "cao",
+     false
+    ],
+    [
+     "Chi phí tài chính 6T/2026",
+     "28 tỷ, +61%",
+     [
+      "h24_0731"
+     ],
+     "cao",
+     false
+    ],
+    [
+     "Nợ ròng 31/12/2025",
+     "−473 tỷ (tiền ròng)",
+     [
+      "acbs0601"
+     ],
+     "cao",
+     false
+    ]
+   ],
+   "ghi": "Chưa có số vay tại 30/09/2026."
+  }
+ }
+}

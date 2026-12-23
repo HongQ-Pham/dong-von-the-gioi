@@ -1,0 +1,1620 @@
+{
+ "phien_ban": "2026-12-23",
+ "ten": "CTCP Thủy điện Hủa Na",
+ "ma": "HNA",
+ "san": "HOSE",
+ "luu_y": "Chỉ dùng thông tin đã công bố công khai. Không phải khuyến nghị đầu tư.",
+ "nguon": {
+  "bpl1217": {
+   "ten": "Báo Pháp luật — Thủy điện Hủa Na (HNA) bị xử phạt và truy thu thuế hơn 197 triệu đồng",
+   "ngay": "17/12/2026",
+   "url": "https://doanhnhan.baophapluat.vn/thuy-dien-hua-na-hna-bi-xu-phat-va-truy-thu-thue-hon-197-trieu-dong.html",
+   "loai": "Báo chí"
+  },
+  "bpl1025": {
+   "ten": "Báo Pháp luật — Lãi 9 tháng gần gấp đôi kế hoạch cả năm, Thủy điện Hủa Na (HNA) chốt ngày trả cổ tức",
+   "ngay": "25/10/2026",
+   "url": "https://doanhnhan.baophapluat.vn/lai-9-thang-gan-gap-doi-ke-hoach-ca-nam-thuy-dien-hua-na-hna-chot-ngay-tra-co-tuc.html",
+   "loai": "Báo chí"
+  },
+  "bpl1023": {
+   "ten": "Báo Pháp luật — Thủy điện Hủa Na (HNA) lãi hơn 408 tỷ đồng sau 9 tháng, gần gấp đôi kế hoạch cả năm",
+   "ngay": "23/10/2026",
+   "url": "https://doanhnhan.baophapluat.vn/thuy-dien-hua-na-hna-lai-hon-408-ty-dong-sau-9-thang-gan-gap-doi-ke-hoach-ca-nam.html",
+   "loai": "Báo chí"
+  },
+  "bpl0911": {
+   "ten": "Báo Pháp luật — Thủy điện Hủa Na (HNA) lên kế hoạch đổi tỷ lệ cổ tức sau khi vượt chỉ tiêu lợi nhuận",
+   "ngay": "11/09/2026",
+   "url": "https://doanhnhan.baophapluat.vn/thuy-dien-hua-na-hna-len-ke-hoach-doi-ty-le-co-tuc-sau-khi-vuot-chi-tieu-loi-nhuan.html",
+   "loai": "Báo chí"
+  },
+  "sb0424": {
+   "ten": "Stockbiz (tổng hợp từ HOSE) — HNA: Nghị quyết và Biên bản họp ĐHĐCĐ thường niên 2026",
+   "ngay": "24/04/2026",
+   "url": "https://stockbiz.vn/tin-tuc/hna-nghi-quyet-va-bien-ban-hop-dhdcd-thuong-nien-2026/39673295",
+   "loai": "Tổng hợp thị trường"
+  },
+  "sb0406": {
+   "ten": "Stockbiz (tổng hợp từ HOSE) — HNA: Thông báo mời họp, đề cử, ứng cử bầu thành viên HĐQT và tài liệu ĐHĐCĐ thường niên 2026",
+   "ngay": "06/04/2026",
+   "url": "https://stockbiz.vn/tin-tuc/hna-thong-bao-moi-hop-thong-bao-de-cu-ung-cu-bau-thanh-vien-hdqt-va-tai-lieu-dhdcd-thuong-nien-2026/39306974",
+   "loai": "Tổng hợp thị trường"
+  },
+  "btn25": {
+   "ten": "HNA — Báo cáo thường niên năm 2025 (công bố thông tin)",
+   "ngay": "03/2026",
+   "url": "https://mobiv2.fireant.vn/News/NewsAttachedFile/1867661",
+   "loai": "Doanh nghiệp tự công bố"
+  },
+  "sb0131": {
+   "ten": "Stockbiz (tổng hợp từ Người Đưa Tin) — HNA: Thủy điện Hủa Na giữa tham vọng mở rộng và áp lực nguồn vốn",
+   "ngay": "31/01/2026",
+   "url": "https://stockbiz.vn/tin-tuc/hna-thuy-dien-hua-na-giua-tham-vong-mo-rong-va-ap-luc-nguon-von/38181310",
+   "loai": "Tổng hợp thị trường"
+  },
+  "bpl0128": {
+   "ten": "Báo Pháp luật — Thủy điện Hủa Na (HNA) lãi ròng năm 2025 tăng tốc 75%, hoàn thành gấp 2,5 lần kế hoạch lợi nhuận",
+   "ngay": "28/01/2026",
+   "url": "https://doanhnhan.baophapluat.vn/thuy-dien-hua-na-hna-lai-rong-nam-2025-tang-toc-75-hoan-thanh-gap-2-5-lan-ke-hoach-loi-nhuan.html",
+   "loai": "Báo chí"
+  },
+  "bpl1226": {
+   "ten": "Báo Pháp luật — Thủy điện Hủa Na (HNA) vượt xa kế hoạch 2025, chốt chia cổ tức 15% và dành 500 tỷ đồng săn dự án mới",
+   "ngay": "26/12/2025",
+   "url": "https://doanhnhan.baophapluat.vn/thuy-dien-hua-na-hna-vuot-sau-ke-hoach-2025-chot-chia-co-tuc-15-va-danh-500-ty-dong-san-du-an-moi-90184.html",
+   "loai": "Báo chí"
+  },
+  "bpl1225": {
+   "ten": "Báo Pháp luật — Thủy điện Hủa Na (HNA): lợi nhuận 2026 dự kiến đi lùi 53%, dành 500 tỷ đồng săn tìm dự án mới",
+   "ngay": "25/12/2025",
+   "url": "https://doanhnhan.baophapluat.vn/thuy-dien-hua-na-hna-loi-nhuan-2026-du-kien-di-lui-53-danh-500-ty-dong-san-tim-du-an-moi-90114.html",
+   "loai": "Báo chí"
+  },
+  "bpl1212": {
+   "ten": "Báo Pháp luật — Thủy điện Hủa Na (HNA) báo lãi năm 2025 gấp 2,5 lần kế hoạch, dự kiến chia cổ tức 15% bằng tiền",
+   "ngay": "12/12/2025",
+   "url": "https://doanhnhan.baophapluat.vn/thuy-dien-hua-na-hna-bao-lai-nam-2025-gap-25-lan-ke-hoach-du-kien-chia-co-tuc-15-bang-tien-89698.html",
+   "loai": "Báo chí"
+  },
+  "vf1031": {
+   "ten": "VietnamFinance — Thủy điện Hủa Na: Lãi đậm sau 9 tháng, lãnh đạo nhận thù lao tiền tỷ",
+   "ngay": "31/10/2025",
+   "url": "https://vietnamfinance.vn/thuy-dien-hua-na-lai-dam-sau-9-thang-lanh-dao-nhan-thu-lao-tien-ty-d134942.html",
+   "loai": "Báo chí"
+  }
+ },
+ "thuc_the": [
+  {
+   "id": "hna",
+   "ten": "CTCP Thủy điện Hủa Na",
+   "loai": "cong_ty",
+   "ma": "HNA",
+   "san": "HOSE",
+   "nganh": "Thủy điện",
+   "ngan": "Hủa Na (HNA)",
+   "trungtam": true,
+   "mo_ta": "Vốn điều lệ 2.352,32 tỷ đồng (235,23 triệu cổ phiếu). Tổng tài sản khoảng 4.333,2 tỷ đồng, nợ vay 348 tỷ đồng (30/09/2026). Không có công ty con, công ty liên kết (BCTN 2025)."
+  },
+  {
+   "id": "pow",
+   "ten": "Tổng Công ty Điện lực Dầu khí Việt Nam – CTCP",
+   "loai": "cong_ty",
+   "ma": "POW",
+   "san": "HOSE",
+   "ngan": "PV Power",
+   "vai": "Công ty mẹ"
+  },
+  {
+   "id": "lilama",
+   "ten": "Tổng Công ty Lắp máy Việt Nam (Lilama)",
+   "loai": "cong_ty",
+   "ngan": "Lilama",
+   "vai": "Cổ đông"
+  },
+  {
+   "id": "mb",
+   "ten": "Ngân hàng TMCP Quân đội (MB)",
+   "loai": "ngan_hang",
+   "ma": "MBB",
+   "ngan": "MB",
+   "vai": "Cổ đông"
+  },
+  {
+   "id": "vcb",
+   "ten": "Ngân hàng TMCP Ngoại thương Việt Nam (Vietcombank)",
+   "loai": "ngan_hang",
+   "ma": "VCB",
+   "ngan": "Vietcombank",
+   "vai": "Ngân hàng cho vay"
+  },
+  {
+   "id": "hxthanh",
+   "ten": "Hoàng Xuân Thành",
+   "loai": "ca_nhan",
+   "vai": "Chủ tịch HĐQT"
+  },
+  {
+   "id": "bhthanh",
+   "ten": "Bùi Huy Thành",
+   "loai": "ca_nhan",
+   "vai": "Thành viên HĐQT kiêm Giám đốc"
+  },
+  {
+   "id": "long",
+   "ten": "Lê Hải Long",
+   "loai": "ca_nhan",
+   "vai": "Thành viên HĐQT",
+   "an_vai": true
+  },
+  {
+   "id": "hanh",
+   "ten": "Nguyễn Thu Hạnh",
+   "loai": "ca_nhan",
+   "vai": "Thành viên HĐQT",
+   "an_vai": true
+  },
+  {
+   "id": "tam",
+   "ten": "Vũ Văn Tâm",
+   "loai": "ca_nhan",
+   "vai": "Thành viên HĐQT độc lập",
+   "an_vai": true
+  },
+  {
+   "id": "son",
+   "ten": "Nguyễn Xuân Sơn",
+   "loai": "ca_nhan",
+   "vai": "Phó Giám đốc",
+   "an_vai": true
+  },
+  {
+   "id": "truong",
+   "ten": "Đoàn Văn Trường",
+   "loai": "ca_nhan",
+   "vai": "Phó Giám đốc",
+   "an_vai": true
+  },
+  {
+   "id": "thach",
+   "ten": "Nguyễn Trọng Thạch",
+   "loai": "ca_nhan",
+   "vai": "Phó Giám đốc",
+   "an_vai": true
+  }
+ ],
+ "quan_he": [
+  {
+   "tu": "pow",
+   "den": "hna",
+   "loai": "so_huu",
+   "ty_le": 80.72,
+   "ngay": "30/09/2026",
+   "nguon": [
+    "bpl1217",
+    "btn25",
+    "bpl1025"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "189.872.760 cổ phần, 80,717% (BCTN 2025). Báo Pháp luật 12/2026 ghi PV Power là cổ đông lớn duy nhất tại 30/09/2026; 19,28% còn lại do các cổ đông nắm dưới 5%."
+  },
+  {
+   "tu": "lilama",
+   "den": "hna",
+   "loai": "so_huu",
+   "ty_le": null,
+   "ngay": "12/12/2025",
+   "nguon": [
+    "bpl1212",
+    "sb0131"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Báo chí nêu là cổ đông lớn khác nhưng không ghi tỷ lệ; theo BCTN 2025 và Báo Pháp luật 12/2026, ngoài PV Power không ai nắm từ 5% trở lên."
+  },
+  {
+   "tu": "mb",
+   "den": "hna",
+   "loai": "so_huu",
+   "ty_le": null,
+   "ngay": "12/12/2025",
+   "nguon": [
+    "bpl1212",
+    "sb0131"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Báo chí nêu là cổ đông lớn khác nhưng không ghi tỷ lệ; theo BCTN 2025 và Báo Pháp luật 12/2026, ngoài PV Power không ai nắm từ 5% trở lên."
+  },
+  {
+   "tu": "vcb",
+   "den": "hna",
+   "loai": "kinh_doanh",
+   "ty_le": null,
+   "ngay": "31/12/2025",
+   "nguon": [
+    "btn25",
+    "sb0131"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Dư nợ dài hạn 367,92 tỷ (31/12/2025), chủ yếu để mua Nhà máy Thủy điện Nậm Nơn; Người Đưa Tin ghi khoản vay hơn 347 tỷ, lãi suất 6%/năm."
+  },
+  {
+   "tu": "hxthanh",
+   "den": "hna",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "03/2026",
+   "nguon": [
+    "btn25",
+    "bpl1212",
+    "vf1031"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Chủ tịch HĐQT"
+  },
+  {
+   "tu": "bhthanh",
+   "den": "hna",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "03/2026",
+   "nguon": [
+    "btn25",
+    "vf1031"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Thành viên HĐQT kiêm Giám đốc"
+  },
+  {
+   "tu": "long",
+   "den": "hna",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "03/2026",
+   "nguon": [
+    "btn25"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Thành viên HĐQT không điều hành (từ 21/01/2025)"
+  },
+  {
+   "tu": "hanh",
+   "den": "hna",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "03/2026",
+   "nguon": [
+    "btn25"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Thành viên HĐQT không điều hành (từ 21/01/2025)"
+  },
+  {
+   "tu": "tam",
+   "den": "hna",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "03/2026",
+   "nguon": [
+    "btn25"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Thành viên HĐQT độc lập"
+  },
+  {
+   "tu": "son",
+   "den": "hna",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "03/2026",
+   "nguon": [
+    "btn25"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Phó Giám đốc (thôi thành viên HĐQT từ 21/01/2025)"
+  },
+  {
+   "tu": "truong",
+   "den": "hna",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "03/2026",
+   "nguon": [
+    "btn25",
+    "vf1031"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Phó Giám đốc"
+  },
+  {
+   "tu": "thach",
+   "den": "hna",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "03/2026",
+   "nguon": [
+    "btn25"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Phó Giám đốc"
+  }
+ ],
+ "tai_chinh": {
+  "chinh": [
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 766.3,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1023",
+     "bpl1025"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+3,5% theo Báo Pháp luật; xem đối chiếu",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 408.9,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1023",
+     "bpl1025"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+7,9%; gần 200% kế hoạch năm 205,8 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 4333.2,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1023",
+     "bpl1025"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"; +9% từ đầu năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng nợ vay",
+    "gia_tri": 348,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1023",
+     "bpl1025"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−13% từ đầu năm; vay ngắn hạn gần 41 tỷ",
+    "cach_tinh": ""
+   }
+  ],
+  "quy": [
+   {
+    "ky": "Q3/2025",
+    "gia_tri": 430.5,
+    "nguon": [
+     "vf1031"
+    ],
+    "ghi": "Cùng kỳ 323,7 tỷ"
+   },
+   {
+    "ky": "Q4/2025",
+    "gia_tri": 302.08,
+    "nguon": [
+     "bpl0128",
+     "sb0131"
+    ],
+    "ghi": "+16,3%"
+   },
+   {
+    "ky": "6T/2026",
+    "gia_tri": 444.8,
+    "nguon": [
+     "bpl0911"
+    ],
+    "so_quy": 2,
+    "ghi": "Gộp Q1 và Q2/2026; +20,5%"
+   },
+   {
+    "ky": "Q3/2026",
+    "gia_tri": 321.5,
+    "nguon": [
+     "bpl1023",
+     "bpl1025"
+    ],
+    "ghi": "−13,4% theo Báo Pháp luật"
+   }
+  ],
+  "kqkd": [
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 321.5,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1023",
+     "bpl1025"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−13,4%; sản lượng giảm 97,2 triệu kWh",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận gộp",
+    "gia_tri": 223,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1023",
+     "bpl1025"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"; −17,4%; giá vốn giảm khoảng 3%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu tài chính",
+    "gia_tri": 17,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1023",
+     "bpl1025"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Gấp 3,9 lần cùng kỳ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chi phí quản lý doanh nghiệp",
+    "gia_tri": 7,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1023",
+     "bpl1025"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Cùng kỳ 9,3 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 199.8,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bpl1023",
+     "bpl1025"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−18,6%; cùng kỳ 245,3 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 766.3,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1023",
+     "bpl1025"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+3,5% theo Báo Pháp luật",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 408.9,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1023",
+     "bpl1025"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+7,9%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu",
+    "gia_tri": 444.8,
+    "don_vi": "tỷ đồng",
+    "ky": "6T/2026",
+    "nguon": [
+     "bpl0911"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+20,5%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 209.03,
+    "don_vi": "tỷ đồng",
+    "ky": "6T/2026",
+    "nguon": [
+     "bpl0911"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+56,6%; 101,6% kế hoạch năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Biên lợi nhuận gộp",
+    "gia_tri": 53.5,
+    "don_vi": "%",
+    "ky": "6T/2026",
+    "nguon": [
+     "bpl0911"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Cùng kỳ 43,9%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 302.08,
+    "don_vi": "tỷ đồng",
+    "ky": "Q4/2025",
+    "nguon": [
+     "bpl0128",
+     "sb0131"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+16,3%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận gộp",
+    "gia_tri": 123.68,
+    "don_vi": "tỷ đồng",
+    "ky": "Q4/2025",
+    "nguon": [
+     "sb0131"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+0,9%; biên gộp từ 47,2% xuống 40,9%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu tài chính",
+    "gia_tri": 5.56,
+    "don_vi": "tỷ đồng",
+    "ky": "Q4/2025",
+    "nguon": [
+     "sb0131"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+46,3%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chi phí tài chính",
+    "gia_tri": 6.69,
+    "don_vi": "tỷ đồng",
+    "ky": "Q4/2025",
+    "nguon": [
+     "bpl0128",
+     "sb0131"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Gấp đôi cùng kỳ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chi phí quản lý doanh nghiệp",
+    "gia_tri": 19.99,
+    "don_vi": "tỷ đồng",
+    "ky": "Q4/2025",
+    "nguon": [
+     "sb0131",
+     "bpl0128"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+26,7%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 96.96,
+    "don_vi": "tỷ đồng",
+    "ky": "Q4/2025",
+    "nguon": [
+     "bpl0128",
+     "sb0131"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−3,6%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 1153.63,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "btn25",
+     "bpl0128"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+46,2%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng doanh thu",
+    "gia_tri": 1172.95,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "btn25"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "142% kế hoạch 828,7 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 501.31,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "btn25"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "257% kế hoạch 195,08 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 475.81,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "btn25",
+     "bpl0128"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+75,2%; 257% kế hoạch 185,33 tỷ; Báo Pháp luật ghi 475,84 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 430.5,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2025",
+    "nguon": [
+     "vf1031"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Cùng kỳ 323,7 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận gộp",
+    "gia_tri": 269.9,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2025",
+    "nguon": [
+     "vf1031"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 245.24,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2025",
+    "nguon": [
+     "vf1031",
+     "bpl1023"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Cùng kỳ 123,77 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 851.6,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2025",
+    "nguon": [
+     "vf1031",
+     "bpl1226"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Báo Pháp luật 12/2025 ghi 852 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng doanh thu kế hoạch",
+    "gia_tri": 895.9,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2026",
+    "nguon": [
+     "btn25",
+     "bpl0911"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Doanh thu sản xuất điện 879,34 tỷ (Hủa Na 796,5; Nậm Nơn 82,83)",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "LNTT kế hoạch",
+    "gia_tri": 228.65,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2026",
+    "nguon": [
+     "btn25",
+     "bpl1225"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−khoảng 53% so với ước 2025",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "LNST kế hoạch",
+    "gia_tri": 205.8,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2026",
+    "nguon": [
+     "btn25",
+     "bpl1225",
+     "bpl0911"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   }
+  ],
+  "can_doi": [
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 4333.2,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1023",
+     "bpl1025"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"; +9% từ đầu năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tiền và tương đương tiền",
+    "gia_tri": 303,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1023",
+     "bpl1025"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Gần\"",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Đầu tư tài chính ngắn hạn",
+    "gia_tri": 804.8,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1023",
+     "bpl1025"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Đầu năm 362,8 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Phải thu ngắn hạn khách hàng",
+    "gia_tri": 333,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1023",
+     "bpl1025"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+95%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Nợ phải trả",
+    "gia_tri": 834.1,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1023",
+     "bpl1025"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+66%; chủ yếu cổ tức chờ trả",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng nợ vay",
+    "gia_tri": 348,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1023",
+     "bpl1025"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−13%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vay ngắn hạn",
+    "gia_tri": 41,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1023",
+     "bpl1025"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Gần\"",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng nợ vay",
+    "gia_tri": 347.5,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "bpl0911"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−13,4% (−53,84 tỷ); khoảng 10,5% vốn chủ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vay ngắn hạn",
+    "gia_tri": 40.9,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "bpl0911"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vay dài hạn",
+    "gia_tri": 306.6,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "bpl0911"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 3969.43,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "btn25",
+     "bpl0128"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−1,1% trong năm; Báo Pháp luật ghi 3.969,5 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tài sản cố định",
+    "gia_tri": 3020.3,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "bpl0128",
+     "sb0131"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "76,1% tổng tài sản",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tiền và đầu tư tài chính ngắn hạn",
+    "gia_tri": 682.1,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "bpl0128",
+     "sb0131"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "17,2% tổng tài sản",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Phải thu ngắn hạn",
+    "gia_tri": 177.7,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "bpl0128",
+     "sb0131"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Nợ phải trả",
+    "gia_tri": 502,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "btn25"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn\"",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng nợ vay",
+    "gia_tri": 401.38,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "btn25",
+     "bpl0128"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−19,6%; khoảng 11,6% vốn chủ; không có nợ quá hạn",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vay ngắn hạn",
+    "gia_tri": 74.34,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "bpl0128",
+     "sb0131"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vay dài hạn",
+    "gia_tri": 327.04,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "bpl0128",
+     "sb0131"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vốn chủ sở hữu",
+    "gia_tri": 3446.83,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "btn25"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vốn điều lệ",
+    "gia_tri": 2352.32,
+    "don_vi": "tỷ đồng",
+    "ky": "03/2026",
+    "nguon": [
+     "btn25"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "235.232.210 cổ phần mệnh giá 10.000 đồng",
+    "cach_tinh": ""
+   }
+  ],
+  "tinh_ra": [
+   {
+    "chi_tieu": "Vốn chủ sở hữu suy ra",
+    "cong_thuc": "4.333,2 − 834,1",
+    "ket_qua": 3499.1,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1023"
+    ],
+    "tin_cay": "trung_binh"
+   },
+   {
+    "chi_tieu": "Nợ vay / vốn chủ sở hữu",
+    "cong_thuc": "348 / 3.499,1",
+    "ket_qua": 9.9,
+    "don_vi": "%",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1023"
+    ],
+    "tin_cay": "trung_binh"
+   },
+   {
+    "chi_tieu": "Tiền và đầu tư ngắn hạn trừ nợ vay",
+    "cong_thuc": "303 + 804,8 − 348",
+    "ket_qua": 759.8,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "bpl1023"
+    ],
+    "tin_cay": "trung_binh"
+   },
+   {
+    "chi_tieu": "Doanh thu 9T/2026 tự cộng",
+    "cong_thuc": "444,8 (6T) + 321,5 (Q3)",
+    "ket_qua": 766.3,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl0911",
+     "bpl1023"
+    ],
+    "tin_cay": "cao"
+   },
+   {
+    "chi_tieu": "LNST 9T/2026 tự cộng",
+    "cong_thuc": "209,03 (6T) + 199,8 (Q3)",
+    "ket_qua": 408.83,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl0911",
+     "bpl1023"
+    ],
+    "tin_cay": "cao"
+   },
+   {
+    "chi_tieu": "LNST 9T/2025 suy ra",
+    "cong_thuc": "475,84 (năm 2025) − 96,96 (Q4/2025)",
+    "ket_qua": 378.88,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2025",
+    "nguon": [
+     "bpl0128"
+    ],
+    "tin_cay": "cao"
+   },
+   {
+    "chi_tieu": "Doanh thu 9T/2025 suy ra",
+    "cong_thuc": "1.153,63 (năm 2025) − 302,08 (Q4/2025)",
+    "ket_qua": 851.55,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2025",
+    "nguon": [
+     "bpl0128"
+    ],
+    "tin_cay": "cao"
+   },
+   {
+    "chi_tieu": "Tỷ lệ hoàn thành kế hoạch LNST",
+    "cong_thuc": "408,9 / 205,8",
+    "ket_qua": 198.7,
+    "don_vi": "%",
+    "ky": "9T/2026",
+    "nguon": [
+     "bpl1023"
+    ],
+    "tin_cay": "cao"
+   },
+   {
+    "chi_tieu": "Sản lượng điện Q3/2025 suy ra",
+    "cong_thuc": "295,06 + 97,2 (triệu kWh)",
+    "ket_qua": 392.26,
+    "don_vi": "GWh",
+    "ky": "Q3/2025",
+    "nguon": [
+     "bpl1023"
+    ],
+    "tin_cay": "trung_binh"
+   },
+   {
+    "chi_tieu": "Cổ tức PV Power nhận được",
+    "cong_thuc": "189.872.760 cp × 1.600 đồng",
+    "ket_qua": 303.8,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "btn25",
+     "bpl1025"
+    ],
+    "tin_cay": "cao"
+   }
+  ]
+ },
+ "hoat_dong": [
+  {
+   "chi_tieu": "Sản lượng điện",
+   "gia_tri": 295.06,
+   "don_vi": "triệu kWh",
+   "ky": "Q3/2026",
+   "nguon": [
+    "bpl1023",
+    "bpl1025"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Giảm 97,2 triệu kWh so với cùng kỳ",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Sản lượng điện kế hoạch",
+   "gia_tri": 721.8,
+   "don_vi": "triệu kWh",
+   "ky": "Năm 2026",
+   "nguon": [
+    "btn25"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Hủa Na 659,8; Nậm Nơn 62,0",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Sản lượng điện",
+   "gia_tri": 1050.68,
+   "don_vi": "triệu kWh",
+   "ky": "Năm 2025",
+   "nguon": [
+    "btn25",
+    "bpl1212"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "153% kế hoạch 685,28 triệu kWh; +64% (ước tại hội nghị nhà đầu tư 12/2025)",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Công suất Nhà máy Thủy điện Hủa Na",
+   "gia_tri": 180,
+   "don_vi": "MW",
+   "ky": "Năm 2025",
+   "nguon": [
+    "bpl1225"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Vốn đầu tư 7.092 tỷ đồng; vận hành từ 2013",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Công suất Nhà máy Thủy điện Nậm Nơn",
+   "gia_tri": 20,
+   "don_vi": "MW",
+   "ky": "Năm 2025",
+   "nguon": [
+    "bpl1225",
+    "sb0131"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "2 tổ máy; tổng mức đầu tư 513 tỷ; Người Đưa Tin ghi chi gần 700 tỷ để mua",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Nộp ngân sách",
+   "gia_tri": 222.41,
+   "don_vi": "tỷ đồng",
+   "ky": "Năm 2025",
+   "nguon": [
+    "btn25"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "112% kế hoạch",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Kế hoạch đầu tư",
+   "gia_tri": 591.56,
+   "don_vi": "tỷ đồng",
+   "ky": "Năm 2026",
+   "nguon": [
+    "bpl1225",
+    "sb0131"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Gồm 500 tỷ tạm tính cho dự án mới, chờ phê duyệt, giải ngân chủ yếu Q3–Q4/2026",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Số lao động",
+   "gia_tri": 140,
+   "don_vi": "người",
+   "ky": "30/09/2025",
+   "nguon": [
+    "vf1031"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "cach_tinh": ""
+  }
+ ],
+ "su_kien": [
+  {
+   "ngay": "2024",
+   "noi_dung": "Niêm yết cổ phiếu HNA trên HOSE",
+   "loai": "von",
+   "nguon": [
+    "bpl1225"
+   ]
+  },
+  {
+   "ngay": "2024-12-07",
+   "noi_dung": "Chính thức tiếp nhận và vận hành Nhà máy Thủy điện Nậm Nơn (20 MW)",
+   "loai": "mo_rong",
+   "nguon": [
+    "btn25"
+   ]
+  },
+  {
+   "ngay": "2025-01-21",
+   "noi_dung": "Thay đổi HĐQT: ông Lê Hải Long và bà Nguyễn Thu Hạnh vào HĐQT; ông Nguyễn Xuân Sơn thôi thành viên HĐQT",
+   "loai": "quan_tri",
+   "nguon": [
+    "btn25"
+   ]
+  },
+  {
+   "ngay": "2025-10-31",
+   "noi_dung": "KQKD 9T/2025: doanh thu 851,6 tỷ; Q3/2025 LNST 245,24 tỷ, gần gấp đôi cùng kỳ",
+   "loai": "ket_qua",
+   "nguon": [
+    "vf1031"
+   ]
+  },
+  {
+   "ngay": "2025-12-11",
+   "noi_dung": "Hội nghị nhà đầu tư: ước sản lượng 2025 1.047,44 triệu kWh, LNTT 487,42 tỷ; dự kiến cổ tức 2025 bằng tiền 15%",
+   "loai": "quan_tri",
+   "nguon": [
+    "bpl1212"
+   ]
+  },
+  {
+   "ngay": "2025-12-25",
+   "noi_dung": "Công bố kế hoạch 2026: tổng doanh thu 895,9 tỷ, LNST 205,8 tỷ; dành khoảng 500 tỷ cho dự án mới",
+   "loai": "dau_tu",
+   "nguon": [
+    "bpl1225",
+    "bpl1226"
+   ]
+  },
+  {
+   "ngay": "2026-01-28",
+   "noi_dung": "BCTC Q4/2025: LNST cả năm 475,84 tỷ (+75,2%), gấp 2,5 lần kế hoạch",
+   "loai": "ket_qua",
+   "nguon": [
+    "bpl0128"
+   ]
+  },
+  {
+   "ngay": "2026-04-06",
+   "noi_dung": "Công bố tài liệu ĐHĐCĐ thường niên 2026, có nội dung bầu thành viên HĐQT",
+   "loai": "quan_tri",
+   "nguon": [
+    "sb0406"
+   ]
+  },
+  {
+   "ngay": "2026-04-24",
+   "noi_dung": "Công bố nghị quyết và biên bản họp ĐHĐCĐ thường niên 2026",
+   "loai": "quan_tri",
+   "nguon": [
+    "sb0424"
+   ]
+  },
+  {
+   "ngay": "2026-09-11",
+   "noi_dung": "HĐQT lấy ý kiến cổ đông bằng văn bản để điều chỉnh tỷ lệ và thời gian trả cổ tức 2025 (trước đó 15%, 352,8 tỷ); chốt danh sách 23/09, lấy ý kiến 29/09–15/10/2026",
+   "loai": "co_tuc",
+   "nguon": [
+    "bpl0911"
+   ]
+  },
+  {
+   "ngay": "2026-10-22",
+   "noi_dung": "Cổ đông thông qua cổ tức 2025 bằng tiền 16% (khoảng 376 tỷ); chốt quyền 05/01/2027, trả khoảng 20/01/2027",
+   "loai": "co_tuc",
+   "nguon": [
+    "bpl1025"
+   ]
+  },
+  {
+   "ngay": "2026-10-23",
+   "noi_dung": "KQKD 9T/2026: doanh thu 766,3 tỷ, LNST 408,9 tỷ (+7,9%), gần 200% kế hoạch năm",
+   "loai": "ket_qua",
+   "nguon": [
+    "bpl1023"
+   ]
+  },
+  {
+   "ngay": "2026-12-14",
+   "noi_dung": "Nhận quyết định xử phạt và truy thu thuế hơn 197 triệu đồng của Thuế tỉnh Nghệ An",
+   "loai": "phap_ly",
+   "nguon": [
+    "bpl1217"
+   ]
+  }
+ ],
+ "doi_chieu": [
+  {
+   "chi_tieu": "LNST 9T/2025",
+   "cac_so": [
+    [
+     "477,1 tỷ",
+     "VietnamFinance 31/10/2025",
+     "vf1031"
+    ],
+    [
+     "379 tỷ",
+     "Báo Pháp luật 26/12/2025",
+     "bpl1226"
+    ]
+   ],
+   "ket_luan": "Năm 2025 (475,84 tỷ) trừ Q4/2025 (96,96 tỷ) ra 378,88 tỷ, và 408,9 tỷ 9T/2026 tăng 7,9% cũng suy ra khoảng 379 tỷ; dùng 379 tỷ. Số 477,1 tỷ có thể là chỉ tiêu khác."
+  },
+  {
+   "chi_tieu": "Tăng trưởng doanh thu 9T/2026",
+   "cac_so": [
+    [
+     "+3,5% (gốc khoảng 740 tỷ)",
+     "Báo Pháp luật 23/10/2026",
+     "bpl1023"
+    ],
+    [
+     "9T/2025 851,6 tỷ",
+     "VietnamFinance 31/10/2025",
+     "vf1031"
+    ]
+   ],
+   "ket_luan": "Nếu 9T/2025 là 851,6 tỷ (khớp năm 2025 trừ Q4) thì 766,3 tỷ là giảm khoảng 10%, không phải tăng 3,5%. Tương tự Q3/2025 430,5 tỷ cho mức giảm khoảng 25%, không phải 13,4%. Chưa rõ cơ sở so sánh; cần BCTC gốc."
+  },
+  {
+   "chi_tieu": "Cổ đông chi phối",
+   "cac_so": [
+    [
+     "PV Power 80,717%",
+     "BCTN 2025",
+     "btn25"
+    ],
+    [
+     "PV Power 80,72%",
+     "Báo Pháp luật 12/2026",
+     "bpl1217"
+    ],
+    [
+     "Tập đoàn Dầu khí (PVN) gần 81%",
+     "Báo Pháp luật 26/12/2025",
+     "bpl1226"
+    ]
+   ],
+   "ket_luan": "PVN là công ty mẹ của PV Power; cổ đông trực tiếp là PV Power theo BCTN."
+  },
+  {
+   "chi_tieu": "Cổ đông lớn khác",
+   "cac_so": [
+    [
+     "Lilama và MB",
+     "Báo Pháp luật 12/2025, Người Đưa Tin 01/2026",
+     "bpl1212"
+    ],
+    [
+     "Không ai khác nắm từ 5%",
+     "BCTN 2025, Báo Pháp luật 12/2026",
+     "btn25"
+    ]
+   ],
+   "ket_luan": "Lilama và MB có thể là cổ đông sáng lập nắm dưới 5%; không ghi tỷ lệ."
+  },
+  {
+   "chi_tieu": "Sản lượng điện năm 2025",
+   "cac_so": [
+    [
+     "1.047,44 triệu kWh (ước)",
+     "Báo Pháp luật 12/12/2025",
+     "bpl1212"
+    ],
+    [
+     "1.050,68 triệu kWh",
+     "BCTN 2025",
+     "btn25"
+    ]
+   ],
+   "ket_luan": "Số ước lập trước khi hết năm; dùng số BCTN."
+  },
+  {
+   "chi_tieu": "Vay Vietcombank",
+   "cac_so": [
+    [
+     "367,92 tỷ dư nợ dài hạn",
+     "BCTN 2025",
+     "btn25"
+    ],
+    [
+     "hơn 347 tỷ",
+     "Người Đưa Tin qua Stockbiz",
+     "sb0131"
+    ],
+    [
+     "Vay dài hạn 327,04 tỷ",
+     "Báo Pháp luật 28/01/2026",
+     "bpl0128"
+    ]
+   ],
+   "ket_luan": "Số BCTN có thể gồm phần dài hạn đến hạn trả xếp vào vay ngắn hạn; chưa kiểm được với thuyết minh BCTC."
+  }
+ ],
+ "chua_co": [
+  "Kết quả bầu HĐQT tại ĐHĐCĐ 24/04/2026 và nội dung nghị quyết (nguồn chỉ có tiêu đề); danh sách lãnh đạo đang dùng theo BCTN 2025 (03/2026).",
+  "BCTN 2025 ghi ông Hoàng Xuân Thành từng là Giám đốc từ 01/01/2023 trong khi danh sách điều hành ghi ông Bùi Huy Thành là Giám đốc; chưa rõ thời điểm thay đổi.",
+  "Doanh thu, LNST từng quý Q1 và Q2/2026; LNTT 9T/2026.",
+  "Vốn chủ sở hữu 30/09/2026 công bố trực tiếp; dòng tiền 9T/2026; chi phí lãi vay.",
+  "Sản lượng điện 6T/2026 và 9T/2026; giá bán điện bình quân.",
+  "Tỷ lệ sở hữu của Lilama, MB và thành viên HĐQT.",
+  "Dự án mới dùng khoản 500 tỷ đồng: tên, công suất, tiến độ."
+ ],
+ "rui_ro": [
+  {
+   "muc": "Thủy văn",
+   "noi_dung": "Sản lượng phụ thuộc lượng nước về hồ; hạn hán kéo dài làm mực nước thấp hơn thiết kế. Q3/2026 sản lượng giảm 97,2 triệu kWh khiến doanh thu và lợi nhuận quý giảm.",
+   "nguon": [
+    "btn25",
+    "bpl1023"
+   ]
+  },
+  {
+   "muc": "Thiên tai",
+   "noi_dung": "Lũ quét và mưa lớn có thể làm hư hại đường, đập, nhà máy và tăng chi phí sửa chữa; năm 2025 các bão số 3, 5 và 10 ảnh hưởng trực tiếp lưu vực.",
+   "nguon": [
+    "btn25"
+   ]
+  },
+  {
+   "muc": "Lợi nhuận 2025 cao bất thường",
+   "noi_dung": "Lợi nhuận 2025 tăng nhờ nước về hồ do bão lũ; kế hoạch 2026 tự đặt LNTT giảm khoảng 53%.",
+   "nguon": [
+    "bpl1212",
+    "bpl1225"
+   ]
+  },
+  {
+   "muc": "Nguồn vốn mở rộng và lãi suất",
+   "noi_dung": "Dự kiến khoảng 500 tỷ cho dự án mới năm 2026; nếu vay thêm sẽ chịu áp lực lãi suất có dấu hiệu tăng.",
+   "nguon": [
+    "sb0131"
+   ]
+  },
+  {
+   "muc": "Thanh khoản cổ phiếu thấp",
+   "noi_dung": "Cổ đông tập trung (PV Power 80,72%) nên lượng cổ phiếu tự do ít, khối lượng giao dịch thấp.",
+   "nguon": [
+    "sb0131",
+    "bpl1226"
+   ]
+  },
+  {
+   "muc": "Tuân thủ thuế",
+   "noi_dung": "Thuế tỉnh Nghệ An xử phạt và truy thu hơn 197 triệu đồng do khai sai căn cứ tính thuế GTGT và TNDN (quyết định nhận 14/12/2026).",
+   "nguon": [
+    "bpl1217"
+   ]
+  }
+ ],
+ "gioi_thieu": "Công ty vận hành Nhà máy Thủy điện Hủa Na (180 MW) và Nhà máy Thủy điện Nậm Nơn (20 MW, tiếp nhận từ 12/2024) ở Nghệ An, niêm yết HOSE từ đầu năm 2024. PV Power nắm 80,72% vốn; vốn điều lệ 2.352,3 tỷ đồng. Năm 2025 nước về hồ dồi dào, LNST đạt 475,8 tỷ (+75%). Năm 2026 công ty đặt kế hoạch LNST chỉ 205,8 tỷ đồng nhưng 9 tháng đã lãi 408,9 tỷ; cổ tức 2025 bằng tiền 16% chi trả tháng 01/2027. Nợ vay thấp (348 tỷ, 30/09/2026); rủi ro chính là thủy văn.",
+ "kiem_soat": {
+  "nhom": [
+   "pow"
+  ],
+  "ten_nhom": "PV Power (Tổng Công ty Điện lực Dầu khí Việt Nam)",
+  "chu_thich_co_dong": "Theo BCTN 2025 (189.872.760 cổ phần) và Báo Pháp luật (số liệu 30/09/2026).",
+  "nguon_co_dong": [
+   "btn25",
+   "bpl1217"
+  ],
+  "ghi_chu": "PV Power nắm 80,72%, chi phối tuyệt đối. Cổ đông khác 19,28%, gần hết trong nước (nước ngoài 1.000 cổ phần); cổ đông Nhà nước trực tiếp 0%. Báo chí có nêu Lilama và MB nhưng không ghi tỷ lệ.",
+  "nguon": [
+   "btn25",
+   "bpl1217",
+   "bpl1212"
+  ]
+ },
+ "no_vay": {
+  "tieu_de": "Nợ vay",
+  "chu_thich": "Nợ vay thấp so với vốn chủ (khoảng 10%), chủ yếu là vay dài hạn tại Vietcombank để mua Nhà máy Thủy điện Nậm Nơn. Dư nợ giảm dần qua các kỳ. Nợ phải trả tăng mạnh tại 30/09/2026 chủ yếu vì cổ tức chờ thanh toán.",
+  "co_cau": {
+   "ky": "30/09/2026",
+   "chu_thich": "Theo BCTC quý do báo chí thuật lại và BCTN 2025.",
+   "nguon": [
+    "bpl1023",
+    "bpl0911",
+    "btn25",
+    "sb0131"
+   ],
+   "dong": [
+    [
+     "Tổng nợ vay 30/09/2026",
+     "348 tỷ, −13% từ đầu năm",
+     [
+      "bpl1023"
+     ],
+     "cao",
+     false
+    ],
+    [
+     "Vay ngắn hạn 30/09/2026",
+     "gần 41 tỷ",
+     [
+      "bpl1023"
+     ],
+     "trung_binh",
+     false
+    ],
+    [
+     "Vay dài hạn 30/06/2026",
+     "306,6 tỷ",
+     [
+      "bpl0911"
+     ],
+     "cao",
+     false
+    ],
+    [
+     "Dư nợ dài hạn Vietcombank 31/12/2025",
+     "367,92 tỷ, chủ yếu để mua Nậm Nơn",
+     [
+      "btn25"
+     ],
+     "cao",
+     false
+    ],
+    [
+     "Lãi suất khoản vay mua Nậm Nơn",
+     "6%/năm",
+     [
+      "sb0131"
+     ],
+     "trung_binh",
+     false
+    ],
+    [
+     "Nợ quá hạn năm 2025",
+     "Không có",
+     [
+      "btn25"
+     ],
+     "cao",
+     false
+    ]
+   ],
+   "ghi": "Chưa có chi phí lãi vay 9T/2026."
+  }
+ }
+}

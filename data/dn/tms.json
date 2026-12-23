@@ -1,0 +1,1718 @@
+{
+ "phien_ban": "2026-12-23",
+ "ten": "CTCP Transimex",
+ "ma": "TMS",
+ "san": "HOSE",
+ "luu_y": "Chỉ dùng thông tin đã công bố công khai. Không phải khuyến nghị đầu tư.",
+ "nguon": {
+  "bpl1127": {
+   "ten": "Báo Pháp luật — Nhân vật kín tiếng đứng sau khối cổ phiếu gần 900 tỷ đồng cùng loạt giao dịch gom Transimex và thoái vốn tại Merufa",
+   "ngay": "27/11/2026",
+   "url": "https://doanhnhan.baophapluat.vn/nhan-vat-kin-tieng-dung-sau-khoi-co-phieu-gan-900-ty-dong-cung-loat-giao-dich-gom-transimex-va-thoai-von-tai-merufa.html",
+   "loai": "Báo chí"
+  },
+  "nqs1107": {
+   "ten": "Người Quan Sát — Doanh nghiệp logistics quy mô 9.000 tỷ bổ nhiệm Phó Tổng Giám đốc, là người đang làm \"sếp lớn\" tại 8 công ty trên sàn",
+   "ngay": "07/11/2026",
+   "url": "https://nguoiquansat.vn/doanh-nghiep-logistics-quy-mo-9-000-ty-bo-nhiem-pho-tong-giam-doc-la-nguoi-dang-lam-sep-lon-tai-8-cong-ty-tren-san-326633.html",
+   "loai": "Báo chí"
+  },
+  "sbtin": {
+   "ten": "Stockbiz — Danh sách tin công bố của TMS (27/10–07/12/2026)",
+   "ngay": "07/12/2026",
+   "url": "https://stockbiz.vn/ma-chung-khoan/TMS/tin-tuc",
+   "loai": "Tổng hợp thị trường"
+  },
+  "bpl1028": {
+   "ten": "Báo Pháp luật — Báo cáo không đúng hạn, Transimex (TMS) bị phạt",
+   "ngay": "28/10/2026",
+   "url": "https://doanhnhan.baophapluat.vn/bao-cao-khong-dung-han-transimex-tms-bi-phat.html",
+   "loai": "Báo chí"
+  },
+  "cf1023": {
+   "ten": "CafeF — TMS: Nghị quyết HĐQT thông qua kết quả hoạt động kinh doanh Quý 3, lũy kế 9 tháng đầu năm 2026",
+   "ngay": "23/10/2026",
+   "url": "https://cafef.vn/du-lieu/tms-3005033/tms-nghi-quyet-hdqt-thong-qua-ket-qua-hoat-dong-kinh-doanh-quy-3-luy-ke-9-thang-dau-nam-2026.chn",
+   "loai": "Tổng hợp thị trường"
+  },
+  "dnb1008": {
+   "ten": "Doanh Nghiệp Biz — Transimex tăng vốn lên hơn 1.848 tỷ đồng sau đợt trả cổ tức",
+   "ngay": "08/10/2026",
+   "url": "https://doanhnghiepbiz.vn/transimex-tang-von-len-hon-1-848-ty-dong-sau-dot-tra-co-tuc/",
+   "loai": "Báo chí"
+  },
+  "bpl1007": {
+   "ten": "Báo Pháp luật — Transimex (TMS) hoàn tất trả cổ tức bằng cổ phiếu, vốn điều lệ vượt 1.848 tỷ đồng",
+   "ngay": "07/10/2026",
+   "url": "https://doanhnhan.baophapluat.vn/transimex-tms-hoan-tat-tra-co-tuc-bang-co-phieu-von-dieu-le-vuot-1-848-ty-dong.html",
+   "loai": "Báo chí"
+  },
+  "hm0914": {
+   "ten": "24HMoney — Transimex muốn nắm gần 60% vốn Seaspimex",
+   "ngay": "14/09/2026",
+   "url": "https://24hmoney.vn/news/transimex-muon-nam-gan-60-vonseaspimex-c1a2832181.html",
+   "loai": "Tổng hợp thị trường"
+  },
+  "bpl0825": {
+   "ten": "Báo Pháp luật — Vừa tất toán lô nợ trái phiếu 300 tỷ, Transimex (TMS) ráo riết gom thêm 1 triệu cổ phiếu VNF",
+   "ngay": "25/08/2026",
+   "url": "https://doanhnhan.baophapluat.vn/vua-tat-toan-lo-no-trai-phieu-300-ty-transimex-tms-rao-riet-gom-them-1-trieu-co-phieu-vnf.html",
+   "loai": "Báo chí"
+  },
+  "bpl0819": {
+   "ten": "Báo Pháp luật — Transimex (TMS) vừa tất toán lô trái phiếu",
+   "ngay": "19/08/2026",
+   "url": "https://doanhnhan.baophapluat.vn/transimex-tms-vua-tat-toan-lo-trai-phieu-truoc-han.html",
+   "loai": "Báo chí"
+  },
+  "ttb0810": {
+   "ten": "Thị trường Biz — Transimex triển khai phát hành 12,1 triệu cổ phiếu cổ tức quý 3/2026",
+   "ngay": "10/08/2026",
+   "url": "https://thitruongbiz.vn/transimex-trien-khai-phat-hanh-121-trieu-co-phieu-co-tuc-quy-3-2026-d33525.html",
+   "loai": "Báo chí"
+  },
+  "bpl0809": {
+   "ten": "Báo Pháp luật — Transimex (TMS): Sắp phát hành hơn 12 triệu cổ phiếu để trả cổ tức, lãi quý II/2026 tăng bằng lần",
+   "ngay": "09/08/2026",
+   "url": "https://doanhnhan.baophapluat.vn/transimex-tms-sap-phat-hanh-hon-12-trieu-co-phieu-de-tra-co-tuc-lai-quy-ii-2026-tang-bang-lan.html",
+   "loai": "Báo chí"
+  },
+  "nqs0801": {
+   "ten": "Người Quan Sát — Cập nhật BCTC quý II/2026: Thêm nhiều doanh nghiệp công bố kết quả kinh doanh bất ngờ",
+   "ngay": "01/08/2026",
+   "url": "https://nguoiquansat.vn/cap-nhat-bctc-quy-ii-2026-them-nhieu-doanh-nghiep-cong-bo-ket-qua-kinh-doanh-bat-ngo-307720.html",
+   "loai": "Báo chí"
+  },
+  "dnse0731": {
+   "ten": "DNSE — BCTC quý 2/2026 TMS: lợi nhuận sau thuế công ty mẹ quý 2 gấp 2 lần so với cùng kỳ, đạt 299,1 tỷ đồng",
+   "ngay": "31/07/2026",
+   "url": "https://www.dnse.com.vn/senses/tin-tuc/bctc-quy-22026-tms-loi-nhuan-sau-thue-cong-ty-me-quy-2-gap-2-lan-so-voi-cung-ky-dat-2991-ty-dong-35256074",
+   "loai": "Tổng hợp thị trường"
+  },
+  "bpl0615": {
+   "ten": "Báo Pháp luật — Transimex (TMS) mua hụt cổ phiếu TJC, tất toán đúng hạn lô trái phiếu 300 tỷ đồng",
+   "ngay": "15/06/2026",
+   "url": "https://doanhnhan.baophapluat.vn/transimex-tms-mua-hut-co-phieu-tjc-tat-toan-dung-han-lo-trai-phieu-300-ty-dong.html",
+   "loai": "Báo chí"
+  },
+  "dnse0615": {
+   "ten": "DNSE — Transimex gom bất thành cổ phiếu công ty con",
+   "ngay": "15/06/2026",
+   "url": "https://www.dnse.com.vn/senses/tin-tuc/transimex-gom-bat-thanh-co-phieu-cong-ty-con-35236588",
+   "loai": "Tổng hợp thị trường"
+  },
+  "tl0422": {
+   "ten": "The Leader — Transimex \"găm tiền\" cho đại cuộc",
+   "ngay": "22/04/2026",
+   "url": "https://theleader.vn/transimex-gam-tien-cho-dai-cuoc-d45566.html",
+   "loai": "Báo chí"
+  },
+  "bpl0403": {
+   "ten": "Báo Pháp luật — \"Ông lớn\" vận tải Transimex (TMS): Đặt mục tiêu lãi năm 2026 tăng gần 41%, phát hành gần 1,85 triệu cổ phiếu ESOP",
+   "ngay": "03/04/2026",
+   "url": "https://doanhnhan.baophapluat.vn/ong-lon-van-tai-transimex-tms-dat-muc-tieu-lai-nam-2026-tang-gan-41-phat-hanh-gan-1-85-trieu-co-phieu-esop.html",
+   "loai": "Báo chí"
+  },
+  "ct0401": {
+   "ten": "Báo Công Thương — Transimex lên kế hoạch giảm doanh thu, tăng lợi nhuận",
+   "ngay": "01/04/2026",
+   "url": "https://congthuong.vn/transimex-len-ke-hoach-giam-doanh-thu-tang-loi-nhuan-449788.html",
+   "loai": "Báo chí"
+  },
+  "bpl0213": {
+   "ten": "Báo Pháp luật — \"Ông lớn\" vận tải Transimex (TMS) phân phối thành công gần 3,4 triệu cổ phiếu trả cổ tức, vốn điều lệ vượt 1.700 tỷ đồng",
+   "ngay": "13/02/2026",
+   "url": "https://doanhnhan.baophapluat.vn/ong-lon-van-tai-transimex-tms-phan-phoi-thanh-cong-gan-3-4-trieu-co-phieu-tra-co-tuc-von-dieu-le-vuot-1-700-ty-dong.html",
+   "loai": "Báo chí"
+  },
+  "bpl0112": {
+   "ten": "Báo Pháp luật — Transimex (TMS) huy động 400 tỷ đồng trái phiếu chuyển đổi, chốt quyền trả cổ tức",
+   "ngay": "12/01/2026",
+   "url": "https://doanhnhan.baophapluat.vn/transimex-tms-huy-dong-400-ty-dong-trai-phieu-chuyen-doi-chot-quyen-tra-co-tuc.html",
+   "loai": "Báo chí"
+  },
+  "cfcon": {
+   "ten": "CafeF — Dữ liệu công ty con và công ty liên kết của TMS (bảng không ghi ngày cập nhật)",
+   "ngay": "22/12/2026",
+   "url": "https://cafef.vn/du-lieu/tms/cong-ty-con.chn",
+   "loai": "Tổng hợp thị trường"
+  }
+ },
+ "thuc_the": [
+  {
+   "id": "tms",
+   "ten": "CTCP Transimex",
+   "loai": "cong_ty",
+   "ma": "TMS",
+   "san": "HOSE",
+   "nganh": "Logistics, cảng, kho bãi",
+   "ngan": "Transimex (TMS)",
+   "trungtam": true,
+   "mo_ta": "Vốn điều lệ hơn 1.848 tỷ đồng, 184.812.484 cổ phiếu lưu hành (28/09/2026). Tổng tài sản 9.383 tỷ đồng, nợ phải trả 3.689 tỷ đồng (30/09/2026)."
+  },
+  {
+   "id": "bmt",
+   "ten": "Bùi Minh Tuấn",
+   "loai": "ca_nhan",
+   "vai": "Thành viên HĐQT; cổ đông lớn nhất"
+  },
+  {
+   "id": "ngoc",
+   "ten": "Bùi Tuấn Ngọc",
+   "loai": "ca_nhan",
+   "vai": "Chủ tịch HĐQT"
+  },
+  {
+   "id": "hiep",
+   "ten": "Lê Duy Hiệp",
+   "loai": "ca_nhan",
+   "vai": "Phó Chủ tịch HĐQT kiêm Tổng Giám đốc"
+  },
+  {
+   "id": "hung",
+   "ten": "Lê Văn Hùng",
+   "loai": "ca_nhan",
+   "vai": "Giám đốc Tài chính kiêm Phó Tổng Giám đốc",
+   "an_vai": true
+  },
+  {
+   "id": "chinh",
+   "ten": "Vũ Chinh",
+   "loai": "ca_nhan",
+   "vai": "Trưởng Ban kiểm soát",
+   "an_vai": true
+  },
+  {
+   "id": "vina",
+   "ten": "CTCP Đầu tư Vina (Vina Investment)",
+   "loai": "holding",
+   "ngan": "Vina Investment",
+   "vai": "Cổ đông lớn; tổ chức liên quan"
+  },
+  {
+   "id": "vpr",
+   "ten": "CTCP Vinaprint (VPR)",
+   "loai": "cong_ty",
+   "ma": "VPR",
+   "ngan": "Vinaprint",
+   "vai": "Tổ chức liên quan người nội bộ"
+  },
+  {
+   "id": "thienhai",
+   "ten": "Công ty TNHH Đầu tư và Thương mại Thiên Hải",
+   "loai": "holding",
+   "ngan": "Thiên Hải",
+   "vai": "Cổ đông lớn của Vinaprint"
+  },
+  {
+   "id": "vnf",
+   "ten": "CTCP Vinafreight (VNF)",
+   "loai": "cong_ty",
+   "ma": "VNF",
+   "san": "HNX",
+   "ngan": "Vinafreight (VNF)",
+   "vai": "Công ty con"
+  },
+  {
+   "id": "tjc",
+   "ten": "CTCP Dịch vụ Vận tải và Thương mại (TJC)",
+   "loai": "cong_ty",
+   "ma": "TJC",
+   "ngan": "TJC",
+   "vai": "Công ty con"
+  },
+  {
+   "id": "spv",
+   "ten": "Seaspimex (SPV)",
+   "loai": "cong_ty",
+   "ma": "SPV",
+   "ngan": "Seaspimex (SPV)",
+   "vai": "Công ty con"
+  },
+  {
+   "id": "vtt",
+   "ten": "Công ty TNHH MTV Vận tải Transimex",
+   "loai": "cong_ty",
+   "ngan": "Vận tải Transimex",
+   "vai": "Công ty con"
+  },
+  {
+   "id": "thanglong",
+   "ten": "CTCP Dịch vụ Logistics Thăng Long",
+   "loai": "cong_ty",
+   "ngan": "Logistics Thăng Long",
+   "vai": "Công ty con"
+  },
+  {
+   "id": "clx",
+   "ten": "CTCP Xuất nhập khẩu và Đầu tư Chợ Lớn (Cholimex)",
+   "loai": "cong_ty",
+   "ma": "CLX",
+   "ngan": "Cholimex (CLX)",
+   "vai": "Công ty liên kết"
+  },
+  {
+   "id": "nex",
+   "ten": "Công ty Liên doanh TNHH Nippon Express Việt Nam",
+   "loai": "cong_ty",
+   "ngan": "Nippon Express Việt Nam",
+   "vai": "Liên doanh"
+  },
+  {
+   "id": "pdn",
+   "ten": "CTCP Cảng Đồng Nai (PDN)",
+   "loai": "cong_ty",
+   "ma": "PDN",
+   "ngan": "Cảng Đồng Nai (PDN)",
+   "vai": "Đầu tư cổ phần"
+  },
+  {
+   "id": "mizuho",
+   "ten": "Ngân hàng Mizuho",
+   "loai": "ngan_hang",
+   "ngan": "Mizuho",
+   "nuoc_ngoai": true,
+   "vai": "Bên cho vay"
+  },
+  {
+   "id": "ctbc",
+   "ten": "Ngân hàng CTBC",
+   "loai": "ngan_hang",
+   "ngan": "CTBC",
+   "nuoc_ngoai": true,
+   "vai": "Bên cho vay"
+  }
+ ],
+ "quan_he": [
+  {
+   "tu": "bmt",
+   "den": "tms",
+   "loai": "so_huu",
+   "ty_le": 14.49,
+   "ngay": "27/11/2026",
+   "nguon": [
+    "bpl1127"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "26,8 triệu cổ phiếu đứng tên trực tiếp; theo giá đóng cửa 25/11/2026 trị giá khoảng 884 tỷ đồng."
+  },
+  {
+   "tu": "vina",
+   "den": "tms",
+   "loai": "so_huu",
+   "ty_le": 7.19,
+   "ngay": "27/11/2026",
+   "nguon": [
+    "bpl1127",
+    "hm0914"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "\"Khoảng\" 7,19%; ông Bùi Minh Tuấn là Tổng Giám đốc Vina Investment."
+  },
+  {
+   "tu": "vpr",
+   "den": "tms",
+   "loai": "so_huu",
+   "ty_le": 0.72,
+   "ngay": "27/11/2026",
+   "nguon": [
+    "bpl1127",
+    "sbtin"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Hơn 1,33 triệu cổ phiếu sau khi mua 11.400 cổ phiếu (báo cáo 15/11/2026); đăng ký mua thêm 100.000 cổ phiếu từ 19/11 đến 18/12/2026."
+  },
+  {
+   "tu": "thienhai",
+   "den": "vpr",
+   "loai": "so_huu",
+   "ty_le": 48.66,
+   "ngay": "27/11/2026",
+   "nguon": [
+    "bpl1127"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "ngoc",
+   "den": "tms",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "27/11/2026",
+   "nguon": [
+    "bpl1127",
+    "hm0914"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Chủ tịch HĐQT"
+  },
+  {
+   "tu": "ngoc",
+   "den": "thienhai",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "27/11/2026",
+   "nguon": [
+    "bpl1127"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Chủ tịch Hội đồng thành viên"
+  },
+  {
+   "tu": "bmt",
+   "den": "ngoc",
+   "loai": "gia_dinh",
+   "ty_le": null,
+   "ngay": "27/11/2026",
+   "nguon": [
+    "bpl1127"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Ông Bùi Minh Tuấn là em trai ông Bùi Tuấn Ngọc."
+  },
+  {
+   "tu": "bmt",
+   "den": "tms",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "27/11/2026",
+   "nguon": [
+    "bpl1127",
+    "hm0914"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Thành viên HĐQT từ năm 2013"
+  },
+  {
+   "tu": "bmt",
+   "den": "vina",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "27/11/2026",
+   "nguon": [
+    "bpl1127"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Tổng Giám đốc"
+  },
+  {
+   "tu": "bmt",
+   "den": "vpr",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "27/11/2026",
+   "nguon": [
+    "bpl1127"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Chủ tịch HĐQT từ 10/2024"
+  },
+  {
+   "tu": "hiep",
+   "den": "tms",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "25/08/2026",
+   "nguon": [
+    "bpl0825"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Phó Chủ tịch HĐQT kiêm Tổng Giám đốc; thành viên HĐQT VNF"
+  },
+  {
+   "tu": "hung",
+   "den": "tms",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "15/11/2026",
+   "nguon": [
+    "nqs1107",
+    "sbtin"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Đồng thời là Chủ tịch HĐQT VNF, BSC, GMC, VMT; thành viên HĐQT SPV, PNG; thành viên Ban kiểm soát CLX.",
+   "chuc": "Giám đốc Tài chính; kiêm Phó Tổng Giám đốc nhiệm kỳ 3 năm từ 15/11/2026"
+  },
+  {
+   "tu": "chinh",
+   "den": "tms",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "25/08/2026",
+   "nguon": [
+    "bpl0825"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Trưởng Ban kiểm soát; thành viên HĐQT VNF"
+  },
+  {
+   "tu": "tms",
+   "den": "vnf",
+   "loai": "so_huu",
+   "ty_le": 61.05,
+   "ngay": "25/08/2026",
+   "nguon": [
+    "bpl0825",
+    "cfcon"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "19,35 triệu cổ phiếu; đăng ký mua thêm 1 triệu cổ phiếu từ 25/08 đến 22/09/2026, đợt trước 20/07–17/08 không mua được. CafeF ghi 61,02%."
+  },
+  {
+   "tu": "tms",
+   "den": "tjc",
+   "loai": "so_huu",
+   "ty_le": 57.73,
+   "ngay": "15/06/2026",
+   "nguon": [
+    "bpl0615",
+    "dnse0615"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Gần 5 triệu cổ phần; không mua được cổ phiếu nào trong 100.000 cổ phiếu đăng ký (08/05–05/06/2026)."
+  },
+  {
+   "tu": "tms",
+   "den": "spv",
+   "loai": "so_huu",
+   "ty_le": 30.95,
+   "ngay": "14/09/2026",
+   "nguon": [
+    "hm0914",
+    "sbtin"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Hơn 4,01 triệu cổ phiếu tại 14/09/2026; đăng ký mua thêm 3,7 triệu để lên 59,5% (14/09–12/10/2026). Ngày 07/12/2026 công ty thông báo đã trở thành công ty mẹ của Seaspimex; tỷ lệ sau giao dịch chưa có số."
+  },
+  {
+   "tu": "vina",
+   "den": "spv",
+   "loai": "so_huu",
+   "ty_le": 21.89,
+   "ngay": "14/09/2026",
+   "nguon": [
+    "hm0914"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "tms",
+   "den": "vtt",
+   "loai": "so_huu",
+   "ty_le": 75.48,
+   "ngay": "22/12/2026",
+   "nguon": [
+    "cfcon"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Ngày là ngày xem bảng CafeF; bảng không ghi ngày cập nhật số."
+  },
+  {
+   "tu": "tms",
+   "den": "thanglong",
+   "loai": "so_huu",
+   "ty_le": 52.78,
+   "ngay": "22/12/2026",
+   "nguon": [
+    "cfcon"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Ngày là ngày xem bảng CafeF; bảng không ghi ngày cập nhật số."
+  },
+  {
+   "tu": "tms",
+   "den": "clx",
+   "loai": "so_huu",
+   "ty_le": 28.11,
+   "ngay": "22/12/2026",
+   "nguon": [
+    "cfcon"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Ngày là ngày xem bảng CafeF; bảng không ghi ngày cập nhật số."
+  },
+  {
+   "tu": "tms",
+   "den": "nex",
+   "loai": "gop_von",
+   "ty_le": 50,
+   "ngay": "22/12/2026",
+   "nguon": [
+    "cfcon"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Góp 12,5 tỷ trên vốn điều lệ 25,05 tỷ; ngày là ngày xem bảng CafeF, bảng không ghi ngày cập nhật số."
+  },
+  {
+   "tu": "tms",
+   "den": "pdn",
+   "loai": "so_huu",
+   "ty_le": 8.28,
+   "ngay": "22/03/2022",
+   "nguon": [
+    "bpl1028"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "\"Khoảng\" 8,28% sau khi mua 55.200 cổ phiếu ngày 22/03/2022 (từ khoảng 7,98%); số mới hơn chưa có."
+  },
+  {
+   "tu": "mizuho",
+   "den": "tms",
+   "loai": "kinh_doanh",
+   "ty_le": null,
+   "ngay": "03/04/2026",
+   "nguon": [
+    "bpl0403"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Kế hoạch dùng 130 tỷ từ tiền trái phiếu chuyển đổi để trả nợ vay."
+  },
+  {
+   "tu": "ctbc",
+   "den": "tms",
+   "loai": "kinh_doanh",
+   "ty_le": null,
+   "ngay": "03/04/2026",
+   "nguon": [
+    "bpl0403"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Kế hoạch dùng 150 tỷ từ tiền trái phiếu chuyển đổi để trả nợ vay."
+  }
+ ],
+ "tai_chinh": {
+  "chinh": [
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 2738,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "nqs1107"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "87% kế hoạch năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 542,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "nqs1107"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Vượt kế hoạch năm 526,4 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 9383,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "nqs1107"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+hơn 800 tỷ từ đầu năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Nợ phải trả",
+    "gia_tri": 3689,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "nqs1107"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Hơn 39% tổng tài sản",
+    "cach_tinh": ""
+   }
+  ],
+  "quy": [
+   {
+    "ky": "Q1/2026",
+    "gia_tri": 786,
+    "nguon": [
+     "tl0422"
+    ]
+   },
+   {
+    "ky": "Q2/2026",
+    "gia_tri": 958,
+    "nguon": [
+     "bpl0809",
+     "bpl1007",
+     "dnb1008"
+    ],
+    "ghi": "\"Hơn\"; +10,9%"
+   },
+   {
+    "ky": "Q3/2026",
+    "gia_tri": 994,
+    "nguon": [
+     "nqs1107",
+     "bpl0809"
+    ],
+    "ghi": "Tự tính: 2.738 − 1.744"
+   }
+  ],
+  "kqkd": [
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 2738,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "nqs1107"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 542,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "nqs1107"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 958,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "bpl0809",
+     "bpl1007",
+     "dnb1008",
+     "nqs0801"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn\"; +10,9%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận gộp",
+    "gia_tri": 167.2,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "bpl0809",
+     "bpl1007",
+     "dnb1008"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn\"; +13,2%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu tài chính",
+    "gia_tri": 18.9,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "bpl0809",
+     "bpl1007",
+     "dnb1008"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−18,8%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lãi từ công ty liên doanh liên kết",
+    "gia_tri": 74.8,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "bpl0809",
+     "bpl1007",
+     "dnb1008"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn\"; +39,6%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Thu nhập khác",
+    "gia_tri": 412.3,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "bpl0809",
+     "bpl1007",
+     "dnb1008"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Cùng kỳ khoảng 1 tỷ; chủ yếu lãi chuyển nhượng tài sản cố định (Người Quan Sát)",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 316.4,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "bpl0809",
+     "bpl1007",
+     "dnb1008",
+     "nqs0801"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn\"; gấp khoảng 3,2 lần cùng kỳ (các báo ghi 3,2–3,4 lần)",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "LNST cổ đông công ty mẹ",
+    "gia_tri": 299.1,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "dnse0731"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+289,77%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 1744,
+    "don_vi": "tỷ đồng",
+    "ky": "6T/2026",
+    "nguon": [
+     "bpl0809",
+     "bpl1007",
+     "dnb1008",
+     "dnse0731"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+11,3%; DNSE ghi 1.744,05 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 414.2,
+    "don_vi": "tỷ đồng",
+    "ky": "6T/2026",
+    "nguon": [
+     "bpl0809",
+     "bpl1007",
+     "dnb1008"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn\"; +148,9%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "LNST cổ đông công ty mẹ",
+    "gia_tri": 398.44,
+    "don_vi": "tỷ đồng",
+    "ky": "6T/2026",
+    "nguon": [
+     "dnse0731"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+115,42%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 786,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1/2026",
+    "nguon": [
+     "tl0422"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 111,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1/2026",
+    "nguon": [
+     "tl0422"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "+gần 16%; biên LNTT 14,13%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 3504.6,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "ct0401"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "Báo Pháp luật 02/2026 ghi hơn 3.476,3 tỷ; xem đối chiếu",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 441.1,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "ct0401"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 373.5,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "ct0401"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "Báo Pháp luật 02/2026 ghi khoảng 364 tỷ (+113,9%); xem đối chiếu",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu kế hoạch",
+    "gia_tri": 3145.4,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2026",
+    "nguon": [
+     "ct0401",
+     "bpl0403"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Giảm so với 2025",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "LNTT kế hoạch",
+    "gia_tri": 573.4,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2026",
+    "nguon": [
+     "ct0401"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+30%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "LNST kế hoạch",
+    "gia_tri": 526.4,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2026",
+    "nguon": [
+     "ct0401",
+     "bpl0403"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+40,9%; cao nhất 4 năm",
+    "cach_tinh": ""
+   }
+  ],
+  "can_doi": [
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 9383,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "nqs1107"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Nợ phải trả",
+    "gia_tri": 3689,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "nqs1107"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vay và nợ thuê tài chính",
+    "gia_tri": 2300,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "nqs1107"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"; dài hạn hơn 1.700 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 8836.2,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "bpl0809",
+     "bpl1007",
+     "dnb1008"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Gần\"; +khoảng 3% từ đầu năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tài sản cố định",
+    "gia_tri": 3181.7,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "bpl0809",
+     "bpl1007",
+     "dnb1008"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn\"; 36% tổng tài sản",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Nguyên giá tài sản cố định",
+    "gia_tri": 5003.41,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "dnse0731"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Nợ phải trả",
+    "gia_tri": 3182.3,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "dnb1008",
+     "bpl0809"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Gần\"; Báo Pháp luật ghi khoảng 3.182 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vay và nợ thuê tài chính",
+    "gia_tri": 1960.08,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "dnse0731",
+     "bpl0809"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−19,86% từ đầu năm; 61,6% nợ phải trả",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 8588.1,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "bpl0213"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn\"; +2,7% trong năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Nợ phải trả",
+    "gia_tri": 3355.7,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "bpl0213"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"; +3,7% trong năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vốn điều lệ",
+    "gia_tri": 1848,
+    "don_vi": "tỷ đồng",
+    "ky": "28/09/2026",
+    "nguon": [
+     "bpl1007",
+     "dnb1008"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn\"; từ hơn 1.727 tỷ sau khi phát hành 12.089.916 cổ phiếu cổ tức",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vốn điều lệ",
+    "gia_tri": 1727.3,
+    "don_vi": "tỷ đồng",
+    "ky": "27/01/2026",
+    "nguon": [
+     "bpl0213",
+     "bpl0112"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn\"; từ khoảng 1.693,5 tỷ",
+    "cach_tinh": ""
+   }
+  ],
+  "tinh_ra": [
+   {
+    "chi_tieu": "Doanh thu Q3/2026 suy ra",
+    "cong_thuc": "2.738 − 1.744",
+    "ket_qua": 994,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "nqs1107",
+     "bpl0809"
+    ],
+    "tin_cay": "trung_binh"
+   },
+   {
+    "chi_tieu": "LNST Q3/2026 suy ra",
+    "cong_thuc": "542 − 414,2",
+    "ket_qua": 127.8,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "nqs1107",
+     "bpl0809"
+    ],
+    "tin_cay": "trung_binh"
+   },
+   {
+    "chi_tieu": "LNST Q1/2026 suy ra",
+    "cong_thuc": "414,2 − 316,4",
+    "ket_qua": 97.8,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1/2026",
+    "nguon": [
+     "bpl0809"
+    ],
+    "tin_cay": "trung_binh"
+   },
+   {
+    "chi_tieu": "Vốn chủ sở hữu suy ra",
+    "cong_thuc": "9.383 − 3.689",
+    "ket_qua": 5694,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "nqs1107"
+    ],
+    "tin_cay": "trung_binh"
+   },
+   {
+    "chi_tieu": "Vốn chủ sở hữu suy ra",
+    "cong_thuc": "8.836,2 − 3.182,3",
+    "ket_qua": 5653.9,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "dnb1008"
+    ],
+    "tin_cay": "trung_binh"
+   },
+   {
+    "chi_tieu": "Vốn chủ sở hữu suy ra",
+    "cong_thuc": "8.588,1 − 3.355,7",
+    "ket_qua": 5232.4,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "bpl0213"
+    ],
+    "tin_cay": "trung_binh"
+   },
+   {
+    "chi_tieu": "Vay đầu năm 2026 suy ra",
+    "cong_thuc": "1.960,08 / (1 − 0,1986)",
+    "ket_qua": 2445.8,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "dnse0731"
+    ],
+    "tin_cay": "trung_binh"
+   },
+   {
+    "chi_tieu": "Nợ phải trả / vốn chủ sở hữu",
+    "cong_thuc": "3.689 / 5.694",
+    "ket_qua": 0.65,
+    "don_vi": "lần",
+    "ky": "30/09/2026",
+    "nguon": [
+     "nqs1107"
+    ],
+    "tin_cay": "trung_binh"
+   },
+   {
+    "chi_tieu": "Tỷ lệ hoàn thành kế hoạch doanh thu",
+    "cong_thuc": "2.738 / 3.145,4",
+    "ket_qua": 87.0,
+    "don_vi": "%",
+    "ky": "9T/2026",
+    "nguon": [
+     "nqs1107",
+     "ct0401"
+    ],
+    "tin_cay": "cao"
+   },
+   {
+    "chi_tieu": "Tỷ lệ hoàn thành kế hoạch LNST",
+    "cong_thuc": "542 / 526,4",
+    "ket_qua": 103.0,
+    "don_vi": "%",
+    "ky": "9T/2026",
+    "nguon": [
+     "nqs1107",
+     "ct0401"
+    ],
+    "tin_cay": "cao"
+   }
+  ]
+ },
+ "hoat_dong": [
+  {
+   "chi_tieu": "Lợi nhuận dự kiến từ chuyển nhượng tàu Transimex Sun",
+   "gia_tri": 242.5,
+   "don_vi": "tỷ đồng",
+   "ky": "Năm 2026",
+   "nguon": [
+    "tl0422"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Trình ĐHĐCĐ 2026",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Diện tích kho đa chức năng APSC (Bình Dương)",
+   "gia_tri": 3.5,
+   "don_vi": "ha",
+   "ky": "Năm 2026",
+   "nguon": [
+    "tl0422"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Dự kiến vận hành tháng 7 hoặc 8/2026",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Tổng vốn đầu tư dự án Lộc An – Bình Sơn",
+   "gia_tri": 1000,
+   "don_vi": "tỷ đồng",
+   "ky": "Năm 2026",
+   "nguon": [
+    "tl0422"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "\"Hơn\"; kỳ vọng hòa vốn 2026 và có lãi từ 2027",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Lợi nhuận kế hoạch cảng Mipec",
+   "gia_tri": 1.7,
+   "don_vi": "tỷ đồng",
+   "ky": "Năm 2026",
+   "nguon": [
+    "tl0422"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Cổ phiếu ESOP",
+   "gia_tri": 1.848,
+   "don_vi": "triệu cổ phiếu",
+   "ky": "Năm 2026",
+   "nguon": [
+    "ct0401",
+    "bpl0403",
+    "tl0422"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "1,07% số cổ phiếu lưu hành; giá bằng 80% giá trị sổ sách; hạn chế chuyển nhượng 2 năm",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Cổ tức tiền mặt năm 2025",
+   "gia_tri": 92.4,
+   "don_vi": "tỷ đồng",
+   "ky": "Năm 2025",
+   "nguon": [
+    "bpl1007",
+    "dnb1008"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "5% (500 đồng/cổ phiếu), chi ngày 09/10/2026; thêm 7% bằng cổ phiếu",
+   "cach_tinh": ""
+  }
+ ],
+ "su_kien": [
+  {
+   "ngay": "2026-01-12",
+   "noi_dung": "Chào bán 4 triệu trái phiếu chuyển đổi TMS426001 (400 tỷ, 7%/năm, 2 năm) cho cổ đông hiện hữu; chốt quyền nhận cổ tức cổ phiếu 2% ngày 27/01",
+   "loai": "no_vay",
+   "nguon": [
+    "bpl0112"
+   ]
+  },
+  {
+   "ngay": "2026-01-27",
+   "noi_dung": "Hoàn tất phát hành gần 3,4 triệu cổ phiếu trả cổ tức 2024; vốn điều lệ lên hơn 1.727,3 tỷ đồng",
+   "loai": "von",
+   "nguon": [
+    "bpl0213"
+   ]
+  },
+  {
+   "ngay": "2026-04-01",
+   "noi_dung": "Công bố tài liệu ĐHĐCĐ 2026: kế hoạch doanh thu 3.145,4 tỷ, LNST 526,4 tỷ (+40,9%), cổ tức 2025 tổng 12%, ESOP 1,848 triệu cổ phiếu",
+   "loai": "quan_tri",
+   "nguon": [
+    "ct0401",
+    "bpl0403"
+   ]
+  },
+  {
+   "ngay": "2026-04-22",
+   "noi_dung": "ĐHĐCĐ 2026 bàn chuyển nhượng tàu Transimex Sun (lợi nhuận dự kiến 242,5 tỷ); quý I LNTT 111 tỷ",
+   "loai": "quan_tri",
+   "nguon": [
+    "tl0422"
+   ]
+  },
+  {
+   "ngay": "2026-06-09",
+   "noi_dung": "Tất toán lô trái phiếu TMSH2326001: 300 tỷ gốc và hơn 15,7 tỷ lãi",
+   "loai": "no_vay",
+   "nguon": [
+    "bpl0615"
+   ]
+  },
+  {
+   "ngay": "2026-06-15",
+   "noi_dung": "Không mua được cổ phiếu TJC nào trong 100.000 cổ phiếu đăng ký; ông Trần Hữu Trung Tín xin thôi Phó Tổng Giám đốc",
+   "loai": "quan_tri",
+   "nguon": [
+    "bpl0615",
+    "dnse0615"
+   ]
+  },
+  {
+   "ngay": "2026-07-31",
+   "noi_dung": "BCTC Q2/2026: LNST hơn 316,4 tỷ, gấp hơn 3 lần cùng kỳ nhờ thu nhập khác 412,3 tỷ",
+   "loai": "ket_qua",
+   "nguon": [
+    "dnse0731",
+    "bpl0809",
+    "nqs0801"
+   ]
+  },
+  {
+   "ngay": "2026-08-13",
+   "noi_dung": "Tất toán lô trái phiếu TMSH2126001: 120 tỷ gốc còn lại và hơn 5,2 tỷ lãi",
+   "loai": "no_vay",
+   "nguon": [
+    "bpl0819",
+    "bpl0825"
+   ]
+  },
+  {
+   "ngay": "2026-08-25",
+   "noi_dung": "Đăng ký mua thêm 1 triệu cổ phiếu VNF (đang nắm 61,05%)",
+   "loai": "mo_rong",
+   "nguon": [
+    "bpl0825"
+   ]
+  },
+  {
+   "ngay": "2026-09-14",
+   "noi_dung": "Đăng ký mua 3,7 triệu cổ phiếu Seaspimex để nâng sở hữu từ 30,95% lên 59,5%",
+   "loai": "mo_rong",
+   "nguon": [
+    "hm0914"
+   ]
+  },
+  {
+   "ngay": "2026-09-28",
+   "noi_dung": "Hoàn tất phát hành 12.089.916 cổ phiếu trả cổ tức 7%; vốn điều lệ lên hơn 1.848 tỷ đồng",
+   "loai": "von",
+   "nguon": [
+    "bpl1007",
+    "dnb1008"
+   ]
+  },
+  {
+   "ngay": "2026-10-09",
+   "noi_dung": "Chi cổ tức tiền mặt 5% năm 2025 (khoảng 92,4 tỷ đồng)",
+   "loai": "co_tuc",
+   "nguon": [
+    "dnb1008",
+    "bpl1007"
+   ]
+  },
+  {
+   "ngay": "2026-10-22",
+   "noi_dung": "HĐQT ra Nghị quyết số 131 thông qua KQKD quý III và 9 tháng 2026",
+   "loai": "ket_qua",
+   "nguon": [
+    "cf1023"
+   ]
+  },
+  {
+   "ngay": "2026-10-27",
+   "noi_dung": "Nhận quyết định xử phạt 30 triệu đồng của UBCKNN vì báo cáo sở hữu không đúng hạn",
+   "loai": "phap_ly",
+   "nguon": [
+    "bpl1028",
+    "sbtin"
+   ]
+  },
+  {
+   "ngay": "2026-11-06",
+   "noi_dung": "Bổ nhiệm ông Lê Văn Hùng, Giám đốc Tài chính, kiêm Phó Tổng Giám đốc từ 15/11/2026",
+   "loai": "quan_tri",
+   "nguon": [
+    "nqs1107",
+    "sbtin"
+   ]
+  },
+  {
+   "ngay": "2026-11-15",
+   "noi_dung": "Vinaprint (tổ chức liên quan người nội bộ) mua 11.400 cổ phiếu TMS, đăng ký mua thêm 100.000 cổ phiếu",
+   "loai": "co_dong",
+   "nguon": [
+    "bpl1127",
+    "sbtin"
+   ]
+  },
+  {
+   "ngay": "2026-12-07",
+   "noi_dung": "Thông báo trở thành công ty mẹ của Seaspimex (SPV)",
+   "loai": "mo_rong",
+   "nguon": [
+    "sbtin"
+   ]
+  }
+ ],
+ "doi_chieu": [
+  {
+   "chi_tieu": "Doanh thu thuần năm 2025",
+   "cac_so": [
+    [
+     "3.504,6 tỷ",
+     "Báo Công Thương 01/04/2026",
+     "ct0401"
+    ],
+    [
+     "hơn 3.476,3 tỷ",
+     "Báo Pháp luật 13/02/2026",
+     "bpl0213"
+    ],
+    [
+     "khoảng 3.360 tỷ (suy từ kế hoạch 3.145 tỷ giảm 6,4%)",
+     "Báo Pháp luật 03/04/2026",
+     "bpl0403"
+    ]
+   ],
+   "ket_luan": "Số 02/2026 có thể từ BCTC quý IV tự lập, số 04/2026 từ tài liệu ĐHĐCĐ; tạm dùng 3.504,6 tỷ. Cần BCTC kiểm toán 2025."
+  },
+  {
+   "chi_tieu": "LNST năm 2025",
+   "cac_so": [
+    [
+     "373,5 tỷ",
+     "Báo Công Thương 01/04/2026",
+     "ct0401"
+    ],
+    [
+     "khoảng 364 tỷ",
+     "Báo Pháp luật 13/02/2026",
+     "bpl0213"
+    ],
+    [
+     "gần 400 tỷ",
+     "The Leader 22/04/2026",
+     "tl0422"
+    ]
+   ],
+   "ket_luan": "Kế hoạch 526,4 tỷ tăng 40,9% suy ra 2025 khoảng 373,6 tỷ, khớp số 373,5 tỷ; dùng số này."
+  },
+  {
+   "chi_tieu": "Kế hoạch 2026",
+   "cac_so": [
+    [
+     "Doanh thu 3.145,4 tỷ; LNST 526,4 tỷ",
+     "Báo Công Thương",
+     "ct0401"
+    ],
+    [
+     "LNST hơn 526,3 tỷ",
+     "Báo Pháp luật",
+     "bpl0403"
+    ],
+    [
+     "Doanh thu 3.149 tỷ; LNST 531 tỷ",
+     "The Leader",
+     "tl0422"
+    ]
+   ],
+   "ket_luan": "The Leader có thể ghi số sau ĐHĐCĐ hoặc làm tròn khác; dùng số tài liệu ĐHĐCĐ 3.145,4 và 526,4 tỷ."
+  },
+  {
+   "chi_tieu": "Mức tăng LNST Q2/2026",
+   "cac_so": [
+    [
+     "khoảng 3,2 lần",
+     "Báo Pháp luật",
+     "bpl0809"
+    ],
+    [
+     "3,4 lần",
+     "Thị trường Biz, Doanh Nghiệp Biz",
+     "ttb0810"
+    ],
+    [
+     "+222%",
+     "Người Quan Sát",
+     "nqs0801"
+    ]
+   ],
+   "ket_luan": "+222% tương đương 3,2 lần; nghiêng về 3,2 lần."
+  },
+  {
+   "chi_tieu": "Nợ phải trả 30/06/2026 so với đầu năm",
+   "cac_so": [
+    [
+     "khoảng 3.182 tỷ, gần như không đổi",
+     "Báo Pháp luật 08/2026",
+     "bpl0809"
+    ],
+    [
+     "khoảng 3.355,7 tỷ tại 31/12/2025",
+     "Báo Pháp luật 02/2026",
+     "bpl0213"
+    ]
+   ],
+   "ket_luan": "Hai số lệch khoảng 5%; có thể số đầu năm đã điều chỉnh sau kiểm toán. Cần BCTC gốc."
+  },
+  {
+   "chi_tieu": "Sở hữu tại Vinafreight",
+   "cac_so": [
+    [
+     "61,05%",
+     "Báo Pháp luật 25/08/2026",
+     "bpl0825"
+    ],
+    [
+     "61,02%",
+     "CafeF (không ghi ngày)",
+     "cfcon"
+    ]
+   ],
+   "ket_luan": "Lệch nhỏ do thời điểm; dùng 61,05%."
+  }
+ ],
+ "chua_co": [
+  "BCTC quý III/2026 chi tiết: LNTT, LNST cổ đông công ty mẹ, cùng kỳ 2025; văn bản giải trình KQKD quý III.",
+  "BCTC kiểm toán năm 2025 và báo cáo thường niên 2025 (doanh thu, LNST chốt; danh sách cổ đông lớn chính thức).",
+  "Báo cáo quản trị 2025 hoặc 6T/2026: danh sách đầy đủ HĐQT và tỷ lệ sở hữu của ông Bùi Tuấn Ngọc, ông Lê Duy Hiệp.",
+  "Tỷ lệ sở hữu tại Seaspimex sau đợt mua 09–10/2026 và tại VNF sau đợt mua 08–09/2026.",
+  "Tỷ lệ sở hữu tại CTCP Vận tải và Xếp dỡ Hải An (HAH), Cảng Cát Lái, MacStar có ngày cụ thể.",
+  "Kết quả chuyển nhượng tàu Transimex Sun và tài sản cố định tạo khoản thu nhập khác quý II/2026.",
+  "Ngày phát hành và giá chuyển đổi của trái phiếu TMS426001; kết quả phát hành ESOP.",
+  "Tiền và tương đương tiền, vay ngắn hạn tại 30/09/2026; dòng tiền 9T/2026."
+ ],
+ "rui_ro": [
+  {
+   "muc": "Lợi nhuận phụ thuộc khoản bất thường",
+   "noi_dung": "Phần lớn mức tăng lợi nhuận quý II/2026 đến từ lãi chuyển nhượng tài sản cố định (thu nhập khác 412,3 tỷ), không phải từ logistics cốt lõi; LNST quý III suy ra chỉ khoảng 128 tỷ.",
+   "nguon": [
+    "nqs0801",
+    "bpl0809",
+    "nqs1107"
+   ]
+  },
+  {
+   "muc": "Bối cảnh kinh tế toàn cầu",
+   "noi_dung": "Ban lãnh đạo nêu rủi ro từ kinh tế thế giới và xung đột địa chính trị khi đặt kế hoạch doanh thu 2026 giảm.",
+   "nguon": [
+    "ct0401"
+   ]
+  },
+  {
+   "muc": "Chi phí lãi vay tăng",
+   "noi_dung": "Chi phí lãi vay quý II/2026 tăng 43,8%; vay tăng lại lên khoảng 2.300 tỷ tại 30/09/2026.",
+   "nguon": [
+    "dnse0731",
+    "nqs1107"
+   ]
+  },
+  {
+   "muc": "Tuân thủ công bố thông tin",
+   "noi_dung": "UBCKNN phạt 30 triệu đồng vì báo cáo không đúng hạn thay đổi sở hữu qua ngưỡng 1% tại Cảng Đồng Nai.",
+   "nguon": [
+    "bpl1028"
+   ]
+  },
+  {
+   "muc": "Giao dịch với bên liên quan",
+   "noi_dung": "Cổ đông lớn và lãnh đạo cùng nắm hoặc điều hành nhiều công ty trong nhóm (Vina Investment, Vinaprint, VNF, SPV), Transimex liên tục gom cổ phiếu công ty con.",
+   "nguon": [
+    "bpl1127",
+    "hm0914",
+    "nqs1107"
+   ]
+  }
+ ],
+ "gioi_thieu": "Doanh nghiệp logistics tích hợp tại TP.HCM: giao nhận, vận tải, kho bãi, cảng và kho lạnh, nắm quyền chi phối Vinafreight (VNF), TJC và từ 12/2026 là công ty mẹ của Seaspimex (SPV). Vốn điều lệ hơn 1.848 tỷ đồng sau đợt trả cổ tức cổ phiếu 09/2026. Nhóm gia đình Chủ tịch HĐQT Bùi Tuấn Ngọc và em trai Bùi Minh Tuấn cùng các tổ chức liên quan nắm khoảng 22% vốn. 9 tháng 2026 doanh thu 2.738 tỷ đồng, LNST 542 tỷ đồng, đã vượt kế hoạch lợi nhuận năm, phần lớn nhờ khoản lãi bất thường từ chuyển nhượng tài sản cố định trong quý II.",
+ "kiem_soat": {
+  "nhom": [
+   "bmt",
+   "vina",
+   "vpr"
+  ],
+  "ten_nhom": "Nhóm ông Bùi Minh Tuấn và tổ chức liên quan",
+  "chu_thich_co_dong": "Theo Báo Pháp luật (27/11/2026). Chưa có báo cáo quản trị nêu đủ danh sách cổ đông lớn.",
+  "nguon_co_dong": [
+   "bpl1127"
+  ],
+  "ghi_chu": "Ông Bùi Minh Tuấn (14,49%), Vina Investment do ông làm Tổng Giám đốc (khoảng 7,19%) và Vinaprint (0,72%) cộng lại khoảng 22,4%. Ông Tuấn là em trai Chủ tịch HĐQT Bùi Tuấn Ngọc; công ty Thiên Hải do ông Ngọc làm Chủ tịch HĐTV nắm 48,66% Vinaprint. Phần sở hữu riêng của ông Ngọc chưa có số.",
+  "nguon": [
+   "bpl1127"
+  ]
+ },
+ "no_vay": {
+  "tieu_de": "Nợ vay và trái phiếu",
+  "chu_thich": "Vay và nợ thuê tài chính giảm từ khoảng 2.446 tỷ (đầu năm, tự tính) xuống 1.960 tỷ (30/06/2026) rồi tăng lại lên khoảng 2.300 tỷ (30/09/2026), phần lớn là dài hạn. Hai lô trái phiếu thường 300 tỷ đã tất toán trong 2026; còn lô trái phiếu chuyển đổi 400 tỷ phát hành đầu năm.",
+  "co_cau": {
+   "ky": "30/09/2026",
+   "chu_thich": "Theo BCTC do báo chí và DNSE thuật lại.",
+   "nguon": [
+    "nqs1107",
+    "dnse0731",
+    "bpl0809"
+   ],
+   "dong": [
+    [
+     "Vay và nợ thuê tài chính 30/09/2026",
+     "khoảng 2.300 tỷ; dài hạn hơn 1.700 tỷ",
+     [
+      "nqs1107"
+     ],
+     "trung_binh",
+     false
+    ],
+    [
+     "Vay và nợ thuê tài chính 30/06/2026",
+     "1.960,08 tỷ, −19,86% từ đầu năm",
+     [
+      "dnse0731",
+      "bpl0809"
+     ],
+     "cao",
+     false
+    ],
+    [
+     "Chi phí lãi vay Q2/2026",
+     "+43,8% so với cùng kỳ",
+     [
+      "dnse0731"
+     ],
+     "cao",
+     true
+    ],
+    [
+     "Trả nợ dự kiến từ tiền trái phiếu chuyển đổi",
+     "130 tỷ Mizuho, 150 tỷ CTBC, 120 tỷ trái phiếu TMSH2126001",
+     [
+      "bpl0403"
+     ],
+     "cao",
+     false
+    ]
+   ],
+   "ghi": "Chưa có số vay ngắn hạn và tiền mặt tại 30/09/2026."
+  },
+  "chu_thich_tp": "Hai lô trái phiếu thường 300 tỷ đồng đã tất toán (06 và 08/2026). Lô trái phiếu chuyển đổi TMS426001 400 tỷ chào bán cho cổ đông hiện hữu đầu 2026, The Leader ghi đã phát hành xong.",
+  "nguon_tp": [
+   "bpl0615",
+   "bpl0819",
+   "bpl0825",
+   "bpl0112",
+   "tl0422"
+  ],
+  "trai_phieu": [
+   {
+    "ma": "TMS426001",
+    "loai": "Trái phiếu chuyển đổi",
+    "quy_mo": 400,
+    "lai": "7%/năm cố định",
+    "dao_han": "Kỳ hạn 2 năm (ngày phát hành chưa có số)",
+    "bao_dam": "Không có tài sản bảo đảm",
+    "trang_thai": "Đang lưu hành; được chuyển đổi 50% sau 1 năm, phần còn lại khi đáo hạn",
+    "nguon": [
+     "bpl0112",
+     "tl0422"
+    ]
+   },
+   {
+    "ma": "TMSH2126001",
+    "loai": "Trái phiếu",
+    "quy_mo": 300,
+    "lai": "8,3%/năm",
+    "dao_han": "13/08/2026",
+    "bao_dam": "Cổ phần Vinafreight, Cholimex, Cảng Đồng Nai, Cảng Cát Lái",
+    "trang_thai": "Đã tất toán 13/08/2026 (mua lại trước hạn 180 tỷ ngày 13/08/2024, trả nốt 120 tỷ gốc)",
+    "nguon": [
+     "bpl0819",
+     "bpl0825"
+    ]
+   },
+   {
+    "ma": "TMSH2326001",
+    "loai": "Trái phiếu",
+    "quy_mo": 300,
+    "lai": "chưa có số",
+    "dao_han": "09/06/2026",
+    "bao_dam": "chưa có số",
+    "trang_thai": "Đã tất toán 09/06/2026 (300 tỷ gốc và hơn 15,7 tỷ lãi)",
+    "nguon": [
+     "bpl0615"
+    ]
+   }
+  ]
+ }
+}
