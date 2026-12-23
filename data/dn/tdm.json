@@ -1,0 +1,1281 @@
+{
+ "phien_ban": "2026-12-22",
+ "ten": "CTCP Nước Thủ Dầu Một",
+ "ma": "TDM",
+ "san": "HOSE",
+ "luu_y": "Chỉ dùng thông tin đã công bố công khai. Không phải khuyến nghị đầu tư.",
+ "nguon": {
+  "sb1226": {
+   "ten": "Stockbiz — Trang mã TDM (KQKD quý 3/2026 theo FireAnt, danh mục tin công bố)",
+   "ngay": "22/12/2026",
+   "url": "https://stockbiz.vn/ma-chung-khoan/TDM",
+   "loai": "Tổng hợp thị trường"
+  },
+  "24h1126": {
+   "ten": "24HMoney — Ngành nước: Sản lượng tăng mạnh nhưng vì sao triển vọng lợi nhuận vẫn chịu áp lực?",
+   "ngay": "10/11/2026",
+   "url": "https://24hmoney.vn/posts/-c55a2856572.html",
+   "loai": "Tổng hợp thị trường"
+  },
+  "bpl0826": {
+   "ten": "Báo Pháp luật — Nước Thủ Dầu Một (TDM) vừa hút thành công hơn 483 tỷ đồng",
+   "ngay": "26/08/2026",
+   "url": "https://doanhnhan.baophapluat.vn/nuoc-thu-dau-mot-tdm-vua-hut-thanh-cong-hon-483-ty-dong.md",
+   "loai": "Báo chí"
+  },
+  "bpl0726": {
+   "ten": "Báo Pháp luật — Nước Thủ Dầu Một (TDM) huy động 483 tỷ đồng từ cổ đông, giá chào bán thấp hơn 26% thị giá",
+   "ngay": "03/07/2026",
+   "url": "https://doanhnhan.baophapluat.vn/nuoc-thu-dau-mot-tdm-huy-dong-483-ty-dong-tu-co-dong-gia-chao-ban-thap-hon-26-thi-gia.html",
+   "loai": "Báo chí"
+  },
+  "bpl0526": {
+   "ten": "Báo Pháp luật — Nước Thủ Dầu Một (TDM) lên kế hoạch mua cổ phần PWS của Cấp thoát nước Phú Yên, mở rộng đế chế ngành nước",
+   "ngay": "24/05/2026",
+   "url": "https://doanhnhan.baophapluat.vn/nuoc-thu-dau-mot-tdm-len-ke-hoach-mua-co-phan-pws-cua-cap-thoat-nuoc-phu-yen-mo-rong-de-che-nganh-nuoc.html",
+   "loai": "Báo chí"
+  },
+  "bpl0326": {
+   "ten": "Báo Pháp luật — Nước Thủ Dầu Một (TDM) chốt quyền chia 144 tỷ đồng cổ tức, gọi vốn 483 tỷ đồng mua cổ phần BWE",
+   "ngay": "26/03/2026",
+   "url": "https://doanhnhan.baophapluat.vn/nuoc-thu-dau-mot-tdm-chot-quyen-chia-144-ty-dong-co-tuc-goi-von-483-ty-dong-mua-co-phan-bwe.html",
+   "loai": "Báo chí"
+  },
+  "thcl0326": {
+   "ten": "Thương hiệu và Công luận — Công ty Nước Thủ Dầu Một dự kiến bầu bổ sung thành viên HĐQT độc lập",
+   "ngay": "17/03/2026",
+   "url": "https://thuonghieucongluan.com.vn/cong-ty-nuoc-thu-dau-mot-du-kien-bau-bo-sung-thanh-vien-hdqt-doc-lap-a309617.html",
+   "loai": "Báo chí"
+  },
+  "simp1226": {
+   "ten": "Simplize — Hồ sơ cổ phiếu TDM (công ty liên kết)",
+   "ngay": "21/12/2026",
+   "url": "https://simplize.vn/co-phieu/TDM",
+   "loai": "Tổng hợp thị trường"
+  },
+  "vsnvt": {
+   "ten": "Vietstock — Hồ sơ lãnh đạo Nguyễn Văn Thiền (người có liên quan nắm cổ phiếu TDM)",
+   "ngay": "18/12/2026",
+   "url": "https://finance.vietstock.vn/lanh-dao-doanh-nghiep/nguyen-van-thien/687.htm",
+   "loai": "Tổng hợp thị trường"
+  },
+  "vsntp": {
+   "ten": "Vietstock — Hồ sơ lãnh đạo Nguyễn Thanh Phong",
+   "ngay": "03/11/2026",
+   "url": "https://finance.vietstock.vn/lanh-dao-doanh-nghiep/nguyen-thanh-phong/919.htm",
+   "loai": "Tổng hợp thị trường"
+  },
+  "vnb1025": {
+   "ten": "VnBusiness — Lợi nhuận quý III của Nước Thủ Dầu Một thấp kỷ lục",
+   "ngay": "20/10/2025",
+   "url": "https://vnbusiness.vn/loi-nhuan-quy-iii-cua-nuoc-thu-dau-mot-thap-ky-luc.html",
+   "loai": "Báo chí"
+  },
+  "vne0825": {
+   "ten": "VnEconomy — TDM có thêm cổ đông lớn",
+   "ngay": "04/08/2025",
+   "url": "https://vneconomy.vn/tdm-co-them-co-dong-lon.htm",
+   "loai": "Báo chí"
+  },
+  "bpl0625": {
+   "ten": "Báo Pháp luật — Nước Thủ Dầu Một (TDM) nhận chuyển nhượng vốn tại Nước Biwase Long An từ Biwase (BWE)",
+   "ngay": "17/06/2025",
+   "url": "https://doanhnhan.baophapluat.vn/nuoc-thu-dau-mot-tdm-nhan-chuyen-nhuong-von-tai-nuoc-biwase-long-an-tu-biwase-bwe-83709.html",
+   "loai": "Báo chí"
+  },
+  "cbtt0325": {
+   "ten": "Nước Thủ Dầu Một — CBTT thay đổi nhân sự (HĐQT, BKS nhiệm kỳ mới, hiệu lực 25/03/2025)",
+   "ngay": "27/03/2025",
+   "url": "https://static2.vietstock.vn/vietstock/2025/3/28/20250328_tdm_250328_change_in_personnel___tl.pdf",
+   "loai": "Doanh nghiệp tự công bố"
+  },
+  "nqs0124": {
+   "ten": "Người Quan sát — Chủ tịch HĐQT Nước Thủ Dầu Một (TDM) bất ngờ thoái sạch vốn",
+   "ngay": "10/01/2024",
+   "url": "https://nguoiquansat.vn/chu-tich-hdqt-nuoc-thu-dau-mot-tdm-bat-ngo-thoai-sach-von-109439.html",
+   "loai": "Báo chí"
+  },
+  "ms0522": {
+   "ten": "MarketScreener — Thu Dau Mot Water bổ nhiệm ông Nguyễn Duy Khang làm Tổng Giám đốc",
+   "ngay": "12/05/2022",
+   "url": "https://marketscreener.com/quote/stock/THU-DAU-MOT-WATER-64309839/news/Thu-Dau-Mot-Water-Joint-Stock-Company-Announces-Appointment-of-Nguyen-Duy-Khang-as-Chief-Executive-O-40425803",
+   "loai": "Tổng hợp thị trường"
+  }
+ },
+ "thuc_the": [
+  {
+   "id": "tdm",
+   "ten": "CTCP Nước Thủ Dầu Một",
+   "loai": "holding",
+   "ma": "TDM",
+   "san": "HOSE",
+   "nganh": "Cấp nước",
+   "ngan": "Nước Thủ Dầu Một (TDM)",
+   "trungtam": true,
+   "mo_ta": "Vốn điều lệ 1.222,1 tỷ đồng, 122,21 triệu cổ phiếu sau đợt chào bán kết thúc 24/08/2026 (trước đó 1.111 tỷ)."
+  },
+  {
+   "id": "vci",
+   "ten": "CTCP Chứng khoán Vietcap",
+   "loai": "cong_ty",
+   "ma": "VCI",
+   "ngan": "Vietcap",
+   "vai": "Cổ đông lớn nhất"
+  },
+  {
+   "id": "quynhphuc",
+   "ten": "Công ty TNHH Sản xuất và Thương mại Quỳnh Phúc",
+   "loai": "cong_ty",
+   "ngan": "Quỳnh Phúc",
+   "vai": "Cổ đông lớn, cổ đông sáng lập"
+  },
+  {
+   "id": "ntp",
+   "ten": "Công ty TNHH Thương mại N.T.P",
+   "loai": "cong_ty",
+   "ngan": "N.T.P",
+   "vai": "Cổ đông lớn, cổ đông sáng lập"
+  },
+  {
+   "id": "chien",
+   "ten": "Phạm Văn Chiến",
+   "loai": "ca_nhan",
+   "vai": "Cổ đông lớn"
+  },
+  {
+   "id": "tanthanh",
+   "ten": "CTCP Tân Thanh",
+   "loai": "cong_ty",
+   "ngan": "Tân Thanh",
+   "vai": "Nhóm cổ đông đề cử HĐQT"
+  },
+  {
+   "id": "tri",
+   "ten": "Nguyễn Văn Trí",
+   "loai": "ca_nhan",
+   "vai": "Chủ tịch HĐQT"
+  },
+  {
+   "id": "khang",
+   "ten": "Nguyễn Duy Khang",
+   "loai": "ca_nhan",
+   "vai": "Tổng Giám đốc (bổ nhiệm 05/2022)"
+  },
+  {
+   "id": "ntphong",
+   "ten": "Nguyễn Thanh Phong",
+   "loai": "ca_nhan",
+   "vai": "Thành viên HĐQT",
+   "an_vai": true
+  },
+  {
+   "id": "ntnthanh",
+   "ten": "Nguyễn Thị Ngọc Thanh",
+   "loai": "ca_nhan",
+   "vai": "Trưởng Ban kiểm soát (từ 03/2025)",
+   "an_vai": true
+  },
+  {
+   "id": "nvthien",
+   "ten": "Nguyễn Văn Thiền",
+   "loai": "ca_nhan",
+   "vai": "Chủ tịch HĐQT Biwase; người có liên quan của cổ đông nội bộ TDM",
+   "an_vai": true
+  },
+  {
+   "id": "ngan",
+   "ten": "Nguyễn Hoàng Ân",
+   "loai": "ca_nhan",
+   "vai": "Ứng viên thành viên HĐQT độc lập (03/2026)",
+   "an_vai": true
+  },
+  {
+   "id": "bwe",
+   "ten": "CTCP – Tổng Công ty Nước – Môi trường Bình Dương (Biwase)",
+   "loai": "cong_ty",
+   "ma": "BWE",
+   "ngan": "Biwase",
+   "vai": "Công ty liên kết lớn nhất"
+  },
+  {
+   "id": "bwla",
+   "ten": "CTCP Nước Biwase – Long An",
+   "loai": "cong_ty",
+   "ngan": "Biwase Long An"
+  },
+  {
+   "id": "tuvan",
+   "ten": "CTCP Tư vấn Cấp thoát nước và Môi trường",
+   "loai": "cong_ty",
+   "ngan": "Tư vấn Cấp thoát nước",
+   "vai": "Công ty liên kết"
+  },
+  {
+   "id": "pws",
+   "ten": "CTCP Cấp thoát nước Phú Yên",
+   "loai": "cong_ty",
+   "ma": "PWS",
+   "ngan": "Cấp thoát nước Phú Yên"
+  }
+ ],
+ "quan_he": [
+  {
+   "tu": "vci",
+   "den": "tdm",
+   "loai": "so_huu",
+   "ty_le": 13.96,
+   "ngay": "24/08/2026",
+   "nguon": [
+    "bpl0826",
+    "bpl0726"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Tỷ lệ sau đợt chào bán theo Báo Pháp luật; bài 07/2026 ghi cùng tỷ lệ tại cuối năm 2025."
+  },
+  {
+   "tu": "quynhphuc",
+   "den": "tdm",
+   "loai": "so_huu",
+   "ty_le": 7,
+   "ngay": "24/08/2026",
+   "nguon": [
+    "bpl0826",
+    "bpl0726"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Ông Nguyễn Văn Trí là giám đốc Quỳnh Phúc (theo bài 01/2024); khoảng 7,8 triệu cp đầu năm 2024."
+  },
+  {
+   "tu": "ntp",
+   "den": "tdm",
+   "loai": "so_huu",
+   "ty_le": 6.3,
+   "ngay": "24/08/2026",
+   "nguon": [
+    "bpl0826",
+    "vne0825"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Lên 5% (5,5 triệu cp) sau khi mua 900.000 cp từ 01 đến 29/07/2025; 6,3% sau đợt chào bán 2026."
+  },
+  {
+   "tu": "chien",
+   "den": "tdm",
+   "loai": "so_huu",
+   "ty_le": 5.49,
+   "ngay": "24/08/2026",
+   "nguon": [
+    "bpl0826",
+    "bpl0726"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "tanthanh",
+   "den": "tdm",
+   "loai": "so_huu",
+   "ty_le": null,
+   "ngay": "17/03/2026",
+   "nguon": [
+    "thcl0326",
+    "sb1226"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Nhóm Tân Thanh và cổ đông cá nhân cùng nắm 15,84% (đề cử HĐQT độc lập); chưa có tỷ lệ riêng của Tân Thanh. Tân Thanh có giao dịch cổ phiếu TDM tháng 12/2026 (chi tiết chưa đọc được)."
+  },
+  {
+   "tu": "ntnthanh",
+   "den": "tdm",
+   "loai": "so_huu",
+   "ty_le": null,
+   "ngay": "31/12/2026",
+   "nguon": [
+    "vsnvt"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Vietstock ghi có nắm cổ phiếu TDM nhưng che số lượng."
+  },
+  {
+   "tu": "nvthien",
+   "den": "ntnthanh",
+   "loai": "gia_dinh",
+   "ty_le": null,
+   "ngay": "",
+   "nguon": [
+    "vsnvt"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Cha – con gái"
+  },
+  {
+   "tu": "tri",
+   "den": "tdm",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "25/03/2025",
+   "nguon": [
+    "cbtt0325",
+    "nqs0124"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Chủ tịch HĐQT"
+  },
+  {
+   "tu": "tri",
+   "den": "quynhphuc",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "10/01/2024",
+   "nguon": [
+    "nqs0124"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Theo bài 01/2024; chưa có nguồn mới hơn.",
+   "chuc": "Giám đốc"
+  },
+  {
+   "tu": "khang",
+   "den": "tdm",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "09/05/2022",
+   "nguon": [
+    "ms0522"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Bổ nhiệm 09/05/2022; chưa có nguồn 2026 xác nhận còn giữ chức.",
+   "chuc": "Tổng Giám đốc"
+  },
+  {
+   "tu": "ntphong",
+   "den": "tdm",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "25/03/2025",
+   "nguon": [
+    "cbtt0325",
+    "vsntp"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Thành viên HĐQT"
+  },
+  {
+   "tu": "ntnthanh",
+   "den": "tdm",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "25/03/2025",
+   "nguon": [
+    "cbtt0325"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Trưởng Ban kiểm soát"
+  },
+  {
+   "tu": "ngan",
+   "den": "tdm",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "24/03/2026",
+   "nguon": [
+    "thcl0326"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Thay ông Nguyễn Hữu Nghĩa; CBTT 25/03/2026 báo miễn nhiệm và bổ nhiệm thành viên độc lập, nhưng nguồn đã đọc chưa nêu tên người trúng.",
+   "chuc": "Ứng viên thành viên HĐQT độc lập nhiệm kỳ 2025–2030"
+  },
+  {
+   "tu": "tdm",
+   "den": "bwe",
+   "loai": "so_huu",
+   "ty_le": 37.42,
+   "ngay": "17/03/2026",
+   "nguon": [
+    "thcl0326",
+    "vnb1025",
+    "simp1226",
+    "24h1126"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Giá gốc 1.061,16 tỷ; giá trị hợp lý gần 3.991 tỷ (30/09/2025). Dùng khoảng 433,7 tỷ tiền chào bán 2026 để mua cổ phần BWE phát hành thêm nhằm giữ tỷ lệ; 24HMoney 11/2026 ghi khoảng 37%."
+  },
+  {
+   "tu": "tdm",
+   "den": "bwla",
+   "loai": "so_huu",
+   "ty_le": null,
+   "ngay": "17/06/2025",
+   "nguon": [
+    "bpl0625",
+    "bpl0526"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Nhận chuyển nhượng một phần vốn từ Biwase (nắm 94,54%), ghi nhận là công ty liên kết; tỷ lệ chưa có số."
+  },
+  {
+   "tu": "tdm",
+   "den": "tuvan",
+   "loai": "so_huu",
+   "ty_le": 25,
+   "ngay": "21/12/2026",
+   "nguon": [
+    "simp1226"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Theo trang tổng hợp; chưa có kỳ báo cáo gốc."
+  },
+  {
+   "tu": "tdm",
+   "den": "pws",
+   "loai": "so_huu",
+   "ty_le": null,
+   "ngay": "21/05/2026",
+   "nguon": [
+    "bpl0526"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "HĐQT duyệt nhận chuyển nhượng cổ phần PWS (21/05/2026) khi Aqua One đăng ký bán 22,87 triệu cp (59,64%); số lượng TDM mua chưa công bố. TDM gửi báo cáo cổ đông lớn PWS ngày 01/06/2026."
+  },
+  {
+   "tu": "bwe",
+   "den": "bwla",
+   "loai": "so_huu",
+   "ty_le": 94.54,
+   "ngay": "31/03/2025",
+   "nguon": [
+    "bpl0625"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Trước khi chuyển một phần cho TDM."
+  },
+  {
+   "tu": "nvthien",
+   "den": "bwe",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "18/12/2026",
+   "nguon": [
+    "vsnvt"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Chủ tịch HĐQT"
+  }
+ ],
+ "tai_chinh": {
+  "chinh": [
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 94,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "sb1226"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "+47%; số từ FireAnt qua Stockbiz, chưa có bài báo thuật lại BCTC",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "LNST thuộc cổ đông công ty mẹ",
+    "gia_tri": 190,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "sb1226"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "Bằng 91% LNST năm 2025 (210 tỷ); đạt khoảng 84% kế hoạch 225,98 tỷ (tự tính)",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vốn điều lệ",
+    "gia_tri": 1222.1,
+    "don_vi": "tỷ đồng",
+    "ky": "24/08/2026",
+    "nguon": [
+     "bpl0826"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Sản lượng nước tiêu thụ",
+    "gia_tri": 55.6,
+    "don_vi": "triệu m³",
+    "ky": "9T/2026",
+    "nguon": [
+     "24h1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+17,4%",
+    "cach_tinh": ""
+   }
+  ],
+  "quy": [
+   {
+    "ky": "Q3/2025",
+    "gia_tri": 3,
+    "nguon": [
+     "vnb1025"
+    ],
+    "ghi": "\"Hơn 3 tỷ\", −95%"
+   },
+   {
+    "ky": "Q1/2026",
+    "gia_tri": 122.2,
+    "nguon": [
+     "bpl0526",
+     "bpl0726"
+    ],
+    "ghi": "−14,9%"
+   },
+   {
+    "ky": "Q2/2026",
+    "gia_tri": 20,
+    "nguon": [
+     "bpl0826",
+     "bpl0526"
+    ],
+    "ghi": "Suy ra 142,17 − 122,2"
+   },
+   {
+    "ky": "Q3/2026",
+    "gia_tri": 48.3,
+    "nguon": [
+     "sb1226"
+    ],
+    "ghi": "LNST cổ đông mẹ, gấp khoảng 15 lần cùng kỳ (FireAnt)"
+   }
+  ],
+  "kqkd": [
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 94,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "sb1226"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "+47%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "LNST thuộc cổ đông công ty mẹ",
+    "gia_tri": 48.3,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "sb1226"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "+1.437%; nền Q3/2025 rất thấp",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "LNST thuộc cổ đông công ty mẹ",
+    "gia_tri": 190,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "sb1226"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "Khớp 6T (142,17) + Q3 (48,3)",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 167.86,
+    "don_vi": "tỷ đồng",
+    "ky": "6T/2026",
+    "nguon": [
+     "bpl0826"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−16%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 142.17,
+    "don_vi": "tỷ đồng",
+    "ky": "6T/2026",
+    "nguon": [
+     "bpl0826"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−27,6%; biên gộp từ 49,2% xuống 46,4%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 78.3,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1/2026",
+    "nguon": [
+     "bpl0526",
+     "bpl0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−21,7% theo bài 05/2026; bài 07/2026 ghi −77% (xem đối chiếu)",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận gộp",
+    "gia_tri": 34.6,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1/2026",
+    "nguon": [
+     "bpl0526"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Cùng kỳ 50,5 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chi phí tài chính",
+    "gia_tri": 16.5,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1/2026",
+    "nguon": [
+     "bpl0526"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Cùng kỳ 6,1 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 122.2,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1/2026",
+    "nguon": [
+     "bpl0526",
+     "bpl0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−14,9%; nhờ doanh thu tài chính",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần kế hoạch",
+    "gia_tri": 500.85,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2026",
+    "nguon": [
+     "thcl0326",
+     "bpl0326"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Bằng 76,4% năm 2025",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "LNST kế hoạch",
+    "gia_tri": 225.98,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2026",
+    "nguon": [
+     "thcl0326",
+     "bpl0326"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+7,8%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 210,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "sb1226"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "Theo FireAnt qua Stockbiz; khớp mức suy ra khoảng 209,6 tỷ từ kế hoạch 2026",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 64,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2025",
+    "nguon": [
+     "vnb1025"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−40%, thấp nhất hơn 7 năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chi phí tài chính",
+    "gia_tri": 16,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2025",
+    "nguon": [
+     "vnb1025"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Gần 16 tỷ\", +hơn 1.100%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 3,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2025",
+    "nguon": [
+     "vnb1025"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn 3 tỷ\", −95%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 264,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2025",
+    "nguon": [
+     "vnb1025"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Dưới 264 tỷ\", −34%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 200,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2025",
+    "nguon": [
+     "vnb1025"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Gần 200 tỷ\", +36%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Cổ tức và lợi nhuận được chia",
+    "gia_tri": 140,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2025",
+    "nguon": [
+     "vnb1025"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Gần 140 tỷ\"; riêng cổ tức Biwase gần 107 tỷ",
+    "cach_tinh": ""
+   }
+  ],
+  "can_doi": [
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 3424,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2025",
+    "nguon": [
+     "vnb1025"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Trên 3.424 tỷ\", +400 tỷ từ đầu năm; số cũ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Đầu tư tài chính dài hạn",
+    "gia_tri": 2181,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2025",
+    "nguon": [
+     "vnb1025"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+31%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Khoản đầu tư Biwase (giá gốc)",
+    "gia_tri": 1061,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2025",
+    "nguon": [
+     "vnb1025",
+     "thcl0326"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Giá trị hợp lý gần 3.991 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tiền gửi ngân hàng",
+    "gia_tri": 266,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2025",
+    "nguon": [
+     "vnb1025"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn 266 tỷ\", giảm hơn một nửa",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Hàng tồn kho",
+    "gia_tri": 165,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2025",
+    "nguon": [
+     "vnb1025"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Gấp đôi đầu năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Nợ phải trả",
+    "gia_tri": 850,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2025",
+    "nguon": [
+     "vnb1025"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Gần 850 tỷ\", +345 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vay ngắn hạn",
+    "gia_tri": 183,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2025",
+    "nguon": [
+     "vnb1025"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+62%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vay dài hạn",
+    "gia_tri": 539.5,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2025",
+    "nguon": [
+     "vnb1025"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+122%",
+    "cach_tinh": ""
+   }
+  ],
+  "tinh_ra": [
+   {
+    "chi_tieu": "LNST Q2/2026 suy ra",
+    "gia_tri": 20,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "bpl0826",
+     "bpl0526"
+    ],
+    "tin_cay": "trung_binh",
+    "cong_thuc": "142,17 − 122,2"
+   },
+   {
+    "chi_tieu": "Doanh thu Q2/2026 suy ra",
+    "gia_tri": 89.6,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "bpl0826",
+     "bpl0526"
+    ],
+    "tin_cay": "trung_binh",
+    "cong_thuc": "167,86 − 78,3"
+   },
+   {
+    "chi_tieu": "Tỷ lệ hoàn thành kế hoạch LNST",
+    "gia_tri": 84.1,
+    "don_vi": "%",
+    "ky": "9T/2026",
+    "nguon": [
+     "sb1226",
+     "thcl0326"
+    ],
+    "tin_cay": "trung_binh",
+    "cong_thuc": "190 / 225,98"
+   },
+   {
+    "chi_tieu": "Doanh thu năm 2025 suy ra",
+    "gia_tri": 655.6,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "thcl0326"
+    ],
+    "tin_cay": "trung_binh",
+    "cong_thuc": "500,85 / 0,764"
+   },
+   {
+    "chi_tieu": "Tổng nợ vay suy ra",
+    "gia_tri": 722.5,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2025",
+    "nguon": [
+     "vnb1025"
+    ],
+    "tin_cay": "trung_binh",
+    "cong_thuc": "183 + 539,5"
+   },
+   {
+    "chi_tieu": "Vốn chủ sở hữu suy ra",
+    "gia_tri": 2574,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2025",
+    "nguon": [
+     "vnb1025"
+    ],
+    "tin_cay": "trung_binh",
+    "cong_thuc": "3.424 − 850 (cả hai số là \"trên/gần\")"
+   }
+  ],
+  "ten_quy": "LNST"
+ },
+ "hoat_dong": [
+  {
+   "chi_tieu": "Sản lượng nước tiêu thụ",
+   "gia_tri": 55.6,
+   "don_vi": "triệu m³",
+   "ky": "9T/2026",
+   "nguon": [
+    "24h1126"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "+17,4%; nguồn dự báo cả năm +14,5%",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Sản lượng nước sản xuất kế hoạch",
+   "gia_tri": 75.8,
+   "don_vi": "triệu m³",
+   "ky": "Năm 2026",
+   "nguon": [
+    "thcl0326"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "+15%; tiêu thụ kế hoạch 75,2 triệu m³",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Công suất hệ thống sau mở rộng Bàu Bàng",
+   "gia_tri": 350000,
+   "don_vi": "m³/ngày đêm",
+   "ky": "Kế hoạch",
+   "nguon": [
+    "bpl0326"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Hệ thống cấp nước Bàu Bàng công suất 320.000 m³/ngày đêm; mục tiêu, không phải hiện trạng",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Cổ tức tiền mặt năm 2025",
+   "gia_tri": 144.4,
+   "don_vi": "tỷ đồng",
+   "ky": "Năm 2025",
+   "nguon": [
+    "bpl0326"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "13% (1.300 đồng/cp), chốt 15/04/2026, trả 29/05/2026",
+   "cach_tinh": ""
+  }
+ ],
+ "su_kien": [
+  {
+   "ngay": "2022-05-09",
+   "noi_dung": "Bổ nhiệm ông Nguyễn Duy Khang làm Tổng Giám đốc",
+   "loai": "quan_tri",
+   "nguon": [
+    "ms0522"
+   ]
+  },
+  {
+   "ngay": "2025-03-25",
+   "noi_dung": "Bầu HĐQT nhiệm kỳ mới: ông Nguyễn Văn Trí làm Chủ tịch; bà Nguyễn Thị Ngọc Thanh làm Trưởng BKS",
+   "loai": "quan_tri",
+   "nguon": [
+    "cbtt0325"
+   ]
+  },
+  {
+   "ngay": "2025-06",
+   "noi_dung": "Nhận chuyển nhượng một phần vốn Nước Biwase Long An từ Biwase",
+   "loai": "dau_tu",
+   "nguon": [
+    "bpl0625"
+   ]
+  },
+  {
+   "ngay": "2025-07-29",
+   "noi_dung": "N.T.P mua 900.000 cp, trở thành cổ đông lớn với 5%",
+   "loai": "co_dong",
+   "nguon": [
+    "vne0825"
+   ]
+  },
+  {
+   "ngay": "2026-03-24",
+   "noi_dung": "ĐHĐCĐ 2026: kế hoạch doanh thu 500,85 tỷ, LNST 225,98 tỷ; cổ tức tối thiểu 13%; thay một thành viên HĐQT độc lập",
+   "loai": "quan_tri",
+   "nguon": [
+    "thcl0326",
+    "bpl0326"
+   ]
+  },
+  {
+   "ngay": "2026-05-21",
+   "noi_dung": "HĐQT duyệt nhận chuyển nhượng cổ phần Cấp thoát nước Phú Yên (PWS)",
+   "loai": "dau_tu",
+   "nguon": [
+    "bpl0526"
+   ]
+  },
+  {
+   "ngay": "2026-05-29",
+   "noi_dung": "Trả cổ tức tiền 13% năm 2025, khoảng 144,4 tỷ",
+   "loai": "co_tuc",
+   "nguon": [
+    "bpl0326"
+   ]
+  },
+  {
+   "ngay": "2026-07-01",
+   "noi_dung": "Được cấp phép chào bán 11,1 triệu cp cho cổ đông hiện hữu, giá 43.500 đồng, tỷ lệ 10:1",
+   "loai": "von",
+   "nguon": [
+    "bpl0726"
+   ]
+  },
+  {
+   "ngay": "2026-08-24",
+   "noi_dung": "Kết thúc chào bán 11,11 triệu cp, thu 483,29 tỷ; vốn điều lệ lên 1.222,1 tỷ",
+   "loai": "von",
+   "nguon": [
+    "bpl0826"
+   ]
+  },
+  {
+   "ngay": "2026-12",
+   "noi_dung": "CTCP Tân Thanh (tổ chức liên quan người nội bộ) giao dịch cổ phiếu TDM; thay Thư ký HĐQT ngày 22/12/2026",
+   "loai": "co_dong",
+   "nguon": [
+    "sb1226"
+   ]
+  }
+ ],
+ "doi_chieu": [
+  {
+   "chi_tieu": "Mức giảm doanh thu thuần Q1/2026",
+   "cac_so": [
+    [
+     "78,3 tỷ, −21,7%",
+     "Báo Pháp luật 24/05/2026",
+     "bpl0526"
+    ],
+    [
+     "78 tỷ, −77%",
+     "Báo Pháp luật 03/07/2026",
+     "bpl0726"
+    ]
+   ],
+   "ket_luan": "Cùng số tuyệt đối; mức −77% không khớp với 6T/2026 chỉ −16%, nhiều khả năng sai. Dùng −21,7%."
+  },
+  {
+   "chi_tieu": "Phương án chào bán cho cổ đông hiện hữu",
+   "cac_so": [
+    [
+     "12.221.000 cp, giá 45.000 đồng, 452,6 tỷ mua BWE",
+     "Thương hiệu và Công luận 17/03/2026",
+     "thcl0326"
+    ],
+    [
+     "11,11 triệu cp, giá 43.500 đồng, 433,7 tỷ mua BWE",
+     "Báo Pháp luật 26/03 và 26/08/2026",
+     "bpl0326"
+    ]
+   ],
+   "ket_luan": "Phương án được điều chỉnh tại ĐHĐCĐ hoặc nguồn tháng 3 ghi sai số cp; dùng số đã thực hiện 11,11 triệu cp, 483,29 tỷ."
+  },
+  {
+   "chi_tieu": "Sản lượng nước kế hoạch 2026",
+   "cac_so": [
+    [
+     "75,8 triệu m³ sản xuất, 75,2 triệu m³ tiêu thụ",
+     "Thương hiệu và Công luận",
+     "thcl0326"
+    ],
+    [
+     "tối thiểu 75.000 m³",
+     "Báo Pháp luật 26/03/2026",
+     "bpl0326"
+    ]
+   ],
+   "ket_luan": "Báo Pháp luật nhiều khả năng thiếu chữ \"nghìn\"; dùng 75,8 triệu m³."
+  },
+  {
+   "chi_tieu": "Biến động lợi nhuận 9T/2026",
+   "cac_so": [
+    [
+     "LNST cổ đông mẹ 190 tỷ (cùng kỳ gần 200 tỷ, tức khoảng −5%)",
+     "Stockbiz / VnBusiness",
+     "sb1226"
+    ],
+    [
+     "EPS 9T giảm 18%",
+     "24HMoney",
+     "24h1126"
+    ]
+   ],
+   "ket_luan": "Chênh lệch một phần do số cổ phiếu tăng 10%, nhưng vẫn chưa khớp hẳn; cần BCTC gốc."
+  }
+ ],
+ "chua_co": [
+  "BCTC quý 3/2026 gốc: LNTT, chi phí tài chính, cổ tức nhận từ BWE, tổng tài sản, vốn chủ, nợ vay tại 30/09/2026.",
+  "Tổng Giám đốc hiện tại (nguồn gần nhất về ông Nguyễn Duy Khang là 05/2022) và danh sách HĐQT sau ĐHĐCĐ 03/2026.",
+  "Tỷ lệ TDM nắm tại Nước Biwase Long An, Cấp thoát nước Phú Yên, Cấp nước Cà Mau, Cấp thoát nước Cần Thơ, Cấp nước Đồng Nai.",
+  "Số cổ phiếu BWE TDM nắm sau đợt tăng vốn 09/2026 do chính TDM công bố.",
+  "Tỷ lệ riêng của CTCP Tân Thanh và giao dịch tháng 12/2026; giao dịch của người liên quan ông Nguyễn Văn Thiền (17/12/2026, trang không đọc được).",
+  "KQKD năm 2025 công bố trực tiếp (doanh thu, LNTT)."
+ ],
+ "rui_ro": [
+  {
+   "muc": "Phụ thuộc cổ tức Biwase",
+   "noi_dung": "Cổ tức Biwase chiếm phần lớn lợi nhuận: 9T/2025 cổ tức và lợi nhuận được chia gần 140 tỷ, riêng BWE gần 107 tỷ; quý không nhận cổ tức (Q3/2025) LNST chỉ hơn 3 tỷ.",
+   "nguon": [
+    "vnb1025"
+   ]
+  },
+  {
+   "muc": "Doanh thu cốt lõi giảm",
+   "noi_dung": "Kế hoạch doanh thu 2026 chỉ bằng 76,4% năm 2025; Q1/2026 doanh thu và lợi nhuận gộp giảm do giá cung cấp nước giảm.",
+   "nguon": [
+    "thcl0326",
+    "bpl0726",
+    "bpl0526"
+   ]
+  },
+  {
+   "muc": "Chi phí lãi vay và dự phòng",
+   "noi_dung": "Chi phí tài chính tăng mạnh từ 2025; Q1/2026 nguồn nêu thêm trích lập dự phòng đầu tư tài chính tăng.",
+   "nguon": [
+    "bpl0726",
+    "bpl0526",
+    "vnb1025"
+   ]
+  },
+  {
+   "muc": "Lợi nhuận trên cổ phiếu chịu áp lực",
+   "noi_dung": "Sản lượng 9T/2026 tăng 17,4% nhưng EPS 9 tháng giảm 18%; số cổ phiếu tăng thêm 10% sau đợt chào bán.",
+   "nguon": [
+    "24h1126",
+    "bpl0826"
+   ]
+  }
+ ],
+ "gioi_thieu": "Doanh nghiệp cấp nước sạch, thoát nước và xử lý nước thải ở khu vực Nam Thủ Dầu Một và Bàu Bàng (Bình Dương cũ), thành lập 11/2013. Tài sản lớn nhất là khoản đầu tư khoảng 37,4% vốn Biwase (BWE), nên lợi nhuận phụ thuộc nhiều vào cổ tức từ Biwase. Tháng 8/2026 hoàn tất chào bán 11,11 triệu cổ phiếu (483,29 tỷ) để mua thêm cổ phần BWE, vốn điều lệ lên 1.222,1 tỷ đồng. Theo FireAnt (qua Stockbiz), LNST 9 tháng 2026 khoảng 190 tỷ; kế hoạch năm 225,98 tỷ.",
+ "kiem_soat": {
+  "nhom": [
+   "quynhphuc",
+   "ntp",
+   "tanthanh",
+   "tri",
+   "ntphong"
+  ],
+  "ten_nhom": "Nhóm cổ đông sáng lập và người liên quan HĐQT",
+  "chu_thich_co_dong": "Cổ đông lớn sau đợt chào bán kết thúc 24/08/2026 (Báo Pháp luật); nhóm Tân Thanh theo đề cử HĐQT 03/2026.",
+  "nguon_co_dong": [
+   "bpl0826",
+   "thcl0326"
+  ],
+  "ghi_chu": "Không có cổ đông nắm quá bán. Vietcap là cổ đông đơn lẻ lớn nhất (13,96%); Quỳnh Phúc (Chủ tịch là giám đốc) 7% và N.T.P (liên quan thành viên HĐQT) 6,3% là cổ đông sáng lập; nhóm Tân Thanh và cá nhân nắm 15,84%. Sở hữu chéo với Biwase: TDM nắm khoảng 37,4% BWE, Chủ tịch Biwase có con gái là Trưởng BKS TDM và nắm cổ phiếu TDM. Cổ đông nhỏ nắm 67,25%.",
+  "nguon": [
+   "bpl0826",
+   "thcl0326",
+   "nqs0124",
+   "vsnvt",
+   "cbtt0325"
+  ]
+ },
+ "no_vay": {
+  "tieu_de": "Nợ vay",
+  "chu_thich": "Số nợ vay mới nhất có nguồn là 30/09/2025: vay ngắn hạn 183 tỷ, dài hạn 539,5 tỷ, gồm khoản vay mới 320 tỷ từ Kasikornbank. Năm 2026 dành khoảng 49,6 tỷ tiền chào bán để trả nợ vay ngân hàng đến hạn.",
+  "co_cau": {
+   "ky": "30/09/2025",
+   "chu_thich": "Theo BCTC Q3/2025 do VnBusiness thuật lại; chưa có số 2026.",
+   "nguon": [
+    "vnb1025",
+    "bpl0326"
+   ],
+   "dong": [
+    [
+     "Vay ngắn hạn",
+     "183 tỷ (+62%)",
+     [
+      "vnb1025"
+     ],
+     "cao",
+     false
+    ],
+    [
+     "Vay dài hạn",
+     "539,5 tỷ (+122%)",
+     [
+      "vnb1025"
+     ],
+     "cao",
+     false
+    ],
+    [
+     "Khoản vay mới Kasikornbank",
+     "320 tỷ",
+     [
+      "vnb1025"
+     ],
+     "cao",
+     false
+    ],
+    [
+     "Trả nợ từ tiền chào bán 2026",
+     "khoảng 49,6 tỷ",
+     [
+      "bpl0326"
+     ],
+     "cao",
+     false
+    ],
+    [
+     "Chi phí tài chính Q1/2026",
+     "16,5 tỷ (cùng kỳ 6,1 tỷ)",
+     [
+      "bpl0526"
+     ],
+     "cao",
+     true
+    ]
+   ],
+   "ghi": "Chưa có số dư nợ vay tại 30/09/2026."
+  },
+  "chu_thich_tp": "Nguồn đã đọc không nêu trái phiếu đang lưu hành.",
+  "nguon_tp": [
+   "vnb1025"
+  ],
+  "trai_phieu": []
+ }
+}

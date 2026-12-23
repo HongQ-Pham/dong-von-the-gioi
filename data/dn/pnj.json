@@ -1,0 +1,1816 @@
+{
+ "phien_ban": "2026-12-22",
+ "ten": "CTCP Vàng bạc Đá quý Phú Nhuận",
+ "ma": "PNJ",
+ "san": "HOSE",
+ "luu_y": "Chỉ dùng thông tin đã công bố công khai. Không phải khuyến nghị đầu tư.",
+ "nguon": {
+  "bpl1226": {
+   "ten": "Báo Pháp luật — PNJ bổ nhiệm liên tiếp hai Phó Tổng Giám đốc, hoàn tất thoái vốn tại An Tín",
+   "ngay": "15/12/2026",
+   "url": "https://doanhnhan.baophapluat.vn/vang-bac-da-quy-phu-nhuan-pnj-bo-nhiem-lien-tiep-hai-pho-tong-giam-doc-hoan-tat-thoai-von-tai-an-tin.html",
+   "loai": "Báo chí"
+  },
+  "nqs1226": {
+   "ten": "Người Quan sát — Hai nhân sự mới gia nhập ban điều hành PNJ trong tháng 12",
+   "ngay": "15/12/2026",
+   "url": "https://nguoiquansat.vn/hai-nhan-su-moi-gia-nhap-ban-dieu-hanh-pnj-trong-thang-12-333563.html",
+   "loai": "Báo chí"
+  },
+  "vnb1226": {
+   "ten": "VnBusiness — PNJ 5 lần thay đổi chính sách thu mua, áp lực nghĩa vụ khách hàng gần 26.000 tỷ đồng",
+   "ngay": "09/12/2026",
+   "url": "https://vnbusiness.vn/pnj-5-lan-thay-doi-chinh-sach-thu-mua-ap-luc-nghia-vu-khach-hang-gan-26000-ty-dong.html",
+   "loai": "Báo chí"
+  },
+  "cafef1226": {
+   "ten": "CafeF — Chuyện gì đang xảy ra với PNJ?",
+   "ngay": "09/12/2026",
+   "url": "https://cafef.vn/chuyen-gi-dang-xay-ra-voi-pnj-18826120822205033.chn",
+   "loai": "Báo chí"
+  },
+  "antd1126": {
+   "ten": "An ninh Thủ đô — Biến động nhân sự tại PNJ: Năm Giám đốc cấp cao, 3 thành viên HĐQT từ nhiệm",
+   "ngay": "24/11/2026",
+   "url": "https://anninhthudo.vn/bien-dong-nhan-su-tai-pnj-nam-giam-doc-cap-cao-3-thanh-vien-hdqt-tu-nhiem-post676798.antd",
+   "loai": "Báo chí"
+  },
+  "ttt1026": {
+   "ten": "Thị trường Tài chính Tiền tệ — PNJ lỗ gần 258 tỷ đồng trong quý III, tồn kho vượt 18.800 tỷ đồng",
+   "ngay": "31/10/2026",
+   "url": "https://thitruongtaichinhtiente.vn/pnj-lo-gan-258-ty-dong-trong-quy-iii-ton-kho-vuot-18-800-ty-dong-86712.html",
+   "loai": "Báo chí"
+  },
+  "cafef1026": {
+   "ten": "CafeF — PNJ đóng hơn 30 cửa hàng, giảm nghìn nhân sự",
+   "ngay": "31/10/2026",
+   "url": "https://cafef.vn/pnj-dong-hon-30-cua-hang-giam-nghin-nhan-su-188261031144122701.chn",
+   "loai": "Báo chí"
+  },
+  "bbw1026": {
+   "ten": "Bloomberg Businessweek Việt Nam — PNJ ghi nhận lợi nhuận quý III giảm vì vụ việc P-Lab",
+   "ngay": "30/10/2026",
+   "url": "https://bbw.vn/pnj-ghi-nhan-loi-nhuan-quy-iii-giam-152-vi-vu-viec-p-lab-61258.html",
+   "loai": "Báo chí"
+  },
+  "24h1026": {
+   "ten": "24HMoney — Nội bộ PNJ xuất hiện bất đồng lớn",
+   "ngay": "23/10/2026",
+   "url": "https://24hmoney.vn/news/noi-bo-pnj-xuat-hien-bat-dong-lon-c1a2848917.html",
+   "loai": "Tổng hợp thị trường"
+  },
+  "vnb1026": {
+   "ten": "VnBusiness — Những con số bất ngờ tại ĐHĐCĐ bất thường 2026 của PNJ: lỗ 258 tỷ đồng quý III, cần huy động 8.000 tỷ đồng để tái cấu trúc",
+   "ngay": "21/10/2026",
+   "url": "https://vnbusiness.vn/nhung-con-so-bat-ngo-tai-dhcd-bat-thuong-2026-cua-pnj-lo-258-ty-dong-quy-iii-can-huy-dong-8000-ty-dong-de-tai-cau-truc.html",
+   "loai": "Báo chí"
+  },
+  "nqs1026b": {
+   "ten": "Người Quan sát — Em trai Chủ tịch PNJ đã bán 9 triệu cổ phiếu bất chấp giá giảm sâu",
+   "ngay": "08/10/2026",
+   "url": "https://nguoiquansat.vn/em-trai-chu-tich-pnj-da-ban-9-trieu-co-phieu-bat-chap-gia-giam-sau-320892.html",
+   "loai": "Báo chí"
+  },
+  "nqs1026": {
+   "ten": "Người Quan sát — Gia đình Chủ tịch Cao Thị Ngọc Dung bán gần 5% cổ phần PNJ trong 3 tháng",
+   "ngay": "03/10/2026",
+   "url": "https://nguoiquansat.vn/gia-dinh-chu-tich-cao-thi-ngoc-dung-ban-gan-5-co-phan-pnj-trong-3-thang-319986.html",
+   "loai": "Báo chí"
+  },
+  "vnn1026": {
+   "ten": "VietNamNet — Jewelry giant PNJ eyes 570 million share sale: who will put up the money?",
+   "ngay": "01/10/2026",
+   "url": "https://vietnamnet.vn/en/jewelry-giant-pnj-eyes-570-million-share-sale-who-will-put-up-the-money-2560616.html",
+   "loai": "Báo chí"
+  },
+  "24h0926": {
+   "ten": "24HMoney — Hơn 11% vốn PNJ vẫn thuộc nhóm gia đình bà Dung",
+   "ngay": "30/09/2026",
+   "url": "https://24hmoney.vn/news/hon-11-von-pnj-van-thuoc-nhom-gia-dinh-ba-dung-c1a2838385.html",
+   "loai": "Tổng hợp thị trường"
+  },
+  "bpl0926": {
+   "ten": "Báo Pháp luật — PNJ lên kế hoạch phát hành 550 triệu cổ phiếu và hoàn nhập 4.600 tỷ đồng quỹ đầu tư phát triển giữa đà lao dốc",
+   "ngay": "30/09/2026",
+   "url": "https://doanhnhan.baophapluat.vn/pnj-len-ke-hoach-phat-hanh-550-trieu-co-phieu-va-hoan-nhap-4-600-ty-dong-quy-dau-tu-phat-trien-giua-da-lao-doc.html",
+   "loai": "Báo chí"
+  },
+  "nqs0926": {
+   "ten": "Người Quan sát — PNJ khẳng định có đủ nguồn lực đáp ứng các nghĩa vụ thanh toán",
+   "ngay": "27/09/2026",
+   "url": "https://nguoiquansat.vn/pnj-khang-dinh-co-du-nguon-luc-dap-ung-cac-nghia-vu-thanh-toan-318761.html",
+   "loai": "Báo chí"
+  },
+  "bpl0826": {
+   "ten": "Báo Pháp luật — PNJ: quỹ ngoại lớn thứ hai thế giới rót vốn, nhóm quỹ nội phân hóa",
+   "ngay": "20/08/2026",
+   "url": "https://doanhnhan.baophapluat.vn/cong-ty-vang-bac-da-quy-phu-nhuan-pnj-quy-ngoai-lon-thu-hai-the-gioi-rot-von-nhom-quy-noi-phan-hoa.html",
+   "loai": "Báo chí"
+  },
+  "bpl0726": {
+   "ten": "Báo Pháp luật — Hàng loạt quỹ ngoại rời ghế cổ đông lớn tại PNJ, lãnh đạo và người nhà Chủ tịch gom hàng",
+   "ngay": "31/07/2026",
+   "url": "https://doanhnhan.baophapluat.vn/hang-loat-quy-ngoai-roi-ghe-co-dong-lon-tai-pnj-lanh-dao-va-nguoi-nha-chu-tich-gom-hang.html",
+   "loai": "Báo chí"
+  },
+  "cafef0726": {
+   "ten": "CafeF — Điều gì khiến PNJ báo lỗ 283 tỷ trong quý 2/2026",
+   "ngay": "30/07/2026",
+   "url": "https://cafef.vn/dieu-gi-khien-pnj-bao-lo-283-ty-trong-quy-22026-188260730202944666.chn",
+   "loai": "Báo chí"
+  },
+  "nqs0726": {
+   "ten": "Người Quan sát — PNJ mất thêm cổ đông lớn sau biến cố liên quan đến vụ buôn lậu kim cương",
+   "ngay": "30/07/2026",
+   "url": "https://nguoiquansat.vn/pnj-mat-them-co-dong-lon-sau-bien-co-lien-quan-den-vu-buon-lau-kim-cuong-307405.html",
+   "loai": "Báo chí"
+  },
+  "bpl0526": {
+   "ten": "Báo Pháp luật — PNJ hoàn tất phân phối 170,5 triệu cổ phiếu thưởng, vốn điều lệ vượt 5.000 tỷ đồng",
+   "ngay": "07/05/2026",
+   "url": "https://doanhnhan.baophapluat.vn/vang-bac-da-quy-phu-nhuan-pnj-hoan-tat-phan-phoi-170-5-trieu-co-phieu-thuong-von-dieu-le-vuot-5-000-ty-dong.html",
+   "loai": "Báo chí"
+  },
+  "tbtc0426": {
+   "ten": "Thời báo Tài chính Việt Nam — PNJ hướng tới kỷ lục doanh thu gần 49.000 tỷ đồng trong năm 2026",
+   "ngay": "22/04/2026",
+   "url": "https://thoibaotaichinhvietnam.vn/pnj-huong-toi-ky-luc-doanh-thu-gan-49000-ty-dong-trong-nam-2026-196170.html",
+   "loai": "Báo chí"
+  },
+  "bctn25": {
+   "ten": "PNJ — Báo cáo thường niên 2025 (bản công bố thông tin)",
+   "ngay": "07/04/2026",
+   "url": "https://static2.vietstock.vn/vietstock/2026/4/8/20260407___pnj___bao_cao_thuong_nien_2025__file_nhe__signed.pdf",
+   "loai": "Doanh nghiệp tự công bố"
+  },
+  "bpl0226": {
+   "ten": "Báo Pháp luật — PNJ bổ nhiệm \"cha đẻ X-Men\" Phan Quốc Công làm Tổng Giám đốc",
+   "ngay": "27/02/2026",
+   "url": "https://doanhnhan.baophapluat.vn/vang-bac-da-quy-phu-nhuan-pnj-bo-nhiem-cha-de-x-men-phan-quoc-cong-lam-tong-giam-doc.html",
+   "loai": "Báo chí"
+  },
+  "bpl0226b": {
+   "ten": "Báo Pháp luật — Dragon Capital chi gần 60 tỷ đồng gom cổ phiếu PNJ, chính thức trở thành cổ đông lớn",
+   "ngay": "25/02/2026",
+   "url": "https://doanhnhan.baophapluat.vn/dragon-capital-chi-gan-60-ty-dong-gom-co-phieu-pnj-chinh-thuc-tro-thanh-co-dong-lon.html",
+   "loai": "Báo chí"
+  }
+ },
+ "thuc_the": [
+  {
+   "id": "pnj",
+   "ten": "CTCP Vàng bạc Đá quý Phú Nhuận",
+   "loai": "cong_ty",
+   "ma": "PNJ",
+   "san": "HOSE",
+   "nganh": "Bán lẻ trang sức",
+   "ngan": "PNJ",
+   "trungtam": true,
+   "mo_ta": "Vốn điều lệ gần 5.119 tỷ đồng sau đợt thưởng 2:1 (04/2026); khoảng 511,7 triệu cổ phiếu lưu hành. Tổng tài sản 20.126 tỷ đồng, vốn chủ 13.199 tỷ đồng (30/09/2026)."
+  },
+  {
+   "id": "dung",
+   "ten": "Cao Thị Ngọc Dung",
+   "loai": "ca_nhan",
+   "vai": "Chủ tịch HĐQT"
+  },
+  {
+   "id": "thao",
+   "ten": "Trần Phương Ngọc Thảo",
+   "loai": "ca_nhan",
+   "vai": "Phó Chủ tịch HĐQT; con gái Chủ tịch"
+  },
+  {
+   "id": "giao",
+   "ten": "Trần Phương Ngọc Giao",
+   "loai": "ca_nhan",
+   "vai": "Con gái Chủ tịch",
+   "an_vai": true
+  },
+  {
+   "id": "ha",
+   "ten": "Trần Phương Ngọc Hà",
+   "loai": "ca_nhan",
+   "vai": "Con gái Chủ tịch",
+   "an_vai": true
+  },
+  {
+   "id": "duy",
+   "ten": "Cao Ngọc Duy",
+   "loai": "ca_nhan",
+   "vai": "Em trai Chủ tịch",
+   "an_vai": true
+  },
+  {
+   "id": "thong",
+   "ten": "Lê Trí Thông",
+   "loai": "ca_nhan",
+   "vai": "Phó Chủ tịch HĐQT; Tổng Giám đốc đến 03/04/2026"
+  },
+  {
+   "id": "cong",
+   "ten": "Phan Quốc Công",
+   "loai": "ca_nhan",
+   "vai": "Tổng Giám đốc (từ 03/04/2026), thành viên HĐQT"
+  },
+  {
+   "id": "haianh",
+   "ten": "Đặng Hải Anh",
+   "loai": "ca_nhan",
+   "vai": "Thành viên HĐQT; Phó Tổng Giám đốc (12/2026)",
+   "an_vai": true
+  },
+  {
+   "id": "qnam",
+   "ten": "Huynh Quoc Nam",
+   "loai": "ca_nhan",
+   "vai": "Phó Tổng Giám đốc (từ 15/12/2026)",
+   "an_vai": true
+  },
+  {
+   "id": "tin",
+   "ten": "Mai Hữu Tín",
+   "loai": "ca_nhan",
+   "vai": "Thành viên HĐQT, đã xin từ nhiệm (11/2026)",
+   "an_vai": true
+  },
+  {
+   "id": "tuanhai",
+   "ten": "Nguyễn Tuấn Hải",
+   "loai": "ca_nhan",
+   "vai": "Thành viên HĐQT độc lập, đã xin từ nhiệm (11/2026)",
+   "an_vai": true
+  },
+  {
+   "id": "trinh",
+   "ten": "Tiêu Yến Trinh",
+   "loai": "ca_nhan",
+   "vai": "Thành viên HĐQT độc lập, đã xin từ nhiệm (11/2026)",
+   "an_vai": true
+  },
+  {
+   "id": "spruce",
+   "ten": "Nhóm quỹ do Sprucegrove Investment Management đại diện",
+   "loai": "holding",
+   "ngan": "Sprucegrove",
+   "nuoc_ngoai": true,
+   "vai": "Cổ đông lớn (08/2026)",
+   "mo_ta": "Gồm Vanguard International Value Fund (4,3%), Sprucegrove All Country World Ex U.S. Cit, Sprucegrove All Country World Ex U.S. Fund."
+  },
+  {
+   "id": "trowe",
+   "ten": "Nhóm 18 quỹ T. Rowe Price",
+   "loai": "holding",
+   "ngan": "T. Rowe Price",
+   "nuoc_ngoai": true
+  },
+  {
+   "id": "dragon",
+   "ten": "Nhóm quỹ Dragon Capital",
+   "loai": "holding",
+   "ngan": "Dragon Capital",
+   "nuoc_ngoai": true,
+   "vai": "Đã rời nhóm cổ đông lớn (07/2026)"
+  },
+  {
+   "id": "pnjp",
+   "ten": "Công ty TNHH MTV Chế tác và Kinh doanh Trang sức PNJ (PNJP)",
+   "loai": "cong_ty",
+   "ngan": "PNJP",
+   "vai": "Chế tác trang sức"
+  },
+  {
+   "id": "plab",
+   "ten": "Công ty TNHH MTV Giám định PNJ (PNJ Laboratory, P-Lab)",
+   "loai": "cong_ty",
+   "ngan": "P-Lab",
+   "vai": "Giám định đá quý, kim loại quý"
+  },
+  {
+   "id": "cao",
+   "ten": "Công ty TNHH MTV Thời trang CAO",
+   "loai": "cong_ty",
+   "ngan": "CAO Fine Jewellery",
+   "vai": "Thương hiệu trang sức cao cấp"
+  }
+ ],
+ "quan_he": [
+  {
+   "tu": "dung",
+   "den": "pnj",
+   "loai": "so_huu",
+   "ty_le": 2.93,
+   "ngay": "31/07/2026",
+   "nguon": [
+    "bpl0726",
+    "nqs1026"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Trực tiếp 15 triệu cổ phiếu; bài 03/10/2026 ghi hơn 15 triệu, 2,94%."
+  },
+  {
+   "tu": "thao",
+   "den": "pnj",
+   "loai": "so_huu",
+   "ty_le": 2.15,
+   "ngay": "03/10/2026",
+   "nguon": [
+    "nqs1026",
+    "24h0926"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Hơn 11 triệu cổ phiếu sau khi bán 7 triệu (07–09/2026)."
+  },
+  {
+   "tu": "giao",
+   "den": "pnj",
+   "loai": "so_huu",
+   "ty_le": 2.86,
+   "ngay": "03/10/2026",
+   "nguon": [
+    "nqs1026"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Hơn 14,6 triệu cổ phiếu."
+  },
+  {
+   "tu": "ha",
+   "den": "pnj",
+   "loai": "so_huu",
+   "ty_le": 0.08,
+   "ngay": "18/09/2026",
+   "nguon": [
+    "nqs1026",
+    "24h0926"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Khoảng 400.000 cổ phiếu sau khi bán 18 triệu cổ phiếu (11–18/09/2026); trước đó 3,59%."
+  },
+  {
+   "tu": "duy",
+   "den": "pnj",
+   "loai": "so_huu",
+   "ty_le": 0.94,
+   "ngay": "02/10/2026",
+   "nguon": [
+    "nqs1026b"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Gần 4,835 triệu cổ phiếu sau khi bán 9 triệu cổ phiếu ngày 01–02/10/2026; trước đó hơn 13,83 triệu (2,7%)."
+  },
+  {
+   "tu": "haianh",
+   "den": "pnj",
+   "loai": "so_huu",
+   "ty_le": 0.07,
+   "ngay": "15/12/2026",
+   "nguon": [
+    "bpl1226"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "343.349 cổ phiếu."
+  },
+  {
+   "tu": "spruce",
+   "den": "pnj",
+   "loai": "so_huu",
+   "ty_le": 5.04,
+   "ngay": "14/08/2026",
+   "nguon": [
+    "bpl0826"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "25,81 triệu cổ phiếu sau khi mua ròng khoảng 1,63 triệu; ngày 05/08/2026 là 24,18 triệu (4,72%)."
+  },
+  {
+   "tu": "trowe",
+   "den": "pnj",
+   "loai": "so_huu",
+   "ty_le": 4.97,
+   "ngay": "24/07/2026",
+   "nguon": [
+    "nqs0726",
+    "bpl0726"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Khoảng 25,44 triệu cổ phiếu sau khi mua ròng 5,69 triệu; dưới ngưỡng cổ đông lớn. Tỷ lệ trước giao dịch lệch giữa hai nguồn, xem đối chiếu."
+  },
+  {
+   "tu": "dragon",
+   "den": "pnj",
+   "loai": "so_huu",
+   "ty_le": 4.56,
+   "ngay": "16/07/2026",
+   "nguon": [
+    "bpl0726",
+    "nqs0726",
+    "bpl0826"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Hơn 23,3 triệu cổ phiếu sau khi bán 2,5 triệu ngày 16/07/2026; bài 20/08/2026 cho biết các quỹ Dragon Capital đã bán toàn bộ, chưa có số cụ thể."
+  },
+  {
+   "tu": "dung",
+   "den": "thao",
+   "loai": "gia_dinh",
+   "ty_le": null,
+   "ngay": "",
+   "nguon": [
+    "24h0926"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Mẹ – con gái"
+  },
+  {
+   "tu": "dung",
+   "den": "giao",
+   "loai": "gia_dinh",
+   "ty_le": null,
+   "ngay": "",
+   "nguon": [
+    "nqs1026"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Mẹ – con gái"
+  },
+  {
+   "tu": "dung",
+   "den": "ha",
+   "loai": "gia_dinh",
+   "ty_le": null,
+   "ngay": "",
+   "nguon": [
+    "24h0926"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Mẹ – con gái"
+  },
+  {
+   "tu": "dung",
+   "den": "duy",
+   "loai": "gia_dinh",
+   "ty_le": null,
+   "ngay": "",
+   "nguon": [
+    "bpl0726",
+    "24h0926"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Chị – em trai"
+  },
+  {
+   "tu": "dung",
+   "den": "pnj",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "07/04/2026",
+   "nguon": [
+    "bctn25",
+    "nqs0926"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Chủ tịch HĐQT"
+  },
+  {
+   "tu": "thong",
+   "den": "pnj",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "27/02/2026",
+   "nguon": [
+    "bctn25",
+    "bpl0226"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Phó Chủ tịch HĐQT (thôi Tổng Giám đốc từ 03/04/2026)"
+  },
+  {
+   "tu": "thao",
+   "den": "pnj",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "07/04/2026",
+   "nguon": [
+    "bctn25"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Phó Chủ tịch HĐQT"
+  },
+  {
+   "tu": "cong",
+   "den": "pnj",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "03/04/2026",
+   "nguon": [
+    "bpl0226",
+    "bpl0726",
+    "cafef1226"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Tổng Giám đốc; thành viên HĐQT"
+  },
+  {
+   "tu": "haianh",
+   "den": "pnj",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "12/12/2026",
+   "nguon": [
+    "bpl1226",
+    "nqs1226",
+    "bctn25"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Ngày bổ nhiệm lệch giữa hai nguồn (08/12 và 12/12/2026).",
+   "chuc": "Thành viên HĐQT; Phó Tổng Giám đốc nhiệm kỳ 3 năm"
+  },
+  {
+   "tu": "qnam",
+   "den": "pnj",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "15/12/2026",
+   "nguon": [
+    "bpl1226",
+    "nqs1226"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Phó Tổng Giám đốc nhiệm kỳ 1 năm"
+  },
+  {
+   "tu": "tin",
+   "den": "pnj",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "24/11/2026",
+   "nguon": [
+    "antd1126"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Thành viên HĐQT (đã nộp đơn từ nhiệm, chờ ĐHĐCĐ chấp thuận)"
+  },
+  {
+   "tu": "tuanhai",
+   "den": "pnj",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "24/11/2026",
+   "nguon": [
+    "antd1126",
+    "bctn25"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Thành viên HĐQT độc lập, Chủ tịch Ủy ban Kiểm toán (đã nộp đơn từ nhiệm)"
+  },
+  {
+   "tu": "trinh",
+   "den": "pnj",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "24/11/2026",
+   "nguon": [
+    "antd1126",
+    "bctn25"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Thành viên HĐQT độc lập (đã nộp đơn từ nhiệm)"
+  },
+  {
+   "tu": "pnj",
+   "den": "pnjp",
+   "loai": "so_huu",
+   "ty_le": 100,
+   "ngay": "31/12/2025",
+   "nguon": [
+    "bctn25"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "pnj",
+   "den": "plab",
+   "loai": "so_huu",
+   "ty_le": 100,
+   "ngay": "31/12/2025",
+   "nguon": [
+    "bctn25",
+    "bbw1026"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Nguyên giám đốc P-Lab bị khởi tố về hành vi buôn lậu kim cương (07/2026)."
+  },
+  {
+   "tu": "pnj",
+   "den": "cao",
+   "loai": "so_huu",
+   "ty_le": 100,
+   "ngay": "31/12/2025",
+   "nguon": [
+    "bctn25"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  }
+ ],
+ "tai_chinh": {
+  "chinh": [
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 32704,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "ttt1026",
+     "bbw1026",
+     "cafef1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+29%; 83,7% kế hoạch điều chỉnh 39.057 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 471,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "ttt1026",
+     "bbw1026",
+     "cafef1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−71% (cùng kỳ 1.610 tỷ)",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 20126,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "ttt1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vốn chủ sở hữu",
+    "gia_tri": 13199,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "ttt1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "65,6% nguồn vốn",
+    "cach_tinh": ""
+   }
+  ],
+  "quy": [
+   {
+    "ky": "Q2/2026",
+    "gia_tri": 8484,
+    "nguon": [
+     "cafef0726"
+    ],
+    "ghi": "+12%"
+   },
+   {
+    "ky": "Q3/2026",
+    "gia_tri": 6995,
+    "nguon": [
+     "ttt1026",
+     "bbw1026"
+    ],
+    "ghi": "−14%"
+   }
+  ],
+  "kqkd": [
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 6995,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "ttt1026",
+     "bbw1026",
+     "cafef1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−14%; BBW ghi 6.994,7 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận gộp",
+    "gia_tri": 609,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "ttt1026",
+     "bbw1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−62%; biên gộp 8,7% (cùng kỳ 19,8%)",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chi phí tài chính",
+    "gia_tri": 82.4,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "bbw1026",
+     "ttt1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+170%; lãi vay 80,4 tỷ (cùng kỳ 24,1 tỷ)",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chi phí bán hàng",
+    "gia_tri": 676,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "ttt1026",
+     "cafef1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−13%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chi phí quản lý doanh nghiệp",
+    "gia_tri": 193,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "ttt1026",
+     "cafef1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−11%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": -328,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "ttt1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Cùng kỳ lãi 626 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": -258,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3/2026",
+    "nguon": [
+     "ttt1026",
+     "bbw1026",
+     "cafef1026"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Gần\"; cùng kỳ lãi 495,7 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận gộp",
+    "gia_tri": 3383,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "ttt1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−36%; biên gộp 10,3%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 535,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "ttt1026"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"; −74%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 470.5,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bbw1026",
+     "ttt1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−71%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Dòng tiền kinh doanh",
+    "gia_tri": -883,
+    "don_vi": "tỷ đồng",
+    "ky": "9T/2026",
+    "nguon": [
+     "bbw1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 8484,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "cafef0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+12%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận gộp",
+    "gia_tri": 1563,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "cafef0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−4%; biên gộp 18,4%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Dự phòng tổn thất mua lại kim cương",
+    "gia_tri": 865.5,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "cafef0726",
+     "nqs0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": -283,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2/2026",
+    "nguon": [
+     "cafef0726",
+     "ttt1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Cùng kỳ lãi 437 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 25951,
+    "don_vi": "tỷ đồng",
+    "ky": "6T/2026",
+    "nguon": [
+     "cafef0726"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"; +49%; lệch với số suy ra từ 9T, xem đối chiếu",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 1184,
+    "don_vi": "tỷ đồng",
+    "ky": "6T/2026",
+    "nguon": [
+     "cafef0726"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn\"; lệch với số suy ra từ 9T, xem đối chiếu",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần kế hoạch (điều chỉnh)",
+    "gia_tri": 39057,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2026",
+    "nguon": [
+     "ttt1026",
+     "nqs0926"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "ĐHĐCĐ bất thường 21/10/2026; kế hoạch ban đầu 48.660 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế kế hoạch (điều chỉnh)",
+    "gia_tri": -6059,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2026",
+    "nguon": [
+     "nqs0926"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế kế hoạch (điều chỉnh)",
+    "gia_tri": -6271,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2026",
+    "nguon": [
+     "ttt1026",
+     "24h1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Đã tính dự phòng tối đa khoảng 7.071 tỷ; kế hoạch ban đầu lãi 3.409 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần kế hoạch (ban đầu)",
+    "gia_tri": 48660,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2026",
+    "nguon": [
+     "tbtc0426"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+37%; ĐHĐCĐ 22/04/2026",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế kế hoạch (ban đầu)",
+    "gia_tri": 3409,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2026",
+    "nguon": [
+     "tbtc0426"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+21%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 34976,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "bctn25"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−7,5%; tổng doanh thu 35.411 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 2828,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "bctn25",
+     "tbtc0426"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+33,8%; biên gộp 22%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chi phí lãi vay",
+    "gia_tri": 119,
+    "don_vi": "tỷ đồng",
+    "ky": "Năm 2025",
+    "nguon": [
+     "bctn25"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   }
+  ],
+  "can_doi": [
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 20126,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "ttt1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Hàng tồn kho (giá gốc)",
+    "gia_tri": 18855,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "ttt1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+19% từ đầu năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Dự phòng giảm giá hàng tồn kho",
+    "gia_tri": 2229,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "ttt1026",
+     "bbw1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Đầu năm 46 tỷ; riêng kim cương và trang sức kim cương 1.684,8 tỷ; trang sức mua lại 473 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Hàng tồn kho thuần",
+    "gia_tri": 16626,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "ttt1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Khoảng 82,6% tổng tài sản",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tiền và tương đương tiền",
+    "gia_tri": 1242,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "ttt1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Đầu năm 522 tỷ; xem đối chiếu",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Đầu tư tài chính ngắn hạn",
+    "gia_tri": 83,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "ttt1026"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"; đầu năm 2.064 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Nợ phải trả",
+    "gia_tri": 6927,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "ttt1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Nợ ngắn hạn 6.915 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vay và nợ thuê tài chính ngắn hạn",
+    "gia_tri": 4320.6,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "ttt1026",
+     "bbw1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Dự phòng phải trả ngắn hạn",
+    "gia_tri": 848,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "ttt1026",
+     "bbw1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Đầu năm 26,6 tỷ; 821,4 tỷ cho chính sách thu đổi",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vốn chủ sở hữu",
+    "gia_tri": 13199,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "ttt1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tiền và tương đương tiền",
+    "gia_tri": 609,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "cafef0726"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tiền gửi có kỳ hạn ngắn hạn",
+    "gia_tri": 3294,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "cafef0726"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vay ngắn hạn",
+    "gia_tri": 3989,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "cafef0726"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Quỹ đầu tư phát triển",
+    "gia_tri": 4600,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "bpl0926"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn\"; HĐQT đề xuất chuyển sang lợi nhuận chưa phân phối",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 20164,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "bctn25"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Nợ phải trả",
+    "gia_tri": 6889,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "bctn25"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Nợ ngắn hạn 6.874 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vay ngắn hạn",
+    "gia_tri": 4223,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "cafef0726",
+     "ttt1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vốn chủ sở hữu",
+    "gia_tri": 13275,
+    "don_vi": "tỷ đồng",
+    "ky": "31/12/2025",
+    "nguon": [
+     "bctn25"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   }
+  ],
+  "tinh_ra": [
+   {
+    "chi_tieu": "Vay ngắn hạn / vốn chủ sở hữu",
+    "cong_thuc": "4.320,6 / 13.199",
+    "ket_qua": 0.33,
+    "don_vi": "lần",
+    "ky": "30/09/2026",
+    "nguon": [
+     "ttt1026"
+    ],
+    "tin_cay": "cao"
+   },
+   {
+    "chi_tieu": "Tiền trừ vay",
+    "cong_thuc": "1.242 + 83 − 4.320,6",
+    "ket_qua": -2996,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "ttt1026"
+    ],
+    "tin_cay": "trung_binh"
+   },
+   {
+    "chi_tieu": "Doanh thu Q1/2026 suy ra",
+    "cong_thuc": "25.951 − 8.484",
+    "ket_qua": 17467,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1/2026",
+    "nguon": [
+     "cafef0726"
+    ],
+    "tin_cay": "trung_binh"
+   },
+   {
+    "chi_tieu": "LNST 6T/2026 suy ra từ 9T",
+    "cong_thuc": "470,5 − (−258)",
+    "ket_qua": 728.5,
+    "don_vi": "tỷ đồng",
+    "ky": "6T/2026",
+    "nguon": [
+     "bbw1026",
+     "ttt1026"
+    ],
+    "tin_cay": "trung_binh"
+   },
+   {
+    "chi_tieu": "Tỷ lệ hoàn thành kế hoạch doanh thu điều chỉnh",
+    "cong_thuc": "32.704 / 39.057",
+    "ket_qua": 83.7,
+    "don_vi": "%",
+    "ky": "9T/2026",
+    "nguon": [
+     "ttt1026"
+    ],
+    "tin_cay": "cao"
+   },
+   {
+    "chi_tieu": "Sở hữu nhóm gia đình Chủ tịch sau khi ông Duy bán",
+    "cong_thuc": "(58,16 − 9) / 511,7 triệu cổ phiếu",
+    "ket_qua": 9.6,
+    "don_vi": "%",
+    "ky": "02/10/2026",
+    "nguon": [
+     "24h0926",
+     "nqs1026b",
+     "vnn1026"
+    ],
+    "tin_cay": "trung_binh"
+   }
+  ]
+ },
+ "hoat_dong": [
+  {
+   "chi_tieu": "Số cửa hàng",
+   "gia_tri": 424,
+   "don_vi": "cửa hàng",
+   "ky": "30/09/2026",
+   "nguon": [
+    "cafef1026"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Giảm hơn 30 cửa hàng so với cuối Q2/2026",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Số cửa hàng",
+   "gia_tri": 431,
+   "don_vi": "cửa hàng",
+   "ky": "31/12/2025",
+   "nguon": [
+    "bctn25",
+    "tbtc0426"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "31/34 tỉnh, thành; năm 2025 mở 17, đóng hoặc chuyển đổi 15",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Số lao động (cả công ty con)",
+   "gia_tri": 7123,
+   "don_vi": "người",
+   "ky": "30/09/2026",
+   "nguon": [
+    "cafef1026"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Giảm 1.040 người so với 8.163 người cuối Q2/2026",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Doanh thu bán lẻ",
+   "gia_tri": 17271,
+   "don_vi": "tỷ đồng",
+   "ky": "9T/2026",
+   "nguon": [
+    "ttt1026"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "\"Khoảng\", theo Vietcap tổng hợp; +3%; riêng Q3 −20%",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Doanh thu vàng 24K",
+   "gia_tri": 11033,
+   "don_vi": "tỷ đồng",
+   "ky": "9T/2026",
+   "nguon": [
+    "ttt1026"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "\"Khoảng\", theo Vietcap tổng hợp; riêng Q3 −41%",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Doanh thu bán sỉ",
+   "gia_tri": 4105,
+   "don_vi": "tỷ đồng",
+   "ky": "9T/2026",
+   "nguon": [
+    "ttt1026"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Theo Vietcap tổng hợp; +39%; riêng Q3 +69%",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Giá trị hàng thuộc diện xem xét thu đổi",
+   "gia_tri": 26000,
+   "don_vi": "tỷ đồng",
+   "ky": "30/11/2026",
+   "nguon": [
+    "vnb1226",
+    "cafef1226",
+    "bpl1226"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "\"Gần\"; khoảng 21.000 tỷ theo báo cáo Q3",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Hàng đã bán theo chính sách thu đổi giai đoạn 2020–2026",
+   "gia_tri": 10920.7,
+   "don_vi": "tỷ đồng",
+   "ky": "30/09/2026",
+   "nguon": [
+    "bbw1026"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Ước tính; tỷ lệ khách bán lại 28,8% (giai đoạn 2019 trở về trước: 10.137,2 tỷ, tỷ lệ 7%)",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Giá trị hàng khách mang đến bán lại",
+   "gia_tri": 6000,
+   "don_vi": "tỷ đồng",
+   "ky": "Tháng 7/2026",
+   "nguon": [
+    "vnb1026",
+    "ttt1026"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "\"Gần\", theo lãnh đạo PNJ",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Tỷ trọng doanh thu trang sức bán lẻ",
+   "gia_tri": 70,
+   "don_vi": "%",
+   "ky": "Năm 2025",
+   "nguon": [
+    "bctn25"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "\"Khoảng\"; bán lẻ +11%, vàng 24K −43%, bán sỉ +2%",
+   "cach_tinh": ""
+  }
+ ],
+ "su_kien": [
+  {
+   "ngay": "2026-02-10",
+   "noi_dung": "Dragon Capital mua hơn 500.000 cổ phiếu, trở thành cổ đông lớn",
+   "loai": "co_dong",
+   "nguon": [
+    "bpl0226b"
+   ]
+  },
+  {
+   "ngay": "2026-04-03",
+   "noi_dung": "Ông Phan Quốc Công làm Tổng Giám đốc thay ông Lê Trí Thông (giữ Phó Chủ tịch HĐQT)",
+   "loai": "quan_tri",
+   "nguon": [
+    "bpl0226"
+   ]
+  },
+  {
+   "ngay": "2026-04-22",
+   "noi_dung": "ĐHĐCĐ thường niên: kế hoạch doanh thu 48.660 tỷ, LNST 3.409 tỷ; cổ tức tiền mặt 20%",
+   "loai": "quan_tri",
+   "nguon": [
+    "tbtc0426"
+   ]
+  },
+  {
+   "ngay": "2026-04-24",
+   "noi_dung": "Kết thúc phát hành 170,5 triệu cổ phiếu thưởng tỷ lệ 2:1; vốn điều lệ lên gần 5.119 tỷ",
+   "loai": "von",
+   "nguon": [
+    "bpl0526"
+   ]
+  },
+  {
+   "ngay": "2026-07",
+   "noi_dung": "Công an Thanh Hóa khởi tố nguyên giám đốc P-Lab về buôn lậu kim cương; khách bán lại hàng tăng mạnh",
+   "loai": "phap_ly",
+   "nguon": [
+    "bbw1026"
+   ]
+  },
+  {
+   "ngay": "2026-07-16",
+   "noi_dung": "Dragon Capital bán 2,5 triệu cổ phiếu, còn 4,56%, rời nhóm cổ đông lớn",
+   "loai": "co_dong",
+   "nguon": [
+    "bpl0726"
+   ]
+  },
+  {
+   "ngay": "2026-07-21",
+   "noi_dung": "Đổi chính sách mua lại: trả tiền 5 đợt trong 120 ngày",
+   "loai": "tai_cau_truc",
+   "nguon": [
+    "vnb1226"
+   ]
+  },
+  {
+   "ngay": "2026-07-30",
+   "noi_dung": "BCTC Q2/2026: lỗ 283 tỷ do dự phòng 865,5 tỷ mua lại kim cương",
+   "loai": "ket_qua",
+   "nguon": [
+    "cafef0726"
+   ]
+  },
+  {
+   "ngay": "2026-08-14",
+   "noi_dung": "Nhóm quỹ Sprucegrove nâng sở hữu lên 5,04%, trở thành cổ đông lớn",
+   "loai": "co_dong",
+   "nguon": [
+    "bpl0826"
+   ]
+  },
+  {
+   "ngay": "2026-09-18",
+   "noi_dung": "Bà Trần Phương Ngọc Hà hoàn tất bán 18 triệu cổ phiếu",
+   "loai": "co_dong",
+   "nguon": [
+    "nqs1026"
+   ]
+  },
+  {
+   "ngay": "2026-10-02",
+   "noi_dung": "Ông Cao Ngọc Duy bán xong 9 triệu cổ phiếu, còn 0,94%",
+   "loai": "co_dong",
+   "nguon": [
+    "nqs1026b"
+   ]
+  },
+  {
+   "ngay": "2026-10-21",
+   "noi_dung": "ĐHĐCĐ bất thường thông qua kế hoạch 2026 điều chỉnh (lỗ khoảng 6.271 tỷ), phát hành riêng lẻ tối đa 550 triệu cổ phiếu, ông Đào Trung Kiên từ nhiệm HĐQT",
+   "loai": "quan_tri",
+   "nguon": [
+    "24h1026",
+    "vnb1026"
+   ]
+  },
+  {
+   "ngay": "2026-10-30",
+   "noi_dung": "BCTC Q3/2026: lỗ gần 258 tỷ; 9 tháng lãi 470,5 tỷ (−71%)",
+   "loai": "ket_qua",
+   "nguon": [
+    "bbw1026",
+    "ttt1026"
+   ]
+  },
+  {
+   "ngay": "2026-11",
+   "noi_dung": "Ba thành viên HĐQT (Mai Hữu Tín, Nguyễn Tuấn Hải, Tiêu Yến Trinh) và năm giám đốc cấp cao xin từ nhiệm",
+   "loai": "quan_tri",
+   "nguon": [
+    "antd1126"
+   ]
+  },
+  {
+   "ngay": "2026-11-06",
+   "noi_dung": "HĐQT thông qua chuyển nhượng toàn bộ 65% vốn CTCP Giải pháp Tài sản An Tín (cầm đồ); báo chí 12/2026 cho biết đã hoàn tất",
+   "loai": "thoai_von",
+   "nguon": [
+    "bpl1226"
+   ]
+  },
+  {
+   "ngay": "2026-12-01",
+   "noi_dung": "Áp dụng chính sách mua lại kim cương theo nhu cầu và giá thị trường",
+   "loai": "tai_cau_truc",
+   "nguon": [
+    "vnb1226"
+   ]
+  },
+  {
+   "ngay": "2026-12-08",
+   "noi_dung": "Chương trình chuyển đổi quyền lợi cho khách mua kim cương trước 01/12/2026 (đến 08/02/2027, không chi tiền mặt)",
+   "loai": "tai_cau_truc",
+   "nguon": [
+    "vnb1226",
+    "bpl1226"
+   ]
+  },
+  {
+   "ngay": "2026-12-15",
+   "noi_dung": "Bổ nhiệm hai Phó Tổng Giám đốc Đặng Hải Anh và Huynh Quoc Nam; chốt danh sách 21/12/2026 cho ĐHĐCĐ bất thường dự kiến 01/2027",
+   "loai": "quan_tri",
+   "nguon": [
+    "bpl1226",
+    "nqs1226"
+   ]
+  }
+ ],
+ "doi_chieu": [
+  {
+   "chi_tieu": "Doanh thu và LNST 6T/2026",
+   "cac_so": [
+    [
+     "Doanh thu khoảng 25.951 tỷ, LNST hơn 1.184 tỷ",
+     "CafeF 30/07/2026",
+     "cafef0726"
+    ],
+    [
+     "9T 32.704 tỷ, LNST 470,5 tỷ; Q3 6.995 tỷ, lỗ 258 tỷ, suy ra 6T 25.709 tỷ và 728,5 tỷ",
+     "BBW / TTTC 10/2026",
+     "bbw1026"
+    ]
+   ],
+   "ket_luan": "Lệch khoảng 242 tỷ doanh thu và 455 tỷ LNST; có thể BCTC bán niên soát xét đã điều chỉnh số Q2 nhưng chưa có nguồn xác nhận. Dùng số 9T và Q3."
+  },
+  {
+   "chi_tieu": "Tỷ lệ của nhóm T. Rowe Price trước giao dịch 24/07/2026",
+   "cac_so": [
+    [
+     "19,75 triệu cp, 3,79%",
+     "Người Quan sát",
+     "nqs0726"
+    ],
+    [
+     "khoảng 19,8 triệu cp, 5,79%",
+     "Báo Pháp luật",
+     "bpl0726"
+    ]
+   ],
+   "ket_luan": "5,79% có lẽ tính trên vốn trước đợt thưởng 2:1 (341,3 triệu cp). Sau giao dịch cả hai ghi 4,97%."
+  },
+  {
+   "chi_tieu": "Tiền tại 30/09/2026",
+   "cac_so": [
+    [
+     "Tiền và tương đương tiền 1.242 tỷ",
+     "TTTC",
+     "ttt1026"
+    ],
+    [
+     "Tiền và tiền gửi 770 tỷ",
+     "VnBusiness (tài liệu ĐHĐCĐ)",
+     "vnb1026"
+    ]
+   ],
+   "ket_luan": "Hai nguồn lệch, có thể khác định nghĩa hoặc thời điểm số liệu. Giữ 1.242 tỷ theo BCTC Q3."
+  },
+  {
+   "chi_tieu": "Doanh thu năm 2025",
+   "cac_so": [
+    [
+     "34.976 tỷ (thuần)",
+     "BCTN 2025",
+     "bctn25"
+    ],
+    [
+     "35.410 tỷ",
+     "Thời báo Tài chính",
+     "tbtc0426"
+    ]
+   ],
+   "ket_luan": "35.410 tỷ là tổng doanh thu (BCTN ghi 35.411 tỷ); dùng doanh thu thuần 34.976 tỷ."
+  },
+  {
+   "chi_tieu": "Ngày bổ nhiệm Phó TGĐ Đặng Hải Anh",
+   "cac_so": [
+    [
+     "08/12/2026",
+     "Người Quan sát",
+     "nqs1226"
+    ],
+    [
+     "12/12/2026",
+     "Báo Pháp luật",
+     "bpl1226"
+    ]
+   ],
+   "ket_luan": "Chưa rõ ngày nào là ngày nghị quyết, ngày nào là ngày hiệu lực."
+  }
+ ],
+ "chua_co": [
+  "Danh sách cổ đông lớn chính thức tại thời điểm gần nhất; số cổ phiếu còn lại của nhóm Dragon Capital và VinaCapital sau khi bán.",
+  "Thành phần HĐQT đầy đủ sau ĐHĐCĐ 2026 và kết quả ĐHĐCĐ bất thường 01/2027.",
+  "Giá phát hành và nhà đầu tư của đợt phát hành riêng lẻ tối đa 550 triệu cổ phiếu.",
+  "Vay dài hạn, trái phiếu (nếu có) tại 30/09/2026; cân đối kế toán 30/06/2026 đầy đủ.",
+  "Doanh thu Q1/2026 công bố trực tiếp; số cửa hàng theo từng chuỗi.",
+  "Tiến trình tố tụng vụ P-Lab sau 07/2026."
+ ],
+ "rui_ro": [
+  {
+   "muc": "Nghĩa vụ thu đổi hàng đã bán",
+   "noi_dung": "Giá trị hàng thuộc diện xem xét thu đổi tăng lên gần 26.000 tỷ (30/11/2026); công ty thừa nhận có thể không đủ tiền đáp ứng mọi yêu cầu cùng lúc và cân nhắc dùng hàng tồn kho.",
+   "nguon": [
+    "cafef1226",
+    "vnb1226"
+   ]
+  },
+  {
+   "muc": "Niềm tin khách hàng sau vụ P-Lab",
+   "noi_dung": "Nguyên giám đốc công ty con giám định bị khởi tố về buôn lậu kim cương; lượng khách trả hàng tăng, có lúc mua lại gấp 5 lần bán ra.",
+   "nguon": [
+    "bbw1026",
+    "vnb1226"
+   ]
+  },
+  {
+   "muc": "Tồn kho và dự phòng",
+   "noi_dung": "Tồn kho giá gốc 18.855 tỷ, dự phòng giảm giá 2.229 tỷ (30/09/2026); kế hoạch 2026 tính dự phòng tối đa khoảng 7.071 tỷ.",
+   "nguon": [
+    "ttt1026",
+    "24h1026"
+   ]
+  },
+  {
+   "muc": "Thanh khoản và vay ngắn hạn",
+   "noi_dung": "Tiền giảm mạnh sau tháng 7, đầu tư ngắn hạn còn khoảng 83 tỷ; vay ngắn hạn 4.320,6 tỷ, gồm 700 tỷ vay Chủ tịch.",
+   "nguon": [
+    "ttt1026",
+    "vnb1026"
+   ]
+  },
+  {
+   "muc": "Pha loãng cổ phiếu",
+   "noi_dung": "Phương án phát hành riêng lẻ tối đa 550 triệu cổ phiếu, lớn hơn số đang lưu hành khoảng 511,7 triệu; chưa công bố giá và nhà đầu tư.",
+   "nguon": [
+    "vnn1026",
+    "24h1026"
+   ]
+  },
+  {
+   "muc": "Biến động nhân sự cấp cao",
+   "noi_dung": "Ba thành viên HĐQT và năm giám đốc cấp cao xin từ nhiệm trong 11/2026; lao động giảm hơn 1.000 người trong Q3.",
+   "nguon": [
+    "antd1126",
+    "cafef1026"
+   ]
+  }
+ ],
+ "gioi_thieu": "Doanh nghiệp bán lẻ trang sức vàng bạc đá quý lớn tại Việt Nam, do bà Cao Thị Ngọc Dung làm Chủ tịch HĐQT, với 424 cửa hàng (30/09/2026) và các chuỗi PNJ, CAO. Từ 07/2026, vụ khởi tố nguyên giám đốc công ty con giám định P-Lab về buôn lậu kim cương làm khách hàng ồ ạt bán lại hàng; PNJ lỗ Q2 và Q3/2026, trích dự phòng lớn, điều chỉnh kế hoạch 2026 sang lỗ khoảng 6.271 tỷ đồng và được ĐHĐCĐ thông qua phương án phát hành riêng lẻ tối đa 550 triệu cổ phiếu.",
+ "kiem_soat": {
+  "nhom": [
+   "dung",
+   "thao",
+   "giao",
+   "ha",
+   "duy"
+  ],
+  "ten_nhom": "Gia đình Chủ tịch Cao Thị Ngọc Dung",
+  "chu_thich_co_dong": "Cổ đông gia đình theo báo chí 09–10/2026; quỹ ngoại theo báo cáo giao dịch 07–08/2026. Vốn điều lệ tính trên khoảng 511,7 triệu cổ phiếu.",
+  "nguon_co_dong": [
+   "nqs1026",
+   "nqs1026b",
+   "bpl0826",
+   "nqs0726",
+   "bpl0726"
+  ],
+  "ghi_chu": "Không có cổ đông kiểm soát; nhà nước không sở hữu (BCTN 2025). Nhóm gia đình Chủ tịch nắm khoảng 11,36% (30/09/2026), còn khoảng 9,6% sau khi ông Cao Ngọc Duy bán 9 triệu cổ phiếu (tự tính). Sở hữu nước ngoài 48,92% (chốt 18/03/2026).",
+  "nguon": [
+   "24h0926",
+   "nqs1026",
+   "nqs1026b",
+   "bctn25"
+  ]
+ },
+ "no_vay": {
+  "tieu_de": "Nợ vay",
+  "chu_thich": "Vay ngắn hạn 4.320,6 tỷ đồng (30/09/2026), trong đó 700 tỷ vay Chủ tịch HĐQT. Không thấy nguồn nêu vay dài hạn hay trái phiếu đang lưu hành.",
+  "co_cau": {
+   "ky": "30/09/2026",
+   "chu_thich": "Theo BCTC hợp nhất Q3/2026 do báo chí thuật lại.",
+   "nguon": [
+    "ttt1026",
+    "bbw1026"
+   ],
+   "dong": [
+    [
+     "Vay và nợ thuê tài chính ngắn hạn",
+     "4.320,6 tỷ",
+     [
+      "ttt1026",
+      "bbw1026"
+     ],
+     "cao",
+     false
+    ],
+    [
+     "Dư nợ ngân hàng thương mại",
+     "3.617 tỷ (đầu năm 4.223 tỷ)",
+     [
+      "ttt1026"
+     ],
+     "cao",
+     false
+    ],
+    [
+     "Vay cá nhân",
+     "khoảng 704 tỷ; 700 tỷ từ Chủ tịch Cao Thị Ngọc Dung, lãi 10%/năm, không tài sản bảo đảm, đến hạn 25/09/2027",
+     [
+      "ttt1026",
+      "bbw1026"
+     ],
+     "cao",
+     true
+    ],
+    [
+     "Chi phí lãi vay Q3/2026",
+     "80,4 tỷ (cùng kỳ 24,1 tỷ)",
+     [
+      "bbw1026"
+     ],
+     "cao",
+     true
+    ],
+    [
+     "Dòng tiền kinh doanh 9T/2026",
+     "−883 tỷ",
+     [
+      "bbw1026"
+     ],
+     "cao",
+     true
+    ]
+   ],
+   "ghi": "Chưa có số vay dài hạn tại 30/09/2026."
+  },
+  "chu_thich_tp": "Chưa thấy nguồn công khai nêu trái phiếu PNJ đang lưu hành.",
+  "nguon_tp": [],
+  "trai_phieu": []
+ }
+}

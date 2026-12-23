@@ -1,0 +1,1688 @@
+{
+ "phien_ban": "2026-12-22",
+ "ten": "CTCP Xây dựng Coteccons",
+ "ma": "CTD",
+ "san": "HOSE",
+ "luu_y": "Chỉ dùng thông tin đã công bố công khai. Không phải khuyến nghị đầu tư.",
+ "nguon": {
+  "bpl1126": {
+   "ten": "Báo Pháp luật — Chủ tịch Coteccons (CTD) gom xong 350.000 cổ phiếu và sắp mua thêm 100.000 cổ phiếu ưu đãi ESOP",
+   "ngay": "27/11/2026",
+   "url": "https://doanhnhan.baophapluat.vn/chu-tich-coteccons-ctd-gom-xong-350-000-co-phieu-va-sap-mua-them-100-000-co-phieu-uu-dai-esop.html",
+   "loai": "Báo chí"
+  },
+  "vnb1126": {
+   "ten": "VnBusiness — Doanh thu vượt 11.200 tỷ đồng, Coteccons vẫn phải đối mặt áp lực dòng tiền",
+   "ngay": "03/11/2026",
+   "url": "https://vnbusiness.vn/doanh-thu-vuot-11200-ty-dong-coteccons-van-phai-doi-mat-ap-luc-dong-tien.html",
+   "loai": "Báo chí"
+  },
+  "bpl1026dh": {
+   "ten": "Báo Pháp luật — Đại hội cổ đông Coteccons (CTD): tham vọng lợi nhuận nghìn tỷ, mở room ngoại và tiến vào mảng đường sắt",
+   "ngay": "21/10/2026",
+   "url": "https://doanhnhan.baophapluat.vn/dai-hoi-co-dong-coteccons-ctd-tham-vong-loi-nhuan-ngan-ty-mo-room-ngoai-va-tien-vao-mang-duong-sat.html",
+   "loai": "Báo chí"
+  },
+  "cafef1026": {
+   "ten": "CafeF — Chủ tịch Coteccons cập nhật về khoản nợ 526 tỷ của Tân Hoàng Minh",
+   "ngay": "21/10/2026",
+   "url": "https://cafef.vn/chu-tich-coteccons-cap-nhat-ve-khoan-no-526-ty-cua-tan-hoang-minh-188261021100824665.chn",
+   "loai": "Báo chí"
+  },
+  "cafef1026b": {
+   "ten": "CafeF — Động thái gây chú ý của Chủ tịch Coteccons",
+   "ngay": "21/10/2026",
+   "url": "https://cafef.vn/dong-thai-gay-chu-y-cua-chu-tich-coteccons-1882610211730585.chn",
+   "loai": "Báo chí"
+  },
+  "tl1026": {
+   "ten": "The Leader — Lợi nhuận Coteccons cao nhất 7 năm, đang chuẩn bị cho vai trò mới",
+   "ngay": "20/10/2026",
+   "url": "https://theleader.vn/loi-nhuan-coteccons-cao-nhat-7-nam-dang-chuan-bi-cho-vai-tro-moi-d48162.html",
+   "loai": "Báo chí"
+  },
+  "bpl1026ct": {
+   "ten": "Báo Pháp luật — Xây dựng Coteccons (CTD) trình phương án chia cổ tức 25%, lên kế hoạch lợi nhuận 1.050 tỷ đồng",
+   "ngay": "17/10/2026",
+   "url": "https://doanhnhan.baophapluat.vn/xay-dung-coteccons-ctd-trinh-phuong-an-chia-co-tuc-25-len-ke-hoach-loi-nhuan-1-050-ty-dong.html",
+   "loai": "Báo chí"
+  },
+  "vdsc0926": {
+   "ten": "Chứng khoán Rồng Việt (VDSC) — Báo cáo tổng quan cổ phiếu CTD (giá tham chiếu 22/09/2026)",
+   "ngay": "22/09/2026",
+   "url": "https://finance.vietstock.vn/downloadedoc/22243",
+   "loai": "Công ty chứng khoán"
+  },
+  "sb0926": {
+   "ten": "Stockbiz — Chủ tịch Bolat Duisenov: Ngay cả khi tôi rời đi, Coteccons vẫn đủ sức phát triển tốt thêm 50 năm nữa",
+   "ngay": "16/09/2026",
+   "url": "https://stockbiz.vn/tin-tuc/chu-tich-bolat-duisenov-ngay-ca-khi-toi-roi-di-coteccons-van-du-suc-phat-trien-tot-them-50-nam-nua/41804596",
+   "loai": "Tổng hợp thị trường"
+  },
+  "bpl0926": {
+   "ten": "Báo Pháp luật — Doanh thu đạt kỷ lục 34.340 tỷ đồng, Coteccons (CTD) chốt quyền họp cổ đông cùng áp lực nợ vay phình to",
+   "ngay": "01/09/2026",
+   "url": "https://doanhnhan.baophapluat.vn/doanh-thu-dat-ky-luc-34-340-ty-dong-coteccons-ctd-chot-quyen-hop-co-dong-cung-ap-luc-no-vay-phinh-to.html",
+   "loai": "Báo chí"
+  },
+  "fpts0826": {
+   "ten": "Chứng khoán FPTS — CTD: Báo cáo cập nhật nhanh tháng 8/2026",
+   "ngay": "25/08/2026",
+   "url": "https://file.fpts.com.vn/FileStore2/File/2026/08/25/CTDCap-nhat-nhanhAug2026_c1ebd641.pdf",
+   "loai": "Công ty chứng khoán"
+  },
+  "vsen0826": {
+   "ten": "Vietstock (tiếng Anh) — Coteccons (CTD) reports excellent 2026 results, profits surge 72.7%",
+   "ngay": "03/08/2026",
+   "url": "https://en.vietstock.vn/2026/08/coteccons-ctd-reports-excellent-2026-results-profits-surge-727-962-640250.htm",
+   "loai": "Tổng hợp thị trường"
+  },
+  "ti0726": {
+   "ten": "The Investor — Vietnam builder Coteccons outlines roadmap to lift foreign ownership cap to 100%",
+   "ngay": "22/07/2026",
+   "url": "https://theinvestor.vn/vietnam-builder-coteccons-outlines-roadmap-to-lift-foreign-ownership-cap-to-100-d19588.html",
+   "loai": "Báo chí"
+  },
+  "nqs0726": {
+   "ten": "Người Quan sát — Coteccons (CTD) công bố lộ trình nới room ngoại lên 100%",
+   "ngay": "21/07/2026",
+   "url": "https://nguoiquansat.vn/coteccons-ctd-cong-bo-lo-trinh-noi-room-ngoai-len-100-305379.html",
+   "loai": "Báo chí"
+  },
+  "vnf0526": {
+   "ten": "VietnamFinance — Quỹ KIM Việt Nam không còn là cổ đông lớn tại Coteccons",
+   "ngay": "14/05/2026",
+   "url": "https://vietnamfinance.vn/quy-kim-viet-nam-khong-con-la-co-dong-lon-tai-coteccons-d144790.html",
+   "loai": "Báo chí"
+  },
+  "sb0526": {
+   "ten": "Stockbiz — CTD: Coteccons mất một cổ đông lớn đến từ Hàn Quốc sau giao dịch bán gần 1 triệu cổ phiếu",
+   "ngay": "13/05/2026",
+   "url": "https://stockbiz.vn/tin-tuc/ctd-coteccons-mat-mot-co-dong-lon-den-tu-han-quoc-sau-giao-dich-ban-gan-1-trieu-co-phieu-ctd/39921328",
+   "loai": "Tổng hợp thị trường"
+  },
+  "ctd0526": {
+   "ten": "Coteccons — Coteccons provides update on changes in major shareholder ownership",
+   "ngay": "12/05/2026",
+   "url": "https://www.coteccons.vn/en/coteccons-provides-update-on-changes-in-major-shareholder-ownership/",
+   "loai": "Doanh nghiệp tự công bố"
+  },
+  "dnhn0526": {
+   "ten": "Doanh nghiệp Hội nhập — Coteccons miễn nhiệm Giám đốc Tài chính, lợi nhuận tăng 108%, cán đích sớm kế hoạch năm",
+   "ngay": "06/05/2026",
+   "url": "https://doanhnghiephoinhap.vn/coteccons-mien-nhiem-giam-doc-tai-chinh-loi-nhuan-tang-108-can-dich-som-ke-hoach-nam-134491.html",
+   "loai": "Báo chí"
+  },
+  "bdt1125": {
+   "ten": "Báo Đầu tư — Coteccons lãi 294 tỷ trong quý I niên độ tài chính 2025–2026, tăng 216,7%",
+   "ngay": "01/11/2025",
+   "url": "https://baodautu.vn/coteccons-lai-294-ty-trong-trong-quy-i-nien-do-tai-chinh-2025---2026-tang-2167-d426172.html",
+   "loai": "Báo chí"
+  },
+  "vne1024": {
+   "ten": "VnExpress — Coteccons miễn nhiệm CEO",
+   "ngay": "18/10/2024",
+   "url": "https://vnexpress.net/coteccons-mien-nhiem-ceo-4805878.html",
+   "loai": "Báo chí"
+  }
+ },
+ "thuc_the": [
+  {
+   "id": "ctd",
+   "ten": "CTCP Xây dựng Coteccons",
+   "loai": "cong_ty",
+   "ma": "CTD",
+   "san": "HOSE",
+   "nganh": "Xây dựng",
+   "ngan": "Coteccons (CTD)",
+   "trungtam": true,
+   "mo_ta": "114,026 triệu cổ phiếu niêm yết, 111,823 triệu đang lưu hành (FPTS 08/2026). Tổng tài sản hơn 41.026 tỷ đồng (30/09/2026). Room ngoại 50%; sở hữu nước ngoài 46,83% (08/2026)."
+  },
+  {
+   "id": "kustocem",
+   "ten": "Kustocem Pte. Ltd. (Kusto Group)",
+   "loai": "holding",
+   "ngan": "Kustocem",
+   "nuoc_ngoai": true,
+   "vai": "Cổ đông lớn nhất"
+  },
+  {
+   "id": "thanhcong",
+   "ten": "Thành Công Co. Ltd.",
+   "loai": "holding",
+   "ngan": "Thành Công",
+   "vai": "Cổ đông lớn"
+  },
+  {
+   "id": "the8th",
+   "ten": "The8th Pte. Ltd.",
+   "loai": "holding",
+   "ngan": "The8th",
+   "nuoc_ngoai": true,
+   "vai": "Cổ đông lớn"
+  },
+  {
+   "id": "kim",
+   "ten": "Nhóm quỹ KIM Việt Nam (Korea Investment Management)",
+   "loai": "holding",
+   "ngan": "KIM Việt Nam",
+   "nuoc_ngoai": true,
+   "vai": "Thôi là cổ đông lớn (05/2026)"
+  },
+  {
+   "id": "bolat",
+   "ten": "Bolat Duisenov",
+   "loai": "ca_nhan",
+   "vai": "Chủ tịch HĐQT"
+  },
+  {
+   "id": "vu",
+   "ten": "Phạm Quang Vũ",
+   "loai": "ca_nhan",
+   "vai": "Thành viên HĐQT",
+   "an_vai": true
+  },
+  {
+   "id": "hai",
+   "ten": "Trần Ngọc Hải",
+   "loai": "ca_nhan",
+   "vai": "Phó Tổng Giám đốc khối Thương mại",
+   "an_vai": true
+  },
+  {
+   "id": "thien",
+   "ten": "Nguyễn Chí Thiện",
+   "loai": "ca_nhan",
+   "vai": "Phó Tổng Giám đốc",
+   "an_vai": true
+  },
+  {
+   "id": "son",
+   "ten": "Nguyễn Hồng Sơn",
+   "loai": "ca_nhan",
+   "vai": "Phó Giám đốc Tài chính",
+   "an_vai": true
+  },
+  {
+   "id": "lam",
+   "ten": "Võ Hoàng Lâm",
+   "loai": "ca_nhan",
+   "vai": "Tổng Giám đốc đến 17/10/2024",
+   "an_vai": true
+  },
+  {
+   "id": "unicons",
+   "ten": "Unicons",
+   "loai": "cong_ty",
+   "ngan": "Unicons"
+  },
+  {
+   "id": "covestcons",
+   "ten": "Covestcons",
+   "loai": "cong_ty",
+   "ngan": "Covestcons"
+  },
+  {
+   "id": "sinhnam",
+   "ten": "Sinh Nam Metal (Việt Nam)",
+   "loai": "cong_ty",
+   "ngan": "Sinh Nam Metal"
+  },
+  {
+   "id": "ug",
+   "ten": "UG Việt Nam (Cơ và Điện)",
+   "loai": "cong_ty",
+   "ngan": "UG Việt Nam"
+  },
+  {
+   "id": "futureimpact",
+   "ten": "CTCP CTD FutureImpact",
+   "loai": "cong_ty",
+   "ngan": "CTD FutureImpact"
+  },
+  {
+   "id": "ccinc",
+   "ten": "Coteccons Construction, Inc.",
+   "loai": "cong_ty",
+   "ngan": "Coteccons Construction Inc.",
+   "nuoc_ngoai": true
+  },
+  {
+   "id": "cckz",
+   "ten": "Coteccons Construction KZ",
+   "loai": "cong_ty",
+   "ngan": "Coteccons KZ",
+   "nuoc_ngoai": true
+  },
+  {
+   "id": "fcc",
+   "ten": "CTCP Đầu tư Hạ tầng FCC",
+   "loai": "cong_ty",
+   "ngan": "FCC",
+   "vai": "Công ty liên kết"
+  },
+  {
+   "id": "quangtrong",
+   "ten": "CTCP Thương mại Quảng Trọng",
+   "loai": "cong_ty",
+   "ngan": "Quảng Trọng",
+   "vai": "Công ty liên kết"
+  },
+  {
+   "id": "hiteccons",
+   "ten": "CTCP Đầu tư Hiteccons",
+   "loai": "cong_ty",
+   "ngan": "Hiteccons",
+   "vai": "Công ty liên kết"
+  },
+  {
+   "id": "ricons",
+   "ten": "CTCP Đầu tư Xây dựng Ricons",
+   "loai": "cong_ty",
+   "ngan": "Ricons"
+  }
+ ],
+ "quan_he": [
+  {
+   "tu": "kustocem",
+   "den": "ctd",
+   "loai": "so_huu",
+   "ty_le": 17.9,
+   "ngay": "2025",
+   "nguon": [
+    "vdsc0926"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Theo biểu đồ cơ cấu cổ đông năm 2025 trong báo cáo VDSC (09/2026); không có số cổ phần và ngày chốt."
+  },
+  {
+   "tu": "thanhcong",
+   "den": "ctd",
+   "loai": "so_huu",
+   "ty_le": 14.4,
+   "ngay": "2025",
+   "nguon": [
+    "vdsc0926"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Theo biểu đồ cơ cấu cổ đông năm 2025 của VDSC; không có ngày chốt."
+  },
+  {
+   "tu": "the8th",
+   "den": "ctd",
+   "loai": "so_huu",
+   "ty_le": 10.6,
+   "ngay": "2025",
+   "nguon": [
+    "vdsc0926"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Theo biểu đồ cơ cấu cổ đông năm 2025 của VDSC; không có ngày chốt."
+  },
+  {
+   "tu": "kim",
+   "den": "ctd",
+   "loai": "so_huu",
+   "ty_le": 4.13,
+   "ngay": "08/05/2026",
+   "nguon": [
+    "vnf0526",
+    "sb0526",
+    "ctd0526"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Hơn 4,4 triệu cổ phiếu sau khi bốn quỹ bán 950.000 cổ phiếu ngày 08/05/2026 (trước đó 5,03%)."
+  },
+  {
+   "tu": "bolat",
+   "den": "ctd",
+   "loai": "so_huu",
+   "ty_le": 1.88,
+   "ngay": "23/11/2026",
+   "nguon": [
+    "bpl1126",
+    "cafef1026b"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Hơn 2,1 triệu cổ phiếu sau khi mua 350.000 cổ phiếu (26/10–23/11/2026); đăng ký mua thêm 100.000 cổ phiếu quỹ ESOP."
+  },
+  {
+   "tu": "bolat",
+   "den": "kustocem",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "",
+   "nguon": [
+    "vdsc0926"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Đại diện Kustocem tại HĐQT Coteccons"
+  },
+  {
+   "tu": "bolat",
+   "den": "ctd",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "20/10/2026",
+   "nguon": [
+    "bpl1026dh",
+    "cafef1026"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Chủ tịch HĐQT"
+  },
+  {
+   "tu": "vu",
+   "den": "ctd",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "20/10/2026",
+   "nguon": [
+    "bpl1026dh"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Thành viên HĐQT"
+  },
+  {
+   "tu": "hai",
+   "den": "ctd",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "16/09/2026",
+   "nguon": [
+    "sb0926",
+    "vne1024"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Phó Tổng Giám đốc khối Thương mại"
+  },
+  {
+   "tu": "thien",
+   "den": "ctd",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "20/10/2026",
+   "nguon": [
+    "bpl1026dh",
+    "sb0926",
+    "vne1024"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Phó Tổng Giám đốc (kiêm Tổng Giám đốc Business Unit 02 từ 10/2024)"
+  },
+  {
+   "tu": "son",
+   "den": "ctd",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "20/10/2026",
+   "nguon": [
+    "bpl1026dh",
+    "cafef1026"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "chuc": "Phó Giám đốc Tài chính"
+  },
+  {
+   "tu": "lam",
+   "den": "ctd",
+   "loai": "lanh_dao",
+   "ty_le": null,
+   "ngay": "17/10/2024",
+   "nguon": [
+    "vne1024"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Thôi Tổng Giám đốc từ 17/10/2024, chuyển sang Phó Tổng Giám đốc kiêm Tổng Giám đốc Business Unit 01; chưa có nguồn 2026 xác nhận chức vụ hiện tại.",
+   "chuc": "Phó Tổng Giám đốc (từ 10/2024)"
+  },
+  {
+   "tu": "ctd",
+   "den": "unicons",
+   "loai": "so_huu",
+   "ty_le": 100,
+   "ngay": "09/2026",
+   "nguon": [
+    "vdsc0926"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "ctd",
+   "den": "covestcons",
+   "loai": "so_huu",
+   "ty_le": 100,
+   "ngay": "09/2026",
+   "nguon": [
+    "vdsc0926"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "ctd",
+   "den": "sinhnam",
+   "loai": "so_huu",
+   "ty_le": 100,
+   "ngay": "09/2026",
+   "nguon": [
+    "vdsc0926"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "ctd",
+   "den": "ug",
+   "loai": "so_huu",
+   "ty_le": 100,
+   "ngay": "09/2026",
+   "nguon": [
+    "vdsc0926"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "ctd",
+   "den": "ccinc",
+   "loai": "so_huu",
+   "ty_le": 100,
+   "ngay": "09/2026",
+   "nguon": [
+    "vdsc0926"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "ctd",
+   "den": "cckz",
+   "loai": "so_huu",
+   "ty_le": 100,
+   "ngay": "09/2026",
+   "nguon": [
+    "vdsc0926"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "ctd",
+   "den": "futureimpact",
+   "loai": "so_huu",
+   "ty_le": 99.5,
+   "ngay": "09/2026",
+   "nguon": [
+    "vdsc0926"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "ctd",
+   "den": "fcc",
+   "loai": "so_huu",
+   "ty_le": 42.3,
+   "ngay": "09/2026",
+   "nguon": [
+    "vdsc0926"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "ctd",
+   "den": "quangtrong",
+   "loai": "so_huu",
+   "ty_le": 36,
+   "ngay": "09/2026",
+   "nguon": [
+    "vdsc0926"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "ctd",
+   "den": "hiteccons",
+   "loai": "so_huu",
+   "ty_le": 31,
+   "ngay": "09/2026",
+   "nguon": [
+    "vdsc0926"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": ""
+  },
+  {
+   "tu": "ctd",
+   "den": "ricons",
+   "loai": "gop_von",
+   "ty_le": null,
+   "ngay": "15/06/2026",
+   "nguon": [
+    "sb0926"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "Coteccons có khoản đầu tư vào Ricons và cho biết sẵn sàng thoái vốn khi thích hợp; tỷ lệ chưa có số."
+  }
+ ],
+ "tai_chinh": {
+  "chinh": [
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 11268.5,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1 NĐ2027 (07–09/2026)",
+    "nguon": [
+     "vnb1126",
+     "bpl1026dh"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+51,2%; 27% kế hoạch 42.000 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 305.4,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1 NĐ2027 (07–09/2026)",
+    "nguon": [
+     "vnb1126",
+     "bpl1026dh"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+3,6%; 29% kế hoạch 1.050 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 41026,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnb1126"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn\"; +6% so với đầu niên độ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vay và nợ thuê tài chính",
+    "gia_tri": 7998.6,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnb1126"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Gần\"; +34,6% so với 30/06/2026",
+    "cach_tinh": ""
+   }
+  ],
+  "quy": [
+   {
+    "ky": "Q1 NĐ2026 (07–09/2025)",
+    "gia_tri": 7452,
+    "nguon": [
+     "bdt1125"
+    ],
+    "ghi": "+56,6%"
+   },
+   {
+    "ky": "Q2 NĐ2026 (10–12/2025)",
+    "gia_tri": 10007.9,
+    "nguon": [
+     "fpts0826",
+     "bdt1125",
+     "dnhn0526"
+    ],
+    "ghi": "Tự tính, xem mục tính ra"
+   },
+   {
+    "ky": "Q3 NĐ2026 (01–03/2026)",
+    "gia_tri": 6409,
+    "nguon": [
+     "dnhn0526"
+    ],
+    "ghi": "\"Hơn\""
+   },
+   {
+    "ky": "Q4 NĐ2026 (04–06/2026)",
+    "gia_tri": 10471.5,
+    "nguon": [
+     "fpts0826",
+     "bpl0926"
+    ],
+    "ghi": "+26,3%"
+   },
+   {
+    "ky": "Q1 NĐ2027 (07–09/2026)",
+    "gia_tri": 11268.5,
+    "nguon": [
+     "vnb1126"
+    ],
+    "ghi": "+51,2%"
+   }
+  ],
+  "kqkd": [
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 11268.5,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1 NĐ2027 (07–09/2026)",
+    "nguon": [
+     "vnb1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+51,2%; ĐHĐCĐ báo số ước 11.270 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Giá vốn hàng bán",
+    "gia_tri": 10706.8,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1 NĐ2027 (07–09/2026)",
+    "nguon": [
+     "vnb1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận gộp",
+    "gia_tri": 561.7,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1 NĐ2027 (07–09/2026)",
+    "nguon": [
+     "vnb1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+62,6%; biên gộp gần 5%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận thuần từ hoạt động kinh doanh",
+    "gia_tri": 382.3,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1 NĐ2027 (07–09/2026)",
+    "nguon": [
+     "vnb1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Gần gấp đôi cùng kỳ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận trước thuế",
+    "gia_tri": 384,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1 NĐ2027 (07–09/2026)",
+    "nguon": [
+     "vnb1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+2%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 305.4,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1 NĐ2027 (07–09/2026)",
+    "nguon": [
+     "vnb1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+3,6%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chi phí lãi vay",
+    "gia_tri": 158,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1 NĐ2027 (07–09/2026)",
+    "nguon": [
+     "vnb1126"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Gần\"; gấp hơn 3,5 lần cùng kỳ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 10471.5,
+    "don_vi": "tỷ đồng",
+    "ky": "Q4 NĐ2026 (04–06/2026)",
+    "nguon": [
+     "fpts0826",
+     "bpl0926"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+26,3%; Báo Pháp luật ghi 10.471,2 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận gộp",
+    "gia_tri": 466,
+    "don_vi": "tỷ đồng",
+    "ky": "Q4 NĐ2026 (04–06/2026)",
+    "nguon": [
+     "fpts0826",
+     "bpl0926"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+116%; biên gộp 4,5%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 146.3,
+    "don_vi": "tỷ đồng",
+    "ky": "Q4 NĐ2026 (04–06/2026)",
+    "nguon": [
+     "fpts0826",
+     "bpl0926"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "−25,4%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 6409,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3 NĐ2026 (01–03/2026)",
+    "nguon": [
+     "dnhn0526"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn\"",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 119,
+    "don_vi": "tỷ đồng",
+    "ky": "Q3 NĐ2026 (01–03/2026)",
+    "nguon": [
+     "dnhn0526"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Gần\"; +108%; biên gộp 4,48%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 7452,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1 NĐ2026 (07–09/2025)",
+    "nguon": [
+     "bdt1125"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+56,6%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận gộp",
+    "gia_tri": 322,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1 NĐ2026 (07–09/2025)",
+    "nguon": [
+     "bdt1125"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Biên gộp 4,32%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 294,
+    "don_vi": "tỷ đồng",
+    "ky": "Q1 NĐ2026 (07–09/2025)",
+    "nguon": [
+     "bdt1125"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+216,7%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu thuần",
+    "gia_tri": 34340.4,
+    "don_vi": "tỷ đồng",
+    "ky": "NĐ2026 (07/2025–06/2026)",
+    "nguon": [
+     "fpts0826",
+     "bpl0926",
+     "vsen0826"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+38%; vượt kế hoạch 14,5%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận gộp",
+    "gia_tri": 1445.8,
+    "don_vi": "tỷ đồng",
+    "ky": "NĐ2026 (07/2025–06/2026)",
+    "nguon": [
+     "fpts0826"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+77,4%; biên gộp 4,2%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận thuần từ hoạt động kinh doanh",
+    "gia_tri": 825.6,
+    "don_vi": "tỷ đồng",
+    "ky": "NĐ2026 (07/2025–06/2026)",
+    "nguon": [
+     "bpl0926"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận khác",
+    "gia_tri": 194.4,
+    "don_vi": "tỷ đồng",
+    "ky": "NĐ2026 (07/2025–06/2026)",
+    "nguon": [
+     "bpl0926"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Lợi nhuận sau thuế",
+    "gia_tri": 787.9,
+    "don_vi": "tỷ đồng",
+    "ky": "NĐ2026 (07/2025–06/2026)",
+    "nguon": [
+     "fpts0826",
+     "bpl0926",
+     "vsen0826"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+72,7%; vượt kế hoạch 12,6%; cao nhất 7 năm",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Chi phí lãi vay",
+    "gia_tri": 350.97,
+    "don_vi": "tỷ đồng",
+    "ky": "NĐ2026 (07/2025–06/2026)",
+    "nguon": [
+     "bpl0926",
+     "fpts0826"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+145,6%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Doanh thu kế hoạch",
+    "gia_tri": 42000,
+    "don_vi": "tỷ đồng",
+    "ky": "NĐ2027 (07/2026–06/2027)",
+    "nguon": [
+     "bpl1026ct",
+     "bpl1026dh",
+     "cafef1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+22%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "LNST kế hoạch",
+    "gia_tri": 1050,
+    "don_vi": "tỷ đồng",
+    "ky": "NĐ2027 (07/2026–06/2027)",
+    "nguon": [
+     "bpl1026ct",
+     "bpl1026dh",
+     "cafef1026"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+34%; không tính khoản 526 tỷ Tân Hoàng Minh",
+    "cach_tinh": ""
+   }
+  ],
+  "can_doi": [
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 41026,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnb1126"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Hơn\"",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Phải thu khách hàng ngắn hạn",
+    "gia_tri": 16041.3,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnb1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+4,7%; tổng phải thu ngắn hạn hơn 18.000 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Trả trước cho người bán ngắn hạn",
+    "gia_tri": 3112.5,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnb1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+52,3%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Nợ xấu",
+    "gia_tri": 1839.7,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnb1126"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Dự phòng 1.299,1 tỷ; còn lại khoảng 540,6 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vay và nợ thuê tài chính",
+    "gia_tri": 7998.6,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnb1126"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Gần\"",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vay ngắn hạn",
+    "gia_tri": 6436.4,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnb1126"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tiền, tương đương tiền và đầu tư tài chính ngắn hạn",
+    "gia_tri": 9627.6,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnb1126"
+    ],
+    "tin_cay": "trung_binh",
+    "ghi_chu": "\"Khoảng\"; tiền gửi 3–12 tháng 8.536,6 tỷ, tiền và tương đương tiền 817,9 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tổng tài sản",
+    "gia_tri": 38750.9,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "bpl0926"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+30,5%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Tiền và tiền gửi",
+    "gia_tri": 7823,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "bpl0926",
+     "bpl1026dh"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "FPTS ghi tiền gửi ngân hàng 3.887 tỷ (định nghĩa khác)",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Hàng tồn kho",
+    "gia_tri": 9905.8,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "bpl0926"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "+66%",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Phải thu ngắn hạn",
+    "gia_tri": 16544.2,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "bpl0926"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "FPTS ghi 15.381 tỷ, 50% tài sản ngắn hạn",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Nợ xấu",
+    "gia_tri": 1835.2,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "bpl0926"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Dự phòng 1.315,1 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vay và nợ thuê tài chính",
+    "gia_tri": 5943,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "bpl0926",
+     "fpts0826"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Từ 2.987 tỷ một năm trước; FPTS ghi 5.942 tỷ",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Vay ngắn hạn ngân hàng",
+    "gia_tri": 4297.7,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "bpl0926",
+     "bpl1026dh"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Chủ yếu Techcombank, VietinBank, BIDV",
+    "cach_tinh": ""
+   },
+   {
+    "chi_tieu": "Hệ số nợ / vốn chủ sở hữu",
+    "gia_tri": 3.01,
+    "don_vi": "lần",
+    "ky": "30/06/2026",
+    "nguon": [
+     "bpl0926"
+    ],
+    "tin_cay": "cao",
+    "ghi_chu": "Từ 2,31 lần",
+    "cach_tinh": ""
+   }
+  ],
+  "tinh_ra": [
+   {
+    "chi_tieu": "Doanh thu Q2 NĐ2026 suy ra",
+    "cong_thuc": "34.340,4 − 10.471,5 − 7.452 − 6.409",
+    "ket_qua": 10007.9,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2 NĐ2026 (10–12/2025)",
+    "nguon": [
+     "fpts0826",
+     "bdt1125",
+     "dnhn0526"
+    ],
+    "tin_cay": "trung_binh"
+   },
+   {
+    "chi_tieu": "LNST Q2 NĐ2026 suy ra",
+    "cong_thuc": "787,9 − 146,3 − 294 − 119",
+    "ket_qua": 228.6,
+    "don_vi": "tỷ đồng",
+    "ky": "Q2 NĐ2026 (10–12/2025)",
+    "nguon": [
+     "fpts0826",
+     "bdt1125",
+     "dnhn0526"
+    ],
+    "tin_cay": "trung_binh"
+   },
+   {
+    "chi_tieu": "Vốn chủ sở hữu suy ra (nếu hệ số 3,01 là nợ phải trả / vốn chủ)",
+    "cong_thuc": "38.750,9 / (1 + 3,01)",
+    "ket_qua": 9663,
+    "don_vi": "tỷ đồng",
+    "ky": "30/06/2026",
+    "nguon": [
+     "bpl0926"
+    ],
+    "tin_cay": "trung_binh"
+   },
+   {
+    "chi_tieu": "Tiền và đầu tư ngắn hạn trừ vay",
+    "cong_thuc": "9.627,6 − 7.998,6",
+    "ket_qua": 1629,
+    "don_vi": "tỷ đồng",
+    "ky": "30/09/2026",
+    "nguon": [
+     "vnb1126"
+    ],
+    "tin_cay": "trung_binh"
+   },
+   {
+    "chi_tieu": "Tỷ lệ hoàn thành kế hoạch doanh thu",
+    "cong_thuc": "11.268,5 / 42.000",
+    "ket_qua": 26.8,
+    "don_vi": "%",
+    "ky": "Q1 NĐ2027 (07–09/2026)",
+    "nguon": [
+     "vnb1126",
+     "bpl1026ct"
+    ],
+    "tin_cay": "cao"
+   },
+   {
+    "chi_tieu": "Tỷ lệ hoàn thành kế hoạch LNST",
+    "cong_thuc": "305,4 / 1.050",
+    "ket_qua": 29.1,
+    "don_vi": "%",
+    "ky": "Q1 NĐ2027 (07–09/2026)",
+    "nguon": [
+     "vnb1126",
+     "bpl1026ct"
+    ],
+    "tin_cay": "cao"
+   },
+   {
+    "chi_tieu": "Biên lợi nhuận sau thuế",
+    "cong_thuc": "305,4 / 11.268,5",
+    "ket_qua": 2.7,
+    "don_vi": "%",
+    "ky": "Q1 NĐ2027 (07–09/2026)",
+    "nguon": [
+     "vnb1126"
+    ],
+    "tin_cay": "cao"
+   }
+  ]
+ },
+ "hoat_dong": [
+  {
+   "chi_tieu": "Backlog chuyển tiếp",
+   "gia_tri": 77100,
+   "don_vi": "tỷ đồng",
+   "ky": "30/09/2026",
+   "nguon": [
+    "vnb1126"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "\"Gần\"",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Giá trị trúng thầu và ký mới",
+   "gia_tri": 14519,
+   "don_vi": "tỷ đồng",
+   "ky": "Q1 NĐ2027 (07–09/2026)",
+   "nguon": [
+    "cafef1026",
+    "bpl1026dh",
+    "vnb1126"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "−25% so với cùng kỳ",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Backlog chuyển sang NĐ2027",
+   "gia_tri": 70000,
+   "don_vi": "tỷ đồng",
+   "ky": "30/06/2026",
+   "nguon": [
+    "fpts0826",
+    "tl1026",
+    "bpl1026dh"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Khoảng 2 năm doanh thu",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Giá trị hợp đồng ký mới",
+   "gia_tri": 60307,
+   "don_vi": "tỷ đồng",
+   "ky": "NĐ2026 (07/2025–06/2026)",
+   "nguon": [
+    "fpts0826"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Tiền thu hồi từ khách hàng",
+   "gia_tri": 39476,
+   "don_vi": "tỷ đồng",
+   "ky": "NĐ2026 (07/2025–06/2026)",
+   "nguon": [
+    "cafef1026"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Hợp đồng cầu đặc biệt, cầu cạn tuyến đường sắt Bến Thành – Cần Giờ",
+   "gia_tri": 7000,
+   "don_vi": "tỷ đồng",
+   "ky": "10/2026",
+   "nguon": [
+    "bpl1026dh"
+   ],
+   "tin_cay": "trung_binh",
+   "ghi_chu": "\"Khoảng\"",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Dự án đang triển khai ở nước ngoài",
+   "gia_tri": 6,
+   "don_vi": "dự án",
+   "ky": "10/2026",
+   "nguon": [
+    "bpl1026dh",
+    "cafef1026"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Thêm 8 dự án tiềm năng tại Đài Loan, Georgia, Kazakhstan, Ấn Độ, Mỹ",
+   "cach_tinh": ""
+  },
+  {
+   "chi_tieu": "Doanh thu mục tiêu",
+   "gia_tri": 68000,
+   "don_vi": "tỷ đồng",
+   "ky": "NĐ2030",
+   "nguon": [
+    "cafef1026",
+    "bpl1026dh"
+   ],
+   "tin_cay": "cao",
+   "ghi_chu": "Mục tiêu, không phải kết quả; ROE 15–18%",
+   "cach_tinh": ""
+  }
+ ],
+ "su_kien": [
+  {
+   "ngay": "2024-10-17",
+   "noi_dung": "HĐQT miễn nhiệm Tổng Giám đốc Võ Hoàng Lâm, chuyển sang mô hình điều hành bởi các Phó Tổng Giám đốc phụ trách khối",
+   "loai": "quan_tri",
+   "nguon": [
+    "vne1024"
+   ]
+  },
+  {
+   "ngay": "2025-11-01",
+   "noi_dung": "KQKD quý I niên độ 2026: doanh thu 7.452 tỷ, LNST 294 tỷ (+216,7%)",
+   "loai": "ket_qua",
+   "nguon": [
+    "bdt1125"
+   ]
+  },
+  {
+   "ngay": "2026-04-26",
+   "noi_dung": "Phó Tổng Giám đốc kiêm Giám đốc Tài chính Nguyễn Văn Đua từ nhiệm",
+   "loai": "quan_tri",
+   "nguon": [
+    "dnhn0526"
+   ]
+  },
+  {
+   "ngay": "2026-05-08",
+   "noi_dung": "Nhóm quỹ KIM Việt Nam bán 950.000 cổ phiếu, giảm từ 5,03% xuống 4,13%, thôi là cổ đông lớn",
+   "loai": "co_dong",
+   "nguon": [
+    "vnf0526",
+    "sb0526",
+    "ctd0526"
+   ]
+  },
+  {
+   "ngay": "2026-07-21",
+   "noi_dung": "Công bố lộ trình nới room ngoại: giữ 50% ở giai đoạn 1, lên 100% ở giai đoạn 2; lấy ý kiến cổ đông 07–17/08/2026",
+   "loai": "von",
+   "nguon": [
+    "nqs0726",
+    "ti0726"
+   ]
+  },
+  {
+   "ngay": "2026-08-03",
+   "noi_dung": "KQKD niên độ 2026: doanh thu 34.340 tỷ (+38%), LNST 788 tỷ (+72,7%), vượt kế hoạch",
+   "loai": "ket_qua",
+   "nguon": [
+    "vsen0826",
+    "fpts0826"
+   ]
+  },
+  {
+   "ngay": "2026-10-20",
+   "noi_dung": "ĐHĐCĐ niên độ 2026 thông qua kế hoạch doanh thu 42.000 tỷ, LNST 1.050 tỷ; cổ tức tiền mặt 25% (gần 279,6 tỷ); ESOP giá 10.000 đồng",
+   "loai": "quan_tri",
+   "nguon": [
+    "bpl1026dh",
+    "bpl1026ct",
+    "cafef1026"
+   ]
+  },
+  {
+   "ngay": "2026-10",
+   "noi_dung": "Ký hợp đồng thi công cầu đặc biệt và cầu cạn tuyến đường sắt Bến Thành – Cần Giờ, khoảng 7.000 tỷ đồng",
+   "loai": "mo_rong",
+   "nguon": [
+    "bpl1026dh"
+   ]
+  },
+  {
+   "ngay": "2026-11-03",
+   "noi_dung": "BCTC quý I niên độ 2027: doanh thu 11.268,5 tỷ (+51,2%), LNST 305,4 tỷ (+3,6%); dòng tiền kinh doanh âm 774,5 tỷ",
+   "loai": "ket_qua",
+   "nguon": [
+    "vnb1126"
+   ]
+  },
+  {
+   "ngay": "2026-11-23",
+   "noi_dung": "Chủ tịch Bolat Duisenov mua xong 350.000 cổ phiếu, nâng sở hữu lên 1,88%",
+   "loai": "co_dong",
+   "nguon": [
+    "bpl1126",
+    "cafef1026b"
+   ]
+  },
+  {
+   "ngay": "2026-11-25",
+   "noi_dung": "Chào bán gần 1,2 triệu cổ phiếu quỹ ESOP giá 10.000 đồng cho 341 người lao động (nhận tiền đến 09/12/2026)",
+   "loai": "von",
+   "nguon": [
+    "bpl1126",
+    "bpl1026ct"
+   ]
+  }
+ ],
+ "doi_chieu": [
+  {
+   "chi_tieu": "Backlog",
+   "cac_so": [
+    [
+     "70.000 tỷ chuyển sang NĐ2027 (30/06/2026)",
+     "FPTS",
+     "fpts0826"
+    ],
+    [
+     "khoảng 70.000 tỷ (ĐHĐCĐ 20/10/2026)",
+     "Báo Pháp luật",
+     "bpl1026dh"
+    ],
+    [
+     "gần 77.100 tỷ (30/09/2026)",
+     "VnBusiness",
+     "vnb1126"
+    ]
+   ],
+   "ket_luan": "Khác thời điểm: 70.000 tỷ đầu niên độ, cộng 14.500 tỷ ký mới trừ 11.268 tỷ doanh thu xấp xỉ 73.000 tỷ, vẫn thấp hơn 77.100 tỷ; chưa rõ cách tính backlog của VnBusiness."
+  },
+  {
+   "chi_tieu": "Giá trị ký mới Q1 NĐ2027",
+   "cac_so": [
+    [
+     "14.519 tỷ, −25%",
+     "CafeF",
+     "cafef1026"
+    ],
+    [
+     "14.000 tỷ, giảm hơn một nửa",
+     "The Leader",
+     "tl1026"
+    ]
+   ],
+   "ket_luan": "Dùng 14.519 tỷ (−25%) theo CafeF và Báo Pháp luật; số của The Leader là ước tính làm tròn."
+  },
+  {
+   "chi_tieu": "Tiền gửi 30/06/2026",
+   "cac_so": [
+    [
+     "7.823 tỷ tiền và tiền gửi",
+     "Báo Pháp luật",
+     "bpl0926"
+    ],
+    [
+     "3.887 tỷ tiền gửi ngân hàng",
+     "FPTS",
+     "fpts0826"
+    ]
+   ],
+   "ket_luan": "Khác định nghĩa khoản mục; dùng 7.823 tỷ cho tổng tiền và tiền gửi."
+  },
+  {
+   "chi_tieu": "Dự phòng phải thu khó đòi 30/06/2026",
+   "cac_so": [
+    [
+     "1.374 tỷ",
+     "FPTS",
+     "fpts0826"
+    ],
+    [
+     "1.315,1 tỷ",
+     "Báo Pháp luật",
+     "bpl0926"
+    ],
+    [
+     "gần 1.400 tỷ",
+     "CafeF",
+     "cafef1026"
+    ]
+   ],
+   "ket_luan": "Các nguồn chưa khớp; giữ 1.315,1 tỷ theo bài trích BCTC, độ tin cậy trung bình."
+  },
+  {
+   "chi_tieu": "Doanh thu thuần Q4 NĐ2026",
+   "cac_so": [
+    [
+     "10.471,5 tỷ",
+     "FPTS",
+     "fpts0826"
+    ],
+    [
+     "10.471,2 tỷ",
+     "Báo Pháp luật",
+     "bpl0926"
+    ]
+   ],
+   "ket_luan": "Lệch nhỏ; dùng 10.471,5 tỷ."
+  }
+ ],
+ "chua_co": [
+  "Danh sách cổ đông lớn có ngày chốt năm 2026 (BCTN niên độ 2026); tỷ lệ hiện tại của Kustocem, Thành Công, The8th (chỉ có cơ cấu năm 2025 theo VDSC).",
+  "Quan hệ sở hữu giữa Thành Công và Kusto Group (chưa có nguồn xác nhận).",
+  "Nợ phải trả, vốn chủ sở hữu công bố trực tiếp tại 30/06/2026 và 30/09/2026; LNTT cả niên độ 2026.",
+  "Danh sách đầy đủ HĐQT và Ban điều hành sau ĐHĐCĐ 20/10/2026; người giữ chức Giám đốc Tài chính thay ông Nguyễn Văn Đua.",
+  "Tỷ lệ sở hữu tại Ricons; mã và tài sản bảo đảm của khoản trái phiếu 1.400 tỷ.",
+  "Số cổ phiếu ESOP 2026 phát hành mới thực tế và vốn điều lệ sau đợt."
+ ],
+ "rui_ro": [
+  {
+   "muc": "Dòng tiền kinh doanh âm",
+   "noi_dung": "Quý I niên độ 2027 dòng tiền kinh doanh âm 774,5 tỷ; phải thu tăng làm giảm dòng tiền khoảng 1.686 tỷ.",
+   "nguon": [
+    "vnb1126"
+   ]
+  },
+  {
+   "muc": "Phải thu lớn, nợ xấu",
+   "noi_dung": "Phải thu khách hàng hơn 16.000 tỷ; nợ xấu khoảng 1.840 tỷ, dự phòng khoảng 1.300–1.400 tỷ. Ban lãnh đạo cho biết thu hồi nợ khó đòi có thể mất 2–5 năm.",
+   "nguon": [
+    "vnb1126",
+    "cafef1026",
+    "fpts0826"
+   ]
+  },
+  {
+   "muc": "Nợ vay và chi phí lãi vay tăng nhanh",
+   "noi_dung": "Vay gần gấp ba sau 15 tháng; chi phí lãi vay niên độ 2026 tăng 145,6%, quý I niên độ 2027 gấp hơn 3,5 lần.",
+   "nguon": [
+    "bpl0926",
+    "vnb1126",
+    "fpts0826"
+   ]
+  },
+  {
+   "muc": "Biên lợi nhuận mỏng",
+   "noi_dung": "Biên gộp khoảng 4–5%; FPTS nêu giá vật liệu neo cao hạn chế khả năng mở rộng biên.",
+   "nguon": [
+    "fpts0826",
+    "vnb1126"
+   ]
+  },
+  {
+   "muc": "Giá trị ký mới giảm",
+   "noi_dung": "Hợp đồng ký mới quý I niên độ 2027 khoảng 14.500 tỷ, giảm 25% so với cùng kỳ.",
+   "nguon": [
+    "cafef1026",
+    "bpl1026dh"
+   ]
+  },
+  {
+   "muc": "Khoản phải thu Tân Hoàng Minh",
+   "noi_dung": "Khoảng 526 tỷ đồng đã có thỏa thuận trả tiền mặt nhưng chỉ ghi nhận khi nhận được tiền; không nằm trong kế hoạch niên độ 2027.",
+   "nguon": [
+    "cafef1026"
+   ]
+  }
+ ],
+ "gioi_thieu": "Tổng thầu xây dựng dân dụng và công nghiệp hàng đầu tại TP.HCM, niên độ tài chính chạy từ 01/07 đến 30/06. Cổ đông lớn nhất là Kustocem (Kusto Group, Kazakhstan); Chủ tịch HĐQT Bolat Duisenov đại diện nhóm này. Công ty không có Tổng Giám đốc từ 10/2024, điều hành qua các Phó Tổng Giám đốc. Niên độ 2026 (07/2025–06/2026) doanh thu 34.340 tỷ đồng và LNST 788 tỷ đồng, cao nhất 7 năm; quý I niên độ 2027 doanh thu tăng 51% nhưng dòng tiền kinh doanh âm và nợ vay tăng mạnh.",
+ "kiem_soat": {
+  "nhom": [
+   "kustocem",
+   "bolat"
+  ],
+  "ten_nhom": "Kustocem (Kusto Group) và Chủ tịch Bolat Duisenov",
+  "chu_thich_co_dong": "Tỷ lệ Kustocem, Thành Công, The8th theo cơ cấu năm 2025 trong báo cáo VDSC (09/2026); KIM theo báo cáo ngày 08/05/2026; Chủ tịch theo giao dịch 11/2026.",
+  "nguon_co_dong": [
+   "vdsc0926",
+   "vnf0526",
+   "bpl1126"
+  ],
+  "ghi_chu": "Không có cổ đông nắm quá 50%. Kustocem là cổ đông lớn nhất (17,9% năm 2025), Chủ tịch HĐQT đại diện nhóm này và tự nắm thêm 1,88%. Sở hữu nước ngoài 46,83% so với room 50% (08/2026); công ty đang xin nới room lên 100%.",
+  "nguon": [
+   "vdsc0926",
+   "fpts0826",
+   "bpl1126",
+   "nqs0726"
+  ]
+ },
+ "no_vay": {
+  "tieu_de": "Nợ vay và trái phiếu",
+  "chu_thich": "Vay và nợ thuê tài chính gần 7.998,6 tỷ đồng (30/09/2026), tăng 34,6% trong một quý, chủ yếu vay ngắn hạn để tài trợ vốn lưu động thi công. Tiền và đầu tư ngắn hạn khoảng 9.627,6 tỷ vẫn cao hơn nợ vay.",
+  "co_cau": {
+   "ky": "30/09/2026",
+   "chu_thich": "Theo BCTC hợp nhất quý I niên độ 2027 do báo chí thuật lại.",
+   "nguon": [
+    "vnb1126",
+    "bpl0926"
+   ],
+   "dong": [
+    [
+     "Vay và nợ thuê tài chính",
+     "gần 7.998,6 tỷ, +34,6% so với 30/06",
+     [
+      "vnb1126"
+     ],
+     "trung_binh",
+     true
+    ],
+    [
+     "Vay ngắn hạn",
+     "khoảng 6.436,4 tỷ",
+     [
+      "vnb1126"
+     ],
+     "trung_binh",
+     false
+    ],
+    [
+     "Vay 30/06/2026",
+     "5.943 tỷ (một năm trước 2.987 tỷ)",
+     [
+      "bpl0926"
+     ],
+     "cao",
+     false
+    ],
+    [
+     "Chi phí lãi vay Q1 NĐ2027",
+     "gần 158 tỷ, gấp hơn 3,5 lần",
+     [
+      "vnb1126"
+     ],
+     "trung_binh",
+     true
+    ],
+    [
+     "Dòng tiền kinh doanh Q1 NĐ2027",
+     "−774,5 tỷ (cùng kỳ −838,1 tỷ)",
+     [
+      "vnb1126"
+     ],
+     "cao",
+     true
+    ]
+   ],
+   "ghi": "Chưa có số vay dài hạn tách riêng tại 30/09/2026."
+  },
+  "chu_thich_tp": "Báo Pháp luật (09/2026) nhắc một khoản trái phiếu 1.400 tỷ đồng lãi 9%, đáo hạn đầu năm 2029; chưa có mã và tài sản bảo đảm.",
+  "nguon_tp": [
+   "bpl0926"
+  ],
+  "trai_phieu": [
+   {
+    "ma": "chưa có số",
+    "loai": "Trái phiếu",
+    "quy_mo": 1400,
+    "lai": "9%/năm",
+    "dao_han": "Đầu năm 2029",
+    "bao_dam": "chưa có số",
+    "trang_thai": "Đang lưu hành (30/06/2026)",
+    "nguon": [
+     "bpl0926"
+    ]
+   }
+  ]
+ }
+}
