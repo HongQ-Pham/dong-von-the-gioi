@@ -1,0 +1,14 @@
+﻿chi_so,gia_tri,don_vi,ky,nguon
+Khối ngoại ròng phiên gần nhất,-473,tỷ đồng,2026-12-25,VNDirect tổng hợp từ ba sở (api-finfo.vndirect.com.vn)
+Lũy kế 5 phiên,-883,tỷ đồng,2026-12-25,VNDirect tổng hợp từ ba sở (api-finfo.vndirect.com.vn)
+Lũy kế 20 phiên,-7063,tỷ đồng,2026-12-25,VNDirect tổng hợp từ ba sở (api-finfo.vndirect.com.vn)
+Từ đầu năm,-133681,tỷ đồng,2026-12-25,VNDirect tổng hợp từ ba sở (api-finfo.vndirect.com.vn)
+Phân vị 3 năm của lũy kế 20 phiên,56,%,2026-12-25,VNDirect tổng hợp từ ba sở (api-finfo.vndirect.com.vn)
+USDVND,25990.0,,2026-12-25,Yahoo Finance
+DXY,106.06,,2026-12-24,Yahoo Finance
+US10Y,5.028,,2026-12-24,Yahoo Finance
+TY_GIA_TRUNG_TAM,,,,"chưa có số: Trang sbv.gov.vn chặn truy cập tự động (tường lửa trả 403, kiểm 22/12/2026), nên chưa có bước lấy tỷ giá trung tâm. USD/VND đang hiện là giá thị trường (Yahoo)."
+LS_LIEN_NGAN_HANG,,,,"chưa có số: Trang sbv.gov.vn chặn truy cập tự động (tường lửa trả 403, kiểm 22/12/2026), nên chưa có bước lấy lãi suất liên ngân hàng."
+OMO,,,,"chưa có số: Trang sbv.gov.vn chặn truy cập tự động (tường lửa trả 403, kiểm 22/12/2026), nên chưa có bước lấy kết quả thị trường mở và tín phiếu."
+ETF,,,,chưa có số: Chưa có bước lấy số chứng chỉ quỹ lưu hành của các ETF ngoại.
+NGOAI_THEO_MA,,,,chưa có số: Số khối ngoại theo từng mã là dữ liệu có phí của sở giao dịch; cần hợp đồng trước khi hiển thị.
